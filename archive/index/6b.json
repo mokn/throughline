@@ -200,6 +200,15 @@
   "sha256": "09898d0ef3366abbff19e3eede30526792b36718379e7ca404a5d6dd243c4b58",
   "slug": "will-a-democratic-party-candidate-win-the-2026-ca-26-house-election-by-20-25"
  },
+ "0x1d0ab513952a0a455aa5cf95df9467b0e20b51925f5f93dc11fec16c19deac6b": {
+  "created_at": "2026-10-10T11:22:08.726073Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 3+ goals",
+  "revisions": 1,
+  "sha256": "1c579872a62489f8f679b6ef807959a008a3a80a9b3bbee3519bfc8cb56bec92",
+  "slug": "lal-ray-bil-2026-10-10-goals-pedro-diaz-90055269-gte3"
+ },
  "0x216e2cd081305e329fafac99f1845ee178572aea1abf9286d2a7d003174aa96b": {
   "created_at": "2026-09-29T23:44:23.033931Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -924,6 +933,7 @@
   "created_at": "2026-09-09T15:44:13.157152Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tajikistan win Group D at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "37d2037fcabc16dd54f60957c8020ccb5c545fb2e1052b040b8f8783abc4c53d",
@@ -1277,6 +1287,15 @@
   "revisions": 1,
   "sha256": "5fc18db152a17903e1e6d83a2d0ec6cc13962826320d047b437bc1751c9492eb",
   "slug": "will-chelsea-finish-3rd-in-premier-league-2026-27"
+ },
+ "0xb06ab979fb84854aa0dbb6fcb90638af1796241a10a6ba76a0539df5be33cd6b": {
+  "created_at": "2026-11-27T22:02:14.020872Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Wang Huning be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-wang-huning-be-the-next-general-secretary-of-the-chinese-communist-party"
  },
  "0xb13c0ab3e7900b0706ecbc972d2f7b2720396aa2dd727b49d03416d4b897fb6b": {
   "created_at": "2026-07-02T18:53:29.095291Z",

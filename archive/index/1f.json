@@ -560,6 +560,7 @@
   "created_at": "2026-11-23T16:32:32.093546Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will M80 qualify to the Playoffs at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "f020d664bb54e3af5de4a18c2decce3975a8e44c4ebaec671741ee74a523f163",
@@ -1255,6 +1256,15 @@
   "sha256": "804f35d6e4f5e89334d902592d7c81f80fc42f01ad99e65f77fa7ef3fa2dd09c",
   "slug": "will-the-democratic-party-candidate-win-the-2026-pa-14-house-election"
  },
+ "0xb09079350aaca82fc1fbd62ded5ab972cd5d63263d2bd53728f978815a1c671f": {
+  "created_at": "2026-10-10T11:22:25.856024Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "13389d818a55df824e76eb1eecdf2c113db29406827bcf115f7e2a3d0bbf1d36",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-mujaid-sadick-90064230-gte2"
+ },
  "0xb12fb51449393e48f5ce1e03782ce6bbdbfd54caa74ddc728de014b12bcb681f": {
   "created_at": "2026-10-06T16:02:29.873964Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1493,6 +1503,15 @@
   "sha256": "7bfa22ebc2ddadc6c664988a1bfa7562845df391ccfd0d18f977e0a96bf7b7e4",
   "slug": "will-canadas-drop-in-population-in-2026-be-the-largest-on-record"
  },
+ "0xc482402c65935c66d26b3322f0000d01320f01d1bd76394c86892c8d977c3a1f": {
+  "created_at": "2026-09-27T07:00:36.132422Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 0.5",
+  "revisions": 1,
+  "sha256": "6a8bb580b116033cf8032db82317b1f854c1db03628a8637494ab46f81501542",
+  "slug": "lal-ray-bil-2026-10-10-total-0pt5"
+ },
  "0xc5e59cf9a128526396c62e51ff8c524dded3b85353d638fee88f81493d95761f": {
   "created_at": "2026-09-27T20:02:44.019429Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1575,6 +1594,15 @@
   "sha256": "a2d7a24d65e43401741ef99e382db31ea7ab8016790c8da711040b835c54be99",
   "slug": "kraken-ipo-by-december-31-2026-513"
  },
+ "0xcee66d254ce865a9dc3eb28b1b22abe3e2c47bd31edbafa36583558eca7fb11f": {
+  "created_at": "2026-09-27T07:00:40.96004Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "bc22aee0781044420e6f79ef082e58155d5a405fa41f8ac0c43be08f2151d4c6",
+  "slug": "lal-ray-bil-2026-10-10-first-half-team-total-home-3pt5"
+ },
  "0xcf336888f2f6b09986a2b3b7ebef16ef6bb7e8fd7cf5a215ee7c960d7d23351f": {
   "created_at": "2026-09-18T00:09:41.218216Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1630,6 +1658,15 @@
   "revisions": 1,
   "sha256": "2c663ce90df8ec63aabcd52c3c4d9af12545e80c726206441013ec6e4f1eab7a",
   "slug": "will-anthropics-market-cap-be-less-than-0pt6t-at-market-close-on-ipo-day-by-december-31-2027"
+ },
+ "0xdf1b803b6ded3224ea45ee7d69f92f4f244e7418fced7434ed4d3c9c28ae151f": {
+  "created_at": "2026-11-27T22:09:34.564127Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will an Anthropic model be ranked #1 on Arena by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "d41fde7cfdf1ec6e1e34ad3167911c0548a4a4107fbf824f8c906960d261ec5d",
+  "slug": "will-an-anthropic-model-be-ranked-1-on-arena-by-june-30-2027"
  },
  "0xdf807a6585976711519b801f6f73743ce8d4dc429ab86a01cf5ebc3dcb98d91f": {
   "created_at": "2026-10-12T20:53:29.975303Z",
@@ -1736,6 +1773,7 @@
   "created_at": "2026-08-05T18:35:28.42781Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado gubernatorial election by 5%-10%?",
   "revisions": 1,
   "sha256": "70b22d9bfe11a2df2a6f215bcd0307259afd6e4c19f72c9bc2d527e9882c809c",

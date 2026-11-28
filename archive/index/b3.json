@@ -461,6 +461,15 @@
   "sha256": "74358fa9735223cb326e7230b48307a8f45394688a57da6cf749a33020e43bbb",
   "slug": "cdr-cd17-car-2026-10-28-exact-score-4-2"
  },
+ "0x45177c3b718344c1258108be6ecf5dc1abb1d197bdb374160a7bf6a241f662b3": {
+  "created_at": "2026-11-27T21:29:31.322741Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Nongshim RedForce win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-nongshim-redforce-win-the-lck-cup-2027"
+ },
  "0x455661d1577dfdafd5f9617860e3d35a820b4378879efbfbad340e1b074922b3": {
   "created_at": "2026-09-23T18:06:47.009365Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1179,6 +1188,15 @@
   "revisions": 1,
   "sha256": "e66c0d039bf96b51f5d71511b4ec02073b7271bbb3eab548c4c4fecf66441fd4",
   "slug": "will-crazy-raccoon-win-an-international-event-in-2027"
+ },
+ "0xab7955aca062face83f8d36565b3909ae381b89db73d9a412ad897d4d278f9b3": {
+  "created_at": "2026-11-27T22:02:41.3261Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iran full airspace closure by February 28, 2027?",
+  "revisions": 1,
+  "sha256": "85e5e61994df3a38826635b94c327642aaf5b2f1e899389acc3fe2806a31c866",
+  "slug": "iran-full-airspace-closure-by-february-28-2027"
  },
  "0xac7223603d2db2657dcdf1ccaa5a87cb12d957fa5e08230b35a6bafab433c0b3": {
   "created_at": "2026-08-26T21:46:52.870665Z",

@@ -55,6 +55,15 @@
   "sha256": "d091208590b735cf3dd31c4a4ac6a1dcf9d5b2258dbb0ec3062993225971238e",
   "slug": "will-patrik-laine-win-the-2026-27-art-ross-trophy"
  },
+ "0x05cb9b7482c105e7c401f30d9160b22880aedb0bb10d5e659b4d6d135427b965": {
+  "created_at": "2026-11-27T23:00:57.69702Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Micron (MU) close above $540 end of December?",
+  "revisions": 1,
+  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "slug": "mu-above-540-on-december-31-2026"
+ },
  "0x0638a05c9224b5b7650552fcf4afbfc3031efe012b18ed06aeead94d05a70a65": {
   "created_at": "2026-08-28T19:59:42.801876Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -446,6 +455,7 @@
   "created_at": "2026-11-18T18:17:31.628312Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be San Diego Padres?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1205,6 +1215,15 @@
   "revisions": 1,
   "sha256": "399f538d596d8b43946c4422a78e33453be1fd563352399d3cab1cc3a3270659",
   "slug": "will-there-be-exactly-8-uk-parliamentary-by-elections-in-2026-20260708164636516"
+ },
+ "0x9023b173d35bddc12ce1e3e517ad3abd0146a419c056b7a6ae9497299bb74f65": {
+  "created_at": "2026-10-10T11:22:20.358471Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 2+ assists",
+  "revisions": 1,
+  "sha256": "27cb74202b90e8567f4887fad0c15bd839d10b21d023284948c13ee34997f397",
+  "slug": "lal-ray-bil-2026-10-10-assists-peio-canales-90125361-gte2"
  },
  "0x90a60a58d6400dc4cfce0792a30e3c6924a07eed3256b348a0fcf69de1e98365": {
   "created_at": "2026-10-01T14:01:28.280304Z",

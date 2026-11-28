@@ -165,6 +165,15 @@
   "sha256": "82316f71f347d9a46e28a0990bb9da1ae0b841a6bef446e3bb5268cddec01de3",
   "slug": "will-openais-ipo-valuation-be-less-than-1t"
  },
+ "0x167202f85720cfb804f04dfd2a3f385b0e55d80e56a1bd0d620aa0d2d65c8eba": {
+  "created_at": "2026-10-10T11:22:21.379419Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 1+ assists",
+  "revisions": 1,
+  "sha256": "33586e8578fa21aab39d1f1c1ffdc86b2d43b52831c76e30a843ec72c991234d",
+  "slug": "lal-ray-bil-2026-10-10-assists-aitor-paredes-90089911-gte1"
+ },
  "0x16e162efe78914a5c2b8e523c63dbd630b7103f4225c0008fbdfc573cdad9cba": {
   "created_at": "2026-08-11T19:04:19.384451Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -923,6 +932,7 @@
   "created_at": "2026-08-14T13:00:05.915316Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Chen Chia-ping win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",
@@ -1157,6 +1167,15 @@
   "revisions": 1,
   "sha256": "fe9dc1c83f5f79a5c962e217d14f536283555fff6f2da5bbe176bd4739ca4e98",
   "slug": "will-the-ornn-b200-index-hit-4pt00-low-by-december-31-2026-20260709171530834"
+ },
+ "0xa10fee5ba3b5d0c8ecfbbf257fb7cf1ee6e2cff0608ba3a7b590020aa0632cba": {
+  "created_at": "2026-10-10T11:22:10.73605Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 3+ goals",
+  "revisions": 1,
+  "sha256": "e2a35e8267fa1041cc671bfe541c3d02eb17a7b80c07c50a766905001e0963f8",
+  "slug": "lal-ray-bil-2026-10-10-goals-jorge-de-frutos-90083618-gte3"
  },
  "0xa5791bb54f6026e5b49c8394c3ac118f586676830be72199d1ed39e3d48854ba": {
   "created_at": "2026-08-24T16:32:52.009648Z",

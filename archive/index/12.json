@@ -1045,6 +1045,15 @@
   "sha256": "d1bca6fa825f83b6e6f5ff5b9ac663663073ddd3dc1305f3b0bff7d3f84fdb37",
   "slug": "nba-2026-27-per-leader-andrew-nembhard"
  },
+ "0x79ec43fd1a9c1baafa4fd23437167a875ae4c35a6ce8c16ce40a4fb8a63c4112": {
+  "created_at": "2026-09-27T06:44:10.64273Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 1st Half O/U 3.5 Total Corners",
+  "revisions": 1,
+  "sha256": "5ea19f56e5940d15a1a92e2f962c8d5a82ea07d80e7cbc4a66cc3aabe5358f70",
+  "slug": "lal-ray-bil-2026-10-10-corners-first-half-total-3pt5"
+ },
  "0x7ec9992bdc3d4f5318b868663a9072fbc001f8226aa55d2f350b9682a6bf9d12": {
   "created_at": "2026-11-23T22:40:34.319523Z",
   "first_seen": "2026-11-24T17:44:50Z",
@@ -1423,6 +1432,7 @@
   "created_at": "2026-08-07T19:09:51.49733Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-04 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
@@ -1704,6 +1714,15 @@
   "revisions": 1,
   "sha256": "ea2c95d11fa0e1076737efbd831304b1602a1f7e9f96726a05f60292b16d9f5b",
   "slug": "b200-average-rental-price-in-december-2026-above-7pt80"
+ },
+ "0xdb960f1a604066a96cdaa925ed48f2e2c4d016349919a22121ac9db28b25f412": {
+  "created_at": "2026-11-27T21:59:51.454249Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Li Ganjie be a member of China\u2019s 21st Politburo Standing Committee?",
+  "revisions": 1,
+  "sha256": "b78a27248d111c9a5d2db02f54fdfc55227f0f7ebf1c9b04ae3554a7e5bb2665",
+  "slug": "will-li-ganjie-be-a-member-of-chinas-21st-politburo-standing-committee"
  },
  "0xdfd77792b61741d393fa8696696fb6588636b2f25ecc4796faa97440fbb5f312": {
   "created_at": "2026-01-29T20:52:44.043827Z",

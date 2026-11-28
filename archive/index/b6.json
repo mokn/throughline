@@ -153,6 +153,15 @@
   "sha256": "d1bca6fa825f83b6e6f5ff5b9ac663663073ddd3dc1305f3b0bff7d3f84fdb37",
   "slug": "nba-2026-27-per-leader-brandon-ingram"
  },
+ "0x1f6a71ba284415ed23577cf2e6e89946084a16ddfd0f92674798f2183d517fb6": {
+  "created_at": "2026-11-27T21:38:35.560412Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Shifters win the LEC 2027 season?",
+  "revisions": 1,
+  "sha256": "86ec500a6aba5c1162f39d10477a96775399211f62a25d09db999007c02cd3cc",
+  "slug": "will-shifters-win-the-lec-2027-season"
+ },
  "0x21078a7490da6e8fa7a74aa245a43057663a0959bdd56789020a4d6eef7441b6": {
   "created_at": "2026-08-18T18:58:45.378969Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -571,6 +580,15 @@
   "sha256": "2bbb3f3e8d0c21b45a2e17025e83b143e0d9e9e9b741c03a0331fbd8f90ee532",
   "slug": "ukraine-signs-peace-deal-with-russia-by-december-31-2027"
  },
+ "0x58792952d188d50ef3813cbe8e1c8a693baad485582a2c5fe43dc0a596f09ab6": {
+  "created_at": "2026-10-10T11:22:16.783882Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 3+ assists",
+  "revisions": 1,
+  "sha256": "9df1afa8fa3c1a5fb71318bff9392aae024e9c6d575850a3ced1d05ad4f75e6e",
+  "slug": "lal-ray-bil-2026-10-10-assists-florian-lejeune-90043475-gte3"
+ },
  "0x598f2985aab1549961346fc76357aa8aa34b76da0d7a286392ffc006d1aafdb6": {
   "created_at": "2026-11-03T17:43:39.588223Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -797,6 +815,15 @@
   "revisions": 1,
   "sha256": "6715266b03c2105cfb2ce9d80f28f65aa25a46f9f26e1f4bb344f13dffc22659",
   "slug": "will-macklin-celebrini-record-the-most-hat-tricks-in-the-2026-27-regular-season"
+ },
+ "0x743228dab535e5d49e32d6c3efe8333102e53d186ef6167c80ddf92c8316fcb6": {
+  "created_at": "2026-11-27T20:05:59.129272Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will any Republican rep vote to impeach Trump by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "ca4ce9ee1cb47713bb3965386f96ef85d41839728a3c70046a5aaa16c53a898d",
+  "slug": "will-any-republican-rep-vote-to-impeach-trump-by-june-30-2027"
  },
  "0x755bde0752d8a72a0520eada7e4ad0735f89db746abedf5cb6a400c4d87711b6": {
   "created_at": "2026-09-30T09:19:01.651955Z",
@@ -1561,6 +1588,7 @@
   "created_at": "2026-08-07T19:09:13.588857Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-02 House election by 45%-50%?",
   "revisions": 1,
   "sha256": "c6fbcf8f1ee8c68b9a54e240abc2da73f95be9cac02131f7f13445cc9845185a",
@@ -1589,6 +1617,7 @@
   "created_at": "2026-08-12T14:59:10.221613Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nebraska have more than 7.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",

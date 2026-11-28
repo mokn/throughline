@@ -260,6 +260,7 @@
   "created_at": "2026-11-23T16:12:59.297729Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Niku have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -350,6 +351,7 @@
   "created_at": "2026-08-07T19:08:45.098012Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 70%-75%?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",
@@ -737,6 +739,7 @@
   "created_at": "2026-11-18T18:17:22.204598Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Los Angeles Dodgers?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1165,6 +1168,15 @@
   "revisions": 1,
   "sha256": "f4d81b3e3329e469b99ba413f4392ef9b87a6808740c8cd642b0f81b5d466773",
   "slug": "will-arnoldo-wiens-win-the-2028-paraguay-presidential-election"
+ },
+ "0xa06da50a4f3dccac48b5c949ab8846c721a95ba324d1d1e595416672b4404841": {
+  "created_at": "2026-09-27T06:00:09.809914Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 2 - 2 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-2-2"
  },
  "0xa19055b21cf858d15f9abde9157876bbeabc824fe28c9d93896c0f4616904041": {
   "created_at": "2026-09-27T20:11:17.46748Z",

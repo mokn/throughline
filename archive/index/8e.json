@@ -1,4 +1,13 @@
 {
+ "0x04dbbb0e019cf926f879f283f197d6ed8f962c285eb20d120fbc9fd15d19c98e": {
+  "created_at": "2026-10-10T11:22:36.790791Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 1+ shots",
+  "revisions": 1,
+  "sha256": "76e363e2a4b325eea2b9a6a5071ac3b31981fae8c9dd827b14e8ce62bc5937f3",
+  "slug": "lal-ray-bil-2026-10-10-shots-mujaid-sadick-90064230-gte1"
+ },
  "0x06c40a4bb49b164e9a09f1c7cbfc1e3920cde5ec254c835f46fe3edf364f548e": {
   "created_at": "2026-07-02T18:52:41.8806Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -166,6 +175,15 @@
   "sha256": "f19fd7664aa26dbb9dc2f1ac499d95d3e33fcc9c80a5f36a947203930dbda288",
   "slug": "2027-soccer-slovenian-prvaliga-runner-up-nk-bravo"
  },
+ "0x230f23668df8e55fa1e5442974e8e31f05e900278a92eae6fa8176d6c913d78e": {
+  "created_at": "2026-10-10T11:22:51.851301Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 3+ shots",
+  "revisions": 1,
+  "sha256": "abeafc1eb3c27c793786d7d10cf7f642b77f2b5bdef1f178fab69322681a902a",
+  "slug": "lal-ray-bil-2026-10-10-shots-ruiz-de-galarreta-90041247-gte3"
+ },
  "0x24455ebe02fff131e5ddce60d820d1ce556ede2e64c79106832a96e5eda8cc8e": {
   "created_at": "2026-09-27T20:08:59.340801Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -261,6 +279,7 @@
   "created_at": "2026-08-18T14:57:38.722488Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Apostle Mxolisi Phakathi be the next mayor of eThekwini?",
   "revisions": 1,
   "sha256": "2a88dcfbf172485b432bbd7e0b893c787443df69e0765abcbb511d861ee1e66f",
@@ -270,6 +289,7 @@
   "created_at": "2026-10-26T22:47:07.827234Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Another critical Cloudflare incident by December 31, 2026?",
   "revisions": 1,
   "sha256": "a2aab43756a511fb74c54bf265c665ade0aa9be4e0028845b220ae260750ef84",
@@ -610,6 +630,15 @@
   "revisions": 1,
   "sha256": "02a80c17234b6724d59c6d0a2b3286e5c68b3e5a8b9103b8740ba6f4bfaad279",
   "slug": "will-the-democratic-party-candidate-win-the-2026-mn-06-house-election"
+ },
+ "0x58f77c416a07a2bfb82f64b9ba43af3fe4241dced534c24793d842749e33698e": {
+  "created_at": "2026-11-27T23:00:26.891703Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Meta (META) close above $620 end of December?",
+  "revisions": 1,
+  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "slug": "meta-above-620-on-december-31-2026"
  },
  "0x59b22d91d82dfe6fd959620685d3f8817c664eafbab0e7aee87d10e843fabe8e": {
   "created_at": "2026-08-11T19:00:12.06074Z",
@@ -1319,6 +1348,7 @@
   "created_at": "2026-08-14T12:51:22.203317Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Chiu Yi-ying win the next Kaohsiung Mayor election?",
   "revisions": 1,
   "sha256": "0526bf5e5fa9d51e5426cfe743f5d5334844f8a7929566d546591b8033f113ed",
@@ -1462,6 +1492,15 @@
   "revisions": 1,
   "sha256": "6309903aabf286fdab67f7e5522e911540b42c222beb1a6f83412eba75f1809f",
   "slug": "will-mason-taylor-finish-as-a-top-12-te-in-the-2026-27-nfl-season"
+ },
+ "0xe18ca384cc7bb86a22b01e2e3e84a1b649f08a77ef7866ee550a52d81ca40f8e": {
+  "created_at": "2026-11-27T22:02:50.024156Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Iran target Kuwait by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "48581e3aa328b32f4e4713876e8cdd60bba64a70a53f70cd7a0b86beca3dd65c",
+  "slug": "will-iran-target-kuwait-by-december-31-2026-20261127"
  },
  "0xe1e8c14ce0fd88cc326e63af4006e13b98b94d376f24d5c3009021f9bca5458e": {
   "created_at": "2025-11-19T22:51:31.488628Z",

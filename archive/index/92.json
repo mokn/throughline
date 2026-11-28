@@ -1073,6 +1073,7 @@
   "created_at": "2026-07-31T22:43:27.66375Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Western Michigan Broncos Win the 2026 MAC Championship?",
   "revisions": 1,
   "sha256": "c6a79fc9d7babd4be173503b175d44448a99402e6ce65c23cd45683b61ced0ea",
@@ -1215,6 +1216,15 @@
   "sha256": "18c425994c6fcaf862c271f1828d8137c6f497258bef9247cebf1735ea903188",
   "slug": "nba-2026-27-apg-leader-jalen-suggs"
  },
+ "0xcc582d99a53d246c307555c4efc0f218938e87bf5e02fdf433b319338ce68c92": {
+  "created_at": "2026-11-27T23:00:15.29946Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Amazon (AMZN) close above $240 end of December?",
+  "revisions": 1,
+  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "slug": "amzn-above-240-on-december-31-2026"
+ },
  "0xcd2902393fa3e389a7d8b239abc5d57fa6b83d447ed0520840c70c6b2ecf5792": {
   "created_at": "2026-08-12T00:16:59.85319Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1288,6 +1298,15 @@
   "revisions": 1,
   "sha256": "e03c5a6366e99fa06f9087490f8c2a7d22c48b3df380f53abeca800527775a88",
   "slug": "nvidia-nvda-q3-adjusted-gross-margin-non-gaap-20261008120136000-less-than-71"
+ },
+ "0xd52929c49b09444d12e05b9572cd5cddea7473614ae7b841e2da1909a9e46092": {
+  "created_at": "2026-11-27T19:01:01.236314Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will James Talarico rank in Google\u2019s Top 5 Most Searched People in the US of 2026?",
+  "revisions": 1,
+  "sha256": "5a79542448a85a7790b055b8f9be8661e15668b167003a441f9c6362a06cf3d4",
+  "slug": "will-james-talarico-rank-in-googles-top-5-most-searched-people-of-2026-us"
  },
  "0xd9235671663c4ed34e25b8071e139c15f6acd86e48a7825a194a77f4062bc292": {
   "created_at": "2026-09-08T16:08:46.462305Z",
@@ -1538,6 +1557,15 @@
   "revisions": 1,
   "sha256": "10e5762ef0310362644946e0461e8a5438663600ebb1e523d4c0c1bcb715c500",
   "slug": "will-the-republican-party-candidate-win-the-2026-tx-25-house-election-by-30-or-more"
+ },
+ "0xfe4bb3fb67de6564bff1b2ba76206b399256444f7c4831dac8ce10b30c929392": {
+  "created_at": "2026-10-10T11:23:10.141871Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "35a12aeeaa65fe6a9820aab7cdf1459a1370ebaf98d6c2989ac147a4b6055af4",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-ruiz-de-galarreta-90041247-gte1"
  },
  "0xff2e364bd50f6fd536b250164e59ac4599d5c8aa0c9dc84bc4b0e2ba97afb492": {
   "created_at": "2026-10-13T15:43:09.347401Z",

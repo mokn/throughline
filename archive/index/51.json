@@ -1,4 +1,22 @@
 {
+ "0x0237ae38a68813adbefcb5a00b462df4483425ef23b581b99bf5ae6d9af29951": {
+  "created_at": "2026-10-10T11:22:44.268399Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: 5+ shots",
+  "revisions": 1,
+  "sha256": "f337ac7182bf7f68efbd3deb5b3e082722893f01bff8e019885bdce36a734cdb",
+  "slug": "lal-ray-bil-2026-10-10-shots-unai-lopez-90044723-gte5"
+ },
+ "0x02c056d302d5d9488f479dd8c19d65b79f2df1994edd282195a589829a7ed951": {
+  "created_at": "2026-09-27T06:00:10.327496Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 2 - 3 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-2-3"
+ },
  "0x02c777d849dd8e673a8067c69596a371d11fad3939e98e2a204b7d0be604da51": {
   "created_at": "2026-08-10T14:52:47.132106Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -367,6 +385,15 @@
   "revisions": 1,
   "sha256": "c1167c0c6b2a61baa3e28a0741724de69cb4f47c6b695b354603e4c5ad32dae2",
   "slug": "will-celta-vigo-finish-top-8-in-uel-league-phase"
+ },
+ "0x32b2b3fc44252bd852bd18966ab5d2f73b3b6d136d09f11eaf95e73b508cdd51": {
+  "created_at": "2026-11-27T21:38:25.994358Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will JD Gaming win the LPL 2027 season?",
+  "revisions": 1,
+  "sha256": "f017fe5b6b104539e40d3049b1e2bbc626c5fc58a55b66dd9dc22f80e4a23ca2",
+  "slug": "will-jd-gaming-win-the-lpl-2027-season"
  },
  "0x340d226fc8b7bd5bdaf79400ad8012c49197389faf4d0d86806f91323e614d51": {
   "created_at": "2026-08-05T11:06:55.52584Z",
@@ -754,6 +781,15 @@
   "revisions": 1,
   "sha256": "4e31fa51aa94fbd32b66feffa8c5ebfe0adfdb784c3c41c085f3c036bd910e96",
   "slug": "will-peso-pluma-have-a-1-song-on-the-billboard-hot-100-in-2026"
+ },
+ "0x6c7469322acffe036fbf0b39056461fee48fcf7256640c5117c740f317cf6751": {
+  "created_at": "2026-10-10T11:22:05.724384Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "b9792148d7d5b32fa005d122ac6340a452ad33bfd38e72e07f723915887f24a0",
+  "slug": "lal-ray-bil-2026-10-10-ags-sergio-camello-90073571"
  },
  "0x6c81dcf36629d575e27d8d7cf147c085ae40d2a90fc250fd5341687a9198c651": {
   "created_at": "2026-10-15T17:01:21.045882Z",
@@ -1279,6 +1315,7 @@
   "created_at": "2026-11-18T18:17:22.978094Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Miami Marlins?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1315,6 +1352,7 @@
   "created_at": "2026-11-18T18:17:08.251231Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Colorado Rockies?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1489,6 +1527,7 @@
   "created_at": "2026-08-10T15:42:59.845669Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 MN-01 House election by 15%-18%?",
   "revisions": 1,
   "sha256": "5564e959909f17bf2822780ffd7c8877bc95ba6c1a2d4e978354bc16b22e91ba",

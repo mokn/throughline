@@ -301,6 +301,15 @@
   "sha256": "d007983eec1c903a90e42288d3015de6c295c6d78902a0f6749612e0bce25d0d",
   "slug": "spl-ahl-nsr-2026-10-15-halftime-result-home"
  },
+ "0x1f36106ee13bc9cbabd89258707d7fd1ab4fb4870b3cccc917a338d66f25453f": {
+  "created_at": "2026-11-27T23:00:50.130107Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir (PLTR) close above $176 end of December?",
+  "revisions": 1,
+  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "slug": "pltr-above-176-on-december-31-2026"
+ },
  "0x238fb0fc4ecc30fefbc95a8e68d0250aa3a83f0554b9afcf5914c6b77529df3f": {
   "created_at": "2026-11-03T17:11:15.791631Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -939,6 +948,15 @@
   "sha256": "6970f4500d541c504cbd1f8e82523648eaf40926af94be2fd4e470735618cab8",
   "slug": "mike-evans-824pt5-receiving-yards-2026-27"
  },
+ "0x7667c92623c0c7d91119a357aa41bde58dbd85c778f945947477a20b84fc2e3f": {
+  "created_at": "2026-10-10T11:22:26.034686Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 3+ goals + assists",
+  "revisions": 1,
+  "sha256": "58046681b442b5fe74500af9172ed56699614502454a47406c7ad67706a2b73c",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-mujaid-sadick-90064230-gte3"
+ },
  "0x7830d3495c66972f6dde56246cd10e6dda874179224f6a7e79783fc00889073f": {
   "created_at": "2026-09-04T19:22:33.675405Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -952,6 +970,7 @@
   "created_at": "2026-10-31T11:30:41.725837Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Lando Norris achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -1662,6 +1681,7 @@
   "created_at": "2026-11-23T16:12:38.697989Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Malik have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1729,6 +1749,15 @@
   "revisions": 1,
   "sha256": "9aa1fd14c80b31394f0689564845d6c870e911c26d3480481053de881e6217e7",
   "slug": "nba-2026-27-rpg-leader-mitchell-robinson"
+ },
+ "0xea14c0710109248725c9c853dce3e5ccd36a67612d1295531c9261e6d226793f": {
+  "created_at": "2026-11-27T21:37:40.488175Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Fnatic win LEC Winter 2027?",
+  "revisions": 1,
+  "sha256": "d42411672ad1ea17067dd229bd2fc97c9633b8fcd394e3e9d1117799d2a86881",
+  "slug": "will-fnatic-win-lec-winter-2027"
  },
  "0xec49d51b32a987b50f2d60467dd67a5457ab73c232247a95c6e85af5e685eb3f": {
   "created_at": "2026-11-13T00:29:02.813437Z",

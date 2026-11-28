@@ -277,6 +277,7 @@
   "created_at": "2026-08-07T19:10:52.948758Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-06 House election by 5%-15%?",
   "revisions": 1,
   "sha256": "b4c8ecc68602a43aeeaab058adf531f84dca2596a2984613dcef598fd9370187",
@@ -346,6 +347,15 @@
   "revisions": 1,
   "sha256": "b41bfafd9ee784432c8df82b208c47d286f22f78edb60eb57796eb9da8f86be6",
   "slug": "will-950-to-999-tornadoes-occur-in-the-united-states-in-2026"
+ },
+ "0x2b78d245dc97cb56c1b23dfc2b00f7eeb17e6d65d092f7bc64cc8089d288271b": {
+  "created_at": "2026-11-27T21:39:09.634343Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Another NVIDIA board member announced resignation or removal by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "0ca8a0c6ab31754d2cb7a70a8dc914a702b001e30daaa3ca9d4aebff50964371",
+  "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-march-31-2027"
  },
  "0x2bcd1ba3fe74acf827cbccaeefe74214b0cf288faad8aa9654db7525ddeca61b": {
   "created_at": "2026-03-10T17:56:22.057309Z",
@@ -492,6 +502,15 @@
   "revisions": 1,
   "sha256": "52f9f3bff9fa915e803689a86e44391166b4fc29cd9c9ee04f2d138e183a477c",
   "slug": "predictfun-fdv-above-3b-one-day-after-launch"
+ },
+ "0x43001ba89854b4857f4592d1a6d2cc55e7da53d760c8289e8f55588b1f50c01b": {
+  "created_at": "2026-10-10T11:23:02.037035Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "4c7ddc5d73d76842e118ffca5b0e677446337f4c5fa6cd12643b8e10d7d15dcf",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-peio-canales-90125361-gte3"
  },
  "0x4342efd09eebfdafc008f3724385ae0abeae81c51e362f0b113946931dc3b11b": {
   "created_at": "2026-08-31T18:14:55.549654Z",
@@ -823,6 +842,7 @@
   "created_at": "2026-08-12T14:57:41.830321Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Minnesota have more than 6.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
@@ -991,6 +1011,15 @@
   "revisions": 1,
   "sha256": "dc5d8115e92aecd20532ad03e8dbfba7b621ca16cb0f75da84a18b05781f94e6",
   "slug": "will-enes-unal-score-the-most-goals-in-the-2026-27-uefa-conference-league"
+ },
+ "0x80de53aea2f36425acaf973e29ab027d577d0fa7ec2559f718292bfbe71a771b": {
+  "created_at": "2026-09-27T07:00:43.278532Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club 2nd Half O/U 0.5",
+  "revisions": 1,
+  "sha256": "ff71c47a0bf163661de3874fbb77ad60cb54c06e3d19e9aba2a9009fd8a0ab8a",
+  "slug": "lal-ray-bil-2026-10-10-second-half-team-total-away-0pt5"
  },
  "0x810d1e7aa6d64a47dfc3d071a08fe5bb9d1635241863a16814a94d0b4228571b": {
   "created_at": "2026-11-23T16:32:31.352048Z",

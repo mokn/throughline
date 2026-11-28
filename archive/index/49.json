@@ -119,6 +119,15 @@
   "sha256": "923cde2f51f92722422693020eba2f70e808506686cd7bb65bebf79f00a93897",
   "slug": "ossoffs-democratic-nomination-odds-dip-to-12-by-december-31"
  },
+ "0x0b00768ff283f00be4b4fbd3dafebd68adeff5b8573213868b42b1c40cf57249": {
+  "created_at": "2026-10-10T11:22:44.96516Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: 4+ shots",
+  "revisions": 1,
+  "sha256": "27bcfb967bc00fe8de6db0b656feb81e173f643a90b85c743c21e1f27615806f",
+  "slug": "lal-ray-bil-2026-10-10-shots-alex-berenguer-90041200-gte4"
+ },
  "0x0b68b141a4ee2d5439b95aea9636dcadda4153b1550cb035cb3b939f14b11649": {
   "created_at": "2026-10-19T20:12:50.611721Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -962,6 +971,7 @@
   "created_at": "2026-11-18T18:17:14.429267Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Baltimore Orioles?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -999,6 +1009,7 @@
   "created_at": "2026-08-18T14:57:24.106838Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Jongizizwe Dlabathi be the next mayor of Ekurhuleni?",
   "revisions": 1,
   "sha256": "482277ed0d1065d4256ae2a635889837e011e4d5dc12dcc2ee6b9c2cff7a0071",
@@ -1438,6 +1449,7 @@
   "created_at": "2026-08-07T19:09:14.509342Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-02 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "c6fbcf8f1ee8c68b9a54e240abc2da73f95be9cac02131f7f13445cc9845185a",

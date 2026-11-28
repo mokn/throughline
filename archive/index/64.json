@@ -1092,6 +1092,15 @@
   "sha256": "397fdb1bdc4c13e1e5a889e18d7a523b17ada9097a10d8f4da85a8d6b78d5f01",
   "slug": "will-the-democratic-party-candidate-win-the-2026-tx-20-house-election-by-55-or-more"
  },
+ "0xb4d5175b3822e55d5f3d4b6cadc3cd2cb0c4ff09a2a995d2c2afd45603200664": {
+  "created_at": "2026-10-10T11:22:48.696252Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 5+ shots",
+  "revisions": 1,
+  "sha256": "eae2caa9c184b458bebda20fd36ae3e06f58c9ed30194259f72fbcb00377be8d",
+  "slug": "lal-ray-bil-2026-10-10-shots-aitor-paredes-90089911-gte5"
+ },
  "0xb59c90a39cf085b2114952bc1497691d9b60fcd543fe816d16a725ded6d5ab64": {
   "created_at": "2026-08-10T23:57:53.792401Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1222,6 +1231,15 @@
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
   "slug": "will-duke-have-more-than-7pt5-wins-during-the-2026-cfb-season-20260810194016049"
  },
+ "0xbee0f6776f4cd4ef0d2a5eb3ccac869c37ddfa5caf4979833fd3bf17827dc264": {
+  "created_at": "2026-10-10T11:22:53.702171Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "2e1a5f5329b4ecb055099ad41c0738d31bdff1f3615f3eb60e85b0b1166e0a23",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-pedro-diaz-90055269-gte1"
+ },
  "0xc17523621700bd7f2f5a5a7f15bca49b37faf9bfde29f435cbb6f07fbe526964": {
   "created_at": "2026-04-20T20:09:36.878756Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1333,10 +1351,20 @@
   "sha256": "66b3a411f8b8d53d36e076a03c5588d467e496fb6bb5c781afb90fb147fbb1be",
   "slug": "will-the-democratic-party-candidate-win-the-2026-florida-attorney-general-election"
  },
+ "0xcaca502fde9e88226e78e9ea040206b0b1465541c7c1b966fdaf99f0cfa27864": {
+  "created_at": "2026-11-27T22:09:33.081766Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will an Anthropic model be ranked #1 on Arena by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "d41fde7cfdf1ec6e1e34ad3167911c0548a4a4107fbf824f8c906960d261ec5d",
+  "slug": "will-an-anthropic-model-be-ranked-1-on-arena-by-january-31-2027"
+ },
  "0xcb862cff7590e6be45a8dac8893ac0020e12b46dc5a50ea6cd8dc7c6561bcf64": {
   "created_at": "2026-11-18T18:17:20.268214Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Houston Astros?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1575,6 +1603,7 @@
   "created_at": "2026-08-24T16:38:27.215277Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Fluminense finish 3rd in the 2026 Brazil S\u00e9rie A?",
   "revisions": 1,
   "sha256": "ce70c4fd79fdd55ab2d9267cb1d6e3e2d4f66e5a2610f0f16a0e2da27cd4a532",

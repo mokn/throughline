@@ -136,6 +136,15 @@
   "sha256": "0a994d79f0c5d57726a76a54ebce869b8508cd5126dc2b81b2f18e84d0a9f204",
   "slug": "will-debreceni-vsc-finish-10th-in-nb-i-hungary-2026-27"
  },
+ "0x153312fda501d90423788daa465ac0e5871a688f703796984645a09c5c3aa3da": {
+  "created_at": "2026-10-10T11:22:26.700528Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "847a559e4321d7d635d004b933cbf5c0f912a72212799268acf36153bb1baaed",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-adria-pedrosa-90069726-gte1"
+ },
  "0x15dea55ccf435ee711c2e65fc9d526cad1997e37de3762712e5bd7090fe799da": {
   "created_at": "2026-07-08T21:33:01.054629Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -162,6 +171,15 @@
   "revisions": 1,
   "sha256": "09d35f4b4ad7927876c5113f9423991ff269d73c574c2a2c88f653b103303e77",
   "slug": "will-total-votes-cast-in-the-2026-midterm-election-for-governor-of-connecticut-be-between-1100000-and-1200000"
+ },
+ "0x190c41e3fd4da4135611069d8330cb60202612f8a8f73ae1c6a06bc7626c8ada": {
+  "created_at": "2026-11-27T22:07:24.522668Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Ukraine re-enter Velyka Novosilka by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "a551148147aa0807a76329a3950800b2df8aaccd0012d8784516a667aac2913f",
+  "slug": "will-ukraine-re-enter-velyka-novosilka-by-march-31-2027"
  },
  "0x1c96f43e1ce43af6d86ae9981967307961b4285b4428a91078ff96c1c9556fda": {
   "created_at": "2026-09-08T17:03:04.602862Z",
@@ -388,6 +406,7 @@
   "created_at": "2026-10-13T15:56:10.707075Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Miami Heat reach the 2026 NBA Cup Championship game?",
   "revisions": 1,
   "sha256": "18c903336ee5667d56c74b521a687328249a0390167938a0c64f0efd5dc04355",
@@ -948,6 +967,7 @@
   "created_at": "2026-08-07T19:11:25.790131Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-07 House election by 40% or more?",
   "revisions": 1,
   "sha256": "d4492accaa1f06b3fc20ed5c3bc12358d49a0d96d05fe5be2fd5a29d1e701343",

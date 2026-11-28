@@ -63,6 +63,15 @@
   "sha256": "c20cf79d70fa449ec62729bc9b8ed4d1e89f310da651b5cd7000d8107d736eeb",
   "slug": "will-minimax-be-the-second-best-ai-lab-at-the-end-of-january-2027"
  },
+ "0x062147dc44b9afc7d56b90f73bb51fa80b4367dc44c43217f93264c9b9e35d90": {
+  "created_at": "2026-11-27T22:05:01.518148Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Riyadh airport be closed by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "333aa6f6a6527e9197c993b3c44e8bbfa6e525974f1e251de4aac66eaa9622c1",
+  "slug": "riyadh-airport-closed-by-december-31-2026-20261126"
+ },
  "0x09b389f551b924242e1a16ceb3c379a843cc3c2ed11e157311bdd6c1bc025190": {
   "created_at": "2026-08-18T14:06:42.32567Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -138,6 +147,15 @@
   "revisions": 1,
   "sha256": "265cfdc6b1778e1a397a251f00ab9b4b5f9127584ff857dd5319f7152c4ffe35",
   "slug": "2027-soccer-j2-league-runner-up-vegalta-sendai"
+ },
+ "0x15743def28de76560a1ae843dcf084f4945d2ff86cd1aa04987086dcb3df9490": {
+  "created_at": "2026-11-27T21:53:56.440868Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Sentinels win LCS 2027 Split 1?",
+  "revisions": 1,
+  "sha256": "13ea42ea9b76393a5c8b98d88297b58aeafba56c359baf546bce9be3dc628ca5",
+  "slug": "will-sentinels-win-lcs-2027-split-1"
  },
  "0x15ceb0614f731285fb3f9f9dc5eca0f256d5e9e3cec47cbed39e5bbab024a090": {
   "created_at": "2026-08-12T00:10:58.377196Z",
@@ -330,6 +348,15 @@
   "sha256": "4c07d3ce491f4416b54774f65807346ff7a187aa519e5d46925713ffa2561b2e",
   "slug": "will-werner-graf-be-the-next-governing-mayor-of-berlin-1786117615445"
  },
+ "0x30fd19de10fd27074c9aab51aff4226f00e0f127b2ac78cf82d839c70eb93e90": {
+  "created_at": "2026-11-27T21:58:23.171421Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) debut in the top 5 of the Text Arena leaderboard by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "11a9555cea8b2649702bb98381a79452cf7ac0dded809196ecf2de500491c0d4",
+  "slug": "will-the-next-claude-opus-model-5pt6-debut-in-the-top-5-of-the-text-arena-leaderboard-by-june-30-2027"
+ },
  "0x335254ce60b101d5f19114028fa8743b82dda723051b972dd635ad76444fa090": {
   "created_at": "2026-07-29T20:35:16.219992Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -371,6 +398,7 @@
   "created_at": "2026-08-14T12:50:42.123199Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Lin Yi-feng win the next Tainan Mayor election?",
   "revisions": 1,
   "sha256": "b260204508b17438238f372b7a965645cb2d62380101de1fbe1c528efd84ffd5",
@@ -576,6 +604,7 @@
   "created_at": "2026-09-02T21:58:22.116203Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Oklahoma Sooners advance to the 2026 SEC Championship Game?",
   "revisions": 1,
   "sha256": "4b512451d6d47bd8670e1d7b08b5efbfc063dc4ca1caa4adf3598ce1363266a3",
@@ -665,6 +694,15 @@
   "revisions": 1,
   "sha256": "1937c1229ce0319cbd30411db670159abe67593c7e34f1403ddf148d8f5dee09",
   "slug": "will-anthropics-initial-public-offering-occur-in-august-2027-et"
+ },
+ "0x67833d429829f552704804cc67e38721cc24fe98d7a294727be5f60d2fbc7d90": {
+  "created_at": "2026-09-27T06:44:12.377031Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 2.5 Corners",
+  "revisions": 1,
+  "sha256": "8a32862ba602eda473f56d21cea209a6ad86c57a1c43b19640673dfbd88f37dd",
+  "slug": "lal-ray-bil-2026-10-10-corners-team-away-2pt5"
  },
  "0x6978dad965cdb8f9a47b0abae5d13e7ce5a7407eabb5e8c70e8513bd8edb1090": {
   "created_at": "2026-08-24T16:32:08.816407Z",
@@ -1076,6 +1114,15 @@
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
   "slug": "will-kansas-state-have-more-than-7pt5-wins-during-the-2026-cfb-season-20260810194021860"
  },
+ "0xae91f8fa346ee474637d05157ba2617b1bcc13d7dce37dc3191ffb0c7be11290": {
+  "created_at": "2026-10-10T11:22:07.580228Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "49673237d9c7ad17192d5530a9f8439b974b568a4adf4b66d02738fcc627f37b",
+  "slug": "lal-ray-bil-2026-10-10-ags-roberto-navarro-90071726"
+ },
  "0xaf96b6fc54e0c5eb8f832d00e975a5d0f016f305659ca163a148bd1da7f9fb90": {
   "created_at": "2026-11-18T21:07:46.576844Z",
   "first_seen": "2026-11-19T15:44:54Z",
@@ -1298,6 +1345,7 @@
   "created_at": "2026-10-31T11:30:49.742453Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Isack Hadjar achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -1321,6 +1369,15 @@
   "revisions": 1,
   "sha256": "840d2fc534818c581acc34157841ef126ddd4a553f25569d3acb17198a2989e6",
   "slug": "will-nublense-be-relegated-from-chile-primera-2026"
+ },
+ "0xdf65fe6afcde73324f9f9b7d25164048640278bd98c77a852640642757918890": {
+  "created_at": "2026-10-10T11:22:46.066749Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Be\u00f1at Gerenabarrena: 5+ shots",
+  "revisions": 1,
+  "sha256": "3df824f963b8f7a2d95c74366fe667bf86269d11da65fe46cb4f2d301efb5fc4",
+  "slug": "lal-ray-bil-2026-10-10-shots-benat-gerenabarrena-90139946-gte5"
  },
  "0xdf916c5f55ba2f73ca8a92460ec26696cdaf55ff8dd103c8437bdbb4e5ac6890": {
   "created_at": "2026-02-06T22:57:25.822694Z",

@@ -65,6 +65,15 @@
   "sha256": "e574bc2bd8acf0f1cc62d62b87b6164552b7738334b6dee2af5dfe641e98f2a6",
   "slug": "cdr-bad-cdt-2026-10-28-spread-away-5pt5"
  },
+ "0x0bbb32d6b0a7292eab22e6de27421b080c7484e62d0c2ee00f4e2acf09869ec3": {
+  "created_at": "2026-11-27T21:58:50.162091Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) be released on December 30, 2026?",
+  "revisions": 1,
+  "sha256": "dce77704d102bcc1a643144c6721023c9fdff480bf494094ee16ec3844b7dd58",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-30-2026"
+ },
  "0x0cadf07013a2d9aeed2a3ffeacffdb562cd616aa60f64f55c4ba2b6f2f1d14c3": {
   "created_at": "2026-10-13T15:57:39.214864Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -206,6 +215,7 @@
   "created_at": "2026-08-14T12:55:03.399123Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ho Chih-yung win the next Hsinchu City Mayor election?",
   "revisions": 1,
   "sha256": "03f312ea556cedc74b2dbafbfbaa9186dddeb6ad1df7d88b81c221ecb5453ecb",
@@ -256,6 +266,15 @@
   "revisions": 1,
   "sha256": "0800f56a93f8db31001f305d7cf9f224124cbd3df016e44e19764a4cb46978b9",
   "slug": "will-alicia-keys-sing-the-national-anthem-at-the-2027-big-game"
+ },
+ "0x281b46e94032429941e1ab9479f11fe483e3d171818fc8bd6c4c59563e663bc3": {
+  "created_at": "2026-11-27T22:06:56.744576Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Lobkove by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "0605d2ea8900ef6d64afb3bd4cd3923ee8977b9198aa42db3e9dd6d25157e298",
+  "slug": "will-russia-capture-all-of-lobkove-by-march-31-2027"
  },
  "0x28b21f91dd8f2911483a2fed02417fc274d8339e02fd39873f42d4582f39b6c3": {
   "created_at": "2026-01-02T21:12:04.989924Z",
@@ -792,6 +811,7 @@
   "created_at": "2026-08-14T12:37:13.404528Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Perng Shaw-jiin win the next Taoyuan Mayor election?",
   "revisions": 1,
   "sha256": "439bc66a30c56333a9e577edad2d31eccfd05577533d669e18f17745240c7d20",
@@ -1343,6 +1363,7 @@
   "created_at": "2026-08-12T14:56:59.845848Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Mississippi State have more than 5.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
@@ -1569,6 +1590,7 @@
   "created_at": "2026-08-18T14:58:17.480619Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Thabo Manyoni be the next mayor of Mangaung?",
   "revisions": 1,
   "sha256": "6c1915ea4170a741daa97daf8f658beb1757b044479c1aabaff5dfb0c15a3ccb",

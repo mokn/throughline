@@ -128,6 +128,15 @@
   "sha256": "32d85d3df19bfe913dab5362d8eeabc4e437a48a9afb6576f9e524813b6c0034",
   "slug": "will-olympiacos-score-the-most-goals-in-the-uel-league-phase"
  },
+ "0x0c91d34526e4f6f7f25ded1c0168a980a64d42c6dd4f1004aa0658bb5e59abbe": {
+  "created_at": "2026-10-10T11:22:19.866544Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Be\u00f1at Gerenabarrena: 2+ assists",
+  "revisions": 1,
+  "sha256": "708f74ebf47cad7ef5660d2ccf15687cf20972e0c9de740f44f3732c17cfae13",
+  "slug": "lal-ray-bil-2026-10-10-assists-benat-gerenabarrena-90139946-gte2"
+ },
  "0x0d660c92557e2a119ca3eeb987d8579b6c7d449627c78e2e2649433ac1aaa9be": {
   "created_at": "2026-08-11T19:03:45.654474Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -637,6 +646,7 @@
   "created_at": "2026-08-20T09:35:58.243072Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Liberal\u2013National win the most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "085a6a7ec237a5722eb416e952d60ab8aaa280b1aaf2e981a1ac686827c2e9c5",
@@ -742,6 +752,15 @@
   "revisions": 1,
   "sha256": "811bafab66088999e9569b9a465b130e98dc123f6a5f772f8151765e7fc41682",
   "slug": "will-megaeth-hit-0pt10-by-june-30-2027"
+ },
+ "0x5ff757373c338e11a02cc82f64cc69b6dba0fe4af6b77d2d402f04e45ddab2be": {
+  "created_at": "2026-11-27T23:00:59.996644Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Micron (MU) close above $720 end of December?",
+  "revisions": 1,
+  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "slug": "mu-above-720-on-december-31-2026"
  },
  "0x60947dbfb61223b631443aa8618e16338a9f9899ccb3b09ee5a1ea3f3891c4be": {
   "created_at": "2026-10-31T11:30:36.281047Z",
@@ -1192,10 +1211,20 @@
   "created_at": "2026-10-31T11:30:41.512841Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Esteban Ocon achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
   "slug": "f1-qatar-grand-prix-practice-1-fastest-lap-esteban-ocon-2026-11-27"
+ },
+ "0x9ce1937e01ddf91ba94ebd1a0abd8f7496f38ba486660f0e556ce7b63e3de5be": {
+  "created_at": "2026-09-27T06:34:07.113578Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 9.5 Total Corners",
+  "revisions": 1,
+  "sha256": "8c67580cfcb810fad17b75dad22894533adb5d4384aaf473f90529c5e6b1631f",
+  "slug": "lal-ray-bil-2026-10-10-corners-total-9pt5"
  },
  "0xa136e881c9ee5dcd8b645694b5f18d54521c44b591fc9d0cb2ebb9cbef2c58be": {
   "created_at": "2026-09-02T21:53:45.917632Z",
@@ -1728,6 +1757,15 @@
   "revisions": 1,
   "sha256": "ea2c95d11fa0e1076737efbd831304b1602a1f7e9f96726a05f60292b16d9f5b",
   "slug": "b200-average-rental-price-in-december-2026-above-10pt60"
+ },
+ "0xe2d807b1cec5757e97f1637b91f73048223cb89f9922ea6a573f2f3e75f3bbbe": {
+  "created_at": "2026-09-27T07:00:42.0266Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "6f72d793d680263c1f8207006e7ae3b919e4fa7fe7b390584d20947b3a2a76dd",
+  "slug": "lal-ray-bil-2026-10-10-second-half-total-1pt5"
  },
  "0xe2daabf65f47c942f073198499274cfdcc11704534c9dad69e1df0ab1e3243be": {
   "created_at": "2026-09-08T16:53:55.968439Z",

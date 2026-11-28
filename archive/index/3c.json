@@ -613,6 +613,7 @@
   "created_at": "2026-08-18T14:57:23.818579Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nkosindiphile Xhakaza be the next mayor of Ekurhuleni?",
   "revisions": 1,
   "sha256": "482277ed0d1065d4256ae2a635889837e011e4d5dc12dcc2ee6b9c2cff7a0071",
@@ -1052,6 +1053,15 @@
   "sha256": "705408f18d9645634d792d12a8d6b9f8bade7c2cd6aa5ce32530abac7d686260",
   "slug": "cdr-por-iru-2026-10-28-exact-score-2-5"
  },
+ "0x757fa90c07e47a1aae789b098d7581797549673bc0d8c855ac693efc4111d13c": {
+  "created_at": "2026-09-27T07:00:39.899301Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 2.5",
+  "revisions": 1,
+  "sha256": "c330269f4a5aa19c426828f4fc0b406fd1b6c0090cd9df951516dd0e13bc6654",
+  "slug": "lal-ray-bil-2026-10-10-team-total-away-2pt5"
+ },
  "0x75fdaba1030f9fa0b644d8cc3fcd619ab1053a283f5d5ebc623e76adbc1a763c": {
   "created_at": "2026-07-14T16:58:13.190743Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1096,6 +1106,15 @@
   "revisions": 1,
   "sha256": "719a5aae1ce500ebfd049ad6ecb5dedb4746015aeb86b315efd1745deaa8813b",
   "slug": "quentin-johnston-1500-scrimmage-yards-2026-27"
+ },
+ "0x7cfc9cef2ad06130b24421768a5fa20328cc98ea27e364426ed374c2bbb0153c": {
+  "created_at": "2026-10-10T11:22:28.268536Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "1e01b18f979624c609b5a39887f80286619d6c5430bcc710c0a61f4d122fbef8",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-jorge-de-frutos-90083618-gte2"
  },
  "0x7d66ede1e85c130330aa746a3b30c6e3dded6246689bdc6135f9994fd70c513c": {
   "created_at": "2026-07-17T22:45:02.908415Z",
@@ -1318,6 +1337,15 @@
   "revisions": 1,
   "sha256": "7b511b541354fc3d20ef5f1b4466933ea3aea2c27afde33de86d94ad4de6c234",
   "slug": "will-the-republican-party-candidate-win-the-2026-pa-10-house-election-by-0-3"
+ },
+ "0x9b3119c4567459e69813d2f6b0f5c53e0d86a6613d6b25aac08d3936faaed23c": {
+  "created_at": "2026-11-27T21:29:28.359172Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will KT Rolster win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-kt-rolster-win-the-lck-cup-2027"
  },
  "0x9d4cfacd7512295953102ffb2c9cc9213f3dd474e5e5de812cb54256fb47c03c": {
   "created_at": "2026-09-20T08:45:24.602526Z",
@@ -1911,6 +1939,15 @@
   "revisions": 1,
   "sha256": "c500523d8f23beed7bd4a1e789f0b96f0922be3fd1f5e6ebcb9349cb5c36d643",
   "slug": "will-gemini-spark-be-available-on-the-free-plan-by-december-31-2026"
+ },
+ "0xea4693f388be8f3c1826078efe941c9c352eac77217e6838c5ccf5b064e3b03c": {
+  "created_at": "2026-11-27T21:58:49.217928Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) be released on December 28, 2026?",
+  "revisions": 1,
+  "sha256": "dce77704d102bcc1a643144c6721023c9fdff480bf494094ee16ec3844b7dd58",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-28-2026"
  },
  "0xeb021e175d46a2a2920a15f204182ec7d0b1d07a237a95c0ff987614c822783c": {
   "created_at": "2026-08-26T21:46:59.771338Z",

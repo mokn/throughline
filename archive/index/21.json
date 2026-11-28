@@ -130,6 +130,7 @@
   "created_at": "2026-10-31T11:30:47.927101Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Max Verstappen achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -281,6 +282,15 @@
   "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
   "slug": "will-lamine-yamal-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940384"
  },
+ "0x29044aa981163d7d1780cb3733f2630cc5bb1b0bc5d156dcbaeba2b479df9521": {
+  "created_at": "2026-11-27T23:00:10.045094Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $480 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-480-on-december-31-2026"
+ },
  "0x2b078002e8903a4ef54f9b91ff0d1035a37b302e70fd82705680ccaeec22c821": {
   "created_at": "2026-09-01T09:00:14.56948Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -391,6 +401,15 @@
   "revisions": 1,
   "sha256": "458acef81579b7bd9164fe68e09ab66533450a57e9a72ce363cc9175a3f7ff40",
   "slug": "will-folarin-balogun-rank-in-googles-top-5-most-searched-athletes-of-2026"
+ },
+ "0x41ec030ec04d65458d660b2e5f363f5f5888529dd85a47836bfab671bf6dde21": {
+  "created_at": "2026-09-27T06:00:09.206125Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 2 - 0 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-2-0"
  },
  "0x4397172994190b2f761c08c0520bb3838883f569a879868dd42112aae8f11021": {
   "created_at": "2026-11-16T22:49:10.242761Z",
@@ -539,6 +558,15 @@
   "sha256": "138996a2a44451e8a6b28117109fa74e6d7c02d23eb2c3b3ff99712ee42a2617",
   "slug": "will-torzsi-have-the-most-awp-kills-at-pgl-major-singapore-2026"
  },
+ "0x5d3a5af2a9ed29e69b5e6648784ec1efca038a41cf1a890a49e6731680b67421": {
+  "created_at": "2026-11-27T23:00:58.45794Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Micron (MU) close above $600 end of December?",
+  "revisions": 1,
+  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "slug": "mu-above-600-on-december-31-2026"
+ },
  "0x5dab6bb971b925b4750b1fe175b6ae362a7274ed8b7d96a48fbc94907badad21": {
   "created_at": "2026-09-27T20:04:33.82912Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -681,6 +709,15 @@
   "sha256": "36677635e6e1bd1ad8abbafa5fbeb96238db9256698c8c8d647c50935725c9dc",
   "slug": "will-a-republican-party-candidate-win-the-2026-wa-05-house-election-by-15-20"
  },
+ "0x682cb7e80ccb337f7c965ac448b29009bbb0147f933c666d73d6bf1c86fa0d21": {
+  "created_at": "2026-11-27T22:02:53.298846Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Iran target an Arab country by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "4a27b9270357c0960d8ee0ea29717233f31f3c9d01f7495f333e62353b7d45f9",
+  "slug": "will-iran-target-an-arab-country-by-december-31-2026-20261127"
+ },
  "0x6c04703238d32f509357a059c0a5a1a5a38075c339bc2f5131446e6a74999121": {
   "created_at": "2026-09-27T20:11:44.453726Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -751,6 +788,7 @@
   "created_at": "2026-08-19T21:59:01.213039Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Golden State Warriors win the 2026 NBA Cup?",
   "revisions": 1,
   "sha256": "41274b2ef0fa15629dc646e2298647a518309c6b32950746e9b61dbe326fd640",
@@ -1545,6 +1583,15 @@
   "sha256": "595347e0e70da50563a074cea28f19feeee17ae879fc69445b8832bf20c8b9bc",
   "slug": "will-fjord-win-best-motion-picture-non-english-language-at-the-84th-golden-globes"
  },
+ "0xeb8d7a2af6ed852623530a766d7fa43e934c5faf3cd17105c644b1eaef868021": {
+  "created_at": "2026-11-27T21:58:19.464243Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Trump meet with Gadi Eisenkot by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "da0e1be8066fbe56dd18c55b30425223055941466219e82c70b23e17f73f0921",
+  "slug": "will-trump-meet-with-gadi-eisenkot-by-december-31-2026"
+ },
  "0xeed48a949341e2854a482df284c4814c52c3b6c9fef2ce2bd24a7a26547a0621": {
   "created_at": "2026-11-23T18:57:14.114399Z",
   "first_seen": "2026-11-24T17:44:50Z",
@@ -1636,6 +1683,15 @@
   "revisions": 1,
   "sha256": "1277001e5a34426a9d0cabc48723b241e04300b69deb0ebdca365032894a731c",
   "slug": "will-ubs-or-any-of-its-underwriting-affiliates-serve-as-the-lead-underwriter-in-anthropics-initial-public-offering"
+ },
+ "0xfc321760e795e545e142c8db3d3391c6aa9060a928a9920b1bb734fb6a8ccc21": {
+  "created_at": "2026-11-27T23:01:04.247271Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $110 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-110-on-december-31-2026"
  },
  "0xfd74d515b4ae18997c27ecfce8927d310e54d417e58ed369504f426d2c11d921": {
   "created_at": "2026-09-02T19:30:45.12672Z",

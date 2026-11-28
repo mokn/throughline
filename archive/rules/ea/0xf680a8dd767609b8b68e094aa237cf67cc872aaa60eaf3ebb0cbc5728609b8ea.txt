@@ -1,0 +1,13 @@
+This market will resolve to "Yes" if NVIDIA Corporation's common stock (Nasdaq: NVDA) has an official closing price below $125.53 on any trading day between market creation and the listed date (ET), inclusive. Otherwise, this market will resolve to "No".
+
+$125.53 is NVDA's official closing price on November 20, 2026, the last trading day before NVIDIA's board reinstated Jensen Huang as President and CEO on November 23, 2026. It is NVDA's lowest official closing price after the board accepted Huang's resignation on November 11, 2026.
+
+The official closing price is Nasdaq's official closing price (NOCP) for NVDA, as shown on Nasdaq's NVDA historical NOCP page (https://www.nasdaq.com/market-activity/stocks/nvda/historical-nocp). Intraday prices and pre-market, after-hours or other-venue trades will not count. A closing price exactly equal to $125.53 will not count as below. If Nasdaq is not, or is no longer, the primary listing exchange for NVDA, the official closing price published by its primary listing exchange will be used instead.
+
+If trading in NVDA is halted or ends early on a trading day and no official closing price is published for that day, the last regular-session trade price on the primary listing exchange for that day will be used as that day's closing price.
+
+If NVIDIA effects a stock split, reverse stock split or stock dividend, the $125.53 threshold will be adjusted by the same ratio for closing prices on and after the date the change takes effect.
+
+If NVDA ceases trading before the listed date (for example, because NVIDIA is acquired), only official closing prices published before it ceased trading will be considered.
+
+Adventure One QSS, Inc. d/b/a Polymarket is not affiliated with, and has no ownership interest in or control over, any of the sources referenced herein. Polymarket is not affiliated with Nasdaq and neither Nasdaq nor any of its affiliates sponsor or endorse Polymarket or its products in any way. Neither this market, nor any other market on Polymarket, is sponsored, endorsed, sold or promoted by Nasdaq.

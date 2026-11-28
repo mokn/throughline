@@ -277,6 +277,15 @@
   "sha256": "f92fb052df9c2465ee518c86dc12293b83eed6d30420241a8c5477760b7062f1",
   "slug": "cze1-art-bop-2026-10-17-exact-score-0-0"
  },
+ "0x2164bb298671039172f8a45bb5525306be27092fe58ea923e83eabf89dd01a44": {
+  "created_at": "2026-09-27T06:00:11.608692Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Any Other Score?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-any-other"
+ },
  "0x26204ed30d374b94dd54c11e24ca291929658860111ad0af781431fbda468344": {
   "created_at": "2026-03-25T20:08:26.558052Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -381,6 +390,7 @@
   "created_at": "2026-11-23T16:13:12.035983Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will NARMAN have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -441,6 +451,15 @@
   "revisions": 1,
   "sha256": "d37f9af2e5930d93b66a0e692726928b58ec913e72bbe67b4455480074763b9a",
   "slug": "will-fernando-mendoza-finish-the-2026-27-nfl-regular-season-with-the-most-total-qbr-among-qualified-players-20260715213900198"
+ },
+ "0x3d904253ee7f98877908de9ff96098f7f3341afc9983443cd635299bd4fdfb44": {
+  "created_at": "2026-11-27T23:00:25.844977Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Meta (META) close above $540 end of December?",
+  "revisions": 1,
+  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "slug": "meta-above-540-on-december-31-2026"
  },
  "0x3e67c6c31153796673b86fcb98d4e88bbb2169a1775310ec961c5d1a6ec3c244": {
   "created_at": "2026-10-13T15:50:55.586522Z",
@@ -510,6 +529,7 @@
   "created_at": "2026-08-07T19:10:38.465659Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-05 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "93c0ef912889e53a004f9486430fb2a23aefa414de0ce55384d6ca0cf61a4d05",
@@ -655,6 +675,7 @@
   "created_at": "2026-11-18T18:17:16.197503Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Chicago White Sox?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1378,6 +1399,15 @@
   "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
   "slug": "will-nvda-dip-to-136-in-december-2026"
  },
+ "0xbf0c70dfd560c942fc84dab452edd3bf269545d433b72f4a98f5e9f3954c4944": {
+  "created_at": "2026-10-10T11:23:06.072179Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 4+ shots on target",
+  "revisions": 1,
+  "sha256": "bc73b41ffa1dfd41560683985e069ad67979ec24ae844718b986b1d6b86c9cfd",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-aitor-paredes-90089911-gte4"
+ },
  "0xc01fbda1d93dc34996f55c79261a42c1c1edbf2ca907b3996ee1cec94f4b8d44": {
   "created_at": "2026-08-17T21:07:37.43152Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1647,6 +1677,7 @@
   "created_at": "2026-09-09T15:42:53.579574Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Bahrain win Group B at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "56bae8b906cea61c6a82afd4005a0105d621bc6b7bc932e659a2c2f04d20ca65",
@@ -1748,6 +1779,7 @@
   "created_at": "2026-10-31T11:30:49.401951Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will George Russell achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",

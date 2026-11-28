@@ -169,6 +169,7 @@
   "created_at": "2026-11-23T16:12:23.912785Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will OmaR have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -205,6 +206,7 @@
   "created_at": "2026-11-23T16:13:01.489576Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Shad have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -453,6 +455,7 @@
   "created_at": "2026-09-25T23:28:15.45078Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Karen Bass win the 2026 Los Angeles mayoral election by 12%-16%?",
   "revisions": 1,
   "sha256": "bbdbbfc9f5e519c2b053958873e3f72fb68cc72de1d517e32ef2973171aa8ef2",
@@ -690,6 +693,7 @@
   "created_at": "2026-10-31T11:30:46.50163Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Fernando Alonso achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -1068,10 +1072,20 @@
   "created_at": "2026-08-04T17:49:05.571751Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado Senate election by 0%-5%?",
   "revisions": 1,
   "sha256": "04b1953cf3c2b1b9d7e20dfff8803ab88340d084e30927fcb70f741e64eb4083",
   "slug": "will-the-democratic-party-candidate-win-the-2026-colorado-senate-election-by-0-5"
+ },
+ "0xa319e5829b189bcf1ca80ad25d1b908400528c0faff28ff02de34e463d3a0947": {
+  "created_at": "2026-10-02T12:59:07.597345Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "2nd Half Spread: Athletic Club (-2.5)",
+  "revisions": 1,
+  "sha256": "e730bdf13cf3ba2b9470fdcfdf285971a4ae63f4c56c7b907ec1068fb6528ac3",
+  "slug": "lal-ray-bil-2026-10-10-second-half-spread-away-2pt5"
  },
  "0xa358815b379f4da7e2187269862030a72c36f15f04db90403b3fb7a24f0e4d47": {
   "created_at": "2026-08-24T16:32:46.834913Z",
@@ -1090,6 +1104,15 @@
   "revisions": 1,
   "sha256": "d493570092400172ff76c50b456471a4f3ef9322419160c0d93c2ab534ad8d90",
   "slug": "will-jetblue-announce-bankruptcy-by-december-31"
+ },
+ "0xa58e44108f87131c998513ba6355dad04daf44261ed9b4c3e0b8684b2698a447": {
+  "created_at": "2026-11-27T23:01:03.475526Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $80 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-80-on-december-31-2026"
  },
  "0xa5de1541cf7029d2077124c22fb3a822f6b255faaa5792ec8c0b1f8c35003f47": {
   "created_at": "2026-09-20T08:16:17.04484Z",
@@ -1361,6 +1384,15 @@
   "sha256": "39f0d90befbb8d54066ba4c15880ab5c81c43157aca645b51ee3243b5a58b940",
   "slug": "will-virginia-tech-be-a-top-4-seed-in-the-2027-college-football-playoffs-20260803204017393"
  },
+ "0xc4dfef3b2ef9cda3e5baaec20f0adae39fe37a287785bdb8f2416018c7286f47": {
+  "created_at": "2026-11-27T23:00:16.315917Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Amazon (AMZN) close above $280 end of December?",
+  "revisions": 1,
+  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "slug": "amzn-above-280-on-december-31-2026"
+ },
  "0xc5034853f46aeb5b171677697c5bc8975d830010567400a06371e6d884376147": {
   "created_at": "2026-10-13T15:49:35.219007Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1369,6 +1401,15 @@
   "revisions": 1,
   "sha256": "3ba639a3a4a5cc68da4f62f2530636643263f0a4bf248b9fefa1fb7198b009b1",
   "slug": "nba-2026-27-sixth-man-of-the-year-collin-sexton"
+ },
+ "0xc73627d83f2ce9cef1aa5642ec274e666341eca47e78e642d719078f912c3e47": {
+  "created_at": "2026-09-27T06:00:07.519288Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Draw at halftime?",
+  "revisions": 1,
+  "sha256": "097776c1ab7e96cff3eaa8103446554293baa587a014ad5185ca507bdb7de06e",
+  "slug": "lal-ray-bil-2026-10-10-halftime-result-draw"
  },
  "0xc7b0f9a0fdd6228fefdb00f5c120e63bdb000049182a7ca916109e386a1ff447": {
   "created_at": "2026-09-15T17:45:57.401445Z",
@@ -1461,6 +1502,15 @@
   "revisions": 1,
   "sha256": "178a95e9d9a96bbad381d3fdbb87f1b462a3e0ec0154532e5aeff958981dc045",
   "slug": "will-openai-be-the-2-ai-lab-at-the-end-of-january-2027"
+ },
+ "0xce4f59ad80bd2652859bbb93f9f2ffe1b29a94966aedab94cedca4498ec98247": {
+  "created_at": "2026-10-10T11:23:08.537518Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "cd3386595adcb8ab8dec382b43dde8876f42d633a60670cdb1a2913be4e0204e",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yeray-alvarez-90029583-gte3"
  },
  "0xcefb4fe16ecf048b4a86034356fcc2130c642b5e8cba4f42c56939f78d7b3847": {
   "created_at": "2026-07-20T19:25:23.802392Z",

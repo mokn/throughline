@@ -95,6 +95,7 @@
   "created_at": "2026-10-13T15:55:50.899072Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Orlando Magic reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "9c08682209fd2e3b0c7bb76b17dcfc900e1f235c7affee57dbe9bab3de997d94",
@@ -154,6 +155,15 @@
   "sha256": "d1bca6fa825f83b6e6f5ff5b9ac663663073ddd3dc1305f3b0bff7d3f84fdb37",
   "slug": "nba-2026-27-per-leader-alperen-sengun"
  },
+ "0x13314a245199fe14794d90957bdd47e973e6dcb62f7aad10ac863fb982559a4f": {
+  "created_at": "2026-10-10T11:22:06.880059Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "444d8672dc0c8da9ff5bfe101a29d0d0ee6e09245224eeb4610b9ef4084c377e",
+  "slug": "lal-ray-bil-2026-10-10-ags-alex-berenguer-90041200"
+ },
  "0x13e17c518f6e6f5238044eac1452cd2f3f36e368d5f803978301a8e7214ef74f": {
   "created_at": "2026-03-27T21:26:10.582967Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -208,6 +218,15 @@
   "revisions": 1,
   "sha256": "dc830ecd15d06429f059dad964112ae07599fbb6b7cdc4bd3003c50d1f561ad2",
   "slug": "will-nvda-dip-to-192-in-november-2026"
+ },
+ "0x18cb1692db8263f34318138304454722977f9748cbb1911e4ee6d5a132d5764f": {
+  "created_at": "2026-10-10T11:22:52.003641Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 4+ shots",
+  "revisions": 1,
+  "sha256": "89df5c464e75198359683c7df887091486ad2f28bf9cfc1fd484935e1c1c69dc",
+  "slug": "lal-ray-bil-2026-10-10-shots-ruiz-de-galarreta-90041247-gte4"
  },
  "0x190a71662c95ae737a01ebbe655e145dd393f38cdb8b4a55c62128629672ad4f": {
   "created_at": "2026-08-21T20:01:58.05464Z",
@@ -611,6 +630,15 @@
   "revisions": 1,
   "sha256": "58c4af905f02845dd7ca0b3f73825a4319a72866d3139f0db67d158b5c815221",
   "slug": "will-luke-hughes-win-the-2026-27-james-norris-memorial-trophy"
+ },
+ "0x46b001ec113ed12fcc43c3d40e776714bf1d0086237fff90abb26c97c470394f": {
+  "created_at": "2026-11-27T23:00:10.276448Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $495 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-495-on-december-31-2026"
  },
  "0x49ee620e6e0ae23a7a52f53d03336c5fb289906c62d22836f1cceea50908dc4f": {
   "created_at": "2026-04-03T15:09:28.347413Z",
@@ -1175,6 +1203,7 @@
   "created_at": "2026-08-18T14:07:12.07871Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Colorado be between 2,100,000 and 2,250,000?",
   "revisions": 1,
   "sha256": "d1b58013f4c17dd6340e06bc5c70ec98eb84ed3b72e1c056e20bf6a383422b08",
@@ -1649,6 +1678,15 @@
   "sha256": "337447d7d35e6c0ed84d610c3d65b40bcaa385f1010488c577f84448509b1651",
   "slug": "jerry-jeudy-624pt5-receiving-yards-2026-27"
  },
+ "0xc738dfed7de95c17f4671b7242892abb41cda399038e56fab24040dfd6b0544f": {
+  "created_at": "2026-11-27T21:29:26.475912Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will T1 win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-t1-win-the-lck-cup-2027"
+ },
  "0xc7f03243cdb37e36d968aa60774dcb978488e213312fdf13a0e0a82153e6394f": {
   "created_at": "2026-09-13T08:46:37.264535Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1825,6 +1863,15 @@
   "sha256": "5507d9281c5f249277249eef68a82a87e30f0df4d5534313bfa64cc8c8418d20",
   "slug": "will-santiago-gimenez-milan-be-the-top-goalscorer-of-the-2026-27-serie-a-season"
  },
+ "0xdefe8fe1e372a4acdb472f6c90b6bd875e47b98f646d3b8a43a848e6f564994f": {
+  "created_at": "2026-10-10T11:22:14.228558Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 3+ goals",
+  "revisions": 1,
+  "sha256": "2807ae67f502db062f913a7e2f38c0d822a0d1ee1ca5a4441718194bbb174a59",
+  "slug": "lal-ray-bil-2026-10-10-goals-ruiz-de-galarreta-90041247-gte3"
+ },
  "0xdf147637714a2ee94ca1c6c49df39bb1213437f75543b4b90e5a0a7f5975064f": {
   "created_at": "2026-10-10T19:00:27.954864Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1883,6 +1930,7 @@
   "created_at": "2026-10-31T11:30:49.571375Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Arvid Lindblad achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",

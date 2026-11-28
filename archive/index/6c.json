@@ -1062,6 +1062,15 @@
   "sha256": "a37bceb6514eb1374fa66d3d5202b89025c55663cd42837e001c603fd5e53cec",
   "slug": "f1-las-vegas-grand-prix-constructor-pole-position-tgr-haas-2026-11-20"
  },
+ "0x90a342d1cd1aed65efd284492b796d4923e909728a32750c176c38ff58ee736c": {
+  "created_at": "2026-09-27T06:00:08.940244Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 0 - 0 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-0-0"
+ },
  "0x9156fc91fa09c84c2e71d4f8ef86318a4e6588e816520cdb9e895c1f3a1aff6c": {
   "created_at": "2026-10-13T16:21:47.178406Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1167,6 +1176,7 @@
   "created_at": "2026-08-14T12:51:21.429888Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Lai Jui-lung win the next Kaohsiung Mayor election?",
   "revisions": 1,
   "sha256": "0526bf5e5fa9d51e5426cfe743f5d5334844f8a7929566d546591b8033f113ed",

@@ -157,6 +157,15 @@
   "sha256": "6715815be2b96b04b74abcf5ee54adb9eb86210b63181fa726edce22c47f65bc",
   "slug": "f1-qatar-grand-prix-driver-pole-position-bottas-2026-11-28"
  },
+ "0x0e91ae3bff700ce9a0704b66907e03097ec64c95e74387a2a7c49932ed5e1c6d": {
+  "created_at": "2026-10-10T11:23:12.08294Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Emil Audero: 2+ saves",
+  "revisions": 1,
+  "sha256": "3b347bbbf3d727113866ece573e8ca4d68510f3b5a13d26732c71d17d8ea4a06",
+  "slug": "lal-ray-bil-2026-10-10-saves-emil-audero-90028662-gte2"
+ },
  "0x0f80feb17f4a002ec747edf714f2217092a352d572f0cde618b27a0ecb9c536d": {
   "created_at": "2026-08-07T20:30:50.427062Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -353,6 +362,15 @@
   "revisions": 1,
   "sha256": "13711fb14177e94e215272f2feab2b3492c7a6cc383bfd8b11e15f9eef985aa7",
   "slug": "f1-brazilian-grand-prix-constructor-scores-1st-racing-bulls-2026-11-08"
+ },
+ "0x2ad7ae4a242d10a4032c590b2b2f60524d90cfffbf415dab8dfac96e31febf6d": {
+  "created_at": "2026-10-10T11:23:12.966413Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Emil Audero: 6+ saves",
+  "revisions": 1,
+  "sha256": "040b3fa517d655fe2f60229d95b41316c334b28c3e1d18610e28caff63cc57a8",
+  "slug": "lal-ray-bil-2026-10-10-saves-emil-audero-90028662-gte6"
  },
  "0x2af75398c4921a39c74ebddd23825d0177bd7c349fd39beeb1657b8175d92f6d": {
   "created_at": "2026-10-24T11:30:56.002331Z",
@@ -1010,6 +1028,15 @@
   "sha256": "2e6f7a62e8474216b8c0a4f307bb289a661ea100875445fd085228060fd7749e",
   "slug": "elon-musk-of-tweets-december-2026-0-19"
  },
+ "0x87c9227a106490203adb36583d1e325a9adc9fdc46fb71c15a1d2aa7829fb46d": {
+  "created_at": "2026-11-27T23:01:04.470481Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $120 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-120-on-december-31-2026"
+ },
  "0x8887318f4d1924e4e4b8573550e349cbfcf90f4b0d9051ab28514dd9bc84e46d": {
   "created_at": "2026-11-25T14:08:06.882553Z",
   "first_seen": "2026-11-25T17:14:03Z",
@@ -1062,6 +1089,7 @@
   "created_at": "2026-08-18T14:58:18.826524Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Motshewa Tladi be the next mayor of Mangaung?",
   "revisions": 1,
   "sha256": "6c1915ea4170a741daa97daf8f658beb1757b044479c1aabaff5dfb0c15a3ccb",
@@ -1459,6 +1487,15 @@
   "revisions": 1,
   "sha256": "3458e8b1aaecee59ef02d98eb8c665f31c23d0e222061970d71c8fca0fd37df7",
   "slug": "will-caleb-komolafe-be-the-2026-big-ten-rushing-yards-leader"
+ },
+ "0xdb6653f255fdc08498fe5c0ea5cf644d4cbca498ead4b1e67c935bcd9b0abd6d": {
+  "created_at": "2026-10-10T11:22:56.950338Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "3be1c8788158e0f9e1bf67d8fb83053aa85f1bafc0d344777727d379f86de81c",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-ivan-balliu-90039917-gte1"
  },
  "0xdb891dcb952d1c56e0c1a2520f4d6f3bca86404dd8c030eec7b255dd0031d56d": {
   "created_at": "2025-11-24T21:08:36.617183Z",

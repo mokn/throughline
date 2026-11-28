@@ -72,6 +72,15 @@
   "sha256": "cb5789a6171e607b45f2fbc26336385440c861306d82f096bbdd6571ce628662",
   "slug": "ron-desantis-republican-nomination-odds-runner-up-on-december-31"
  },
+ "0x06f06e554870a7475f2054b3b585cc82df9a4984fc03b6529ccc95f81dda429f": {
+  "created_at": "2026-10-10T11:22:21.541958Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 2+ assists",
+  "revisions": 1,
+  "sha256": "40aa385de07972781f4e531ff1882e1e98ca2b3ce54a8551e60e03f296d5a253",
+  "slug": "lal-ray-bil-2026-10-10-assists-aitor-paredes-90089911-gte2"
+ },
  "0x07e6b78d86d5da2ddcefdbf8623e429fb00e4b679ae418b698b4839900a25c9f": {
   "created_at": "2026-10-15T17:01:37.663521Z",
   "first_seen": "2026-11-06T14:17:12Z",
@@ -303,6 +312,15 @@
   "revisions": 1,
   "sha256": "243d55864b2fe79ddeb49aaeb1682ad98c25400ccaf376c6d57ad51e340b35fd",
   "slug": "will-the-republicans-win-michigan-in-the-2028-presidential-election"
+ },
+ "0x213eb341a5b4ec980016f428163a35e83a782c225af025ec90811a92a4a9509f": {
+  "created_at": "2026-10-10T11:22:32.423924Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 3+ goals + assists",
+  "revisions": 1,
+  "sha256": "2b1bb470d09961decbef6370162d747983265cff3bdb21e9f0d86767a9bdda1c",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-yeray-alvarez-90029583-gte3"
  },
  "0x2234ff46379d766186a5078987dbc5e07b6e95c5525a860de4ee3b8b559fc29f": {
   "created_at": "2026-08-11T18:26:15.344924Z",
@@ -717,6 +735,7 @@
   "created_at": "2026-11-23T16:12:24.584417Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will GH have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1381,6 +1400,7 @@
   "created_at": "2026-09-09T15:46:58.762416Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Thailand win Group F at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "0fdaead949f10a6a1c647459b9430439a07bc58d3887e3a4e5494463608957e8",
@@ -1483,6 +1503,7 @@
   "created_at": "2026-08-18T14:58:17.72775Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Bongani Mathae be the next mayor of Mangaung?",
   "revisions": 1,
   "sha256": "6c1915ea4170a741daa97daf8f658beb1757b044479c1aabaff5dfb0c15a3ccb",
@@ -1597,6 +1618,15 @@
   "sha256": "0ed4bbd3e337c88f73286cd4a6a816a7101297712901ada21704914b528cf286",
   "slug": "will-the-san-jose-sharks-be-named-the-2026-27-nhl-stanley-cup-champion-20260612185657095"
  },
+ "0xc92db56a460f45a485e6b8eb37dc7c856318feb8164ececb3756015ea04cbd9f": {
+  "created_at": "2026-09-27T07:00:40.361532Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 5.5",
+  "revisions": 1,
+  "sha256": "0e940e8df4d7edd7bbc3d73e86d62ed87a4f3dd36d6d3e063c79f7bc954ac2b0",
+  "slug": "lal-ray-bil-2026-10-10-team-total-away-5pt5"
+ },
  "0xc9422d9a5274c10a1df09c0a9ed7cd626daea79d31c62f9c99ef7aa60f54419f": {
   "created_at": "2026-10-09T16:34:06.889037Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1693,6 +1723,7 @@
   "created_at": "2026-09-14T20:32:44.197323Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will there be 7+ NFL Scorigamis in the 2026-27 regular season?",
   "revisions": 1,
   "sha256": "7f05439af6df9ff9e98ea98370d6d769a61ca97b9ec7a2da977b415cb14314d6",
@@ -1761,6 +1792,15 @@
   "revisions": 1,
   "sha256": "a9250f7c6be8e82a58d0bf1bc9a938d253cb86732a34a80544744cdc1afafd32",
   "slug": "will-spacexai-have-the-best-text-to-video-ai-at-the-end-of-november-2026"
+ },
+ "0xdb4032b7b9f5d85e5cab4473aa2aac2a749bbeb0d47b7f5b526d41b486ee6e9f": {
+  "created_at": "2026-11-27T22:02:18.303179Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Liu Guozhong be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-liu-guozhong-be-the-next-general-secretary-of-the-chinese-communist-party"
  },
  "0xdbd1faf07f7cb242dd87b199ed0f65ab227b1ff6440b7988599ae8e03916ea9f": {
   "created_at": "2026-10-05T03:29:57.45217Z",

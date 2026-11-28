@@ -812,6 +812,7 @@
   "created_at": "2026-10-31T11:30:46.685549Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Alexander Albon achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -1417,6 +1418,15 @@
   "sha256": "c3e0258b5c69270f4412a7b643b5c2cffd1773e50aba113a377dd27c890a2d40",
   "slug": "pacifica-fdv-above-50m-one-day-after-launch"
  },
+ "0xd51cee7106ad73b4b77ef615f60dd3e290ea15eed8f10c1dfb4ec0ec0a9275e9": {
+  "created_at": "2026-10-10T11:22:54.435245Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "e853cdc97f1e9b8ebb9b529043f89a70236e609edf3999020aaeb1504f78750f",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-sergio-camello-90073571-gte2"
+ },
  "0xd663cdcbea57ef63e43e350192b1c2b24fe681a016a9d41fe619fd93ee7588e9": {
   "created_at": "2026-01-28T15:41:38.21273Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1537,6 +1547,15 @@
   "revisions": 1,
   "sha256": "45eb826016c9476cc7fce4ab6fe9d7f493e4d2d87229345ddac3f8bd985520d8",
   "slug": "will-the-republican-party-candidate-win-the-2026-tn-08-house-election-by-0-5"
+ },
+ "0xe3694aca87b7a73eecccb1a266df25027918c59e35e940c0f2f49ae5f0618be9": {
+  "created_at": "2026-09-27T07:00:42.960618Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid 2nd Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "1884bc5244a0b8b4a5cdf861e0bd49b865119b15c70bd1b2dc3c5172d946d117",
+  "slug": "lal-ray-bil-2026-10-10-second-half-team-total-home-2pt5"
  },
  "0xe3a5833d412c14d612aca4a6ab3c13a356649e8dbf81edb8f1fd10ad081eb8e9": {
   "created_at": "2026-09-04T04:02:23.609614Z",

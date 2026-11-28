@@ -195,6 +195,7 @@
   "created_at": "2026-08-07T19:10:39.131371Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-05 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "93c0ef912889e53a004f9486430fb2a23aefa414de0ce55384d6ca0cf61a4d05",
@@ -891,6 +892,15 @@
   "sha256": "023782f52113844bf8c0691109629f01dd9b26013872787353442aab4a1d9a34",
   "slug": "will-harry-kane-bayern-munich-be-the-top-goalscorer-of-the-2026-27-bundesliga-season"
  },
+ "0x8a5dc6dec27c0bff066acc1cf4aaed6b48a9424eb1dc23e78ce958c7ee8d2a9a": {
+  "created_at": "2026-09-27T07:00:34.587012Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Spread: Rayo Vallecano de Madrid (-1.5)",
+  "revisions": 1,
+  "sha256": "3b65282d0926dbae564edcf2a69828c190440aa1f5dc53ae99b544a27d5ced35",
+  "slug": "lal-ray-bil-2026-10-10-spread-home-1pt5"
+ },
  "0x8a81bbacb76cf8b8aa44c3654c8418e50c5265f165d9d6eb30b58922570fcb9a": {
   "created_at": "2026-08-26T21:46:12.985575Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -996,6 +1006,7 @@
   "created_at": "2026-08-07T19:09:52.756788Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-04 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
@@ -1187,6 +1198,7 @@
   "created_at": "2026-09-02T21:58:26.9334Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will UTSA Roadrunners advance to the 2026 American Conference Championship Game?",
   "revisions": 1,
   "sha256": "074aa9d694fa78ac108b369319fb67219e9134c34280ae00e16f02c8bf5e46a8",
@@ -1493,6 +1505,15 @@
   "sha256": "2c7ca7919531109e5a490c06ea9bd87989a94c40c54861cc7d65f7f480cdbd4e",
   "slug": "f1-brazilian-grand-prix-practice-3-fastest-lap-carlos-sainz-jr-2026-11-07"
  },
+ "0xcd41657e4538ba883c4ad22f9da435a53c811c174cd9b1ed3c50474a7e30629a": {
+  "created_at": "2026-10-10T11:22:06.144534Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "d1a69dd37f2ba75ae0822b9bc0444750170f2ce3879064caa726f604332854d0",
+  "slug": "lal-ray-bil-2026-10-10-ags-adria-pedrosa-90069726"
+ },
  "0xcfbd6f3627569dccd4061a13b1ccf9d2e3bdfe82aa498070853aba30b79aa09a": {
   "created_at": "2026-09-08T17:02:43.174514Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1794,6 +1815,7 @@
   "created_at": "2026-08-19T21:59:00.590887Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Cleveland Cavaliers win the 2026 NBA Cup?",
   "revisions": 1,
   "sha256": "41274b2ef0fa15629dc646e2298647a518309c6b32950746e9b61dbe326fd640",

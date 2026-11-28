@@ -360,6 +360,7 @@
   "created_at": "2026-10-31T11:30:46.315393Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Pierre Gasly achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -606,6 +607,15 @@
   "sha256": "6d1bcf165df2eddbb8a4a866df73f5e0cd8232c2aba2a797bba7fe8144352803",
   "slug": "will-the-democratic-party-win-the-ky-06-house-seat"
  },
+ "0x50c1e379f66ba098e0b9faf861ba878cc3624eb63c6ec3a9158d57a274abbc73": {
+  "created_at": "2026-10-10T11:22:13.253171Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: 3+ goals",
+  "revisions": 1,
+  "sha256": "e378ae1d709b220fd09a8e8135c85960505c7d301d913165293324228e4551d0",
+  "slug": "lal-ray-bil-2026-10-10-goals-roberto-navarro-90071726-gte3"
+ },
  "0x51289111ebf1752ea40b2b7c7bacaddef00359d6e3f762ac73f37846938bc873": {
   "created_at": "2026-11-25T09:34:00.949468Z",
   "first_seen": "2026-11-25T17:14:03Z",
@@ -763,6 +773,15 @@
   "revisions": 1,
   "sha256": "413bf68b03043de04ed2a65042e142a97a6599bf3e9e4a8bef1905e84bb88aa4",
   "slug": "will-crimson-desert-win-ultimate-game-of-the-year-golden-joystick-20261111"
+ },
+ "0x6366c82c23c851a55f729a48c2873301f83fca2b47f0910c644034d8d4990273": {
+  "created_at": "2026-09-27T06:00:07.578911Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Athletic Club leading at halftime?",
+  "revisions": 1,
+  "sha256": "eb13d0d716f5304ce2c2ce29ccb43b68cc10f97bf2a935983e02ac7e71c7af25",
+  "slug": "lal-ray-bil-2026-10-10-halftime-result-away"
  },
  "0x643403c392226dc8d4c24150db43bb0089030d2e6073a738554810d1ae7fd473": {
   "created_at": "2026-09-02T18:49:00.833916Z",
@@ -1046,6 +1065,7 @@
   "created_at": "2026-08-12T14:57:38.701062Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ole Miss have more than 7.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
@@ -1859,6 +1879,15 @@
   "revisions": 1,
   "sha256": "2e5dc6cc5a75b03a3c605e65e55c70f53dc98ce38c8b04280478a41e86bd3c53",
   "slug": "will-pretty-and-petty-cardi-b-win-best-rap-song-at-the-69th-annual-grammy-awards-20261112"
+ },
+ "0xf0ebbaff6e7a9c836282d813af86ee31dbd9c650172c15de692332398aa24e73": {
+  "created_at": "2026-10-10T11:22:19.237845Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: 1+ assists",
+  "revisions": 1,
+  "sha256": "ee15f87ee1decf5f047843dbdd09c984db5858092602e8f89ab74958ee312ff5",
+  "slug": "lal-ray-bil-2026-10-10-assists-alex-berenguer-90041200-gte1"
  },
  "0xf1066128dc212bb14b9aebe47d9f0c23dda6771b6b67bb5e74afda3d0662e673": {
   "created_at": "2026-08-25T21:36:26.750973Z",

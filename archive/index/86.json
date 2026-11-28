@@ -104,6 +104,7 @@
   "created_at": "2026-08-07T19:11:26.680061Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-07 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "d4492accaa1f06b3fc20ed5c3bc12358d49a0d96d05fe5be2fd5a29d1e701343",
@@ -501,6 +502,15 @@
   "sha256": "dc5d8115e92aecd20532ad03e8dbfba7b621ca16cb0f75da84a18b05781f94e6",
   "slug": "will-santiago-godoy-score-the-most-goals-in-the-2026-27-uefa-conference-league"
  },
+ "0x42575d0f7328a268cf16d426ef02fc04f7b88499087aec24f7ee7f26d3db0286": {
+  "created_at": "2026-10-10T11:23:03.467189Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jes\u00fas Areso: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "c9a8ea1333c13469d0bca775d83e1b3590b9e4c11e693331cdcf07296c82d5e8",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-jesus-areso-90097010-gte3"
+ },
  "0x42a598451682a47efe0d8464995a851341cfa460702f5a42b1f253e4f51fb186": {
   "created_at": "2026-11-25T05:02:11.837166Z",
   "first_seen": "2026-11-25T17:14:03Z",
@@ -719,6 +729,15 @@
   "revisions": 1,
   "sha256": "51ea09b524b3d4fe827041de5f2d16efdcfccb0c0036b65f8769a618f4502e21",
   "slug": "will-karen-khachanov-win-the-2027-australian-open"
+ },
+ "0x5ceb25efeb0c31c30b3fcc0ce2dd287402af6827b2b819879b0202f15f22f986": {
+  "created_at": "2026-10-10T11:23:05.800656Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "bd61b132cc724ad7afadb15ceea0839eba5cacbab17e219de79475dfdcb5aeec",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-aitor-paredes-90089911-gte3"
  },
  "0x5df2bfe2bdac2725a627822406718f57bcd3418e2b1212b3ff2634ca6f4e9d86": {
   "created_at": "2026-08-18T14:19:42.807883Z",
@@ -1254,6 +1273,15 @@
   "sha256": "f92fb052df9c2465ee518c86dc12293b83eed6d30420241a8c5477760b7062f1",
   "slug": "cze1-art-bop-2026-10-17-exact-score-3-3"
  },
+ "0xac5a89542eccb8f6163f00a4e4d8160ec3f282848efaa860767b59e7c8fd5d86": {
+  "created_at": "2026-11-27T19:57:37.226362Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?",
+  "revisions": 1,
+  "sha256": "8900b184206c227281542debd27acd72588409d35401d7435ec6464206d502b6",
+  "slug": "will-lyndsey-brunette-win-the-2027-wisconsin-supreme-court-election"
+ },
  "0xadd155cdeb2863d1b4b1630cf52622303a2eb6b49a261a3fbb5eea260bcce786": {
   "created_at": "2026-08-10T15:02:54.306836Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1439,6 +1467,15 @@
   "sha256": "675b441cea0473922b91fbd1ba948bf0eabe9499a0545ca958e5d4b47e950af1",
   "slug": "will-charles-oliveira-become-ufc-champion-in-2026"
  },
+ "0xc879cada4b0431ea5762b1374239f32b180028db1b0ffb0390e1ea6904c51f86": {
+  "created_at": "2026-10-10T11:22:15.723723Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 2+ assists",
+  "revisions": 1,
+  "sha256": "4f379f46af5f5d9540893d7dccb70e37203a5fdb79c30aa765a9331f0623b504",
+  "slug": "lal-ray-bil-2026-10-10-assists-sergio-camello-90073571-gte2"
+ },
  "0xd02e25c7ab3266bd0f56bfa7ae754f0c045f4334a8e6a6259a6c98319b281286": {
   "created_at": "2026-01-28T04:53:59.031663Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1448,6 +1485,15 @@
   "revisions": 1,
   "sha256": "632713868bcce4f6edb6cba0ff4284f849997b13f0034c86b26c441130b294c9",
   "slug": "will-the-republican-party-win-the-ca-21-house-seat"
+ },
+ "0xd0c1ebb3c576e854ee900bca0982bdcab483aacae083c56752aefaa66beb1f86": {
+  "created_at": "2026-11-27T23:00:07.863717Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $405 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-405-on-december-31-2026"
  },
  "0xd13d5fd6e266cdbd99ab4cef766cebe9aa92fd285f7a8e3b66ecd17c9a3edb86": {
   "created_at": "2026-07-02T18:53:32.409284Z",
@@ -1485,6 +1531,15 @@
   "revisions": 1,
   "sha256": "9c91705b378606236f2d31486e88f6da331d78b1725c5c9ea9dc5184e67704e1",
   "slug": "will-the-next-russia-x-ukraine-peace-talks-take-place-in-hungary-by-december-31-2027"
+ },
+ "0xe077143149b6126f0548d3558e8870e606d77b46407b6fae731e48277ebac186": {
+  "created_at": "2026-11-27T23:00:50.595758Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir (PLTR) close above $180 end of December?",
+  "revisions": 1,
+  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "slug": "pltr-above-180-on-december-31-2026"
  },
  "0xe118457a9774444d51f8530c5b4842714a400820536d24856c60ad3962059286": {
   "created_at": "2026-11-12T20:19:59.680581Z",
@@ -1531,6 +1586,15 @@
   "revisions": 1,
   "sha256": "2a90fdaa6a8b9ad7633ad32e030ff778582d67924e8e9077d49c20bed8b523f4",
   "slug": "will-cam-skattebo-be-the-highest-scoring-rb-of-the-2026-27-nfl-season-20260806224130446"
+ },
+ "0xedeed72be4d0a8f54ccd995a2ac9eecc02e64d7002aac7eecf50e3a618a9e986": {
+  "created_at": "2026-11-27T23:00:15.811595Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Amazon (AMZN) close above $260 end of December?",
+  "revisions": 1,
+  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "slug": "amzn-above-260-on-december-31-2026"
  },
  "0xf1203e6cfec0da6dd05f75c31a073b6e8aa0aefab07488a36dccd2a422cbfd86": {
   "created_at": "2026-08-10T23:57:03.953298Z",

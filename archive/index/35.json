@@ -281,6 +281,7 @@
   "created_at": "2026-10-31T11:30:43.411863Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Oscar Piastri achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -640,6 +641,7 @@
   "created_at": "2026-08-14T13:00:04.798212Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Huang Hung-cheng win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",
@@ -838,10 +840,20 @@
   "sha256": "bf8ecf01cb00334fa84c7a4297ce9454f936dd0c3c19983f1d69ffdf384bf46c",
   "slug": "nba-2026-27-western-conference-1-seed-new-orleans-pelicans"
  },
+ "0x72be9a35dcf5ee0f56d8516b54f11c79f22547290ed04f2c7f986dc10014a235": {
+  "created_at": "2026-10-10T11:22:14.812801Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Path\u00e9 Ciss: 2+ assists",
+  "revisions": 1,
+  "sha256": "5963b4cc89b98df89c8ef6254627df77b98d572b5eaa8696b58b869c55728013",
+  "slug": "lal-ray-bil-2026-10-10-assists-pathe-ciss-90097661-gte2"
+ },
  "0x74e2f877e1207d0bc0bc1b0cdc1815880d524711e99f51e2c556de94010c2c35": {
   "created_at": "2026-08-10T15:42:59.557767Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 MN-01 House election by 18% or more?",
   "revisions": 1,
   "sha256": "5564e959909f17bf2822780ffd7c8877bc95ba6c1a2d4e978354bc16b22e91ba",
@@ -1109,6 +1121,7 @@
   "created_at": "2026-10-31T11:30:43.908435Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Isack Hadjar achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -1472,6 +1485,15 @@
   "revisions": 1,
   "sha256": "b2cbc0e07614a1b5b25c30b63c5971154ecf4bac150efd5d982fb1ab9030cbde",
   "slug": "nba-playoffs-2027-finals-exact-matchup-celtics-vs-mavericks"
+ },
+ "0xd4c3cb5419084c73790eaf095b63768aa5531ffbe2d213e28920ebf0ead4f335": {
+  "created_at": "2026-11-27T17:01:39.70351Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Trump speak to Abelardo de la Espriella by December 31?",
+  "revisions": 1,
+  "sha256": "bb45fa90a71e679f1c4ffb12732c9a59fd7337ff6a3ee85af823317835a88ff8",
+  "slug": "will-trump-speak-to-abelardo-de-la-espriella-by-december-31-2026"
  },
  "0xd4dd616c415c4af97ec219aceb2848410d9b564bb46313310cd9e91fe7cc0535": {
   "created_at": "2026-08-11T17:53:29.083103Z",

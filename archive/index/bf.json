@@ -139,6 +139,15 @@
   "sha256": "2d6b8cb1b356e3ea2c1f61a85aac0b618a9451946825b78d7898c82c693a8a0d",
   "slug": "nba-2026-27-3pm-leader-keaton-wagler"
  },
+ "0x0dec8f97a6746227b80340b7b69e12cf37d2e947dc3b473e6e3eb7690697ebbf": {
+  "created_at": "2026-11-27T23:00:50.822843Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir (PLTR) close above $182 end of December?",
+  "revisions": 1,
+  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "slug": "pltr-above-182-on-december-31-2026"
+ },
  "0x0e9671b4a74f734ef44b1b51e12194e584c6d4973eeb01e447863c6d8203e9bf": {
   "created_at": "2026-09-20T09:46:49.08404Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -634,6 +643,7 @@
   "created_at": "2026-10-31T11:30:48.100515Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Franco Colapinto achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -656,6 +666,15 @@
   "revisions": 1,
   "sha256": "916e831eda1a0215716cdf39e83013421467f4388dc75b8c1b6d104813138feb",
   "slug": "will-cooper-flagg-be-named-to-any-2027-all-nba-team"
+ },
+ "0x610125f481cf41c2ea92455ddff78e2d9eac2ca7a723194c7182c8a43aa830bf": {
+  "created_at": "2026-10-10T11:22:07.861258Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "I\u00f1aki Williams: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "3e5c98988e7a2673ce74dfe45ad586b9f6e9fa38ef6911f2bb655712be27425b",
+  "slug": "lal-ray-bil-2026-10-10-ags-inaki-williams-90029576"
  },
  "0x61f4545d88cb29e7dff9c5db08e9ba819aed8d270683ffa386129b5ae23768bf": {
   "created_at": "2026-09-27T20:12:26.719053Z",
@@ -692,6 +711,24 @@
   "revisions": 1,
   "sha256": "45eb826016c9476cc7fce4ab6fe9d7f493e4d2d87229345ddac3f8bd985520d8",
   "slug": "will-the-republican-party-candidate-win-the-2026-tn-08-house-election-by-20-25"
+ },
+ "0x65656150a17490f476b9d8476e0080254cb4b7fff4014fcc7641c085bb2c17bf": {
+  "created_at": "2026-11-27T21:29:30.145401Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will HANJIN BRION win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-hanjin-brion-win-the-lck-cup-2027"
+ },
+ "0x657ef03f1867604d611f78b1611871ddbd2fce98c3c180db25ae0f5833d8dbbf": {
+  "created_at": "2026-11-27T22:07:23.653415Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Ukraine re-enter Velyka Novosilka by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "a551148147aa0807a76329a3950800b2df8aaccd0012d8784516a667aac2913f",
+  "slug": "will-ukraine-re-enter-velyka-novosilka-by-december-31-2026"
  },
  "0x6657c6a658d4f4e9ca683ce897159eb3998d3a89bbb7cae9e165e1cbb753c1bf": {
   "created_at": "2026-09-04T15:57:33.708957Z",
@@ -999,6 +1036,7 @@
   "created_at": "2026-08-07T19:11:29.0332Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-07 House election?",
   "revisions": 1,
   "sha256": "d4492accaa1f06b3fc20ed5c3bc12358d49a0d96d05fe5be2fd5a29d1e701343",
@@ -1657,6 +1695,7 @@
   "created_at": "2026-08-20T09:35:58.861246Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will One Nation win the most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "085a6a7ec237a5722eb416e952d60ab8aaa280b1aaf2e981a1ac686827c2e9c5",

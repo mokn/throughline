@@ -72,6 +72,15 @@
   "sha256": "9d0b89dae67b4941db2906b6d9e2c3d42670ae895ff3a4ce8410a5da8c6b7312",
   "slug": "will-bally-bagayoko-be-on-the-ballot-for-the-2027-french-presidential-election"
  },
+ "0x0cb796e446e826354745b673cda7c8abb4b65c0b9d41a177919a23050b3d4569": {
+  "created_at": "2026-11-27T23:00:27.58583Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Meta (META) close above $680 end of December?",
+  "revisions": 1,
+  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "slug": "meta-above-680-on-december-31-2026"
+ },
  "0x0df6e7929de29b7d4fbdf47c4972d2f9ccd80e061ab321f406847547ece99769": {
   "created_at": "2026-09-13T09:15:39.332787Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -199,6 +208,15 @@
   "revisions": 1,
   "sha256": "3ba639a3a4a5cc68da4f62f2530636643263f0a4bf248b9fefa1fb7198b009b1",
   "slug": "nba-2026-27-sixth-man-of-the-year-reed-sheppard"
+ },
+ "0x2010bbc442aee9a0112cd93b7ae00b83d7f05f8097593930bad894aca3a83969": {
+  "created_at": "2026-10-10T11:22:44.432987Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: 1+ shots",
+  "revisions": 1,
+  "sha256": "c402d7650f4e92af03636829976ade2df98582c6542d3e83b4f566e12ad4244c",
+  "slug": "lal-ray-bil-2026-10-10-shots-alex-berenguer-90041200-gte1"
  },
  "0x2058602366960ae4d938d04b0463897021f39b9574e1021095603e6282a58d69": {
   "created_at": "2026-08-10T23:56:06.09482Z",
@@ -368,6 +386,7 @@
   "created_at": "2026-09-09T15:42:40.628675Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Jordan win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -404,6 +423,7 @@
   "created_at": "2026-07-24T15:53:21.867789Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Daniel Belizario Urresti Elera win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -546,6 +566,15 @@
   "sha256": "6028aba581182fa172e09abf6b239cf656995ca7730551f10ff8d9c6fd6857a8",
   "slug": "will-south-african-inflation-be-between-3pt2-and-3pt5-in-2026"
  },
+ "0x44c30c5c9a322162d17a299ff78662279d17567b322107474757b9b0be01b069": {
+  "created_at": "2026-11-27T21:32:33.983497Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will T1 win 3+ Red Bull League of Its Own 2026 matches?",
+  "revisions": 1,
+  "sha256": "977ff1c01ccb38b2b3ee17dc4bef8d67668ca0c328c7f733c94d805657b8c57b",
+  "slug": "will-t1-win-3-red-bull-league-of-its-own-2026-matches"
+ },
  "0x452d8512371c6a1852acaa3bcaa835a7fe17a5c2bf87ca30b04575a85a75b569": {
   "created_at": "2026-08-18T14:19:41.888907Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -672,6 +701,7 @@
   "created_at": "2026-08-07T19:09:32.83564Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-03 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "fa7860a19c7590b49f634a4d18e90c2cb02cd2bb05872d8d8747defb57efe231",
@@ -921,6 +951,15 @@
   "revisions": 1,
   "sha256": "f7c274bfb6b5de3108e1b069753ab050650be1e1fbe658696cbb2d3d6a549e26",
   "slug": "will-pardubice-qualify-for-the-2027-28-uefa-champions-league"
+ },
+ "0x73758c75d330cce9558b59b9feb023e220b1ae95868dfc1edd29995f16ca2869": {
+  "created_at": "2026-11-27T21:29:29.557455Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will DN SOOPers win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-dn-soopers-win-the-lck-cup-2027"
  },
  "0x73f5c96744adcb9db00c3c6ef3befdae9d85fc8ef111d657c233d43298d2c669": {
   "created_at": "2026-10-28T22:32:31.954807Z",
@@ -1235,6 +1274,15 @@
   "sha256": "a953249a081ff0d7c381f8694f007d18615d547c2d9ccef5112b0a30865454b5",
   "slug": "ceedee-lamb-9pt5-receiving-touchdowns-2026-27"
  },
+ "0xa725f4a0ff364243186c5b7af37cd8f0455b13cc37409350c9ad88198462b669": {
+  "created_at": "2026-09-27T06:44:12.723468Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 4.5 Corners",
+  "revisions": 1,
+  "sha256": "499b6ae84c662807be9823680a6038df7ca245a6ca67a334d52b5ae7868cde54",
+  "slug": "lal-ray-bil-2026-10-10-corners-team-away-4pt5"
+ },
  "0xa86d698713c709190edd0ded0e45f9a8be0de7b33cbabe66a1f2adc29a87dd69": {
   "created_at": "2026-08-24T16:33:57.99729Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1330,6 +1378,7 @@
   "created_at": "2026-09-09T15:42:59.444896Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will China win Group C at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "cd429ef641a71fa7a8029e283bdc5f8df3ef370de114857434981325e4784468",
@@ -1491,6 +1540,15 @@
   "sha256": "4e15abc6af570331b294dff5b3843f612d36196bc85ea59e58803741deab5e19",
   "slug": "will-total-votes-cast-in-the-first-round-of-the-2026-midterm-election-for-senator-from-mississippi-be-between-1000000-and-1100000"
  },
+ "0xc4efdc1c532a2d71dc052fd7ebc6b7134b0b0acaa82b805ada2f14e69ae30069": {
+  "created_at": "2026-11-27T23:00:54.64915Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Opendoor (OPEN) close above $3.00 end of December?",
+  "revisions": 1,
+  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "slug": "open-above-3-on-december-31-2026"
+ },
  "0xc52fe1da9fa1028208b35de9c45da24e5828dd50fead7c507788a204ec854969": {
   "created_at": "2026-09-08T17:02:41.776365Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1591,6 +1649,15 @@
   "revisions": 1,
   "sha256": "d1bca6fa825f83b6e6f5ff5b9ac663663073ddd3dc1305f3b0bff7d3f84fdb37",
   "slug": "nba-2026-27-per-leader-neemias-queta"
+ },
+ "0xd0726bb6a9baf5de5a7990c099901a5c2731dbad524119f558331a2f80021069": {
+  "created_at": "2026-09-27T06:00:11.293426Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 3 - 5 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-3-5"
  },
  "0xd1720bac80fda66b964204bca738aefd4eedcf7e6f34eafb17702e4e91846d69": {
   "created_at": "2026-10-16T08:58:36.660165Z",

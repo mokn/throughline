@@ -1046,6 +1046,7 @@
   "created_at": "2026-10-13T15:56:04.766639Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Brooklyn Nets reach the 2026 NBA Cup Championship game?",
   "revisions": 1,
   "sha256": "7eaaf97b651fa27fcccb926bc501b82b9e97b5becd146e509aeb865690849868",
@@ -1161,6 +1162,15 @@
   "sha256": "ad5c8ebdc1c463d61843807ce2d9215e5331cc1996a097ac5aead48ab8f092f2",
   "slug": "will-pluralis-launch-a-token-by-june-30-2027"
  },
+ "0xbc614dbcc55148f23fe1ad7a098cb9bd9d593226d7bc0a84e0a34eb7c29efc01": {
+  "created_at": "2026-10-10T11:22:26.191307Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "08ba89439b3ce963f5c73f4b0a8711ea9add8cae5e56f1f751779e965aa14aa6",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-florian-lejeune-90043475-gte1"
+ },
  "0xbd10df1d17ea10e3af6934d08470c11a7a8b92f71d55934dad9d50ca84cd1f01": {
   "created_at": "2026-08-07T15:58:35.752834Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1247,6 +1257,7 @@
   "created_at": "2026-11-18T18:17:05.327444Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Cincinnati Reds?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1568,6 +1579,15 @@
   "revisions": 1,
   "sha256": "02b7e61d90e0d0ba282e855264696d74b257ad6ce19c6d5ed44cdfa38512ed86",
   "slug": "enl-gat-tam-2026-10-23-exact-score-2-0"
+ },
+ "0xf60fc5affe1c4e7692f924da95aa0abc5596e2a0ea92f3e0b54c1395c9a7ee01": {
+  "created_at": "2026-11-27T21:59:46.1307Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Li Qiang be a member of China\u2019s 21st Politburo Standing Committee?",
+  "revisions": 1,
+  "sha256": "b78a27248d111c9a5d2db02f54fdfc55227f0f7ebf1c9b04ae3554a7e5bb2665",
+  "slug": "will-li-qiang-be-a-member-of-chinas-21st-politburo-standing-committee"
  },
  "0xf71f81a54f84d01305d42237146d9483608fd7ef271b1dce9de8c75908618501": {
   "created_at": "2026-08-04T18:33:47.278601Z",

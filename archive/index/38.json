@@ -300,6 +300,7 @@
   "created_at": "2026-08-07T19:09:53.035707Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-04 House election by 9%-12%?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
@@ -522,6 +523,7 @@
   "created_at": "2026-09-09T15:42:40.204744Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Bahrain win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -619,6 +621,15 @@
   "revisions": 1,
   "sha256": "babca8a122ad59812749559b46b939f9cbefe8aa8d90b9284b71343f19ebc059",
   "slug": "will-khamzat-chimaev-fight-sean-strickland-next-122"
+ },
+ "0x62fd300397cd6527af2efa16e3b2cd2b025298c4040d1dd24dcbe1ab54aad438": {
+  "created_at": "2026-11-27T21:38:26.150736Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will DN SOOPers win the LCK 2027 season playoffs?",
+  "revisions": 1,
+  "sha256": "fcc74e9ae13f8f75d63f8036dbdd23a745d73ea5f302fc2bef73624690c5a97a",
+  "slug": "will-dn-soopers-win-the-lck-2027-season-playoffs"
  },
  "0x6418730b675e010ac99dd550d2801585c11aac46d093e9ade4ec405656239238": {
   "created_at": "2026-10-19T19:54:12.469544Z",
@@ -1225,6 +1236,7 @@
   "created_at": "2026-08-14T13:00:05.155553Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Chen Kai-huang win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",

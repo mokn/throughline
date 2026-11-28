@@ -205,6 +205,7 @@
   "created_at": "2026-09-25T23:28:16.530761Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Karen Bass win the 2026 Los Angeles mayoral election by 4%-8%?",
   "revisions": 1,
   "sha256": "bbdbbfc9f5e519c2b053958873e3f72fb68cc72de1d517e32ef2973171aa8ef2",
@@ -443,6 +444,7 @@
   "created_at": "2026-08-14T13:00:05.591028Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Weng Shou-liang win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",
@@ -1048,6 +1050,7 @@
   "created_at": "2026-07-24T15:53:22.505579Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Sandro Caller Guti\u00e9rrez win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -1519,6 +1522,15 @@
   "sha256": "840cf2dfa7b16b1c32843d7fba5084c8d09f2bf9b92911c9638267edec80df5c",
   "slug": "will-coventry-city-finish-in-the-top-10-of-the-2026-27-english-premier-league-season"
  },
+ "0xc75964456e3a10ff021021a026f7f91427c4f876530ef153d5271faf5a03d530": {
+  "created_at": "2026-11-27T23:00:21.423195Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Google (GOOGL) close above $290 end of December?",
+  "revisions": 1,
+  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "slug": "googl-above-290-on-december-31-2026"
+ },
  "0xc78ea3047afd6c1ab1778cdbd99b4c68f18a45320ad5c7bd68fbf35e2bf11a30": {
   "created_at": "2026-10-13T15:50:28.057093Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1662,6 +1674,7 @@
   "created_at": "2026-09-09T15:42:47.968949Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Palestine win Group A at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "f42de7786f2f9f79d7b09251930b73cfe9fe4cceaf4f0e6d0e34446f93efe476",
@@ -1786,6 +1799,15 @@
   "sha256": "6e8b7d236b70a066565443e3ddff6b2def055bc96839f1432a353e25c6801d96",
   "slug": "will-trump-pardon-anyone-by-december-31-20261014"
  },
+ "0xe8b4a0c979badb770d6f0ca4647eb55d38217652a752ccf40f005c174fccb630": {
+  "created_at": "2026-11-27T21:10:03.350441Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) debut at a score of at least 1525 by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "90941f03a84b26a527f85e09e89e8b78a515e5c3cdf323715b45ff7febf62a18",
+  "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1525"
+ },
  "0xea720a7085ba949ed6fa7502b3b619edee62f9c284ef89ef3714b246547a4830": {
   "created_at": "2026-09-02T19:33:46.328858Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1830,6 +1852,15 @@
   "revisions": 1,
   "sha256": "c1194f6798b50e64dd9a891e3f51cda3165483131e0ca19f5eff2321ffd798a2",
   "slug": "el2-col-pvl-2026-10-03-halftime-result-away"
+ },
+ "0xf339b0538e028de86756d4adc800f23c38c9f0be2090d7533cbeaede86f64d30": {
+  "created_at": "2026-10-02T12:59:08.670195Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "1st Half Exact Score: Any Other Score?",
+  "revisions": 1,
+  "sha256": "a13aeed2be6458bb5bbbb8b955ff441d0c8dd96c575ffcb74c02257378c47dc4",
+  "slug": "lal-ray-bil-2026-10-10-first-half-exact-score-any-other"
  },
  "0xf4051fc690cc6d64fb5132f0d1a50b864a41820ebf2bc82192858628d4015430": {
   "created_at": "2026-01-28T15:31:22.07462Z",

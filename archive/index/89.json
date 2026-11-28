@@ -371,6 +371,7 @@
   "created_at": "2026-08-07T19:11:28.64796Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-07 House election by 0%-10%?",
   "revisions": 1,
   "sha256": "d4492accaa1f06b3fc20ed5c3bc12358d49a0d96d05fe5be2fd5a29d1e701343",
@@ -697,6 +698,7 @@
   "created_at": "2026-08-20T09:36:08.522667Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Liberal\u2013National win the third-most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "f06de10215909c6226ec7fdec1b567357d67489e34b9d108c1644eff50097fb5",
@@ -789,6 +791,7 @@
   "created_at": "2026-08-14T13:00:04.524208Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Chang Chi-kai win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",
@@ -1167,6 +1170,7 @@
   "created_at": "2026-10-31T11:30:48.71148Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Valtteri Bottas achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -1228,6 +1232,15 @@
   "revisions": 1,
   "sha256": "3ba639a3a4a5cc68da4f62f2530636643263f0a4bf248b9fefa1fb7198b009b1",
   "slug": "nba-2026-27-sixth-man-of-the-year-kevin-porter-jr"
+ },
+ "0xb22cd40d78582e2a5ed10931b2b2bb0db38088ee2898f10db5b2cd57d3fe6b89": {
+  "created_at": "2026-11-27T23:00:11.627737Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $570 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-570-on-december-31-2026"
  },
  "0xb53987707b328e8c6896fa67a8c53016e090622392cdafe1fcfce46d27f58289": {
   "created_at": "2026-09-27T19:59:12.40131Z",
@@ -1384,6 +1397,15 @@
   "revisions": 1,
   "sha256": "f72d5242ea403abf75f16743f2d889a7f348bebf0f98cc0dd8323f4dc5327068",
   "slug": "will-the-dfm-real-estate-index-dip-to-4000-in-2026"
+ },
+ "0xce1709eb5aac01e48b52c360d1f099e9ee1ef703cdb36dfe523b814ba303ce89": {
+  "created_at": "2026-09-27T07:00:37.689579Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Both Teams to Score in First Half",
+  "revisions": 1,
+  "sha256": "6f0d1f5cc6f695d32cb641f1c70e55507e040125cbaf68b2c8d4d71c9a4651a0",
+  "slug": "lal-ray-bil-2026-10-10-btts-first-half"
  },
  "0xcf4e687ae39177021d1f707121c781218794282547eef4dc65f34e53ec555589": {
   "created_at": "2026-10-02T23:00:29.430624Z",

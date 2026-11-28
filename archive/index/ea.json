@@ -3,6 +3,7 @@
   "created_at": "2026-08-07T19:10:51.939363Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-06 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "b4c8ecc68602a43aeeaab058adf531f84dca2596a2984613dcef598fd9370187",
@@ -512,6 +513,7 @@
   "created_at": "2026-09-25T23:28:17.558401Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nithya Raman win the 2026 Los Angeles mayoral election by 0%-4%?",
   "revisions": 1,
   "sha256": "bbdbbfc9f5e519c2b053958873e3f72fb68cc72de1d517e32ef2973171aa8ef2",
@@ -841,6 +843,15 @@
   "sha256": "55ffee4257ec9b71636b7dafa924e28224f57c607577298bd183fee5132eb806",
   "slug": "gtm-mun-aur-2026-11-07-exact-score-0-4"
  },
+ "0x814352caea7146564ed0764748ad26e9501ce5a2642531512d24153cbe85aeea": {
+  "created_at": "2026-11-27T22:02:15.447104Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Ding Xuexiang be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-ding-xuexiang-be-the-next-general-secretary-of-the-chinese-communist-party"
+ },
  "0x82149821f84b140a03f375a4220a12a4e4cf0b71b33955dbb2b50e43ead22eea": {
   "created_at": "2026-09-04T19:06:37.43919Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -877,6 +888,15 @@
   "revisions": 1,
   "sha256": "d9c90f264e6d890b8c31d147a1f36a93dba088e83cf22cc95cb685ec89fb765e",
   "slug": "le-pens-french-presidential-odds-hit-55-by-december-31"
+ },
+ "0x8a176f40b52295f6c18442b6a80cab5ba9f89f62ffcc1bc55627065f90b33cea": {
+  "created_at": "2026-10-10T11:23:08.894236Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 4+ shots on target",
+  "revisions": 1,
+  "sha256": "18d995e9135d0044f2e42b2f4a5d805abc58e9ce46ac5e9784f2e02f3d571ee5",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yeray-alvarez-90029583-gte4"
  },
  "0x8b6512eace826428c4ba4c3954924fe260e2064f48ee84de3b686f4af467dcea": {
   "created_at": "2025-11-24T21:21:35.585037Z",
@@ -1274,6 +1294,15 @@
   "sha256": "f1d4347518fdc604fcfc1fc7338e20cebcc125f73eef7a077ce5a7e9b4234d66",
   "slug": "will-wuthering-heights-win-best-production-design-at-the-99th-academy-awards-20261013180153422"
  },
+ "0xc93f613c8b1a5db286950167dea6344f1219de0e42d5c747c29c93823c1761ea": {
+  "created_at": "2026-11-27T23:00:03.072697Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Apple (AAPL) close above $330 end of December?",
+  "revisions": 1,
+  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "slug": "aapl-above-330-on-december-31-2026"
+ },
  "0xcbcc3350f25382f085720e81a9858716640a2c59bd3eefa65a55cbbf7e383aea": {
   "created_at": "2026-10-01T23:13:10.128673Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1504,6 +1533,15 @@
   "revisions": 1,
   "sha256": "b185a0e89e6101d8d01be9a3d6f9cc46c8d4adacd177ff1fc7f208bf9b8601f6",
   "slug": "will-ethereal-launch-a-token-by-december-31-2026"
+ },
+ "0xf680a8dd767609b8b68e094aa237cf67cc872aaa60eaf3ebb0cbc5728609b8ea": {
+  "created_at": "2026-11-27T18:58:55.890462Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will NVIDIA close below its pre-Jensen return closing low by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "819f85cc563d6d32d1d197b066be59d39cbc0ec8a2dd9be49aa61d4ae0aedd79",
+  "slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-31-2026"
  },
  "0xf73aeaa4cf73a4f3c44fecb37d70071be1949e40e2a8d72a91819a26b9a477ea": {
   "created_at": "2026-08-12T17:23:28.226137Z",

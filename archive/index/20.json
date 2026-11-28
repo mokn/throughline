@@ -58,6 +58,7 @@
   "created_at": "2026-11-18T18:17:13.448341Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Atlanta Braves?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -76,6 +77,7 @@
   "created_at": "2026-08-07T19:10:38.818527Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-05 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "93c0ef912889e53a004f9486430fb2a23aefa414de0ce55384d6ca0cf61a4d05",
@@ -668,6 +670,7 @@
   "created_at": "2026-08-07T19:09:13.118326Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-02 House election by 55%-60%?",
   "revisions": 1,
   "sha256": "c6fbcf8f1ee8c68b9a54e240abc2da73f95be9cac02131f7f13445cc9845185a",
@@ -1254,6 +1257,7 @@
   "created_at": "2026-08-07T19:11:51.387041Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
@@ -1641,6 +1645,15 @@
   "sha256": "153de33c52bc954bbe72a4a0a00ce8c5892edacc23eb5b64557822d710dc6b0d",
   "slug": "will-yang-cheng-wu-win-the-next-kinmen-county-magistrate-election-202608131357161502"
  },
+ "0xd24cd44731e267aa666ccc6eb95757956e8b6f82e313bc58e9d6cf6ed9539b20": {
+  "created_at": "2026-09-27T06:00:09.319172Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 1 - 2 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-1-2"
+ },
  "0xd3d5a6c7bab92c1c3b63b90ea1dbad79c2eb25312cbe2f88980b61b18eba5d20": {
   "created_at": "2026-09-14T20:33:19.160387Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1714,6 +1727,15 @@
   "revisions": 1,
   "sha256": "7ca1c48c1366acd3f87b8c9f2434a82812eacc1b4821188298ea2acba23d49d9",
   "slug": "will-the-highest-recorded-wind-on-mtpt-washington-in-november-be-at-least-120-mph"
+ },
+ "0xe0ef8df14b99dd99b8a4a9295d32efd7a2dad3bfe39c26f6ba17ee4b8262e720": {
+  "created_at": "2026-09-27T06:00:10.84224Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 2 - 4 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-2-4"
  },
  "0xe35410d5af57698952758028c663e469e72c34b151909a3736e745afd02e0220": {
   "created_at": "2026-03-25T21:41:56.175188Z",

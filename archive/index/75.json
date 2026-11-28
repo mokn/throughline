@@ -196,6 +196,7 @@
   "created_at": "2026-11-18T18:17:15.751144Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Chicago Cubs?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -357,6 +358,15 @@
   "revisions": 1,
   "sha256": "5d7bd78bddd4022fc4e1652c3ec2383ebb5b13a1dfaa4b83324dc58ec35d0f15",
   "slug": "will-podemos-win-the-most-seats-in-alava-in-the-2026-spanish-general-election"
+ },
+ "0x47c84135d5079e505f8cb816d938bf9707ab1352ee0c1d99111735cb25bce475": {
+  "created_at": "2026-11-27T23:00:54.382826Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Opendoor (OPEN) close above $2.50 end of December?",
+  "revisions": 1,
+  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "slug": "open-above-2pt5-on-december-31-2026"
  },
  "0x4914bfdd892a48c341b5e0f41ec10475a815f2277273110b16f95e21084bfe75": {
   "created_at": "2025-09-29T13:23:22.048637Z",
@@ -1109,6 +1119,15 @@
   "sha256": "c34eb788af87a70ded0c29d7abd1e27211b9ab379c53f941d517f47326b9fdf5",
   "slug": "will-beautiful-things-megan-moroney-win-best-country-solo-performance-at-the-69th-annual-grammy-awards-20261109"
  },
+ "0xac8d0996396a140cd3bdfdde3490fb4989e7ab4ed772d44bc858820c1dcbdd75": {
+  "created_at": "2026-11-27T22:06:31.832181Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Krasnopodillya by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "1fc498c93faae47623c42a84a2e2e62b4eebb63bb8d0ef1e098fda6c15493bad",
+  "slug": "will-russia-capture-all-of-krasnopodillya-by-january-31-2027"
+ },
  "0xae6b4697d3bbe68e48822e3296364abbf691ab95fd443b2ff802ac738be17375": {
   "created_at": "2026-08-24T16:33:15.320741Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1207,6 +1226,15 @@
   "revisions": 1,
   "sha256": "0846fddd40ac668ae91d562401731d8d10c1cec0a024b1afebd704166a1249b5",
   "slug": "es2-gra-cdt-2026-11-07-exact-score-1-5"
+ },
+ "0xb8575e8c1c69f1f8e6f7128d76c83d482fe2a3c0dd381c94a209c2efe060ba75": {
+  "created_at": "2026-10-10T11:22:50.889877Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "I\u00f1aki Williams: 2+ shots",
+  "revisions": 1,
+  "sha256": "a5ad8cfa16107972924486c878bb5670d24aa44cb2b0887e00faeb0407831f3f",
+  "slug": "lal-ray-bil-2026-10-10-shots-inaki-williams-90029576-gte2"
  },
  "0xba84a5d1499fd49f097505fd025647ccffd0075c33a227b9fa7fafbeaac2ad75": {
   "created_at": "2026-11-07T00:05:06.147674Z",
@@ -1647,6 +1675,15 @@
   "revisions": 1,
   "sha256": "1b092083ed67ea2d00512f47a3d15bddce55f8fb9e37d4ce5d45b560dedd9ef9",
   "slug": "will-digger-be-nominated-for-best-film-editing-at-the-99th-academy-awards-20261013180153422"
+ },
+ "0xf9a5d1345a4c86c59a632055b56f33b211dd66d7f11f3f55da39bc42a8e0ed75": {
+  "created_at": "2026-10-10T11:22:58.378128Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "8ae2a1b93569a02b2b38855829f0953ebb13939e811ad081468ca1e79788b576",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-jorge-de-frutos-90083618-gte2"
  },
  "0xfb24891cf74eb614a97a9e2603bab61e0c134556a92d3bb2f4470a9e9b89ed75": {
   "created_at": "2026-08-11T18:15:25.781032Z",

@@ -122,6 +122,7 @@
   "created_at": "2026-08-05T18:35:30.3106Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado gubernatorial election by 35%-40%?",
   "revisions": 1,
   "sha256": "70b22d9bfe11a2df2a6f215bcd0307259afd6e4c19f72c9bc2d527e9882c809c",
@@ -359,6 +360,7 @@
   "created_at": "2026-10-13T15:55:52.039182Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Portland Trail Blazers reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "663e723c876079db2ad7252b0a93827d936443553d9d25fdc86a4b0e833e9055",
@@ -523,6 +525,15 @@
   "revisions": 1,
   "sha256": "4c1e3b16e2ec5bea1415b6ab64a477971834ca4c730adadf3d7f8a7a16a3a418",
   "slug": "es2-and-rm-2026-11-08-spread-away-3pt5"
+ },
+ "0x4c730f5a46954b3ec5acd67fdb7528a287da75db16435174edc6dcaad81f0780": {
+  "created_at": "2026-10-10T11:22:41.809697Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lvaro Garc\u00eda: 2+ shots",
+  "revisions": 1,
+  "sha256": "7c788f99e0e7b9a66b51185925a80f9e0931070ddc787cc87b6813bd5023908e",
+  "slug": "lal-ray-bil-2026-10-10-shots-alvaro-garcia-90068565-gte2"
  },
  "0x4cd4202b0a6b8c1704576bc0aa86d7214da0e20f7424c4cbe27cbf7c4c27d980": {
   "created_at": "2026-10-29T20:54:45.69464Z",
@@ -986,6 +997,15 @@
   "sha256": "822bb69afdda532fb6e61c28649ceefddc285291d6e5150373b793c4bd9a8d41",
   "slug": "will-joao-pedro-atletico-san-luis-be-the-top-goalscorer-of-the-2026-27-liga-mx-season-20260729155009290"
  },
+ "0x94fe6f537910ee87c502c984072a63644171dda9294b3c81939135cd2b4cf280": {
+  "created_at": "2026-11-27T22:02:13.349067Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Zhao Leji be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-zhao-leji-be-the-next-general-secretary-of-the-chinese-communist-party"
+ },
  "0x9845a7a9f3454f83df3e9cb45c6147864a7c02fa4a0eea68d7d1706cad0a4180": {
   "created_at": "2026-07-14T16:58:14.375998Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1048,6 +1068,15 @@
   "revisions": 1,
   "sha256": "f46e58bbb7416be324c558b9f80607070258337acac4dea5a9626225ca1a2787",
   "slug": "will-utah-mammoth-advance-to-the-western-conference-finals-of-the-2027-stanley-cup-playoffs"
+ },
+ "0xa07ffe296e2cc65665190a1b6887e97bdba183dedbf87ef084ab631ca32a6b80": {
+  "created_at": "2026-10-10T11:23:09.910696Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "I\u00f1aki Williams: 4+ shots on target",
+  "revisions": 1,
+  "sha256": "c557dbdb3af0b4c9f0d4fc3f1bd21374f033556ab4a1018ce2c64aeace21273c",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-inaki-williams-90029576-gte4"
  },
  "0xa124b536df80a338972e90b1486fad28beb0eeaa3ddbfe25e12edf39d85bcd80": {
   "created_at": "2026-10-13T19:55:54.949977Z",
@@ -1290,6 +1319,15 @@
   "revisions": 1,
   "sha256": "083f36975afc239bd69c3d6ac2c5f9c32618f385eab6c60ddcfbf77d44bd31d8",
   "slug": "will-xiaomi-be-the-second-best-chinese-ai-company-at-the-end-of-january-2027"
+ },
+ "0xc376cd8860d261e6fdcc3d9d3ba983b2e623b8871272dd7bff3cab4e40d88f80": {
+  "created_at": "2026-09-27T06:44:11.565453Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 2nd Half O/U 5.5 Total Corners",
+  "revisions": 1,
+  "sha256": "a00810d23aecdaef6adbc38e26e587c69e1d2bc75ccb319df41cf36309b05ca0",
+  "slug": "lal-ray-bil-2026-10-10-corners-second-half-total-5pt5"
  },
  "0xc4b33324f77b8ff6207fe94132716c2700ce331068873b9be652809ef1c25d80": {
   "created_at": "2026-10-02T20:14:37.131805Z",

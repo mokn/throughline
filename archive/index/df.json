@@ -182,6 +182,15 @@
   "sha256": "6676d6e21537db5c5740f4d303ceed4c2f8f28a065fcdbd8163cfadab8ac9116",
   "slug": "james-cook-1000-rushing-yards-2026-27"
  },
+ "0x14c014fa4e4781dbd5a67a430533cff7018a5515c8ff34e3cfbb67d54fd87cdf": {
+  "created_at": "2026-10-02T12:59:08.337676Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "1st Half Exact Score: Rayo Vallecano de Madrid 1 - 1 Athletic Club?",
+  "revisions": 1,
+  "sha256": "a13aeed2be6458bb5bbbb8b955ff441d0c8dd96c575ffcb74c02257378c47dc4",
+  "slug": "lal-ray-bil-2026-10-10-first-half-exact-score-1-1"
+ },
  "0x15378f5cc3b4abe4087de6d1a36ad889f55a328c0517024b4b4c0bd921997bdf": {
   "created_at": "2026-10-13T15:44:06.817992Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -342,6 +351,7 @@
   "created_at": "2026-07-31T22:45:19.994477Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ohio State Buckeyes Win the 2026 Big Ten Championship?",
   "revisions": 1,
   "sha256": "fc45931270469f07370bd80caec0e54d5292fb568697373133e4eec6be4ea8bc",
@@ -994,6 +1004,15 @@
   "sha256": "8066ac9dc9650c5e04439e7221d318e0f5379ff17f877cf8dcfc36f313d62805",
   "slug": "mexico-lnbp-2026-champion-correcaminos-de-la-uat-victoria"
  },
+ "0x90e808fd6df4aa4fa2c1a75146505dfe6175ccc8d72f0563447cbb803a6b40df": {
+  "created_at": "2026-11-27T21:59:52.879834Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Liu Guozhong be a member of China\u2019s 21st Politburo Standing Committee?",
+  "revisions": 1,
+  "sha256": "b78a27248d111c9a5d2db02f54fdfc55227f0f7ebf1c9b04ae3554a7e5bb2665",
+  "slug": "will-liu-guozhong-be-a-member-of-chinas-21st-politburo-standing-committee"
+ },
  "0x923685ef4a76eece3b57a373ef24abacf777c8314ec94f1cfc25110d1091fadf": {
   "created_at": "2026-08-12T17:19:50.931357Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1038,6 +1057,15 @@
   "revisions": 1,
   "sha256": "1afdba8555a5ccec2c9823f215e4ba9378223be642d453cd8f9159ab91e39500",
   "slug": "will-hayden-panettiere-rank-in-googles-top-5-most-searched-passings-in-the-us-of-2026"
+ },
+ "0x99e9d3565ba035dab6caf3b9923c98a7703507eadff240264b63a93997bfd2df": {
+  "created_at": "2026-10-10T11:22:39.029654Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: 1+ shots",
+  "revisions": 1,
+  "sha256": "db79a706044a479020bfde2a26afb22c94ee362b31e3a457f4483926ca8f4d91",
+  "slug": "lal-ray-bil-2026-10-10-shots-adria-pedrosa-90069726-gte1"
  },
  "0x9b436dd1e0fde63286cabf3b9d8025cc6e83108abb904b3ac36c1b4741b882df": {
   "created_at": "2026-08-10T20:01:00.134045Z",
@@ -1327,6 +1355,15 @@
   "sha256": "ac378837f2991f77d027b92f22390d33ba097e0ba9469f60fae13ad0583fd131",
   "slug": "kraken-ipo-closing-market-cap-above-16b"
  },
+ "0xc16d9c1cc984267b3bca3c5072171e25361fce28999b71fcdeb34b91d074d9df": {
+  "created_at": "2026-11-27T23:00:38.354656Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will NVIDIA (NVDA) close above $120 end of December?",
+  "revisions": 1,
+  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "slug": "nvda-above-120-on-december-31-2026"
+ },
  "0xc17dae10d2dd428d36e5a0b0e7e583e7626596dd0d6c716fc1a4d64fc29452df": {
   "created_at": "2026-11-03T17:40:07.623803Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1592,6 +1629,7 @@
   "created_at": "2026-10-31T11:30:42.051417Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Max Verstappen achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -1670,10 +1708,20 @@
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",
   "slug": "will-the-democratic-party-candidate-win-the-2026-nv-04-house-election-by-0-5"
  },
+ "0xea7e1264b4859992ede6d098ffafd69cc1b4f57116583631d1f7cfae81b5cddf": {
+  "created_at": "2026-09-27T06:00:09.69756Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 1 - 3 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-1-3"
+ },
  "0xec5bdb2d58ba73d3697e9c0c757cc8f53278d0990880eb85853eb98810b620df": {
   "created_at": "2026-08-05T18:35:30.641395Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado gubernatorial election by 40% or more?",
   "revisions": 1,
   "sha256": "70b22d9bfe11a2df2a6f215bcd0307259afd6e4c19f72c9bc2d527e9882c809c",
@@ -1696,6 +1744,15 @@
   "revisions": 1,
   "sha256": "0e1d2ba96ea92adb433b37b61b0e55e0b2030e372c31e0cd7be11037789fc5d3",
   "slug": "will-the-republican-party-candidate-win-the-2026-va-09-house-election-by-35-40"
+ },
+ "0xf027df94d55ede29ae69ee674432854cbb631e1b239f9b04f3fdbe545fecdddf": {
+  "created_at": "2026-10-10T11:22:50.41974Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 4+ shots",
+  "revisions": 1,
+  "sha256": "e3d564bd13f6392ecad67e6e5554f2c38e6f5e953b0021a50dd30e4516671f28",
+  "slug": "lal-ray-bil-2026-10-10-shots-yeray-alvarez-90029583-gte4"
  },
  "0xf0ae0dddd822f381a7abf362e1299cab3abe0f2d0c59753a6b048875fe203ddf": {
   "created_at": "2026-10-02T16:08:19.055925Z",
@@ -1744,6 +1801,15 @@
   "revisions": 1,
   "sha256": "2c46ae081a4de584f90579bb8366c8000156286eca399ef7c070b7fcc499372e",
   "slug": "will-derrick-henry-finish-as-a-top-5-flex-in-the-2026-27-nfl-season"
+ },
+ "0xf749edb1f1f5b9784924916ddb4d59c91f58aa0bf80dc6f1c7624735d98b14df": {
+  "created_at": "2026-10-10T11:22:33.584912Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "80a89425867d2ef2bb423afe056bb872c5979ebb15a108823e3e7f56e9c7dc84",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-yuri-berchiche-90029843-gte1"
  },
  "0xf8024ad2c9588e2338750154939c73e4dba324c77f903b4669556a93293e70df": {
   "created_at": "2026-08-26T21:46:09.807507Z",
@@ -1803,6 +1869,7 @@
   "created_at": "2026-11-18T18:17:32.364484Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be San Francisco Giants?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",

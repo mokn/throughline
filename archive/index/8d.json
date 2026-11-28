@@ -95,6 +95,7 @@
   "created_at": "2026-10-31T11:30:41.886352Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Kimi Antonelli achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -236,6 +237,15 @@
   "revisions": 1,
   "sha256": "d5e36a9c95b2ae83fe50cdb50da4b3cd1c216d3acb251adc64365eb34fa6a1b1",
   "slug": "will-voluntari-finish-12th-in-romania-superliga-2026-27"
+ },
+ "0x29b0979a55e158503964b914c964a1700cafeb097846c46086d4aedfa3be1c8d": {
+  "created_at": "2026-09-27T06:00:10.533048Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 4 - 1 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-4-1"
  },
  "0x2aeba99d628269313d1570f24f7e965339f8ff2de40679c0686985d85acabd8d": {
   "created_at": "2026-09-09T15:18:47.361904Z",
@@ -487,6 +497,7 @@
   "created_at": "2026-10-31T11:30:49.058814Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Oliver Bearman achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -552,6 +563,7 @@
   "created_at": "2026-08-20T09:35:57.940739Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Labor win the most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "085a6a7ec237a5722eb416e952d60ab8aaa280b1aaf2e981a1ac686827c2e9c5",
@@ -967,6 +979,15 @@
   "sha256": "1b0989ee2db2cb4c105d6ea7d0329e2246e31bc46b6b2b287a827d84984c1db4",
   "slug": "supreme-court-sides-with-catholic-preschools-in-colorado-funding-case"
  },
+ "0x87aae80fe9a0b4962255832214eaad2e02be44ddce9d25d62e267787717c2a8d": {
+  "created_at": "2026-11-27T23:00:16.805682Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Amazon (AMZN) close above $300 end of December?",
+  "revisions": 1,
+  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "slug": "amzn-above-300-on-december-31-2026"
+ },
  "0x87e0aceb48f1591d3c1f1ea628af3a231f73c149f26e39fc8c63c0108ee2328d": {
   "created_at": "2026-09-20T11:45:11.718017Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1022,6 +1043,24 @@
   "revisions": 1,
   "sha256": "62e44434432dbe9efc937392fe4e6469410628819f45e0ddbfd6f865c2696779",
   "slug": "will-tyson-mcguffin-reach-the-final-of-the-2027-ppa-tour-finals"
+ },
+ "0x93da828237ea90d9d7cbb638c0068579d92a8cb4f6734716f1c4199fc15a728d": {
+  "created_at": "2026-10-10T11:22:31.131476Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Aitor Paredes: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "cc379d4a7fd21ee6bbd4416172cd89fb426e0e7099ffe73f3a37be6fd98f7e5b",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-aitor-paredes-90089911-gte1"
+ },
+ "0x975555f0c00608cda729522ffb1ec339149ee72ca91564c08f8d4f42e220d18d": {
+  "created_at": "2026-11-27T21:59:54.799721Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Yuan Jiajun be a member of China\u2019s 21st Politburo Standing Committee?",
+  "revisions": 1,
+  "sha256": "b78a27248d111c9a5d2db02f54fdfc55227f0f7ebf1c9b04ae3554a7e5bb2665",
+  "slug": "will-yuan-jiajun-be-a-member-of-chinas-21st-politburo-standing-committee"
  },
  "0x97a657d22ee5c9a36689ec38667ffc7d1cf9d069ba6b5d12053e4f47766f8d8d": {
   "created_at": "2026-08-26T21:46:52.664953Z",
@@ -1173,6 +1212,7 @@
   "created_at": "2026-11-18T18:17:19.680324Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Minnesota Twins?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1191,6 +1231,7 @@
   "created_at": "2026-08-07T19:11:27.133366Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-07 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "d4492accaa1f06b3fc20ed5c3bc12358d49a0d96d05fe5be2fd5a29d1e701343",

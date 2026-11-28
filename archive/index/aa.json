@@ -550,6 +550,15 @@
   "sha256": "84eaf53c7d8cda850ab134fb83b6c122534d397b075c494a5f6a288ea9cdade6",
   "slug": "will-anders-carlson-finish-as-a-top-5-k-in-the-2026-27-nfl-season"
  },
+ "0x5728b28eb3b6d592eea6e2415c348156705924a001b03cabef3123391b03c4aa": {
+  "created_at": "2026-10-10T11:22:59.011346Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "ceb7d3c5c02e47bd949bb7e2fcb2db988412c960a513f6df1926f4febf67a3b5",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-unai-lopez-90044723-gte2"
+ },
  "0x587c956d5dd1241cf1b496aed1d71ad5c17e304a67412a5c825040d8a8361baa": {
   "created_at": "2026-10-15T18:02:10.956048Z",
   "first_seen": "2026-11-06T14:17:12Z",
@@ -897,10 +906,20 @@
   "created_at": "2026-08-04T17:49:06.290057Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado Senate election by 15%-20%?",
   "revisions": 1,
   "sha256": "04b1953cf3c2b1b9d7e20dfff8803ab88340d084e30927fcb70f741e64eb4083",
   "slug": "will-the-democratic-party-candidate-win-the-2026-colorado-senate-election-by-15-20"
+ },
+ "0x83f3cf2759b040cd12126bc9de88d232240d55d86d64eeac3afddc4875c5eaaa": {
+  "created_at": "2026-10-10T11:22:26.521299Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 3+ goals + assists",
+  "revisions": 1,
+  "sha256": "db8f71b93fd85d6962050b74ca570bf825b702fd6213fe6e1087d8b4aedb6f44",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-florian-lejeune-90043475-gte3"
  },
  "0x84a56aec0f4eee285577e3d5efdb2770a20b118ee8f945bddd5079c07555b3aa": {
   "created_at": "2026-10-12T18:35:28.611061Z",
@@ -1084,6 +1103,15 @@
   "revisions": 1,
   "sha256": "bb59a6e852160b5b61dd088a6bfffc30247c72ac3dc2b311ad05aa98e2f5efb4",
   "slug": "will-igor-thiago-score-14-or-more-goals-during-the-2026-27-english-premier-league-season"
+ },
+ "0x9d70216f547e77f34230ab5c4f1747a50e5141c242d54207c10631a838309faa": {
+  "created_at": "2026-09-27T06:34:07.267613Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 10.5 Total Corners",
+  "revisions": 1,
+  "sha256": "c2d6eadf62c350a258cf0b6abdb879e54939655662b7ee482a23842f0e538903",
+  "slug": "lal-ray-bil-2026-10-10-corners-total-10pt5"
  },
  "0xa099d73e7bc898b6694315460e69c9014158e19e6d1248d017ba2cdef9b11aaa": {
   "created_at": "2026-11-23T03:04:12.858971Z",
@@ -1865,6 +1893,7 @@
   "created_at": "2026-07-24T15:53:22.079344Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Luis Alberto Huette Tolentino win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",

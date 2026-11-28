@@ -97,6 +97,7 @@
   "created_at": "2026-11-23T16:13:06.653194Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will zeal have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -360,6 +361,15 @@
   "sha256": "1a8ef79b34ab52d38152c7b41ce2bc2d3ea63f8cb2b9eebdeb90dcfdbee8d7de",
   "slug": "will-gonzaga-reach-the-2027-ncaa-mens-basketball-final-four"
  },
+ "0x32b9c04b10efb515d82597bf5089cd2e9b57cac9f8b46ccf4a2aa72dd66841fd": {
+  "created_at": "2026-09-27T07:00:37.527529Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Both Teams to Score",
+  "revisions": 1,
+  "sha256": "fae7a5042d62c57af3ada0303a710d7228240bbdf221bf1fe71dca60c04974e2",
+  "slug": "lal-ray-bil-2026-10-10-btts"
+ },
  "0x34ba2d6ad214448766d18aeb1fbaf46d41d65b0bae2e768871bcbb67ac2757fd": {
   "created_at": "2026-11-07T12:30:13.505589Z",
   "first_seen": "2026-11-07T13:00:35Z",
@@ -564,6 +574,15 @@
   "sha256": "8bb50e7fce7edcec50a9aebdc55fa9305093f23ce4165d442847bbecc400efd0",
   "slug": "will-michael-penix-jrpt-be-the-highest-scoring-qb-of-the-2026-27-nfl-season-20260806224129839"
  },
+ "0x49e1ce5f4b1d4d9fb402619af40b181abbb82f5c40dad4539f73fdcb6b6470fd": {
+  "created_at": "2026-11-27T19:02:48.256647Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Yura Borisov be nominated for Best Actor at the 99th Academy Awards?",
+  "revisions": 1,
+  "sha256": "7b75aef1cb5b409b5f3c1686ab8bf7d16de2dd3c731016b82f2933764a00cdf5",
+  "slug": "will-yura-borisov-be-nominated-for-best-actor-at-the-99th-academy-awards"
+ },
  "0x4c4600384bacfb73f4ef77f07b4886f28a20c736ade992752f871875a8bdd9fd": {
   "created_at": "2026-08-28T20:17:27.124709Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -685,6 +704,15 @@
   "sha256": "6a54aa0ef690e8bd53773919c0d88b1188e82888b016ff80fcd24f027426641a",
   "slug": "will-a-player-from-the-mountain-west-win-the-2026-heisman-trophy-20260803170245594"
  },
+ "0x571a64711c81af0a15b04802be3823567c0d6adf8ebdbd0ef905a8f850e170fd": {
+  "created_at": "2026-09-27T06:34:06.9567Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 8.5 Total Corners",
+  "revisions": 1,
+  "sha256": "7b365df7b26fa7a2738b1d43d7c8fa377a0352fbddaf03c1a7ff746d896f876e",
+  "slug": "lal-ray-bil-2026-10-10-corners-total-8pt5"
+ },
  "0x59d72aeeb441b3d034fb0fb8793734b95c866fccd2e45bada6ba0ec8da6ef2fd": {
   "created_at": "2026-10-31T11:30:20.720453Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -707,6 +735,7 @@
   "created_at": "2026-07-31T22:45:21.639709Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Wisconsin Badgers Win the 2026 Big Ten Championship?",
   "revisions": 1,
   "sha256": "fc45931270469f07370bd80caec0e54d5292fb568697373133e4eec6be4ea8bc",
@@ -730,6 +759,15 @@
   "revisions": 1,
   "sha256": "0c9562ce2e56429a99bf7727b5ba0971884fdc0e29257f69e992367424cb68ba",
   "slug": "will-fuse-launch-a-token-by-december-31-2027"
+ },
+ "0x5e01d6d2279aebae3352000df840e73e6f968409d049b12f99af6dbc513065fd": {
+  "created_at": "2026-11-27T21:38:27.569663Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will LGD Gaming win the LPL 2027 season?",
+  "revisions": 1,
+  "sha256": "f017fe5b6b104539e40d3049b1e2bbc626c5fc58a55b66dd9dc22f80e4a23ca2",
+  "slug": "will-lgd-gaming-win-the-lpl-2027-season"
  },
  "0x5e11e88d08a9e5041cd229c9a12d0245a368b4c90b9fbe53d1829d816ba43ffd": {
   "created_at": "2026-08-21T17:37:25.312445Z",
@@ -894,6 +932,15 @@
   "revisions": 1,
   "sha256": "493694adc6a0a1ec2df43d9e0e30b9a535bdf7042a9219ee6363621d35942b14",
   "slug": "will-malik-nabers-finish-the-2026-27-nfl-regular-season-with-the-most-scrimmage-yards"
+ },
+ "0x71f4246a16498ace7869b5931b23afb3fee4105c8422a905562be48cd588e6fd": {
+  "created_at": "2026-10-10T11:22:15.878716Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 3+ assists",
+  "revisions": 1,
+  "sha256": "209fea5b7071a13c5ffa2a9beb7bc344e2a1270002e54380f1e32706df5348aa",
+  "slug": "lal-ray-bil-2026-10-10-assists-sergio-camello-90073571-gte3"
  },
  "0x72b6409b8f80c0671b2f42c41659f81e27f15d87023663e330be00d20542f4fd": {
   "created_at": "2026-08-10T23:57:36.378829Z",

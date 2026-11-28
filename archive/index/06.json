@@ -591,6 +591,7 @@
   "created_at": "2026-09-09T15:42:58.861571Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Iran win Group C at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "cd429ef641a71fa7a8029e283bdc5f8df3ef370de114857434981325e4784468",
@@ -1340,6 +1341,15 @@
   "sha256": "160d4560b9a64947bd31877c629548772e37c5635ff106ab2145341ed8fd8e30",
   "slug": "will-trump-be-impeached-by-june-30-2027"
  },
+ "0xb5b347c77110295aa8d80431d279e15a1914ca1960c5a988e15e369b1a0b2006": {
+  "created_at": "2026-11-27T21:56:38.109651Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will a Chinese company have one of the top 5 AI models by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1ea83ca959a9d5fb5d3a197f6233adba13b9f4f083a97df103a1cdb0323be4c8",
+  "slug": "will-a-chinese-company-have-one-of-the-top-5-ai-models-by-december-31-2027"
+ },
  "0xb5b3c70f9ed172fb8efde85c2c85362de45d6bef219cc45921af211d78799c06": {
   "created_at": "2026-11-03T02:58:52.568091Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1634,6 +1644,15 @@
   "revisions": 1,
   "sha256": "b49c82b57fec09083c45331ff12ec20ed7fdce5fd3a90e10d81531c72cb6cbe8",
   "slug": "will-the-democratic-party-candidate-win-the-2026-nj-09-house-election-by-20-25"
+ },
+ "0xe05b8ef8a58574b6f97698439983958b1dc2e03cc7be92f18e95796c1bb76206": {
+  "created_at": "2026-11-27T23:00:04.478301Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Apple (AAPL) close above $390 end of December?",
+  "revisions": 1,
+  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "slug": "aapl-above-390-on-december-31-2026"
  },
  "0xe1e219ecfed2cf1df4a64e3a43d1a60b62e5ee5d53c7d8408b9960365329dc06": {
   "created_at": "2026-09-20T10:44:37.591647Z",

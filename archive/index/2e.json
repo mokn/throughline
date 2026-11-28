@@ -846,6 +846,7 @@
   "created_at": "2026-10-31T11:30:50.358628Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Yuki Tsunoda achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -1030,6 +1031,15 @@
   "sha256": "1e14e5a98c4b07ff77afb753044a96d7adcf413da05e592429a2d42b96194283",
   "slug": "will-independiente-medellin-be-relegated-from-colombia-primera-a-2026"
  },
+ "0x80154d9c55ef5698a89969aa86de7654bcbeff1b94843d757c61705935025e2e": {
+  "created_at": "2026-10-10T11:22:25.120447Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "e3ea4d19c0678bdc69985321d02819fa5de681e0127b3399f2f6e9256bf1f26d",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-sergio-camello-90073571-gte1"
+ },
  "0x80fb16e94b7dc9def1fbcb355f8d886b3cca204b10b4247b1fe0d5c3b913c52e": {
   "created_at": "2026-11-18T21:29:57.611964Z",
   "first_seen": "2026-11-19T15:44:54Z",
@@ -1074,6 +1084,15 @@
   "revisions": 1,
   "sha256": "9e3aee58a1396e917fd183f6f2c29148e7a31110d0b40f3f1dde71fe57204eee",
   "slug": "will-the-openai-spy-be-accused-of-working-for-russia-by-december-31-20261014120000000"
+ },
+ "0x8534fcbbb1fbf95eb582637b40d270b2deae1224c6b97bbd960b4e9ceca0152e": {
+  "created_at": "2026-11-27T21:59:46.959551Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Zhao Leji be a member of China\u2019s 21st Politburo Standing Committee?",
+  "revisions": 1,
+  "sha256": "b78a27248d111c9a5d2db02f54fdfc55227f0f7ebf1c9b04ae3554a7e5bb2665",
+  "slug": "will-zhao-leji-be-a-member-of-chinas-21st-politburo-standing-committee"
  },
  "0x85ad30282d095dd426c2b8c61a0f12c5fd1e751d1dd30830351001ced5fda42e": {
   "created_at": "2025-11-05T18:55:33.68307Z",
@@ -1394,6 +1413,15 @@
   "sha256": "52065ce93e1d20912bd2acd93b9c7b6776a6281363be221b3e0f40d7feb76956",
   "slug": "will-halmstads-bk-be-relegated-from-allsvenskan-sweden-2026"
  },
+ "0xae19104ca887c4cc2fd35a8c95b2d35d57c172890edc4e112ccb9f7418ae862e": {
+  "created_at": "2026-10-10T11:22:46.236657Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 1+ shots",
+  "revisions": 1,
+  "sha256": "aab2484af6992a3885df9cb8e52b517e21ecc065186dac82cbf27ded222496a8",
+  "slug": "lal-ray-bil-2026-10-10-shots-peio-canales-90125361-gte1"
+ },
  "0xaead61e8ac667f5fc8aa96fba4fd1ea2a2e5c2084ff79ead5fc5a24bb86fb32e": {
   "created_at": "2026-09-14T20:32:36.514355Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1485,6 +1513,15 @@
   "revisions": 1,
   "sha256": "b58f9d79b2a7caf61d36707be1e55e742b6d89b37eaa8309f62ec3f3b908d1f3",
   "slug": "will-mezii-record-a-1v5-clutch-at-the-pgl-major-singapore-2026"
+ },
+ "0xc8a6efc7295f7ee87ca118552cd502ee4b8e4f96a9b0c48a822d0430bb5bef2e": {
+  "created_at": "2026-10-10T11:22:34.636918Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Path\u00e9 Ciss: 4+ shots",
+  "revisions": 1,
+  "sha256": "b1dc89c181cbbf4dfe0a4c3b1cf82226b503ded02bdb803495bb1fd79658cc56",
+  "slug": "lal-ray-bil-2026-10-10-shots-pathe-ciss-90097661-gte4"
  },
  "0xc97546785b5026aab902aef725b0041c9aedf4ce6ede4d1aaeece9da6034da2e": {
   "created_at": "2026-09-18T00:08:48.220229Z",
@@ -1657,6 +1694,7 @@
   "created_at": "2026-11-23T16:13:04.108948Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Kidaro have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1735,6 +1773,24 @@
   "sha256": "0ebe1275d5c2a9fc20295a40dd59646bad9fd04a75fd480dbdae970e47529537",
   "slug": "el1-bar-mkd-2026-10-03-second-half-team-total-home-3pt5"
  },
+ "0xe4df6f3d93d3a826d2f1fc81fa4a955b92baa1c544aeb6321621cd1513701b2e": {
+  "created_at": "2026-10-10T11:22:41.596676Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lvaro Garc\u00eda: 1+ shots",
+  "revisions": 1,
+  "sha256": "1a0fffba1e92112ea738bdc4de2f6c00d17ff7ec9065158c313e45e77fd6b379",
+  "slug": "lal-ray-bil-2026-10-10-shots-alvaro-garcia-90068565-gte1"
+ },
+ "0xe5e4411f0f0b79713309d03a7e4008a0ebe905bfc565a53cf5af1ceca1d7222e": {
+  "created_at": "2026-10-10T11:22:33.100214Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "9713874b8c9c77ae524b183e4a11fe317082dc1bf6cb82e8f2a556f7406b0d32",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-ruiz-de-galarreta-90041247-gte1"
+ },
  "0xe934f5edef3ba6a329918b8b0539e033aafadf0e7d8e085da40ce45e918b072e": {
   "created_at": "2026-10-25T19:00:15.903974Z",
   "first_seen": "2026-11-17T15:59:42Z",
@@ -1770,6 +1826,15 @@
   "revisions": 1,
   "sha256": "677e84ca0a2e4c875c3790ff3c4d5cbba0ffa633a20fb40cccf5ba942f74606a",
   "slug": "will-yair-golan-be-the-next-israeli-minister-of-justice"
+ },
+ "0xf05929e87c2cd339269796e5434cb5ae5816bd33fc88c90a961543d59ef8b62e": {
+  "created_at": "2026-10-10T11:22:06.726737Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "99250bebb65c41dc3a82a3b8120d4a629e98ad3afd5576e4ca8751a874f7e43a",
+  "slug": "lal-ray-bil-2026-10-10-ags-unai-lopez-90044723"
  },
  "0xf1da2d3bdf2beb548704aff8c3c9813fefd329949c0ba4094a7294a4e3a44f2e": {
   "created_at": "2026-10-10T11:30:11.613761Z",

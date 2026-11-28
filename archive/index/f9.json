@@ -258,6 +258,7 @@
   "created_at": "2026-06-09T23:43:41.05897Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Lukhona Mnguni be the next mayor of Johannesburg?",
   "revisions": 1,
   "sha256": "f1d0c8eb292d09aacc94aacd4771639787f4a9740eac0d36d4f4f3b8beed711c",
@@ -458,6 +459,15 @@
   "sha256": "ae6a243ebcbf420bc7f75c122ba727ba8ea7560d45c18642f73159a12b7855f8",
   "slug": "will-the-7-day-average-ship-traffic-through-the-malacca-strait-be-180-on-december-31"
  },
+ "0x48efa78b61bf86bd63f592dd1d03dacb1f1382582c2449c8034cecfd9a9f6bf9": {
+  "created_at": "2026-11-27T21:17:47.301893Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will there be at least 8500 measles cases in the U.S. in 2026?",
+  "revisions": 1,
+  "sha256": "aff22e838d8c514d1ed5bb653d1182c926a0bb95468faf559bcf2e26e6281b21",
+  "slug": "will-there-be-at-least-8500-measles-cases-in-the-uptspt-in-2026"
+ },
  "0x494fcf8aa609bd7e6dee35323d757922dbdf53f3e7d83fddb2eeee6772bf1df9": {
   "created_at": "2026-08-12T17:29:25.553773Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -553,6 +563,15 @@
   "sha256": "77e14b54138a6c263d14139f05911f5d48a087bc2fbbe0fd7fe894a12d584e4f",
   "slug": "will-the-democratic-party-candidate-win-the-2026-mn-04-house-election-by-60-or-more"
  },
+ "0x606bae5d26f205365538a2f0ff6463b909899c211a0028dc4e5e63fff401a7f9": {
+  "created_at": "2026-11-27T22:02:16.612647Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Chen Min\u2019er be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-chen-miner-be-the-next-general-secretary-of-the-chinese-communist-party"
+ },
  "0x60f76e2a690c5f0c1ef73a5201afcadfbd9244207c82ccd4bc1039ffbe310af9": {
   "created_at": "2026-10-07T14:22:14.228494Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -599,6 +618,15 @@
   "revisions": 1,
   "sha256": "2a53d323b24a876adcb1af31cf85049d701a99b434f088a6724d7ed9d188d990",
   "slug": "will-the-republican-party-win-the-ga-13-house-seat"
+ },
+ "0x6551ef19c5ad5e7e7d6cbebfb4a6c279cae9c30c67c4578422f5aa2609c89cf9": {
+  "created_at": "2026-10-10T11:22:35.779246Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 5+ shots",
+  "revisions": 1,
+  "sha256": "e35a2c60c5659d38ad1982891e400fed3afc99c4ea98af28b617c4a5120299fb",
+  "slug": "lal-ray-bil-2026-10-10-shots-pedro-diaz-90055269-gte5"
  },
  "0x657c1d701875ea39a7d86c6d8fa4f91b55244d11e930e07a79af056eb6debbf9": {
   "created_at": "2026-10-02T20:14:21.165784Z",
@@ -811,6 +839,15 @@
   "sha256": "9bbf921365de254bf58b698698edda98ea277253f24f719b87c5fcdcc0bdf86e",
   "slug": "will-the-washington-commanders-have-more-than-7pt5-wins-during-the-2026-nfl-season"
  },
+ "0x8980c3ef7a292edbad3c482fad1702a0940d33a289d93f5e91a7f0e93bd95cf9": {
+  "created_at": "2026-10-10T11:22:18.599318Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 3+ assists",
+  "revisions": 1,
+  "sha256": "65addf0351bcbaa44a7c51d19fb4216278d7bd44da366669bee12c7a5a674551",
+  "slug": "lal-ray-bil-2026-10-10-assists-jorge-de-frutos-90083618-gte3"
+ },
  "0x8a068b86066d5dea71432b91cc0681059ca71a5e717ed4c055fa59689d6c24f9": {
   "created_at": "2026-11-03T17:06:13.449308Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -960,6 +997,7 @@
   "created_at": "2026-10-13T15:55:50.083513Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the New York Knicks reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "cc3c57798300ad3960e0f3d89b95c30c5e9bf102b0ee83161a52a62aea774c9e",
@@ -1276,6 +1314,7 @@
   "created_at": "2026-11-23T16:12:44.676075Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Natsumi have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1402,6 +1441,15 @@
   "sha256": "f9540da11768691e20a3635d1ec0a8e165f6bde0361c5b3f81af537224981884",
   "slug": "moscow-air-traffic-suspended-by-december-31-20261112"
  },
+ "0xd1486cf20f96caf8affc52e9be7b5aa79a88b3269334775612a9e09ba9890cf9": {
+  "created_at": "2026-10-10T11:22:25.694152Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "a5e909d2f9981164268f620721629fea5367e055cabcce99aa55956541e96b46",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-mujaid-sadick-90064230-gte1"
+ },
  "0xd26b2524850ebf47b2d2f94012cdece6a3f872c7a0e4f3601971a2b8653ffcf9": {
   "created_at": "2026-11-02T22:31:32.109331Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1492,6 +1540,15 @@
   "revisions": 1,
   "sha256": "5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74",
   "slug": "will-rklb-dip-to-28-in-december-2026"
+ },
+ "0xdec477ce5ebee424b8679bae0f0d59e686a00bb79a4f369186ffee73291b0af9": {
+  "created_at": "2026-10-10T11:22:17.264694Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: 3+ assists",
+  "revisions": 1,
+  "sha256": "215906c9fc74d3b6a0b5f5664286e439e95893b2e42715c5de66b4c97e74c32d",
+  "slug": "lal-ray-bil-2026-10-10-assists-adria-pedrosa-90069726-gte3"
  },
  "0xe059a719fe9832f10207432181bd32f9e5d3af8ab72a3af5a18c7611366b5ff9": {
   "created_at": "2026-11-03T17:39:26.102295Z",

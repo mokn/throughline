@@ -100,6 +100,24 @@
   "sha256": "6555fd4e6faf19f462fb4974c95dcd5057ec59ea702b5409750fc330b399f570",
   "slug": "nba-team-to-reach-2026-nba-cup-championship-game-philadelphia-76ers"
  },
+ "0x11f3e236d56d3dc8a7991978f8eeea8f927d3c5a89a2a493ac76ec79ac2816f7": {
+  "created_at": "2026-10-10T11:22:15.537001Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 1+ assists",
+  "revisions": 1,
+  "sha256": "bf88f7308d6d3f05333180466329afcadf726feaf33a6c9966759b08867f574f",
+  "slug": "lal-ray-bil-2026-10-10-assists-sergio-camello-90073571-gte1"
+ },
+ "0x12130105c656a50300c5f17f10478ac90d0408c52a492c9b71ff8978ed92bdf7": {
+  "created_at": "2026-10-10T11:22:05.519169Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "271abc4f20d33cee34041f00830607d4471a790e1bde89c49e2e6edb4552ec2b",
+  "slug": "lal-ray-bil-2026-10-10-ags-pedro-diaz-90055269"
+ },
  "0x142af19fca91e001f47f7fc325b73d0ced53188de3334352311ff3b3432762f7": {
   "created_at": "2026-08-10T14:53:01.017145Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -144,6 +162,15 @@
   "revisions": 1,
   "sha256": "d9e5cba872f82c175f068910ac54fc6b239d245ccb395ae885a8fcc09c794136",
   "slug": "will-the-ornn-h200-index-be-between-5pt50-and-6pt00-on-december-31-2026-20260709164949067"
+ },
+ "0x19e8e797cee5179b8b894397acb84bc261c6be5d9d6cb5535a0190a140981cf7": {
+  "created_at": "2026-10-10T11:22:24.193105Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Path\u00e9 Ciss: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "a623fa3ad1c17b503d5badddb7c3099c9e1a4e8c517c5abc6a224080af9f80bc",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-pathe-ciss-90097661-gte1"
  },
  "0x1a3b80361c749f152842f8452c59689a76e98779e9da08917de86e5b2276ccf7": {
   "created_at": "2026-10-13T15:49:42.415189Z",
@@ -486,6 +513,15 @@
   "sha256": "d254e0d3a2d11817cc76e9a3478e578e1c2c820955a9a85f4e99e713a388d09a",
   "slug": "will-the-republican-party-candidate-win-the-2026-mt-01-house-election-by-0-3"
  },
+ "0x5b2cefc667e1d89d3e8612c4e60ba579c377e6d377f0d0827c142e0b130ba6f7": {
+  "created_at": "2026-10-10T11:22:23.282953Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 1+ assists",
+  "revisions": 1,
+  "sha256": "98ed22b487d2312d99dca55fffc31fada6ad49b64eb5f1275d6fffb26dd0dbfd",
+  "slug": "lal-ray-bil-2026-10-10-assists-ruiz-de-galarreta-90041247-gte1"
+ },
  "0x5bab0851878196edae577e0867ba6984f893fc979f824dc9865aa1148f6317f7": {
   "created_at": "2026-01-28T15:29:32.393386Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -523,6 +559,15 @@
   "revisions": 1,
   "sha256": "754e6dbc81966872858c7f6ffa416f61c06dc9ec9769dbc20a0369cdab5eb2ec",
   "slug": "will-lucas-chevalier-record-the-most-clean-sheets-in-the-2026-27-uefa-champions-league"
+ },
+ "0x5ebe224a4bc6ce811665764b06a7cbfc7dab110accf8312a3d8255ac90827df7": {
+  "created_at": "2026-11-27T23:00:49.884263Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir (PLTR) close above $174 end of December?",
+  "revisions": 1,
+  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "slug": "pltr-above-174-on-december-31-2026"
  },
  "0x5f998633389cc7991421ab1c0eadf54f1b8e03ceced790c5feea6689d4a726f7": {
   "created_at": "2026-09-08T16:53:07.504958Z",
@@ -982,6 +1027,15 @@
   "sha256": "117e181e3b43d7cd85a75ec1c66f3d8e905f7dac571e2b0b906090c753638bf6",
   "slug": "will-fc-sochaux-montbeliard-finish-3rd-in-ligue-2-2026-27"
  },
+ "0xab137a723e2ce082044881f9e5c3cb7f87b94fe89a69c15800938fe7165a7ef7": {
+  "created_at": "2026-11-27T22:09:22.141224Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will a Chinese model be ranked #1 on Arena by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "65140cbd80b9108cfe9b8cd58d21239a5df638d5562689852866bbe37bffa6bd",
+  "slug": "will-a-chinese-model-be-ranked-1-on-arena-by-january-31-2027"
+ },
  "0xabd97df0efa29459bcbc76afd2629279ee1d085a2a9e5df154d3ca2cf0e602f7": {
   "created_at": "2026-01-28T15:42:20.78661Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1005,6 +1059,7 @@
   "created_at": "2026-08-20T09:36:04.390046Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Liberal\u2013National win the second-most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "58216af731f7bb1b23a81467f77631aa6970b54f1cecd9f9177433e97dc14c86",

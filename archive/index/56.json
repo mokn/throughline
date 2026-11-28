@@ -295,6 +295,15 @@
   "sha256": "32d85d3df19bfe913dab5362d8eeabc4e437a48a9afb6576f9e524813b6c0034",
   "slug": "will-anderlecht-score-the-most-goals-in-the-uel-league-phase"
  },
+ "0x229ad6f0c446bb3a0f85526ba360544665cec11cf180fea01429c56f72486956": {
+  "created_at": "2026-10-10T11:22:21.037336Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jes\u00fas Areso: 2+ assists",
+  "revisions": 1,
+  "sha256": "194624d46a76faa09169c7ec6e6948dd83a9b4ccae2bc62740efe22b1587333b",
+  "slug": "lal-ray-bil-2026-10-10-assists-jesus-areso-90097010-gte2"
+ },
  "0x24fb863f6243e52c63f63d316871f4d2b7202aadcf965bee68302e53b9c37e56": {
   "created_at": "2026-07-20T20:05:55.061593Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1196,6 +1205,15 @@
   "sha256": "1ad2c09579d8c1abb5e271e4408a4159ccc1b4cdc733ec80e72219f528820145",
   "slug": "will-pabel-munoz-win-the-next-quito-mayoral-elections"
  },
+ "0x9eed38ee46838c3f3f65173771d9c73f5e6464d5d9759be708deb8a2173bce56": {
+  "created_at": "2026-11-27T21:39:09.225266Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Another NVIDIA board member announced resignation or removal by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "0ca8a0c6ab31754d2cb7a70a8dc914a702b001e30daaa3ca9d4aebff50964371",
+  "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-january-31-2027"
+ },
  "0x9f5e38b29e49b9d0dc9f8496c30f04ccd9aa82a8a2ea175850c2b4dc84a85a56": {
   "created_at": "2026-11-18T21:29:59.17929Z",
   "first_seen": "2026-11-19T15:44:54Z",
@@ -1250,6 +1268,15 @@
   "revisions": 1,
   "sha256": "47ec62ec9b0e75f11787211ef44d3defd7a4c2fe9f84fc053f2b7c665684a79e",
   "slug": "will-the-republican-party-win-the-sc-07-house-seat"
+ },
+ "0xa71f104876c355fcc1d6979e86a5d08e029525a966cf9349250160de300dff56": {
+  "created_at": "2026-10-10T11:22:08.158255Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "31a954b10b239b04e5e0051f25ea3931fba692b453ba00f53a7d84b11a9aa866",
+  "slug": "lal-ray-bil-2026-10-10-ags-yuri-berchiche-90029843"
  },
  "0xa76588c1e064f8732f2980c905167baa8e39ed69d4585f3787dc306c126a4356": {
   "created_at": "2026-10-03T19:00:27.76088Z",
@@ -1502,6 +1529,7 @@
   "created_at": "2026-11-18T18:17:38.414167Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Toronto Blue Jays?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1688,6 +1716,15 @@
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",
   "slug": "amzn-above-280-on-november-30-2026"
  },
+ "0xde71dc572d08067ce617ffdda28bd4a432aa9e047bbd3a7a45f78316c51aa156": {
+  "created_at": "2026-11-27T21:58:48.731183Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) be released on December 27, 2026?",
+  "revisions": 1,
+  "sha256": "dce77704d102bcc1a643144c6721023c9fdff480bf494094ee16ec3844b7dd58",
+  "slug": "will-the-next-claude-opus-model-5pt6-be-released-on-december-27-2026"
+ },
  "0xe09f79215269e5ee6d73d767d73a82a4e53bda0fd308cdd223f5105da1c09656": {
   "created_at": "2026-08-07T19:14:54.324057Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1755,6 +1792,7 @@
   "created_at": "2026-11-23T16:13:00.926462Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Riddys have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",

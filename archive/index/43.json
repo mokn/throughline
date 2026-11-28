@@ -17,6 +17,15 @@
   "sha256": "18d89cd07debe8b6683a9d3564f9b3760a566102b2eba3b00173c493e70a37da",
   "slug": "nba-2026-27-bpg-leader-bam-adebayo"
  },
+ "0x007dc77e4a5155a5bec82709da13c721c1cb7590e126cb887d5a4b3791342543": {
+  "created_at": "2026-10-10T11:22:51.518807Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 1+ shots",
+  "revisions": 1,
+  "sha256": "c3969517b33d0fc229e64e3f73acb97c163e68265074ae35a7bba333070e1c81",
+  "slug": "lal-ray-bil-2026-10-10-shots-ruiz-de-galarreta-90041247-gte1"
+ },
  "0x00d0e273d3edcdfd2351832108ec504889e364cb5374fa1b6237ac4bda670d43": {
   "created_at": "2026-10-10T19:00:27.356442Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -165,6 +174,15 @@
   "sha256": "5d82efe2a4285ecd93b7a22665f9a19016205c09bc5eabc9c40f855db424dad4",
   "slug": "next-claude-haiku-5pt6-released-by-january-31-2027"
  },
+ "0x21584b2a3f51e04fbabfd2ace9214c5523cb81bc15273f6afed9101ff691e943": {
+  "created_at": "2026-10-10T11:22:24.042691Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 3+ assists",
+  "revisions": 1,
+  "sha256": "a49e885b0945eb07ac95f30ece83f2cadeaf97855aad59f8afe3e19d1d91f78a",
+  "slug": "lal-ray-bil-2026-10-10-assists-yuri-berchiche-90029843-gte3"
+ },
  "0x23d9b54a3901149c12b72fd4d372949904e3e826807f5efc801d972d5a340243": {
   "created_at": "2026-10-25T04:01:02.236577Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -203,10 +221,20 @@
   "sha256": "220465823a4588ef3e7113263708752a4884f32e27fd0d983522de4634548157",
   "slug": "will-gareth-southgate-be-the-next-head-coach-of-the-usmnt"
  },
+ "0x2aca75a1922a14fae17ec5b5568e306e86571e08a6b84474cf83c29d5609f443": {
+  "created_at": "2026-10-10T11:23:11.601708Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 4+ shots on target",
+  "revisions": 1,
+  "sha256": "aa0bbda407218d2471c5166af16c244903ea889367c889680f0277428b7f16e7",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yuri-berchiche-90029843-gte4"
+ },
  "0x2c68820826af5b75605b51db33296dde93d700a691b16e4ed131dc7ddfd50043": {
   "created_at": "2026-08-07T19:11:50.606377Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 15%-18%?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
@@ -346,6 +374,7 @@
   "created_at": "2026-08-07T19:09:50.909093Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-04 House election by 12% or more?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
@@ -630,6 +659,15 @@
   "revisions": 1,
   "sha256": "a0dc53244d627f5f0112e9479be10b04c7cda49f70aae67aa4d9acf78768abba",
   "slug": "will-cruzeiro-win-the-2027-copa-libertadores"
+ },
+ "0x608c2118170cf0291ff62eeb8dac97922abc352bfa9a7f82e3b36137c525f143": {
+  "created_at": "2026-11-27T23:00:02.55645Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Apple (AAPL) close above $310 end of December?",
+  "revisions": 1,
+  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "slug": "aapl-above-310-on-december-31-2026"
  },
  "0x6763abeddff6fba219384933be578e2f5ee97305f86c42fd28a84b46cd82a743": {
   "created_at": "2026-08-17T21:04:37.226837Z",
@@ -1330,6 +1368,15 @@
   "sha256": "eae62adadf6fd078c0783b981f8561709444230ad84e1e8d8111fbcfef2ae18a",
   "slug": "will-france-win-2026-27-nations-league-group-a1"
  },
+ "0xcd9ba9e89d53a0c40533f97e1cda1f57817f6fa1e50791a3e1eaaaf791798743": {
+  "created_at": "2026-10-10T11:22:24.354838Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Path\u00e9 Ciss: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "789b11f6773d74cbff78f17716f6f7529da587354966f707489cafb1644d485b",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-pathe-ciss-90097661-gte2"
+ },
  "0xcf07498bd4d4b1a392f3554e2de9fdbce9b85408f6d97ff304e592d64445ca43": {
   "created_at": "2026-08-29T00:42:04.044058Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1601,6 +1648,7 @@
   "created_at": "2026-11-23T16:12:34.926707Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Fayde have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",

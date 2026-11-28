@@ -238,6 +238,15 @@
   "sha256": "88b90fe87fe6bdfd88822a1c73021886f11ff7d47f888d40fb8e07555269428c",
   "slug": "will-drake-lindsey-be-the-2026-big-ten-passing-yards-leader"
  },
+ "0x28041f0c64cb7f9549567a9a7fd7ab877fa006103bc3b5302315c371a9cf3b5b": {
+  "created_at": "2026-10-10T11:23:11.394665Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "f8075822d199ee3282065e9724f8607da9ce6febcbad45233fe3ceed13514cd0",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yuri-berchiche-90029843-gte3"
+ },
  "0x2a153c9e29a4ec13a243b63ed86139c028ea2e45b69e713b5646c13d004bcb5b": {
   "created_at": "2026-10-13T19:48:13.93365Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1260,6 +1269,7 @@
   "created_at": "2026-07-24T15:53:21.647089Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Luis Isael Rubio Idrogo win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -1633,6 +1643,15 @@
   "revisions": 1,
   "sha256": "5aca71f294755237b293068f75671907cfa8182af82ac5e0af5bf96b3a347d0e",
   "slug": "will-the-republican-party-candidate-win-the-2026-fl-08-house-election-by-0-5"
+ },
+ "0xe72b0acedda5f33c97c6e20bd8fe2066098a0ef65954c7b03071bbcd6a4e925b": {
+  "created_at": "2026-09-27T06:00:12.755606Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Athletic Club to score first vs. Rayo Vallecano de Madrid?",
+  "revisions": 1,
+  "sha256": "14cb10d09557b22b768d6d02ed5a374e1e4ab4f364a7345a8676cbc719fdff54",
+  "slug": "lal-ray-bil-2026-10-10-first-to-score-away"
  },
  "0xe847de8eefa58f15a047575c5dd61d4f29cb4e453a27348e99edadfe4410165b": {
   "created_at": "2026-11-03T17:39:24.877802Z",

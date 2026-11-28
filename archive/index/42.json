@@ -224,6 +224,7 @@
   "created_at": "2026-08-14T12:55:02.817531Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ann Kao win the next Hsinchu City Mayor election?",
   "revisions": 1,
   "sha256": "03f312ea556cedc74b2dbafbfbaa9186dddeb6ad1df7d88b81c221ecb5453ecb",
@@ -312,6 +313,15 @@
   "revisions": 1,
   "sha256": "36b30480223103d31ba1029aa9ed027b8799d91be0410fd39642e98a89b65edc",
   "slug": "will-the-republican-party-candidate-win-the-2026-tx-38-house-election-by-30-or-more"
+ },
+ "0x2eeef7810b834c03463088f5c32076529e76e1cb6e971883a67067c58c0ffd42": {
+  "created_at": "2026-10-10T11:22:12.330357Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jes\u00fas Areso: 2+ goals",
+  "revisions": 1,
+  "sha256": "3158b66d377482ab9e87416cd6b95e25dcced3d71a3182617072de61d5c28318",
+  "slug": "lal-ray-bil-2026-10-10-goals-jesus-areso-90097010-gte2"
  },
  "0x2f27a6b79297e52f003b6e1079129f1e93668626f3d3998d3e871b5514f90542": {
   "created_at": "2026-10-09T13:17:26.965574Z",
@@ -1341,6 +1351,15 @@
   "revisions": 1,
   "sha256": "680c72bb4ea2d898a245ed6d228343d6dd826e13d76dfb7eec4cdc7c3e52be99",
   "slug": "will-brann-win-the-2026-27-uefa-conference-league"
+ },
+ "0xcba47476a68b003a630252b15e48b9df33f3d103e8249acc51772765c2812342": {
+  "created_at": "2026-09-27T07:00:35.51539Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Spread: Rayo Vallecano de Madrid (-4.5)",
+  "revisions": 1,
+  "sha256": "379ba77a6954b7f39980f0e69d40cee13787a3cf3ec2f18d03bb13b29cc8a8aa",
+  "slug": "lal-ray-bil-2026-10-10-spread-home-4pt5"
  },
  "0xcdc8c2b33b7137b395bb9b1aaf083112e061983a2befb59021c3283e7cb58442": {
   "created_at": "2026-11-03T17:41:04.444214Z",

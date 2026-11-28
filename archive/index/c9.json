@@ -72,6 +72,15 @@
   "sha256": "58dbf294265811f08ed153155b686671873b9098b8ae539d6e333b7cb6711cf1",
   "slug": "white-house-press-briefing-room-decommissioned-by-december-31"
  },
+ "0x09a0c08701e039fe4f99b59cd8e1b8c164cd44671454daafbe55ddc17c4424c9": {
+  "created_at": "2026-11-27T17:47:32.816522Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Another NATO Article 4 invocation by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "601789196c84ba846c723805336a29ae87a167d2ca95c6ebe9a972416263efbc",
+  "slug": "another-nato-article-4-invocation-by-january-31-2027"
+ },
  "0x09bd898af149ff142f72abd30709dadf4fedafcce3b00ef37fd62a733063d7c9": {
   "created_at": "2025-11-04T21:49:03.12225Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -744,6 +753,7 @@
   "created_at": "2026-09-09T15:42:44.269733Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Thailand win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -1496,6 +1506,7 @@
   "created_at": "2026-08-07T19:08:46.561338Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 35%-45%?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",
@@ -1750,6 +1761,24 @@
   "revisions": 1,
   "sha256": "ae7934ff7df946a238ac29083d8b1886a6f2919f2a96773aa09c924f534aacc8",
   "slug": "will-the-democratic-party-candidate-win-the-2026-mi-04-house-election-by-6-9"
+ },
+ "0xe878e2e7efb1ba7160ee4f27c43ec0e5319590f7aef00950086ab147ba3650c9": {
+  "created_at": "2026-11-27T21:58:01.382103Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Trump meet with Giorgia Meloni by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "da0e1be8066fbe56dd18c55b30425223055941466219e82c70b23e17f73f0921",
+  "slug": "will-trump-meet-with-giorgia-meloni-by-december-31-2026-20261125"
+ },
+ "0xe8b94f78996f741d6f32241fa85b244a8a87e556be53d5b52c81affad2cdcec9": {
+  "created_at": "2026-10-10T11:22:57.597012Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lvaro Garc\u00eda: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "d72323a958b1f83d9e5992a47f25353074cb6debbe9d7057ac7739d9899242dc",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-alvaro-garcia-90068565-gte1"
  },
  "0xe92733fce79be68129f37108af68c3ad6308a39091ada9465c2b8cc34d26a2c9": {
   "created_at": "2026-10-13T23:25:00.642521Z",

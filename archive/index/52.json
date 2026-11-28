@@ -30,6 +30,7 @@
   "created_at": "2026-11-23T16:32:12.440906Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will 100 Thieves qualify to Stage 2 at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "f79ff8679cb97ff76eefe88dcc67396a1543dd9876cb9f8fa33d92ed43fb7a7b",
@@ -393,6 +394,15 @@
   "sha256": "6b8f454e461adc1984296b9b0062454efe9e844a1e309770e0ece627a8d503c4",
   "slug": "will-jordan-firstman-win-best-director-at-the-99th-academy-awards-20260727173335245"
  },
+ "0x303dadb23b6d3d31be7380b421b963599a505d818c374fcc53d316d277e55b52": {
+  "created_at": "2026-11-27T21:38:24.161411Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Dplus KIA win the LCK 2027 season playoffs?",
+  "revisions": 1,
+  "sha256": "fcc74e9ae13f8f75d63f8036dbdd23a745d73ea5f302fc2bef73624690c5a97a",
+  "slug": "will-dplus-kia-win-the-lck-2027-season-playoffs"
+ },
  "0x304887f384c4169f75bcac410be2aa46d6f177340affd4ceeda8d6359bdbdd52": {
   "created_at": "2026-09-28T15:12:19.394206Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -521,6 +531,15 @@
   "revisions": 1,
   "sha256": "7863976c735563a34c3401fd5368587ce14e278b6a7573c976b51d5bee162c1a",
   "slug": "will-mainz-05-keep-the-most-clean-sheets-in-bundesliga-2026-27"
+ },
+ "0x4182fb8d220c4a5941e2deed8d535e1819e4793597e8046954a84ea3d70a6952": {
+  "created_at": "2026-10-10T11:22:07.720651Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "ff2aa71fe92ca4e7375cf8dd7ae228ca010fcec7959facf5a773ef2a9d2e3021",
+  "slug": "lal-ray-bil-2026-10-10-ags-yeray-alvarez-90029583"
  },
  "0x457d78c187e2f7eed01151b49d25732e9d1863b69c294831558c77a9c878f252": {
   "created_at": "2026-10-25T04:00:05.511967Z",
@@ -654,6 +673,7 @@
   "created_at": "2026-07-31T22:43:27.267528Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ohio Bobcats Win the 2026 MAC Championship?",
   "revisions": 1,
   "sha256": "c6a79fc9d7babd4be173503b175d44448a99402e6ce65c23cd45683b61ced0ea",
@@ -719,6 +739,7 @@
   "created_at": "2026-08-07T19:08:46.319087Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 45%-50%?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",
@@ -737,6 +758,7 @@
   "created_at": "2026-11-23T16:12:42.43634Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Davai have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -945,6 +967,24 @@
   "sha256": "40743b9d039d6b6c1e2a387776f5830ab5f95d3082043100de134a06af1ef03a",
   "slug": "will-kairat-finish-top-8-in-uecl-league-phase"
  },
+ "0x96c3cd8d126efa1c4c5dded9a690bc090e0ff2f113ee6c6e4fbe817934fd5552": {
+  "created_at": "2026-10-10T11:22:24.961701Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 3+ goals + assists",
+  "revisions": 1,
+  "sha256": "8657d4cfd0ceee4fe53802b4d26b859ead4cadba5a22c0ced8e98916882cf15d",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-pedro-diaz-90055269-gte3"
+ },
+ "0x978ad6aa1e827505d956b9041cc841db4a1a0868002897351a12d1e52e33f752": {
+  "created_at": "2026-10-10T11:22:15.396967Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 3+ assists",
+  "revisions": 1,
+  "sha256": "03b5300aad2cc137f1cdabd47ef3e343e4b21077746f5d9c8ab1d805b0a2e3c6",
+  "slug": "lal-ray-bil-2026-10-10-assists-pedro-diaz-90055269-gte3"
+ },
  "0x9807a81db53380f78292249643becee39d42520dba8b9656cbe95a8342aa8f52": {
   "created_at": "2026-10-18T09:00:28.907294Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1000,6 +1040,15 @@
   "revisions": 1,
   "sha256": "a41eebbc4d4f49896c4c66888f60864271757234a178ce127d5274041ae72c61",
   "slug": "scop-ran-abe-2026-10-31-total-0pt5"
+ },
+ "0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252": {
+  "created_at": "2026-11-27T23:01:04.706951Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $130 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-130-on-december-31-2026"
  },
  "0x9b0a5258a89e7532fd0fc9da8c4feeeb50be4692053b9131d37720f1b6eb6e52": {
   "created_at": "2026-09-04T19:36:03.976141Z",
@@ -1114,6 +1163,7 @@
   "created_at": "2026-08-07T19:08:44.860721Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 75% or more?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",
@@ -1268,6 +1318,15 @@
   "sha256": "f605ac646fc46ccf5a8451ff051ba995ce983e76aca1a9cfecfde33755b3e26a",
   "slug": "will-lokomotiv-tashkent-finish-11th-in-uzbekistan-super-league-2026"
  },
+ "0xb99f12c76cee688984fe6857bf63d360441c454244223fae2eb15ea88dafcd52": {
+  "created_at": "2026-11-27T21:38:23.424459Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Bilibili Gaming win the LPL 2027 season?",
+  "revisions": 1,
+  "sha256": "f017fe5b6b104539e40d3049b1e2bbc626c5fc58a55b66dd9dc22f80e4a23ca2",
+  "slug": "will-bilibili-gaming-win-the-lpl-2027-season"
+ },
  "0xba2a04365455a3a5fbc955ce0359e730b54eea7c3108429f396732f30b7ef652": {
   "created_at": "2026-11-17T16:47:50.947069Z",
   "first_seen": "2026-11-18T15:39:44Z",
@@ -1331,6 +1390,15 @@
   "revisions": 1,
   "sha256": "850831bf683bdd3cedeea3c7b8b6af6a22c8659abb60fef327ef7260281665dc",
   "slug": "will-frank-ocean-release-an-album-in-2026"
+ },
+ "0xc6a47e45bc8147c30d4a5c4b00884996c6ffb4a29a0f42af2bd6a432c2202152": {
+  "created_at": "2026-11-27T23:00:25.277426Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Meta (META) close above $500 end of December?",
+  "revisions": 1,
+  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "slug": "meta-above-500-on-december-31-2026"
  },
  "0xc7dca7f5e7a0d8cb6e4ec0a5c288a88b876c4478aa842af00fe83a7e17158052": {
   "created_at": "2026-10-01T23:12:35.172012Z",

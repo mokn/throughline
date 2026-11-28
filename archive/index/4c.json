@@ -217,6 +217,15 @@
   "sha256": "5c222bf0953e494e428103111c6d3e797e729be167c0346dfb5304f1be638ef9",
   "slug": "will-justin-jefferson-finish-as-a-top-5-wr-in-the-2026-27-nfl-season"
  },
+ "0x179bd338e972ab60e3b7ad172ff37873ebedbf0a18e967321e46919c408cf44c": {
+  "created_at": "2026-11-27T21:38:29.514877Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Team WE win the LPL 2027 season?",
+  "revisions": 1,
+  "sha256": "f017fe5b6b104539e40d3049b1e2bbc626c5fc58a55b66dd9dc22f80e4a23ca2",
+  "slug": "will-team-we-win-the-lpl-2027-season"
+ },
  "0x190bc375048af5733dbeea7dff9a5c719d0d48262134edc339bd4d149b86aa4c": {
   "created_at": "2026-10-24T11:30:49.396463Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -264,6 +273,15 @@
   "revisions": 1,
   "sha256": "a3caf14f36d7cf48f06be6d696dee22b98fd088f6b9347d0cc928856c9ec0126",
   "slug": "will-pec-zwolle-qualify-for-the-2027-28-uefa-conference-league"
+ },
+ "0x1fe888bb261d0d3df94a72412972de787a490029407d9b46d09702d84da1124c": {
+  "created_at": "2026-11-27T23:01:05.65549Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $170 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-170-on-december-31-2026"
  },
  "0x215c6b09bc64a5af0faa6e6b628f1330654372f2b6abb592022f07bd4b32814c": {
   "created_at": "2026-08-12T17:29:49.737001Z",
@@ -907,6 +925,7 @@
   "created_at": "2026-11-23T16:13:11.330011Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Jhocam have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",

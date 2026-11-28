@@ -223,6 +223,7 @@
   "created_at": "2026-10-13T15:55:49.199351Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Minnesota Timberwolves reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "0307fdf46ac602011171ef3a6658416b6f752265ec14c5b6946c573f5e3a91f4",
@@ -484,6 +485,15 @@
   "sha256": "38a22028ccf9ec401881dc14ded237a887b41f667794f1158475d8106db3abf1",
   "slug": "el2-col-pvl-2026-10-03-exact-score-0-1"
  },
+ "0x39d31c93fd65a946e63ce3a5929d93326ee33ea3f6c9564e37dfb74562b940b5": {
+  "created_at": "2026-11-27T21:37:24.665918Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will LNG Esports win LPL 2027 Split 1?",
+  "revisions": 1,
+  "sha256": "d7ea8107be81a8d6e8255355d1e151bcb5161669d254e4f368806cc3f6bf23ae",
+  "slug": "will-lng-esports-win-lpl-2027-split-1"
+ },
  "0x3aafc8905f69b58920d75ae5e20fccb5a90ec3aa2f1e1edea85f4becfd3cb8b5": {
   "created_at": "2026-10-21T23:52:16.02649Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -663,6 +673,7 @@
   "created_at": "2026-08-07T19:11:51.638986Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
@@ -965,6 +976,7 @@
   "created_at": "2026-06-09T23:43:41.187628Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Dada Morero be the next mayor of Johannesburg?",
   "revisions": 1,
   "sha256": "f1d0c8eb292d09aacc94aacd4771639787f4a9740eac0d36d4f4f3b8beed711c",
@@ -1012,6 +1024,7 @@
   "created_at": "2026-08-19T21:59:01.555425Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Indiana Pacers win the 2026 NBA Cup?",
   "revisions": 1,
   "sha256": "41274b2ef0fa15629dc646e2298647a518309c6b32950746e9b61dbe326fd640",
@@ -1190,6 +1203,15 @@
   "revisions": 1,
   "sha256": "82064b164dc8c7ee695532ad824593a218d27f2a234a94f029dc0a3c90f48183",
   "slug": "ukr1-kry-met-2026-09-12-second-half-total-1pt5"
+ },
+ "0x8efad5bae084ae72df39675dfcc81229442b6a3d0b81f663f20c10c08ea038b5": {
+  "created_at": "2026-10-10T11:23:08.209336Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "65ccc90bece726aae2add956340acea34fb8f190ff40c8e64d8495a92509bb18",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yeray-alvarez-90029583-gte2"
  },
  "0x8feaf4a76ab6071b1b8a480b0a592fa21bc662018be56568a88dd61bd680e1b5": {
   "created_at": "2026-08-12T17:15:56.84642Z",
@@ -1466,6 +1488,15 @@
   "sha256": "1a5818ccfeac1ceea93e7e52d1a228542b82cf8db259850ae283096176089d9d",
   "slug": "will-the-democratic-party-win-the-ny-04-house-seat"
  },
+ "0xb323f6d6198f4c1c6122860e559d74f958bcc8a94c7fb9158eb4f0f1a202e7b5": {
+  "created_at": "2026-11-27T22:06:16.662801Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Dobropillia by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "e5fd62ff61490abae09cc5c60ca92c9872117c3c2349183832bc50c4c7c936d0",
+  "slug": "will-russia-capture-all-of-dobropillia-by-march-31-2027"
+ },
  "0xb33e34b8e7817d0a4921c6ffb421a302096d067a384724e414d8e63216c087b5": {
   "created_at": "2026-07-02T18:53:30.178127Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1559,6 +1590,15 @@
   "sha256": "dd5d42e5bb28682220a6d1d22ada3ec94aa14f1d3e400c4b112b3635cb3f9329",
   "slug": "will-carlos-tern-win-2026-mls-defender-of-the-year"
  },
+ "0xbe505afad2b85c92d5fbb4be9d18c35ccde7350f72c3e7938f6fcbaa5c6635b5": {
+  "created_at": "2026-10-10T11:23:09.469653Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "I\u00f1aki Williams: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "9cd2804da36adab5140348e5267e34763bf8e5e0fa56ea921f4375d1f210f3f5",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-inaki-williams-90029576-gte2"
+ },
  "0xc0070c48b68b644515745cf1f5445741275ea44f3f66dfa26d41b40d087b2db5": {
   "created_at": "2026-08-05T16:23:29.284737Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1590,6 +1630,7 @@
   "created_at": "2026-07-24T15:53:22.291987Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Edgardo Ren\u00e1n De Pomar Vizcarra win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -1617,6 +1658,7 @@
   "created_at": "2026-11-23T16:32:07.14893Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will M80 qualify to Stage 2 at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "f79ff8679cb97ff76eefe88dcc67396a1543dd9876cb9f8fa33d92ed43fb7a7b",
@@ -2008,6 +2050,15 @@
   "revisions": 1,
   "sha256": "370878eb63837308cbe3f3fdeb40ef09bddccb08a51ad54dc4006459e09bf003",
   "slug": "will-affirm-holdings-afrm-be-added-to-the-sp-500-by-december-31-2026"
+ },
+ "0xf403652529920a4c5d87d631aa38d3d34ee185ebf0e6c1ac1f18bf0f734d80b5": {
+  "created_at": "2026-11-27T21:37:25.928606Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Oh My God win LPL 2027 Split 1?",
+  "revisions": 1,
+  "sha256": "d7ea8107be81a8d6e8255355d1e151bcb5161669d254e4f368806cc3f6bf23ae",
+  "slug": "will-oh-my-god-win-lpl-2027-split-1"
  },
  "0xf44547917b38440710c30194fa40a7c2e5f4ca87b3e23ca3b41099afb42bbfb5": {
   "created_at": "2026-08-26T22:16:51.863789Z",

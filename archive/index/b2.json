@@ -8,6 +8,15 @@
   "sha256": "43ab56fa73e485bcea176235d9c4c7fb8fa95c6177e3639c1d5e0fd86f67e527",
   "slug": "will-the-republican-party-candidate-win-the-2026-md-08-house-election"
  },
+ "0x018c51c3a0d4b0fc33dfdee4c32b3f480522bcbf075a022b0efbcab8b1998cb2": {
+  "created_at": "2026-09-27T06:00:07.407963Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid leading at halftime?",
+  "revisions": 1,
+  "sha256": "44b49fefeb49ffd7842d45d1c51e953fe4240e4e58b5b0a7b25908bc2ed93dd3",
+  "slug": "lal-ray-bil-2026-10-10-halftime-result-home"
+ },
  "0x03b6de28d45d1468575f5fe5c327959250c4f6c9f8bb62b1a14c48587f7b9cb2": {
   "created_at": "2026-01-15T18:14:01.885698Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -53,6 +62,15 @@
   "revisions": 1,
   "sha256": "8a7c7ed6de5a82959030855ff09dc5cffd623cb8dbc306bcdaa6263ab57fc80e",
   "slug": "will-the-weeknd-have-the-second-greatest-number-of-monthly-spotify-listeners-this-month-20261130"
+ },
+ "0x0c59e606db1dda721280b6045ad70509b90355b53c0f211ac9db933d23e3bcb2": {
+  "created_at": "2026-11-27T17:47:32.646577Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Another NATO Article 4 invocation by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "601789196c84ba846c723805336a29ae87a167d2ca95c6ebe9a972416263efbc",
+  "slug": "another-nato-article-4-invocation-by-march-31-2027"
  },
  "0x0c84e103f50ba06c0a77657ba7e9ff86b313b83aa18543036ac4c27415a113b2": {
   "created_at": "2026-10-19T09:00:12.792181Z",
@@ -418,6 +436,7 @@
   "created_at": "2026-10-13T15:56:18.806797Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Washington Wizards reach the 2026 NBA Cup Championship game?",
   "revisions": 1,
   "sha256": "a0a3c2ec20dd3a7ba6d71e2bac6be55512cc5cfa6eddc0719fb2129c5c16625c",
@@ -682,10 +701,20 @@
   "sha256": "51ef38e527f44300ea43dfc555a968baa51adafcf9018cd9334fecbee3b84d42",
   "slug": "will-the-united-arab-emirates-join-the-mecca-agreement-by-december-31-2027"
  },
+ "0x59d7a7952ce6ce65d47764fb751734cdc620b0627527896460da6ea17651c8b2": {
+  "created_at": "2026-11-27T22:02:42.607521Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iran full airspace closure by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "85e5e61994df3a38826635b94c327642aaf5b2f1e899389acc3fe2806a31c866",
+  "slug": "iran-full-airspace-closure-by-june-30-2027"
+ },
  "0x5cfd815bd0db06b0ed030c02fe330538c55d3f6b57ec243d31dbe03eeda553b2": {
   "created_at": "2026-08-18T14:07:12.926402Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Colorado be between 2,700,000 and 2,850,000?",
   "revisions": 1,
   "sha256": "d1b58013f4c17dd6340e06bc5c70ec98eb84ed3b72e1c056e20bf6a383422b08",
@@ -861,10 +890,20 @@
   "created_at": "2026-08-07T19:11:50.059663Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 21% or more?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
   "slug": "will-the-democratic-party-candidate-win-the-2026-co-08-house-election-by-21-or-more"
+ },
+ "0x780011ab24503841650ef52dbae5a1e9a3da42fa8fcf5a451afc1b62c1c108b2": {
+  "created_at": "2026-10-10T11:22:09.576369Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 3+ goals",
+  "revisions": 1,
+  "sha256": "6b4e188f0db7a2201d90e8ab29722d6917505d3a2f00374586a4dbb874563a13",
+  "slug": "lal-ray-bil-2026-10-10-goals-florian-lejeune-90043475-gte3"
  },
  "0x78dec188011aa0e913ad017a4e377f2f832ca63e14d2adefa5011c3dd3f78cb2": {
   "created_at": "2026-09-21T16:41:48.325097Z",
@@ -1377,6 +1416,7 @@
   "created_at": "2026-08-12T14:54:32.84847Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Florida have more than 7.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",

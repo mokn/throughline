@@ -90,6 +90,15 @@
   "sha256": "2c046d3975fac62dcd40d7644730b9a49da73d76387b3acfa006f140955d7354",
   "slug": "2027-womens-college-basketball-national-champion-texas"
  },
+ "0x0df31031e09fbb37d6d0031263f92c37d030e36dd4eeeb703163d426ae973348": {
+  "created_at": "2026-11-27T21:38:49.338062Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Dignitas win the LCS 2027 season?",
+  "revisions": 1,
+  "sha256": "6ac974bab9c112cbf25e0944b99f2b402b4ee602d6c5313ab71144665ebbd51d",
+  "slug": "will-dignitas-win-the-lcs-2027-season"
+ },
  "0x10b63b9a977ca7e37f294b258d0db8cbeeddab8398dff6145d25bbdd08a9cc48": {
   "created_at": "2026-08-10T23:56:56.287537Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -337,6 +346,15 @@
   "sha256": "26f0cf0213fb11f9d4f8b2975842226f2e541d644fd9763f588e5334d203ac3d",
   "slug": "es2-and-rm-2026-11-08-exact-score-0-1"
  },
+ "0x2acaef5ee108c5a887d2939c5958ef28b51cdcbe30c3b59b6bd7fd7dbc2bc648": {
+  "created_at": "2026-10-10T11:22:35.612621Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 4+ shots",
+  "revisions": 1,
+  "sha256": "4f007ff06ffbcc03f96584bd31f674db634c6e22e38c88190aae76f9bba67db1",
+  "slug": "lal-ray-bil-2026-10-10-shots-pedro-diaz-90055269-gte4"
+ },
  "0x2afa18a679d7827ac1d641cb9baf9cbb7652625c95456df799384b5b96f1fc48": {
   "created_at": "2026-08-11T18:36:59.974059Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -489,6 +507,7 @@
   "created_at": "2026-08-14T12:50:41.449367Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Chen Ting-fei win the next Tainan Mayor election?",
   "revisions": 1,
   "sha256": "b260204508b17438238f372b7a965645cb2d62380101de1fbe1c528efd84ffd5",
@@ -534,6 +553,7 @@
   "created_at": "2026-09-02T21:58:36.216016Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Ohio Bobcats advance to the 2026 MAC Championship Game?",
   "revisions": 1,
   "sha256": "999043ac8aeabbbef3ed71c9e4cd52e3613a8bd54e28381f42504e51cc912e13",
@@ -1620,6 +1640,15 @@
   "revisions": 1,
   "sha256": "1c8593f0df96e157aa7652dacc4de1c2c35595989707cbe8d1904327d19361d4",
   "slug": "will-nashville-sc-win-the-2027-concacaf-champions-cup"
+ },
+ "0xeab5ae44eed6f6987ed7dd77cea279ddaf3c2393b2828a06267fcb78c9fb8948": {
+  "created_at": "2026-11-27T21:38:28.021134Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will LNG Esports win the LPL 2027 season?",
+  "revisions": 1,
+  "sha256": "f017fe5b6b104539e40d3049b1e2bbc626c5fc58a55b66dd9dc22f80e4a23ca2",
+  "slug": "will-lng-esports-win-the-lpl-2027-season"
  },
  "0xec68eadfac48a30f23f3a7f4acc4428d65bac28cc61f7daf2581f42201d72d48": {
   "created_at": "2026-01-29T21:06:38.422627Z",

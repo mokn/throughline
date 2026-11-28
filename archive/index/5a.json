@@ -833,10 +833,20 @@
   "sha256": "7fe4339662a907e2ae3dbcdc3fa27f68ed9569910e2c24016d99eeb87acaa7f8",
   "slug": "will-meta-be-the-2-ai-lab-at-the-end-of-november-2026"
  },
+ "0x6184922be40203f695841bc1ac41715285937e05c3104794a7a1fad6b3e7785a": {
+  "created_at": "2026-11-27T23:00:44.560078Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Netflix (NFLX) close above $80 end of December?",
+  "revisions": 1,
+  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "slug": "nflx-above-80-on-december-31-2026"
+ },
  "0x6194800e1a6bfd4ad4bdf679a80dd5a122a6d6f92686ea67ebfe7c8ffa28915a": {
   "created_at": "2026-09-09T15:42:41.402657Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Kyrgyzstan win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -1085,6 +1095,7 @@
   "created_at": "2026-08-07T19:11:50.323573Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 18%-21%?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
@@ -1143,6 +1154,15 @@
   "revisions": 1,
   "sha256": "c325c2e81777e5562515fb074b1de606d69ed6e9b00f55f32aaaf8af3a126499",
   "slug": "will-robert-f-kennedy-jr-be-the-next-to-leave-the-trump-cabinet-before-2029"
+ },
+ "0x9022e13c2513d3b6619912bb85e37cc91513340d109db1965aa9b47a4433385a": {
+  "created_at": "2026-09-27T06:44:12.211519Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid O/U 5.5 Corners",
+  "revisions": 1,
+  "sha256": "7ce06d0adc32de861e6dc9923fdfe8ecae4c2aa5f3e449abb3d897e36d9beb93",
+  "slug": "lal-ray-bil-2026-10-10-corners-team-home-5pt5"
  },
  "0x919953c9402ca97410a4414212cfd067b4a71892bc98d291a356aec6a357395a": {
   "created_at": "2026-08-07T20:17:08.044401Z",

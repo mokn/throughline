@@ -108,6 +108,15 @@
   "sha256": "4405eaed04a4bb705bdc4cee1a972cc152ccd89a2d26003ec5065570737a462c",
   "slug": "cdr-red-bar-2026-10-28-first-half-total-0pt5"
  },
+ "0x0fb0b85a0351672f3a058286786cde63b0520319a44b2a45942688423de7ff7d": {
+  "created_at": "2026-10-10T11:22:59.340506Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: 4+ shots on target",
+  "revisions": 1,
+  "sha256": "62be5116a43a522ebbe455990ff0f82bf6a2aad0cfc69c9a1702b0ec64972d05",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-unai-lopez-90044723-gte4"
+ },
  "0x115866dccf502b739a6399165287cb71eea3fb11319beaec3615a2bf8fa1e47d": {
   "created_at": "2026-09-08T16:55:57.972863Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -268,6 +277,7 @@
   "created_at": "2026-08-19T21:59:00.927468Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Denver Nuggets win the 2026 NBA Cup?",
   "revisions": 1,
   "sha256": "41274b2ef0fa15629dc646e2298647a518309c6b32950746e9b61dbe326fd640",
@@ -300,6 +310,15 @@
   "revisions": 1,
   "sha256": "5eea11687e5f2ed662e9a000334b968453790e572cd274300cc7db114b452866",
   "slug": "will-psv-eindhoven-finish-9th-24th-in-ucl-league-phase"
+ },
+ "0x2fb978407e72b878223363ddf0bac13864f22097b7ca37a5f6d1bd5f4e23a37d": {
+  "created_at": "2026-11-27T23:00:17.253172Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Amazon (AMZN) close above $320 end of December?",
+  "revisions": 1,
+  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "slug": "amzn-above-320-on-december-31-2026"
  },
  "0x30d14ffd1013fad4d3002eadaa549c7975c38a8565b8cea2ab3d1922df0b187d": {
   "created_at": "2026-08-07T20:31:44.055156Z",
@@ -420,6 +439,15 @@
   "revisions": 1,
   "sha256": "b9f65bebb086b9a2fa4e2dc2edd2eadbdfa80f42eec7c2e518442ff2a4c9ada3",
   "slug": "will-stripchain-launch-a-token-by-june-30-2027-20260805194003350"
+ },
+ "0x413f8b45d4b9dee2ffa104cc8661ec675eb3ed8f59fdaf115cceb1341151837d": {
+  "created_at": "2026-10-10T11:22:14.533943Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 3+ goals",
+  "revisions": 1,
+  "sha256": "ad5513f9de00367a3dab5a9dfd501c798ee5f221e01b5c6d064c57380bcd34a6",
+  "slug": "lal-ray-bil-2026-10-10-goals-yuri-berchiche-90029843-gte3"
  },
  "0x41a14fd6d8dd87169a375dcc670b9992b16175e8b851ae5fdd3f13f04508897d": {
   "created_at": "2026-09-02T19:38:58.922163Z",
@@ -567,6 +595,15 @@
   "revisions": 1,
   "sha256": "f7da3b136d5c003bc200286da7254a38aa256f4b1a0291363eb37c04e5307ff3",
   "slug": "champions-hockey-league-2027-champion-vaxjo-lakers"
+ },
+ "0x5634448f93b546f0aea795a8f54d7cee1a5fed87589064f6aa51ff0a00d34b7d": {
+  "created_at": "2026-10-10T11:22:13.619113Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 3+ goals",
+  "revisions": 1,
+  "sha256": "19d4f8d51592af1824a579dcea2ec4f25979e72f417004c161723a987ddf0f28",
+  "slug": "lal-ray-bil-2026-10-10-goals-yeray-alvarez-90029583-gte3"
  },
  "0x56441522b6c3cd6bcb2447764933a9aa147a3bd94063fd67fd83e2cf14d4967d": {
   "created_at": "2026-07-06T22:02:35.276346Z",
@@ -777,6 +814,7 @@
   "created_at": "2026-11-18T18:17:18.950042Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Colorado Rockies?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1541,6 +1579,15 @@
   "revisions": 1,
   "sha256": "1ac26b5b09c5c04601971b411e54b34263f9d5c915b3894bc903f891b1e242da",
   "slug": "will-frosinone-finish-in-the-top-4-of-the-2026-27-serie-a-season"
+ },
+ "0xdf2a718a3971747c02752d74d874d23b23a74713e35090cbac631a3146beff7d": {
+  "created_at": "2026-10-10T11:22:19.07607Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: 3+ assists",
+  "revisions": 1,
+  "sha256": "25a5c4e96cd5d5af272854c2eae264f8fd1828f03c4ce77fcc372f19eb501f95",
+  "slug": "lal-ray-bil-2026-10-10-assists-unai-lopez-90044723-gte3"
  },
  "0xe0872032920815808e05fc5ecccbd30c050e8b880f80ee0cc59fcd74f7bf0f7d": {
   "created_at": "2026-11-05T02:25:47.537008Z",

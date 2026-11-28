@@ -165,6 +165,15 @@
   "sha256": "5a59ef0260da3ea6a083fb7ed809a0e0138d9ecd0514cbe5bfa49b12cdf3436d",
   "slug": "2027-soccer-saudi-professional-league-runner-up-al-kholood"
  },
+ "0x1b300cf44abf1d381b5f3cd29f009c417192918d0c2a5462f1e680026b7448d8": {
+  "created_at": "2026-10-10T11:22:57.104266Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "00a51259696c1ac0adcd9cc373ab6c228723cb4ad9f48da6e6ec2e7ae4e31d8a",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-ivan-balliu-90039917-gte2"
+ },
  "0x1da3b5a22ccc35f5998a787deda99ce828c888d21cb56175fc734906d95217d8": {
   "created_at": "2026-08-24T16:32:53.406507Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -535,6 +544,15 @@
   "sha256": "015bfa365076059a5c818b8b326aa03e070bbad601358ef81aa25905a48ca9b0",
   "slug": "joe-burrow-4499pt5-passing-yards-2026-27"
  },
+ "0x59be6edf40dfa64544c40966f68da95c25dede3f34f4d2523fc85d6dc93a9ed8": {
+  "created_at": "2026-11-27T21:10:04.467629Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) debut at a score of at least 1515 by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "90941f03a84b26a527f85e09e89e8b78a515e5c3cdf323715b45ff7febf62a18",
+  "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1515"
+ },
  "0x5abdc98d7133821d2fd373867a452f88c938658310902bdc22692dfbb5c0ddd8": {
   "created_at": "2026-09-20T11:16:23.870546Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -799,6 +817,15 @@
   "sha256": "ce9e555628cd8afef55ee3d11ac406eba0ec185f9dfca9aa237e6144955786dd",
   "slug": "will-edgex-reach-1pt40-before-2027-from-august-25"
  },
+ "0x7f6be43fc8579d9162ff35fb3450d78f5fc56c3c396cd487507f28f42477f6d8": {
+  "created_at": "2026-11-27T21:38:35.068289Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SK Gaming win the LEC 2027 season?",
+  "revisions": 1,
+  "sha256": "86ec500a6aba5c1162f39d10477a96775399211f62a25d09db999007c02cd3cc",
+  "slug": "will-sk-gaming-win-the-lec-2027-season"
+ },
  "0x7ff9d8be639ee297a0ff7c4e60e5476010bb29c058c06129259a579477e3e6d8": {
   "created_at": "2026-08-11T19:03:36.28721Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -941,6 +968,7 @@
   "created_at": "2026-11-18T18:16:55.08822Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Arizona Diamondbacks?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1209,6 +1237,7 @@
   "created_at": "2026-08-18T14:07:13.317141Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Colorado be 3,000,000 or more?",
   "revisions": 1,
   "sha256": "d1b58013f4c17dd6340e06bc5c70ec98eb84ed3b72e1c056e20bf6a383422b08",

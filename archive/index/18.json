@@ -12,6 +12,7 @@
   "created_at": "2026-08-04T17:49:06.967764Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 Colorado Senate election by 30% or more?",
   "revisions": 1,
   "sha256": "04b1953cf3c2b1b9d7e20dfff8803ab88340d084e30927fcb70f741e64eb4083",
@@ -69,6 +70,7 @@
   "created_at": "2026-11-04T17:37:51.281179Z",
   "first_seen": "2026-11-05T14:39:41Z",
   "last_changed": "2026-11-05T14:39:41Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will M80 Win the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "da29d96ccccd91685879115e10bb340f67df70af1a3db1bd1c0529bda3121c4c",
@@ -577,6 +579,15 @@
   "sha256": "030b440c4a86a160cbcd15209d1bf23120ab8fb1d060fa9e4b32109f2fddd035",
   "slug": "cdr-bad-cdt-2026-10-28-first-to-score-home"
  },
+ "0x46d696224e2173dfaa0a339b56e92fa89d7d9acd61e923fe9bbadb904edc7718": {
+  "created_at": "2026-09-30T09:20:03.773153Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Meirav Ben-Ari be the next Israeli Minister of Interior?",
+  "revisions": 1,
+  "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",
+  "slug": "will-meirav-ben-ari-be-the-next-israeli-minister-of-interior"
+ },
  "0x47ef329c0f257a936d74a2312fbd15bab0560acc41187ec5f0ff9c529cc1f618": {
   "created_at": "2026-10-15T13:22:23.514981Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -676,6 +687,15 @@
   "revisions": 1,
   "sha256": "e4cd216b38b12696fee8e4625b3588e017877caa53b0ca75c604bf4bb605118e",
   "slug": "will-bijan-robinson-win-the-2026-nfl-offensive-player-of-the-year-award-for-the-2026-27-nfl-season-20260716005216290"
+ },
+ "0x6753a8bd2a9e90c2820a17717d681aca34e70cbef9de0d5766be19f5c9e65518": {
+  "created_at": "2026-10-02T12:59:08.26855Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "1st Half Exact Score: Rayo Vallecano de Madrid 0 - 2 Athletic Club?",
+  "revisions": 1,
+  "sha256": "a13aeed2be6458bb5bbbb8b955ff441d0c8dd96c575ffcb74c02257378c47dc4",
+  "slug": "lal-ray-bil-2026-10-10-first-half-exact-score-0-2"
  },
  "0x691c0c7dc2e7d2784796ac0294d24dc1037d14dd3bc36d74f9326890c254e118": {
   "created_at": "2026-11-24T16:26:23.083922Z",
@@ -868,6 +888,15 @@
   "sha256": "848dd1ad960dd5710feb380849cadbd2aada0cd5e7822565ca34cc79c0c6d1b0",
   "slug": "2027-soccer-egypt-premier-league-winner-al-mokawloon"
  },
+ "0x89935912e69684211455474e4f70bcda16a32bfd27727516f7e277df3c118b18": {
+  "created_at": "2026-10-10T11:22:24.640527Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "e577119fc39af7d0991be824ab9386fc0d9e31550d2c6c74b43e037720b08497",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-pedro-diaz-90055269-gte1"
+ },
  "0x902223a1eee6ad78e601fa46ded3ea7c816d62549b91b6cf3920e5ae99c10218": {
   "created_at": "2026-10-10T11:30:10.557288Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1036,6 +1065,15 @@
   "sha256": "8bde2c29f4411825837ff0791056a979e14621eeb8888c04aa7eab826f390e88",
   "slug": "will-trump-and-putin-meet-next-in-china-784"
  },
+ "0xa3550156cba688fadfc8d4d2858a890b364d6675806ea9985029fa53e754ee18": {
+  "created_at": "2026-11-27T23:00:40.303841Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will NVIDIA (NVDA) close above $200 end of December?",
+  "revisions": 1,
+  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "slug": "nvda-above-200-on-december-31-2026"
+ },
  "0xa74124056be33a4fa85e1732c0270345fb0000ec2c60cbe159b00321a91d8818": {
   "created_at": "2026-04-02T15:16:57.412677Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1178,6 +1216,7 @@
   "created_at": "2026-11-23T16:32:39.031581Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will M80 qualify to Stage 3 at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "a28bae23e9b320fa0ab5baf9114f96de68f7a7d5fbb8ed3c9bced2a612d91093",
@@ -1310,6 +1349,15 @@
   "revisions": 1,
   "sha256": "0a8ce695a085918107d511791d2792df140d61b308dc55fbb339c0a54a233534",
   "slug": "will-baltimore-ravens-finish-the-2026-27-nfl-regular-season-with-the-most-rushing-yards-20260716001413698"
+ },
+ "0xc970f5949f91fc3e1f951ae0ee9e1da7678b8232a6598a72a0efe4c3b4cced18": {
+  "created_at": "2026-11-27T23:01:03.225944Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $70 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-70-on-december-31-2026"
  },
  "0xc9b19f041fbe67a56168e723b19aa080f5886d26fa35a925b9b95cff1b7e5518": {
   "created_at": "2026-10-30T22:00:29.457478Z",

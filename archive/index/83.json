@@ -39,6 +39,7 @@
   "created_at": "2026-08-14T13:00:04.12017Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Wang Mei-hui win the next Chiayi City Mayor election?",
   "revisions": 1,
   "sha256": "8e1f36af08f030236e33f031ecc20ab123a6f3e07a0fe33b978eaa5f396dfa51",
@@ -70,6 +71,15 @@
   "revisions": 1,
   "sha256": "1941b6982eb747df163be825f6af8b5935e3aa0c31303700d1e735470de8f53f",
   "slug": "will-magomed-ankalaev-fight-carlos-ulberg-next-20260724195508050"
+ },
+ "0x0c6bb1ec89af58a34c0177765df26a7cd9fdb0cc521a0773b456c96f74fab683": {
+  "created_at": "2026-10-10T11:23:07.849911Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "92f61410454b22b4f9e88e74a4df03d9e5c65893ff08f64632fff6f8ec05f8e6",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yeray-alvarez-90029583-gte1"
  },
  "0x0d12d9dcfaae95dd7692e10b669df18d1f956263eb2e57242dcd4e0e56a68783": {
   "created_at": "2026-08-07T20:28:11.704477Z",
@@ -321,6 +331,15 @@
   "revisions": 1,
   "sha256": "9d16b51ceefdbafeae50091198ff31f1cd05d129dec79d5da349a2ed56ebbfa9",
   "slug": "will-perplexity-ai-announce-bankruptcy-before-2027-513-763-545"
+ },
+ "0x29e02b6dbb69784b7e6953ff12a622f329b08ae9ee10ce80aa7cc632f6755b83": {
+  "created_at": "2026-09-27T07:00:37.372431Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 8.5",
+  "revisions": 1,
+  "sha256": "f3c2116f3b7fa2385fb53a23802e14b5083cb6bf9945041f975f0f362cf13595",
+  "slug": "lal-ray-bil-2026-10-10-total-8pt5"
  },
  "0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283": {
   "created_at": "2026-09-09T15:17:32.601419Z",
@@ -885,6 +904,15 @@
   "sha256": "cd5b8acec89c6ac42af61dd5a2b85ae2f58fd1b0e211b4b5dd66af9d3088438f",
   "slug": "will-manchester-city-win-the-2026-27-uefa-womens-champions-league"
  },
+ "0x72ba481bde523d8a6fd40c8509ca1ed2a1c3506b2a5a07b3d951fa93dc77ab83": {
+  "created_at": "2026-11-27T23:00:21.661187Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Google (GOOGL) close above $300 end of December?",
+  "revisions": 1,
+  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "slug": "googl-above-300-on-december-31-2026"
+ },
  "0x7395f3226b3e45e2bd665215f93cec1d03f4b3f87d4a3cc727c8370cc6827983": {
   "created_at": "2026-08-10T15:33:16.127678Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1117,6 +1145,15 @@
   "sha256": "37fbf2d658860cef2eea489acb875342c45f2583a6dd7c0cb12a9314415a0f6e",
   "slug": "will-atletico-san-luis-record-the-most-clean-sheets-in-the-2026-27-liga-mx-season-20260722172437268"
  },
+ "0xa7c8fa8f72e93ee1603e89197113c4d53b3eda9dc78ad97ea945e5f379624f83": {
+  "created_at": "2026-11-27T19:00:35.487277Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Steve Witkoff be TIME Person of the Year 2026?",
+  "revisions": 1,
+  "sha256": "2a41dadc7ef95fd067cf83ab83411d788e838376d62bfa78ee5fb64c4aa02161",
+  "slug": "will-steve-witkoff-be-time-person-of-the-year-2026"
+ },
  "0xa85ee58fd0a24811113a6cb5d120cfc886990b014e2fd6510936766f99e2b183": {
   "created_at": "2026-09-02T19:38:54.374265Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1241,6 +1278,7 @@
   "created_at": "2026-08-07T19:08:46.072996Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 50%-55%?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",

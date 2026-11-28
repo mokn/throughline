@@ -17,6 +17,15 @@
   "sha256": "ca63b7b9230ae37537fd9b607d44d870c4ee018a581900ee35a3a43a4da15604",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ny-18-house-election-by-10-15"
  },
+ "0x04a6d93e99ad75122120a6d4d919c05a43b958edc4f6fed9c8b211b2ac300a7c": {
+  "created_at": "2026-10-02T12:59:06.341394Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "1st Half Spread: Rayo Vallecano de Madrid (-1.5)",
+  "revisions": 1,
+  "sha256": "563d78744ab719f72c79a67a34c25b32e92a3b37d9c5da0a7f67a5b7cbf945e4",
+  "slug": "lal-ray-bil-2026-10-10-first-half-spread-home-1pt5"
+ },
  "0x0800eeedda0095fceb054629b0afcba25d092c090298d12395f296e1dade207c": {
   "created_at": "2026-01-29T17:02:20.876053Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -122,6 +131,15 @@
   "sha256": "66446108ad784f94787831a57a473e43c4c79244e1b21bac9449eef982b87796",
   "slug": "liga-acb-2027-champion-monbus-obradoiro"
  },
+ "0x12ca1ee77c0fc5f3b37b9df58eef034f0864779653dc68a7d534605eaec2167c": {
+  "created_at": "2026-11-27T22:02:18.85841Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Li Shulei be the next General Secretary of the Chinese Communist Party?",
+  "revisions": 1,
+  "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
+  "slug": "will-li-shulei-be-the-next-general-secretary-of-the-chinese-communist-party"
+ },
  "0x14d20dc71c8789f7888c25cfb9ca1f50421a32c255de556f6e07da0c47b5ba7c": {
   "created_at": "2026-08-24T16:34:34.616259Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -226,6 +244,7 @@
   "created_at": "2026-08-25T21:38:38.764139Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Pittsburgh Steelers have more than 6.5 wins during the 2026 NFL season?",
   "revisions": 1,
   "sha256": "9bbf921365de254bf58b698698edda98ea277253f24f719b87c5fcdcc0bdf86e",
@@ -593,6 +612,15 @@
   "sha256": "493694adc6a0a1ec2df43d9e0e30b9a535bdf7042a9219ee6363621d35942b14",
   "slug": "will-nico-collins-finish-the-2026-27-nfl-regular-season-with-the-most-scrimmage-yards"
  },
+ "0x4fad54e1e9a98ae01eca550e0d48907b17c1c2a47f67040995f9aa8544a1af7c": {
+  "created_at": "2026-11-27T16:45:51.576069Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "NATO downs another Russian drone by December 31?",
+  "revisions": 1,
+  "sha256": "e382fe7600c62fd877c9230a1b3da91c9bbb2fc9539299e8f9395d32a23bb8cd",
+  "slug": "nato-downs-another-russian-drone-by-december-31-20261022"
+ },
  "0x504a33da236817ce4ffb63421f899d1030bb843d496fee11aff31dca3fea397c": {
   "created_at": "2026-08-19T13:45:04.840784Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -891,6 +919,7 @@
   "created_at": "2026-11-18T18:17:01.012924Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Baltimore Orioles?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1537,6 +1566,7 @@
   "created_at": "2026-08-18T14:58:18.153896Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Lulaman Oditi-Titi be the next mayor of Mangaung?",
   "revisions": 1,
   "sha256": "6c1915ea4170a741daa97daf8f658beb1757b044479c1aabaff5dfb0c15a3ccb",
@@ -1822,6 +1852,7 @@
   "created_at": "2026-11-23T16:13:05.676342Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Xm have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",

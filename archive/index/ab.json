@@ -1,4 +1,13 @@
 {
+ "0x04d6b3093ce67137252b55d81d79debe7082151a7f36e8846c06a8e7a04c39ab": {
+  "created_at": "2026-09-27T06:34:07.472638Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 11.5 Total Corners",
+  "revisions": 1,
+  "sha256": "0e08fe6a3660d69a65db79dc8adcb0ba9b5bceec1b003b29044ca7f89a46ccbf",
+  "slug": "lal-ray-bil-2026-10-10-corners-total-11pt5"
+ },
  "0x071642b70b28a9f84e10d019176bb1a6ed5ddbbcc84d15a502168af808e289ab": {
   "created_at": "2026-09-09T15:41:05.171339Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -13,6 +22,7 @@
   "created_at": "2026-10-13T15:55:45.764101Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Golden State Warriors reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "e424c03c167d963626f828eb4608f00a83bb072211593665e746040d39166411",
@@ -32,6 +42,7 @@
   "created_at": "2026-08-07T19:10:53.50212Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-06 House election?",
   "revisions": 1,
   "sha256": "b4c8ecc68602a43aeeaab058adf531f84dca2596a2984613dcef598fd9370187",
@@ -50,6 +61,7 @@
   "created_at": "2026-10-13T15:56:05.89634Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Cleveland Cavaliers reach the 2026 NBA Cup Championship game?",
   "revisions": 1,
   "sha256": "74cb051c0a4772a400bdd83abfc9402885c520115436e62ce378d3a7da828cf3",
@@ -105,6 +117,7 @@
   "created_at": "2026-08-07T19:08:46.809837Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-01 House election by 0%-35%?",
   "revisions": 1,
   "sha256": "f1f10e1733cb68a511547fbba316a8ac268e4667dbb0903a7a016a2be015ad1a",
@@ -899,6 +912,7 @@
   "created_at": "2026-08-18T14:57:38.423485Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Mkhuleko Hlengwa be the next mayor of eThekwini?",
   "revisions": 1,
   "sha256": "2a88dcfbf172485b432bbd7e0b893c787443df69e0765abcbb511d861ee1e66f",
@@ -1041,6 +1055,15 @@
   "revisions": 1,
   "sha256": "b6989380230f7b81d9a11b4e4ef936aaf7c26b217313a05bd43619f2613c47c9",
   "slug": "will-a-team-from-emea-win-an-international-event-in-2027"
+ },
+ "0x96708a2305c034d8723c77e4f243a30b62c0adb3fe26b87a3134de7991d6feab": {
+  "created_at": "2026-09-27T07:00:42.805393Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "97827f839c8945eb803e8a8314efd43cc3af9299551b24e6ae463359418742f0",
+  "slug": "lal-ray-bil-2026-10-10-second-half-team-total-home-1pt5"
  },
  "0x988f13398922692e93bf73656e30c629b0131104880904ebd186d85dcffb14ab": {
   "created_at": "2026-04-30T19:11:52.70123Z",
@@ -1307,6 +1330,15 @@
   "sha256": "b57bc043870294a14ff91f40a7996b9e636eef85c9daa46ec137e1d5cecf1742",
   "slug": "el1-oxf-rea-2026-09-08-team-total-away-2pt5"
  },
+ "0xba91875784abe9773f15187ff700d13274fad3fdcf570f015cad32943d6130ab": {
+  "created_at": "2026-11-27T23:00:09.783889Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $465 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-465-on-december-31-2026"
+ },
  "0xc0fdacc450d541041ba7734c518770e1ee26cb68b4d8e1d8c2cff7ce94b098ab": {
   "created_at": "2026-09-18T00:10:44.685886Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1437,6 +1469,15 @@
   "sha256": "6f75eaebd1378fdf9107e5d2e2a5782b752eae11d793045d5b0be74cce1ee971",
   "slug": "will-tino-chrupalla-be-the-next-chancellor-of-germany-before-2028"
  },
+ "0xd3ea2e25146189970eeaa479e72d0105fe562ba2559c6f251248f9d734b2a9ab": {
+  "created_at": "2026-10-10T11:22:47.475355Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jes\u00fas Areso: 3+ shots",
+  "revisions": 1,
+  "sha256": "6e4dfe0c455ef6d0a44e2dca0faf0e99605e67f835a09b612e16fe5214135ace",
+  "slug": "lal-ray-bil-2026-10-10-shots-jesus-areso-90097010-gte3"
+ },
  "0xd48d30cf3e2eca33f96fa53d13218c84cd28df2cb5ea8780fd0c223c15bd89ab": {
   "created_at": "2026-09-04T19:22:27.159422Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1564,6 +1605,15 @@
   "revisions": 1,
   "sha256": "44ea25cce9bc8bf3cdc77b2dc6d44f1c7120d2b3ef7128f9b184e3344c428b98",
   "slug": "will-heerenveen-qualify-for-the-2027-28-uefa-champions-league"
+ },
+ "0xe0fc7777c572ab3d3d4d9ac4e70e5f89732381f29237b15f2893f15915cce5ab": {
+  "created_at": "2026-10-10T11:22:40.688766Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 3+ shots",
+  "revisions": 1,
+  "sha256": "c5487d4fad0d7d5a8d562dfd1dd9d1a8d20d9e77491f5978658c313410d85754",
+  "slug": "lal-ray-bil-2026-10-10-shots-ivan-balliu-90039917-gte3"
  },
  "0xe1c68daea315b7bab4dc9ad52d5dd219fee6446c2386a86091fcece3702cd0ab": {
   "created_at": "2026-01-28T15:35:00.712945Z",
@@ -1755,6 +1805,7 @@
   "created_at": "2026-08-26T21:46:30.309076Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Deportivo Cuenca finish 14th in the 2026 LigaPro Serie A (Ecuador)?",
   "revisions": 1,
   "sha256": "6baac6ba2be6f9ec9238c5ac7f5088c1e43df4916c53a472e4986fbe5e6a060d",

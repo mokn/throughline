@@ -199,6 +199,15 @@
   "sha256": "6764ddea7cc6da598316d7e77a81d9134971229085e84f1f576d1e4add9ea818",
   "slug": "f1-qatar-grand-prix-winner-albon-2026-11-29"
  },
+ "0x18a4761175b8c6632c0708a07c0c13d6b83e291db5896b3613b227303cbe5e7e": {
+  "created_at": "2026-10-10T11:23:10.945153Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yuri Berchiche: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "1053d59c67c0e27ae40b6f55da7eaac43a0bffe8018062e1548fb3c31b25874c",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-yuri-berchiche-90029843-gte1"
+ },
  "0x195bd2056c99a205297bb63591f6d45e75b7cfe3ce5834a01f70fee7dbe0ef7e": {
   "created_at": "2026-08-24T16:32:47.07835Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -857,6 +866,15 @@
   "sha256": "28adea46378d897ed27af2a5003daed798c5732a102bc1edf976447d6c1b43de",
   "slug": "cdr-bad-cdt-2026-10-28-halftime-result-away"
  },
+ "0x783506d8951bfc401337ad61fdcf32fe25fbbcdc748b586e585c58c12c64587e": {
+  "created_at": "2026-10-10T11:22:54.584032Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 3+ shots on target",
+  "revisions": 1,
+  "sha256": "b93606672ed3857cddd3389742abcac1a64da60a9d88d65af175a2a8fada33a1",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-sergio-camello-90073571-gte3"
+ },
  "0x78370dd1d76f2eb16357e9f80f9c411ab93817093401c0579632f4809afff67e": {
   "created_at": "2026-11-09T21:17:58.655013Z",
   "first_seen": "2026-11-10T14:52:55Z",
@@ -1008,6 +1026,7 @@
   "created_at": "2026-09-25T23:28:18.534803Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nithya Raman win the 2026 Los Angeles mayoral election by 8%-12%?",
   "revisions": 1,
   "sha256": "bbdbbfc9f5e519c2b053958873e3f72fb68cc72de1d517e32ef2973171aa8ef2",
@@ -1702,6 +1721,15 @@
   "revisions": 1,
   "sha256": "2c373e7eaa62444d08374675037b48f1840ec0062f785e8980bb52023b5d8216",
   "slug": "el1-oxf-rea-2026-09-08-exact-score-3-2"
+ },
+ "0xfac0a5a0fb2952d1fbfe87b00400ecc493592104ef26738794a548e031b4437e": {
+  "created_at": "2026-11-27T23:00:08.528646Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Microsoft (MSFT) close above $420 end of December?",
+  "revisions": 1,
+  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "slug": "msft-above-420-on-december-31-2026"
  },
  "0xfbd66c8b5db4c316bc9571a2a201633ae2ce52c62490784650fba514e20f607e": {
   "created_at": "2026-10-15T18:02:39.200543Z",

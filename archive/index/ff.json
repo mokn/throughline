@@ -348,6 +348,15 @@
   "sha256": "9dc1594e4cdd259a4f2da4836ce5f116e23eb77749691e678ed14797c713a685",
   "slug": "will-toronto-raptors-advance-to-the-eastern-conference-finals-in-the-2027-nba-playoffs"
  },
+ "0x375b7c65b5d0026cda54be1fbda2da87a720e90f9697fe3ef31cef9a6607c9ff": {
+  "created_at": "2026-11-27T23:00:32.74558Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $360 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-360-on-december-31-2026"
+ },
  "0x37b33e1b851cd44d32090222dfe760ef8136447c256406bd2ed4b9fa5f0d25ff": {
   "created_at": "2026-09-28T17:20:12.870769Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1598,6 +1607,7 @@
   "created_at": "2026-09-09T15:42:39.163758Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Kuwait win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -1748,6 +1758,15 @@
   "revisions": 1,
   "sha256": "f738191799ecef5983220b7e0e3dc6eb09e06b5b58b5554102e000ef425e1e11",
   "slug": "will-the-montreal-canadiens-record-90-points"
+ },
+ "0xf1cedc46881a9c23db5aa87aaba64d53470195d174e1a59aa816c9b213d2c2ff": {
+  "created_at": "2026-10-10T11:22:13.434271Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 2+ goals",
+  "revisions": 1,
+  "sha256": "c442a0b64612616753e10cec3f25cdaed74f3d09c0cf546eed61061b8da8b97a",
+  "slug": "lal-ray-bil-2026-10-10-goals-yeray-alvarez-90029583-gte2"
  },
  "0xf22f2299fff649c2b4c53881501a9760d6bc568b0117b89a51f2821b8c32e9ff": {
   "created_at": "2026-09-08T16:55:52.503217Z",

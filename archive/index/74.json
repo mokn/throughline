@@ -1231,6 +1231,7 @@
   "created_at": "2026-08-10T15:43:01.565228Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 MN-01 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "5564e959909f17bf2822780ffd7c8877bc95ba6c1a2d4e978354bc16b22e91ba",
@@ -1267,6 +1268,7 @@
   "created_at": "2026-09-09T15:44:13.828785Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Singapore win Group D at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "37d2037fcabc16dd54f60957c8020ccb5c545fb2e1052b040b8f8783abc4c53d",
@@ -1326,6 +1328,15 @@
   "revisions": 1,
   "sha256": "f80dfeefa46105a9a9fb0d53eb207384ac0ff09d5e4877a7b0496c326a176db6",
   "slug": "will-platense-finish-28th-in-liga-profesional-argentina-2026"
+ },
+ "0xbe92533f561f1fbbcffd31aec9682a2e7a4b6efc4f39164003e78aaa5fc15874": {
+  "created_at": "2026-10-10T11:23:13.61042Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai Sim\u00f3n: 3+ saves",
+  "revisions": 1,
+  "sha256": "f0f0f22b253a531a649219b7be688bf1be79ee84b7908066bcf077ff1175b509",
+  "slug": "lal-ray-bil-2026-10-10-saves-unai-simon-90046609-gte3"
  },
  "0xbe9fcfeef175474905d6771fbac7bf6fcb653aefae9b6a84192a789c75eb4974": {
   "created_at": "2026-10-05T03:29:13.933343Z",

@@ -8,6 +8,15 @@
   "sha256": "61a0125cd95a76590bef58a8baad12f64a17a0c9873af7d5c9e52b3b562c284f",
   "slug": "will-santa-clara-keep-the-most-clean-sheets-in-primeira-liga-2026-27"
  },
+ "0x0195390218bfea8def483880487e943af0ec6f402669f1daa5fe708d0a253928": {
+  "created_at": "2026-09-27T06:44:11.897208Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid O/U 3.5 Corners",
+  "revisions": 1,
+  "sha256": "d1847939c09eb745fe5826e4482324d11245cf12eb477af218d324acce1e7261",
+  "slug": "lal-ray-bil-2026-10-10-corners-team-home-3pt5"
+ },
  "0x025dce5d289483481ea9a8d41e3222f54ffa7f159b743db70260d99e97d08928": {
   "created_at": "2026-08-11T19:03:35.825338Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -61,6 +70,15 @@
   "revisions": 1,
   "sha256": "7cb48e77a7421b0b3fc0febb7a86231c6cd8aadb9be6dd9efc81030a1b821769",
   "slug": "democratic-2028-presidential-odds-dip-to-55-by-december-31"
+ },
+ "0x0d6f0d7a3f0c83a86f5699e6e9ac2d2d351d1a71c708be9e13a1f142f1831c28": {
+  "created_at": "2026-11-27T17:40:43.739549Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $204 in December?",
+  "revisions": 1,
+  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "slug": "will-pltr-reach-204-in-december-2026"
  },
  "0x0ec13e5cf59f42c05bdf654b06027d1d7bc8ce91c523ace637599ec5079be328": {
   "created_at": "2026-10-10T11:30:02.44957Z",
@@ -561,6 +579,15 @@
   "sha256": "8f3fed0e9e9325107e73e86a28ea0fe0035a7259973cc36ae5de74cc109b84f9",
   "slug": "will-the-fear-greed-index-be-0-24-on-march-31-2027"
  },
+ "0x57f2a6c45a77d616acc031d5c26fef3e06f070a98a06c844d05c07e5f8ad5328": {
+  "created_at": "2026-10-10T11:22:40.424215Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 2+ shots",
+  "revisions": 1,
+  "sha256": "c2748294673a398a61773c5eb14ec0bfdd64694149dcd45e5a8095c123524beb",
+  "slug": "lal-ray-bil-2026-10-10-shots-ivan-balliu-90039917-gte2"
+ },
  "0x5940ea02d7834a0b2567e376aa9a3a9864f4a3d248429b9bb393a5f81a72cb28": {
   "created_at": "2026-09-28T15:12:18.342227Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -638,6 +665,7 @@
   "created_at": "2026-09-09T15:42:43.370652Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Vietnam win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -797,6 +825,7 @@
   "created_at": "2026-11-18T18:17:25.722291Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be New York Yankees?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -961,10 +990,20 @@
   "created_at": "2026-11-18T18:17:11.524023Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Kansas City Royals?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
   "slug": "will-tarik-skubals-next-team-be-kansas-city-royals"
+ },
+ "0x9a8b9e0dbc80f333a3afc08712a7b4eefd852b31260425529aa7e900a7270728": {
+  "created_at": "2026-09-27T06:44:11.418539Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 2nd Half O/U 4.5 Total Corners",
+  "revisions": 1,
+  "sha256": "f931b5bc6545d84c001396b1a57d7c9b355d5dca1a6d70b6b605fec856f8ca6e",
+  "slug": "lal-ray-bil-2026-10-10-corners-second-half-total-4pt5"
  },
  "0x9b0805330947e61ff0a8f26716765af8db4125ce55b3038cfb2b990139bcae28": {
   "created_at": "2026-10-10T11:30:42.444117Z",
@@ -1232,6 +1271,15 @@
   "sha256": "fee7988798b44685316793c1c45665b6683eb56f1c5dc1e0b618d6799134d791",
   "slug": "will-rodri-be-the-1-searched-athlete-on-google-this-year-20260730195733487"
  },
+ "0xbd82a1bbf5aabe37f3322d01208eda8df4da8ff90e6ce05bcc06506b7df34e28": {
+  "created_at": "2026-11-27T21:57:58.001281Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Trump meet with Xi Jinping by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "da0e1be8066fbe56dd18c55b30425223055941466219e82c70b23e17f73f0921",
+  "slug": "will-trump-meet-with-xi-jinping-by-december-31-2026"
+ },
  "0xbeb72952b784ee22dccaf006b5e737eaea25caf6281d488ddea309202995df28": {
   "created_at": "2026-08-10T23:37:59.78941Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1268,6 +1316,15 @@
   "revisions": 1,
   "sha256": "92079fc79204afdf07e7db0e0c60cbe4a4abf70f0a3faaad7b53efcef30badb3",
   "slug": "will-adekunle-adenuga-win-the-2027-ogun-state-gubernatorial-election"
+ },
+ "0xc0dfdca45e0cd9977eccc5c1860e803c94db2a5d5c5f0af0d039c628711c3828": {
+  "created_at": "2026-09-27T07:00:36.608975Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 3.5",
+  "revisions": 1,
+  "sha256": "141c73d762c58cd41721b35b415506dc845f055621d07787af39dce4333da9b5",
+  "slug": "lal-ray-bil-2026-10-10-total-3pt5"
  },
  "0xc1507c7fed252b8bd05f0d8b22a7c9f16c22e598bb0b1b90992c6c9658960f28": {
   "created_at": "2026-06-26T15:54:26.289495Z",
@@ -1342,6 +1399,15 @@
   "revisions": 1,
   "sha256": "a2b655569c56423acf227ec99cb4a514aba4101c8bd60138744cdaeaaf3d9525",
   "slug": "will-rockstar-release-gta-vi-on-pc-in-january-2027-et-20261021185317733"
+ },
+ "0xc8a0390dcfad2aff48774b4068923ad44b786c789dfffd67b81fc924f9266628": {
+  "created_at": "2026-10-02T12:59:10.150607Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid to score first in the 2nd half vs. Athletic Club?",
+  "revisions": 1,
+  "sha256": "b517d3ff9f5cc30e2ec18024180667936e5f91cdfc924e52cc0421b64e83f61b",
+  "slug": "lal-ray-bil-2026-10-10-second-half-first-to-score-home"
  },
  "0xc8eacdc4111bd980015112aabcb9ef0112ddf198f8cadd86b6fd278146d29c28": {
   "created_at": "2026-11-24T02:15:51.360627Z",
@@ -1662,6 +1728,7 @@
   "created_at": "2026-10-13T15:55:48.454055Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Miami Heat reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "f40dfebce5360b873f26b0223275b4530ac3c6b085308ca2858b9eca9ed2cc61",
@@ -1675,6 +1742,15 @@
   "revisions": 1,
   "sha256": "7f86005e698dd2fe58c794046e339225fde33b187028f2d136c879da6c836409",
   "slug": "will-tunisia-recognize-israel-by-december-31"
+ },
+ "0xf4d6f66157f8466b124ddc21ff7e26cf4786522f798790c79d0b8fe6676daa28": {
+  "created_at": "2026-11-27T21:59:02.875528Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will there be no next Claude Opus model (5.6+) release by December 27, 2026?",
+  "revisions": 1,
+  "sha256": "dce77704d102bcc1a643144c6721023c9fdff480bf494094ee16ec3844b7dd58",
+  "slug": "will-there-be-no-next-claude-opus-model-5pt6-release-by-december-27-2026"
  },
  "0xf558f7a65cfe9a6f22ca9fae2d39f5774822ed24740a3abf720fc605ffd0f728": {
   "created_at": "2026-10-21T22:04:37.141825Z",
@@ -1703,6 +1779,15 @@
   "revisions": 1,
   "sha256": "a398060371638d19ae06ee5696fb09b00aa7cf33a13f995002791f59aadc8b7b",
   "slug": "ladd-mcconkey-first-to-1000-receiving-yards-2026-27"
+ },
+ "0xf833298cba41de830445cb1d5561e1940038491b8b9307aa790575907d950728": {
+  "created_at": "2026-11-27T23:00:34.7196Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $440 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-440-on-december-31-2026"
  },
  "0xf8a6569c7ae9978d1be448480e820e8fab015a255f359fbca34b91cf3570e128": {
   "created_at": "2026-08-24T16:39:16.157107Z",

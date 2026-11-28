@@ -166,6 +166,15 @@
   "sha256": "601f3c0cb14a0e263a9a86c7e6796a2a921cf39df7cd63d30db93efb8811fb05",
   "slug": "will-anthropics-ipo-valuation-be-between-2pt00t-and-2pt25t-12"
  },
+ "0x1cc96a350977fac3351e026a03593b2f966359c08112fa1205a40353229bad00": {
+  "created_at": "2026-11-27T23:00:40.039384Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will NVIDIA (NVDA) close above $190 end of December?",
+  "revisions": 1,
+  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "slug": "nvda-above-190-on-december-31-2026"
+ },
  "0x1cf0441d206c644460a8079db04000e8f84ca34e6697cb116e50984026165a00": {
   "created_at": "2026-09-27T20:02:21.729755Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -416,6 +425,15 @@
   "revisions": 1,
   "sha256": "674d4f6fb5dfa0b4a83377452e22520503314d64ef290dc225b32fd8364bcfed",
   "slug": "ukr1-dyn-liv-2026-08-02-corners-team-away-5pt5"
+ },
+ "0x3aa6eff27a3e866aa67c54339381a10d6caaa5f5943b1cc0e5c2ec2cfb510600": {
+  "created_at": "2026-10-10T11:23:12.520373Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Emil Audero: 4+ saves",
+  "revisions": 1,
+  "sha256": "7062ffa99d399896f9e0509395b164838ecfb6601363312825474b79cf6b79fc",
+  "slug": "lal-ray-bil-2026-10-10-saves-emil-audero-90028662-gte4"
  },
  "0x3b02cabaae4bb2b569e53f38789bd0e3aa3ac5cef8b7110398d56f7e6f199c00": {
   "created_at": "2026-09-08T23:35:26.991772Z",
@@ -715,6 +733,7 @@
   "created_at": "2026-10-31T11:30:47.2327Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Charles Leclerc achieve the fastest lap in Practice 2 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "487a0e700a499234d4e77c45938615ec2f654d8bb2eeb501c51c6a446cd44567",
@@ -981,6 +1000,7 @@
   "created_at": "2026-08-07T19:09:13.347971Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-02 House election by 50%-55%?",
   "revisions": 1,
   "sha256": "c6fbcf8f1ee8c68b9a54e240abc2da73f95be9cac02131f7f13445cc9845185a",
@@ -1433,6 +1453,15 @@
   "revisions": 1,
   "sha256": "2400e1c5d44c3237f08de2f262fc6a769cf628dec7d245eab00f0a9892d48fe8",
   "slug": "will-lyon-finish-first-in-uel-league-phase"
+ },
+ "0xd0456e2d133e9f43ab9afd8e0a8887ad296b33c7fd8d1399f85702dccfd8c700": {
+  "created_at": "2026-10-10T11:22:45.128609Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: 5+ shots",
+  "revisions": 1,
+  "sha256": "8afa54269ab1783747440f3d063ab1ae5d2b35107aede048648b0e621a38b63c",
+  "slug": "lal-ray-bil-2026-10-10-shots-alex-berenguer-90041200-gte5"
  },
  "0xd0581f0b4cbfbb07cc58bfd69d373470861739afd96a0b33cb436a7953f83f00": {
   "created_at": "2026-09-02T21:58:35.085266Z",

@@ -26,6 +26,15 @@
   "sha256": "e32df8bdeb9f474e0acda796dc08aac4592cf4817ee2ce5cc90c8564c907637a",
   "slug": "el1-wim-ste-2026-10-03-exact-score-2-0"
  },
+ "0x04557a1f8d2c9e44a6679f343577e99ee1510b38795df8579f9b453c0f06e12d": {
+  "created_at": "2026-11-27T23:00:32.498521Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $350 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-350-on-december-31-2026"
+ },
  "0x06a27c2810eaca94b53e7a17f15ad47761399ba445a6b02039b2679da203262d": {
   "created_at": "2025-11-12T20:05:16.151883Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -103,6 +112,7 @@
   "created_at": "2026-08-18T14:07:11.834778Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Colorado be less than 2,100,000?",
   "revisions": 1,
   "sha256": "d1b58013f4c17dd6340e06bc5c70ec98eb84ed3b72e1c056e20bf6a383422b08",
@@ -170,6 +180,15 @@
   "revisions": 1,
   "sha256": "b41d3094329d9f18289449eb31c054957c125fad0b312a34e6468ef70e84da4d",
   "slug": "will-apple-release-a-new-product-line-before-2028"
+ },
+ "0x186a9a8747986dd8d2c72c33543bb45a45f26a2cd98f67f8db3e85458f05ae2d": {
+  "created_at": "2026-09-27T07:00:40.512211Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid 1st Half O/U 0.5",
+  "revisions": 1,
+  "sha256": "fd643facb5cf49ed924fe91c932ec276f5a83bc673f50989522876e3779d3368",
+  "slug": "lal-ray-bil-2026-10-10-first-half-team-total-home-0pt5"
  },
  "0x1950de5c6219d423885dafdf26e7bbd11aee6b5e79c139f305746b2fedb9942d": {
   "created_at": "2026-09-20T08:16:12.395061Z",
@@ -445,6 +464,7 @@
   "created_at": "2026-08-07T19:09:51.211367Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-04 House election by 9%-12%?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
@@ -571,6 +591,15 @@
   "revisions": 1,
   "sha256": "3e6bfbd2a4a8fd34c5e7eefbe6c0a8cde629ee3b88db2658a65bfa4ba03885dd",
   "slug": "will-the-republican-party-candidate-win-the-2026-ga-03-house-election-by-30-35"
+ },
+ "0x4a5e4534090451ccbf41b09ac3584b4ffc2054deca8ff0948e0359113ca3142d": {
+  "created_at": "2026-10-10T11:22:43.391019Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 5+ shots",
+  "revisions": 1,
+  "sha256": "5e3deebc4d543301ffae4de087bded298b6f486af3f467a55db9ebdc28484803",
+  "slug": "lal-ray-bil-2026-10-10-shots-jorge-de-frutos-90083618-gte5"
  },
  "0x4c388aaf208290efb4fa8d8519683a49baa2006979d1259d31a505a6e0f8b62d": {
   "created_at": "2026-10-25T19:00:13.68771Z",
@@ -819,6 +848,7 @@
   "created_at": "2026-09-09T15:45:41.699563Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Yemen win Group E at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "0fecb8dbfdd2a1ddd09dcf403b6c8a64247a7ae8785ade4d8e899e1a22fc99d5",

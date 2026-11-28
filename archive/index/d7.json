@@ -73,6 +73,15 @@
   "sha256": "705408f18d9645634d792d12a8d6b9f8bade7c2cd6aa5ce32530abac7d686260",
   "slug": "cdr-por-iru-2026-10-28-exact-score-0-4"
  },
+ "0x096a328cf9717df79a0f9b88c3f620d2010db709c58e3911f7a524167c74fcd7": {
+  "created_at": "2026-10-10T11:22:59.695702Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "\u00c1lex Berenguer: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "b7bb103c2ab791ac9255eab62482faa01ca8de876968843da19eaa18e45f587c",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-alex-berenguer-90041200-gte2"
+ },
  "0x0aeb404a2b7d06a43ef085a6a059d24396a45d32e084d7098c015eadd91ec2d7": {
   "created_at": "2026-10-16T19:05:59.484512Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -399,6 +408,7 @@
   "created_at": "2026-09-09T15:46:59.068468Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Indonesia win Group F at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "0fdaead949f10a6a1c647459b9430439a07bc58d3887e3a4e5494463608957e8",
@@ -1097,6 +1107,7 @@
   "created_at": "2026-08-07T19:14:09.819849Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CT-04 House election?",
   "revisions": 1,
   "sha256": "7e6fdec190fe0725aee50e4c7e619a6f7bbefba4d6f4a779da7c64841412d7ed",
@@ -1600,6 +1611,15 @@
   "sha256": "589813a0eb37d207b3efa1617f842a8ecb0995fd78398d515bebe1b3a2175fca",
   "slug": "el1-bra-bar-2026-09-26-halftime-result-draw"
  },
+ "0xcfa54ab8063997de789c823a59184075f520b90b032eca6f057bbe85314ae9d7": {
+  "created_at": "2026-11-27T20:35:21.155932Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX's nameplate compute be above 2.75 GW at the end of 2026?",
+  "revisions": 1,
+  "sha256": "8bb50d26bcf6d0c35826c732ba51ce5695ca7eb65fbab316d663d843a455a2e3",
+  "slug": "spacex-q4-2026-nameplate-compute-above-2pt75gw"
+ },
  "0xd4f69d6e1d97c6e8f484bc4d60398a846552dba1cd4970783da9564861f6a8d7": {
   "created_at": "2026-02-18T17:37:46.493484Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1742,6 +1762,7 @@
   "created_at": "2026-02-06T22:57:24.313582Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Real Salt Lake win the 2026 MLS Cup?",
   "revisions": 1,
   "sha256": "d6f522c00936c03b8c2049913f0da00091a5d704ee163919a2dedc8c2e2a932c",

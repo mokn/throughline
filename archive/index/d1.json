@@ -899,6 +899,7 @@
   "created_at": "2026-11-23T16:12:55.455841Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will rue have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1199,6 +1200,15 @@
   "sha256": "d77ddf2b32e8b59f0fdfe23b54216b103081d47e50a33b70b204511a9d13935f",
   "slug": "nba-2026-27-worst-regular-season-record-los-angeles-lakers"
  },
+ "0x94d9121b4034370531f21d86973704e19fab0769a3f4ad1c167dc593ebba2bd1": {
+  "created_at": "2026-09-27T06:00:09.10222Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 0 - 2 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-0-2"
+ },
  "0x9528d95e86663f192632680ddd065514955aec18a86c88251925d83aa57205d1": {
   "created_at": "2026-08-10T23:56:20.734571Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1474,6 +1484,15 @@
   "sha256": "8d302d4ee4c4e243b8df2d90cd6c868248889730496e0d0fbea47ca6812ff602",
   "slug": "will-elon-musk-announce-a-presidential-run-before-2027"
  },
+ "0xbd60485dc337717f66220d50b66f914c8a213c18a6666edc993b962d7ddc34d1": {
+  "created_at": "2026-11-27T23:00:34.229096Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $420 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-420-on-december-31-2026"
+ },
  "0xbd9b04562fc77d13b846b0d20a2a716a618d52eb93212ebd316532b7432e20d1": {
   "created_at": "2026-10-22T17:32:50.111305Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1492,6 +1511,15 @@
   "revisions": 1,
   "sha256": "4515a6fde12b8ee50fd2777b71253a17205f5adab98e8664a903c56c32193a19",
   "slug": "will-mikel-oyarzabal-win-the-2026-27-laliga-player-of-the-season-award"
+ },
+ "0xbe181a121e00ca50c4d199b836acb6a7bbf874caa67c02d8f7395fc5d5bbafd1": {
+  "created_at": "2026-10-10T11:22:31.591764Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: 1+ goals + assists",
+  "revisions": 1,
+  "sha256": "1228edf1ac75e4191feb8113ca7d091e3fe7b6173dfe3e727ce1f5e0ccdb98f0",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-roberto-navarro-90071726-gte1"
  },
  "0xc388577f83f1f7d66c5d1fd48e236feaa3fd5bee8f4d600f7f43b23a979d56d1": {
   "created_at": "2026-09-08T17:01:45.520645Z",
@@ -1727,10 +1755,20 @@
   "created_at": "2026-09-09T15:42:42.194503Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tajikistan win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
   "slug": "will-tajikistan-win-the-2027-afc-asian-cup"
+ },
+ "0xe21ad2b018eb717de020a2cba4342e58c0eb098e704d872bc6f82f4230a93ad1": {
+  "created_at": "2026-09-27T07:00:38.158327Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 1st Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "a780ddae6665668c32c1ec861c12c690bd36ddb09657162f0c012b9825908c95",
+  "slug": "lal-ray-bil-2026-10-10-first-half-total-2pt5"
  },
  "0xe245804e152be989dc3e31e1843874e6205d71904ebb220d514fdc8ae61f41d1": {
   "created_at": "2026-08-24T16:34:52.824473Z",

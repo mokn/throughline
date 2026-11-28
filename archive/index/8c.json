@@ -347,6 +347,7 @@
   "created_at": "2026-07-24T15:53:23.383074Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Victoria Betzab\u00e9 La Cruz Garc\u00e9s win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -890,6 +891,15 @@
   "sha256": "dca96d379138cbc154a91f413493751dd48af2affff53a197ff48f1d50127ff7",
   "slug": "gtm-mun-aur-2026-11-07-mun"
  },
+ "0x7b683ee0a2cf6a0673feaaefb3c51a973b19e875749f9f041fe4bd75744b3b8c": {
+  "created_at": "2026-11-27T23:00:50.353747Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Palantir (PLTR) close above $178 end of December?",
+  "revisions": 1,
+  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "slug": "pltr-above-178-on-december-31-2026"
+ },
  "0x80399062f0cc5faa8ef86ec82d1a8f3fb45c84e92ece782648c87506b2636d8c": {
   "created_at": "2026-10-18T23:30:35.727656Z",
   "first_seen": "2026-11-14T13:31:33Z",
@@ -1360,10 +1370,20 @@
   "created_at": "2026-08-07T19:09:52.255294Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-04 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "9de61310d26efeebc8a4e64e22bfbb34f549848c7ba7488f441a3084fa17d388",
   "slug": "will-the-democratic-party-candidate-win-the-2026-co-04-house-election-by-0-3"
+ },
+ "0xd3fabd3bc2cb81c1d29088b6aa9a338213fc373d9f036f483e426a16a0933c8c": {
+  "created_at": "2026-09-27T07:00:38.304568Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "241b93abdfa547611a153ef52c1c5dfda2247046b653cc569e177cc423e499c5",
+  "slug": "lal-ray-bil-2026-10-10-first-half-total-3pt5"
  },
  "0xd4e49b3f60c6702b7a1ebaa2aa0ba8ef953296f46f4d3cafb01e04b9c9999a8c": {
   "created_at": "2026-01-29T19:18:53.607941Z",

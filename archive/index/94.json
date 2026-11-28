@@ -8,6 +8,15 @@
   "sha256": "c5b21b34b7056bfe0921defa2b98e4ea225ea53760c3f962a365d28dc622a043",
   "slug": "f1-abu-dhabi-grand-prix-driver-pole-position-alonso-2026-12-05"
  },
+ "0x04051e8be77e3f997e024db1a695a7b641bb410c5a4138172339bb5aed18e594": {
+  "created_at": "2026-09-27T07:00:39.413567Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid O/U 5.5",
+  "revisions": 1,
+  "sha256": "72a6d705e2b9369a3dfc806bd1a14a290883d29cc9638fae9568753fb1d53459",
+  "slug": "lal-ray-bil-2026-10-10-team-total-home-5pt5"
+ },
  "0x04e8e3b1978375e0d0e902ff2276e31fb58ad98bb09ab405bc0ad370e16df394": {
   "created_at": "2026-10-13T19:48:12.158502Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -113,6 +122,7 @@
   "created_at": "2026-11-18T18:17:17.812768Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Cincinnati Reds?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -305,6 +315,15 @@
   "revisions": 1,
   "sha256": "d77ddf2b32e8b59f0fdfe23b54216b103081d47e50a33b70b204511a9d13935f",
   "slug": "nba-2026-27-worst-regular-season-record-atlanta-hawks"
+ },
+ "0x21b7e7482f107432a5d30fd4ddf5a462b3a9526e71b311eaf2ee3014acb66694": {
+  "created_at": "2026-09-27T06:34:07.64645Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 12.5 Total Corners",
+  "revisions": 1,
+  "sha256": "208781ca2cbdcd0b2a9b5fcd006204f5997403db53f4af7de5c94f214b132326",
+  "slug": "lal-ray-bil-2026-10-10-corners-total-12pt5"
  },
  "0x223681b01ad56e4c5439cd47a247acd103eb2523abd2b0c2ca562856bd47af94": {
   "created_at": "2026-09-08T16:55:47.716906Z",
@@ -829,6 +848,15 @@
   "sha256": "379b2ee7557065c04dbd4e2806b5190dbd3f94c032206f0e50b9495e5a03bc0f",
   "slug": "vtb-united-league-2027-champion-unics-kazan"
  },
+ "0x68cbee4997abc6422047727c234437e0136e606e1ea16ad260ebee8f65112094": {
+  "created_at": "2026-10-10T11:22:22.205922Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: 3+ assists",
+  "revisions": 1,
+  "sha256": "6370ea54ea92405571af009df82f876a0c06f3e0165f0eeda3ee43a3afb85b47",
+  "slug": "lal-ray-bil-2026-10-10-assists-roberto-navarro-90071726-gte3"
+ },
  "0x68fc8d466ddc10a1ae37b52642f36b93e413cf98ba5fe3947c242a9a727b2e94": {
   "created_at": "2025-12-04T00:59:22.953937Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1140,6 +1168,15 @@
   "revisions": 1,
   "sha256": "a7cd60844bd1bc9031fd2f02f1e8c3ebed2a78a3c67b93142b19e8bb6238f50b",
   "slug": "will-dominic-zvada-be-the-highest-scoring-k-of-the-2026-27-nfl-season-20260806224131980"
+ },
+ "0x97b59bd00c2d4ffc3c92fd0fdd56a76209bea1079355d120b6f1f85f818d7294": {
+  "created_at": "2026-10-02T12:59:08.51312Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "1st Half Exact Score: Rayo Vallecano de Madrid 2 - 1 Athletic Club?",
+  "revisions": 1,
+  "sha256": "a13aeed2be6458bb5bbbb8b955ff441d0c8dd96c575ffcb74c02257378c47dc4",
+  "slug": "lal-ray-bil-2026-10-10-first-half-exact-score-2-1"
  },
  "0x995bda64030a245d349b213ede74e723670fc07f1dc2bf652ada0844e90d0394": {
   "created_at": "2026-08-12T17:23:38.46285Z",
@@ -1620,6 +1657,15 @@
   "revisions": 1,
   "sha256": "86ceb3b75052d661856c223e5eedd1b2ec5af3ca16de30c4f357e231c62c36a1",
   "slug": "will-mixtape-win-best-game-direction-at-the-2026-game-awards-1785857784722"
+ },
+ "0xe3efa2cc56e59d43534619ff425b74384779cf6b44e2250320854593bf10b794": {
+  "created_at": "2026-10-10T11:22:08.867051Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 2+ goals",
+  "revisions": 1,
+  "sha256": "49c62e6e4e9e0f1cc2ce138f211ba775b71f0f43f556e29ae29ab5afdd028ca8",
+  "slug": "lal-ray-bil-2026-10-10-goals-sergio-camello-90073571-gte2"
  },
  "0xe529b451ef8d92b6fa927ce7ca765aa096628316603b344cac13ed1ff7b2e494": {
   "created_at": "2026-10-12T20:53:19.438111Z",

@@ -124,6 +124,7 @@
   "created_at": "2026-08-19T21:59:04.05668Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Toronto Raptors win the 2026 NBA Cup?",
   "revisions": 1,
   "sha256": "41274b2ef0fa15629dc646e2298647a518309c6b32950746e9b61dbe326fd640",
@@ -193,6 +194,15 @@
   "revisions": 1,
   "sha256": "932dd0721480dca8fc1432641a6c79b2b01634585ab3a9f9adbb4dd9f17d2a59",
   "slug": "kim-jong-un-visits-the-us-in-2026"
+ },
+ "0x1aab13739c2a3b69b27b2c86de470d3ffb98f24ce482a9549851ef7c7532bce4": {
+  "created_at": "2026-10-10T11:22:33.423064Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Ruiz de Galarreta: 3+ goals + assists",
+  "revisions": 1,
+  "sha256": "b4e97c9b5d560e79101947dd3664fadbea19ad12ef7dff2bff43b41846030f13",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-ruiz-de-galarreta-90041247-gte3"
  },
  "0x1abbdc59317e7d2b65165691c7c65a9d2659cc51a11aad35aee0fe6c06c53ce4": {
   "created_at": "2026-08-26T21:46:11.978844Z",
@@ -533,6 +543,15 @@
   "sha256": "17754d933c684ead3fa8756d42babef49e218e680f72870d4837dbaaa4f1e192",
   "slug": "ladd-mcconkey-1249pt5-receiving-yards-2026-27"
  },
+ "0x552347b0708337d84d35a66defb5c9923cdd0588ee0eeb1f0ad71416861327e4": {
+  "created_at": "2026-10-10T11:22:28.707071Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Unai L\u00f3pez: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "ec514fbb45e90136ca8b282846691e7c424c7148402d8d748164b9686af453c8",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-unai-lopez-90044723-gte2"
+ },
  "0x5581e5b1f8c4dbab5e0cbc399ec8cfee9ad4151cbb0c0b643bf02724c1fe3ee4": {
   "created_at": "2026-08-10T23:57:29.174754Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -801,6 +820,15 @@
   "sha256": "9290a92162150833ca95be8f2f7d8da1445215217d6182d94ac6882d9eef0f2d",
   "slug": "nba-2026-27-players-to-average-30-plus-ppg-jamal-murray"
  },
+ "0x7bb024c6cb89bda294639037d07a7a3db3f1611578110dc5db08a1fa7cecd2e4": {
+  "created_at": "2026-10-10T11:23:01.633729Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "86b5771d6dbf1dd2065ab6369b21deae8eeeb6fe18334c7cdb38056f5814134d",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-peio-canales-90125361-gte2"
+ },
  "0x804f9410d521da8b7c649c75c03917626ab85d6562ece4f72d46b8348b40e8e4": {
   "created_at": "2026-07-20T19:37:22.344958Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -980,6 +1008,7 @@
   "created_at": "2026-11-23T16:12:37.87946Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Copy have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1405,6 +1434,15 @@
   "revisions": 1,
   "sha256": "0823a75e3ee5776af16e0bf864087a7c3786e6de41533adb181b12eff36dcea4",
   "slug": "el2-col-pvl-2026-10-03-second-half-total-1pt5"
+ },
+ "0xd3ff6bdf64f88eb4ee00a182b390a32d2e08bb7e9f043c5e74234313a777fce4": {
+  "created_at": "2026-11-27T20:35:19.529813Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX's nameplate compute be above 2.45 GW at the end of 2026?",
+  "revisions": 1,
+  "sha256": "8bb50d26bcf6d0c35826c732ba51ce5695ca7eb65fbab316d663d843a455a2e3",
+  "slug": "spacex-q4-2026-nameplate-compute-above-2pt45gw"
  },
  "0xd54b28e91a38f8917985b1c79b382137c2696c12e035c7297c6d321cd7b239e4": {
   "created_at": "2026-08-10T23:56:22.328077Z",

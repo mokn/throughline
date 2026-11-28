@@ -3,6 +3,7 @@
   "created_at": "2026-07-24T15:53:23.138979Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Elizabeth Mar\u00eda del Rosario Le\u00f3n Chinchay win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -315,6 +316,15 @@
   "sha256": "a785d2ca4a209f8d16ae8de080899476995482bc660c8018fb225cbcb3f3ca66",
   "slug": "rashid-shaheed-699pt5-receiving-yards-2026-27"
  },
+ "0x2ed2b7bab6675e5e7c4c84db44001a6d90ed1aafb07cc5eba046df0f4e571dac": {
+  "created_at": "2026-09-27T07:00:39.743978Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 1.5",
+  "revisions": 1,
+  "sha256": "760d42249fdbfbae3ca4157338b4252083ef08a1f6818e4cfe734bf01e9f1b91",
+  "slug": "lal-ray-bil-2026-10-10-team-total-away-1pt5"
+ },
  "0x2ef67fd9f37fcf11ef2555baeb711747bcd2d7b8834778c968e77edfa3e48aac": {
   "created_at": "2026-09-27T20:09:42.919266Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -499,6 +509,15 @@
   "revisions": 1,
   "sha256": "5e3eca194a23403e6d8c7840686719a24d3b5d82ba906cb0ce9d56bf4f8a7859",
   "slug": "will-emma-myers-be-the-live-action-gwen-stacy"
+ },
+ "0x49fbfd0bf80ed14a9989968cb127d759de2ed5a0a5a54b578bac9227b82fbdac": {
+  "created_at": "2026-10-10T11:22:15.240761Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Pedro D\u00edaz: 2+ assists",
+  "revisions": 1,
+  "sha256": "eaa1d8c44be38d5acf3876dcd5fa295d3c102ea18a8643cd90cc818f51debd02",
+  "slug": "lal-ray-bil-2026-10-10-assists-pedro-diaz-90055269-gte2"
  },
  "0x4a76fbd4ced70ca0070569a8f7c12c5c73efe757bd2429e059f561d817dd6bac": {
   "created_at": "2026-08-23T17:44:19.903961Z",
@@ -858,6 +877,15 @@
   "revisions": 1,
   "sha256": "e856666fdf6897e1e64561e5a585033b58d079375e5418212f3c689d515892ad",
   "slug": "2026-soccer-peru-liga-1-winner-sporting-cristal"
+ },
+ "0x7ad9974bcb40b0a534e577646b0e437279d2d518fcc5d4744000a0fc3f7716ac": {
+  "created_at": "2026-11-27T22:07:00.109728Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Bilohirya by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "2e763b308980b35776e64a50881e0690f6d378d6720381b6f7e6ea011908d2ac",
+  "slug": "will-russia-capture-all-of-bilohirya-by-december-31-2026"
  },
  "0x7c132a64ee7f12f960aec0b78f65e17b3f85ec23928f80abc49fc592eb04d0ac": {
   "created_at": "2026-10-01T23:00:12.050088Z",
@@ -1297,6 +1325,7 @@
   "created_at": "2026-09-09T15:45:41.494818Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Vietnam win Group E at the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "0fecb8dbfdd2a1ddd09dcf403b6c8a64247a7ae8785ade4d8e899e1a22fc99d5",
@@ -1365,6 +1394,15 @@
   "revisions": 1,
   "sha256": "a160b85d166d502d1fe30f03f16c63b5bc092c43623335ae128cd268fa485d5a",
   "slug": "will-the-republican-party-candidate-win-the-2026-idaho-senate-election-by-20-25"
+ },
+ "0xc935ca24d56ea3570c4a5b7cade7319211f0f984997b748a41f7f0bddcfe0aac": {
+  "created_at": "2026-10-10T11:22:38.824223Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 5+ shots",
+  "revisions": 1,
+  "sha256": "3380ff46fc167a3d6c05d3b01230fe4c2cefd59b2cf6964b907aa1cc945f770c",
+  "slug": "lal-ray-bil-2026-10-10-shots-florian-lejeune-90043475-gte5"
  },
  "0xcad7e87d2a4f42318635f1c7a24f3cd2d2c7712f3e91ba865f0b8c6086916bac": {
   "created_at": "2026-08-11T18:50:29.13278Z",
@@ -1587,6 +1625,15 @@
   "sha256": "a80f57aeec0ccd1fb54928d81ed4fbed467fc387bb9c42d30ca4c3f0862565b7",
   "slug": "gtm-mix-mun-2026-10-03-corners-team-home-2pt5"
  },
+ "0xe2f7fd772be4e87cb3f7537460747ae20835ef02879802589c2d77873df4c5ac": {
+  "created_at": "2026-11-27T23:00:57.437553Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Micron (MU) close above $520 end of December?",
+  "revisions": 1,
+  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "slug": "mu-above-520-on-december-31-2026"
+ },
  "0xe3d80b030cac8f347c45c2bb2e40ba9345b41774fe6536676d667d4bbe9024ac": {
   "created_at": "2026-09-13T08:45:35.470229Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1726,6 +1773,15 @@
   "revisions": 1,
   "sha256": "7731b3e59d6053460ff31d00ef77968dcd081ddb06414c0cbd9e290977de49d6",
   "slug": "will-liz-truluck-qualify-for-the-2027-ppa-tour-finals"
+ },
+ "0xf05375b0cd816c08fb9d1b6d5240bfae66f1bea71a72e5330481332107af40ac": {
+  "created_at": "2026-09-27T07:00:42.328406Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: 2nd Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "8bcbe7bbcb53906150f33c58bbba867680a2b09e69ad1a3992f949ac9ceac9a7",
+  "slug": "lal-ray-bil-2026-10-10-second-half-total-3pt5"
  },
  "0xf0aa26f04c3531f407c1e2bf6790a9e7d5e63885d14f0c262b5dd7556d9baeac": {
   "created_at": "2025-11-12T18:42:14.202521Z",

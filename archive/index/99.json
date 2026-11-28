@@ -294,6 +294,15 @@
   "sha256": "5f61dd1142ae9cd5f12f73b8721fda86dd88c6dc8297715ea283901774b753c8",
   "slug": "will-lauren-james-win-the-2027-womens-ballon-dor"
  },
+ "0x2e51679354fbb4784f835a151e3201859e84b2d2f6408c37a78bdff04c7b4b99": {
+  "created_at": "2026-11-27T23:00:45.049279Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Netflix (NFLX) close above $100 end of December?",
+  "revisions": 1,
+  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "slug": "nflx-above-100-on-december-31-2026"
+ },
  "0x2ed858c7594d8b9e2bad10b0c465f86ccdbdeb16a9e9295331d52e719db09b99": {
   "created_at": "2026-09-14T14:50:18.891455Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -302,6 +311,15 @@
   "revisions": 1,
   "sha256": "27abafc7b456613501b64f01ab8bfc13de4feb71933a98b6f2d714223a6a26db",
   "slug": "will-the-next-governing-coalition-of-sweden-include-s-v"
+ },
+ "0x2ff3048824fc6cea19effd3bdd653914280c1c343c990a42f299808a3ba45099": {
+  "created_at": "2026-10-02T12:59:09.43686Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid to score first in the 1st half vs. Athletic Club?",
+  "revisions": 1,
+  "sha256": "fd3cb1ee32a60ff2840f9dd04ec78f8f84eb0e5475414ed9fad2c96037dad3d9",
+  "slug": "lal-ray-bil-2026-10-10-first-half-first-to-score-home"
  },
  "0x306ace7b3332c32f3accfa72932e10f1b3b4bfc05cbd269910bc7a8f9ff1b699": {
   "created_at": "2026-01-07T19:30:36.872345Z",
@@ -335,6 +353,7 @@
   "created_at": "2026-01-20T01:21:16.701213Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the NYSE choose a multichain setup?",
   "revisions": 1,
   "sha256": "ed488cf603008052c9a0fb85238b5793e514f092fa9398380a0483869ecec75f",
@@ -591,6 +610,7 @@
   "created_at": "2026-11-18T18:17:31.247775Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Toronto Blue Jays?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -787,6 +807,15 @@
   "revisions": 1,
   "sha256": "92f00a84b8e8f75bd9e98404818875a656b8a5f4723c9dcdec908912d8302bdd",
   "slug": "will-the-denver-nuggets-make-the-2027-nba-play-in-tournament-20260708212312773"
+ },
+ "0x6c032ff4d932118878d703d0414972062176320d64874d1d5111d30d13b51799": {
+  "created_at": "2026-10-10T11:22:50.582648Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 5+ shots",
+  "revisions": 1,
+  "sha256": "b08643537aba41de5623a38081a38f362eb007daec9eb3782d0eada220d4edb7",
+  "slug": "lal-ray-bil-2026-10-10-shots-yeray-alvarez-90029583-gte5"
  },
  "0x6c91b30093cbd4511be80d3d300fda0dd0afd20e71ef4c13110858ca466d9a99": {
   "created_at": "2026-10-14T12:40:43.233386Z",
@@ -1518,6 +1547,15 @@
   "revisions": 1,
   "sha256": "f43b851a9aa733924bda30adfd14903914a6924ccafaf2ef8394f75b64f006ea",
   "slug": "will-atletico-madrid-finish-in-the-top-2-of-the-2026-27-laliga-season"
+ },
+ "0xd6e064f4d2ec6d28826abdb8221bd94c80bf77f7f6f51418d69adac305453b99": {
+  "created_at": "2026-10-10T11:22:35.957995Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 1+ shots",
+  "revisions": 1,
+  "sha256": "1d206f74392a69ab88721000b231f7baf80f365a0bc631d8c5aed992800a5868",
+  "slug": "lal-ray-bil-2026-10-10-shots-sergio-camello-90073571-gte1"
  },
  "0xd7c51af28cc02464527101d78c6433b9c863d8de6850b97524c9c6a7fe301199": {
   "created_at": "2026-09-08T16:55:54.614048Z",

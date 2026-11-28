@@ -103,6 +103,7 @@
   "created_at": "2026-08-07T19:10:39.724433Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-05 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "93c0ef912889e53a004f9486430fb2a23aefa414de0ce55384d6ca0cf61a4d05",
@@ -210,6 +211,15 @@
   "revisions": 1,
   "sha256": "bbe7489c59af0ad13a661d71cbdf18ff5519bb9b91ec4afccced466be3473226",
   "slug": "will-kimi-k3pt1-pro-debut-at-a-score-of-at-least-1460-by-june-30-2027"
+ },
+ "0x245523932bb0ebb1ad153ecc8875c136903ecda613985672b230a7e096ff2197": {
+  "created_at": "2026-10-10T11:22:50.103539Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Yeray \u00c1lvarez: 2+ shots",
+  "revisions": 1,
+  "sha256": "456d3688538e6a32223743f1eb875e9ab5ad8f49230681b6465d7520083e5143",
+  "slug": "lal-ray-bil-2026-10-10-shots-yeray-alvarez-90029583-gte2"
  },
  "0x26f9956492fe504d06e193c0183dd18288fa98d964d85f39876cea2129e87997": {
   "created_at": "2026-07-29T19:31:54.124475Z",
@@ -458,6 +468,15 @@
   "revisions": 1,
   "sha256": "d22aea1bb87f805d5e89fb24968fb4d00a6ba60bf1000f14c424d557d3bee5da",
   "slug": "nba-players-to-be-traded-before-the-2027-trade-deadline-aaron-gordon"
+ },
+ "0x4697778108ab28fb5d91bdce82702aede6c90436c048c8388b05d4f4324a9997": {
+  "created_at": "2026-10-10T11:22:26.850413Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "4ba949457360341255399084a8628c3a33e25d14814190d65e758f2aa67c748d",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-adria-pedrosa-90069726-gte2"
  },
  "0x46c0b2cd9831781113019ef10d260541653a3bcba9a6290377aeba18610bf897": {
   "created_at": "2026-10-13T19:52:12.939261Z",
@@ -1138,6 +1157,15 @@
   "revisions": 1,
   "sha256": "cca76ff43a6c0983c651d7c6205507053933e96fc9b1a3c7ab82510d6fc980f7",
   "slug": "ukr1-dyn-liv-2026-08-02-exact-score-2-1"
+ },
+ "0xacdb8b9c0f9fd86c0e14db43a999565027497f5198d2fa8ceab3f296dd3e8b97": {
+  "created_at": "2026-10-10T11:22:20.505926Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 3+ assists",
+  "revisions": 1,
+  "sha256": "996419a175e90c967ddd3583e9f4ca909c7ec93e91ccf616ebf4a40f069c2e42",
+  "slug": "lal-ray-bil-2026-10-10-assists-peio-canales-90125361-gte3"
  },
  "0xad587263fd31c0a10113f2a27827d4850a116ac0b250fd1fb67da30982a1d197": {
   "created_at": "2026-10-10T19:00:27.131482Z",

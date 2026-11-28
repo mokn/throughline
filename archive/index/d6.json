@@ -443,6 +443,15 @@
   "sha256": "4b12624b04ce6c254233335104c25ada8328124b990aa8680093b9e5cef29984",
   "slug": "relay-fdv-above-800m-one-day-after-launch"
  },
+ "0x37e6948bc1c6592146118db241fdb96c080c932691fbeff823618c14f06344d6": {
+  "created_at": "2026-10-10T11:22:53.262913Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Path\u00e9 Ciss: 2+ shots on target",
+  "revisions": 1,
+  "sha256": "8357579f829f7c4d94c3d7ab5a7430d2e336af9f168cdb8c4997ca3808847389",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-pathe-ciss-90097661-gte2"
+ },
  "0x37ec5486b26017b861c04626bf418d71fe05573a44635e8f9412d76063e4d0d6": {
   "created_at": "2026-02-18T23:01:08.405004Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -507,6 +516,15 @@
   "revisions": 1,
   "sha256": "d367b97fa0476fb5edde9f2e4d0124da416050865764079ee0a73fe4d28b71c4",
   "slug": "will-gemini-hydrogen-debut-at-a-score-of-at-least-1500-by-june-30-2027"
+ },
+ "0x493ff31dee695ec9852ab0f69620eec049afdbd4239ea3ae89027e71ed9790d6": {
+  "created_at": "2026-10-10T11:22:38.309784Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Florian Lejeune: 3+ shots",
+  "revisions": 1,
+  "sha256": "daa387d385af5ea9e38fe10c17b83dd8ef53b9f16ab4cd374964a1af141aa70f",
+  "slug": "lal-ray-bil-2026-10-10-shots-florian-lejeune-90043475-gte3"
  },
  "0x4a665ceabb696d4361e49864ac97115a41d1770da2f51df0bd7d750afa8394d6": {
   "created_at": "2026-08-26T21:46:10.656269Z",
@@ -874,6 +892,15 @@
   "revisions": 1,
   "sha256": "718e292e11aeef06462f7d1a4eea8797e1bd87a42edd447b83284bb27b6e4654",
   "slug": "2027-soccer-ligue-1-runner-up-monaco"
+ },
+ "0x851ce5ac9a9cfb107b84a0ced709f37cd15c4bc63118b61126a34a558821ced6": {
+  "created_at": "2026-10-10T11:22:48.871692Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: 1+ shots",
+  "revisions": 1,
+  "sha256": "aead80e8eefbfe35f58e4242bf6b24e04b1981b50bd679436ea3b81c336e30ee",
+  "slug": "lal-ray-bil-2026-10-10-shots-roberto-navarro-90071726-gte1"
  },
  "0x89252b3f3df92d8c7331c1bee2d0be03d5975f906a389a81ef42ba1749b895d6": {
   "created_at": "2026-09-08T16:56:34.222753Z",
@@ -1309,6 +1336,15 @@
   "sha256": "afc95200c4a11320373c64e79c4c9352e343a69bfbb609c57edb19eebd8a726b",
   "slug": "will-nvidia-nvda-beat-q4-fy2027-quarterly-earnings"
  },
+ "0xc2f22fd048c4a27f1b0772527f72accbf111ccbc5bf65b792ffc9bf8d78288d6": {
+  "created_at": "2026-11-27T21:29:30.809712Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Kiwoom DRX win the LCK Cup 2027?",
+  "revisions": 1,
+  "sha256": "a16568d24c9211b93fdd55d117f9422774218670cad60cddd0554d491140b5da",
+  "slug": "will-kiwoom-drx-win-the-lck-cup-2027"
+ },
  "0xc3c1e65b7d5391b008743bc1892bdb7e8ebeec629513495056104f1e30b944d6": {
   "created_at": "2026-10-25T19:00:18.298219Z",
   "first_seen": "2026-11-17T15:59:42Z",
@@ -1426,6 +1462,7 @@
   "created_at": "2026-11-18T18:17:23.524263Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be Milwaukee Brewers?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",

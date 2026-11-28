@@ -1,4 +1,13 @@
 {
+ "0x01c2ff87097cfca796df80c97e79721838d78a766b013b230acabdf9d115a6a9": {
+  "created_at": "2026-11-27T23:00:34.963673Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $450 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-450-on-december-31-2026"
+ },
  "0x02bf2a4b55c98ded08f93b6242cf66f2488459bcf376a280e67b2048eaff33a9": {
   "created_at": "2026-08-04T18:39:58.032706Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -7,6 +16,15 @@
   "revisions": 1,
   "sha256": "70ee98a1f793a434182d9aad0958968b5ee039908dcaa9330ddb4313b5098a5f",
   "slug": "will-the-republican-party-candidate-win-the-2026-west-virginia-senate-election-by-0-10"
+ },
+ "0x041a21013b11c5a313df5cd26dd368e47e4c9b0f86bd2ae2cb0de5f0f2054fa9": {
+  "created_at": "2026-10-10T11:23:01.375236Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "81507652d8d2a0dbf45601cc156eb3a2c72763327904e555b31acd5517dc7f2e",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-peio-canales-90125361-gte1"
  },
  "0x057ae4e9489d46ac9308b3fe57fee4b33ef5127a27f603d089e8a181ee0bcca9": {
   "created_at": "2026-07-02T18:23:59.333574Z",
@@ -89,6 +107,15 @@
   "revisions": 1,
   "sha256": "754e6dbc81966872858c7f6ffa416f61c06dc9ec9769dbc20a0369cdab5eb2ec",
   "slug": "will-ederson-record-the-most-clean-sheets-in-the-2026-27-uefa-champions-league"
+ },
+ "0x0c82d6149816ccaede510ecea36b872eb0413f8d8692864d60503be41508d2a9": {
+  "created_at": "2026-10-10T11:22:09.151486Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 2+ goals",
+  "revisions": 1,
+  "sha256": "d207e514d2203f0d3cff8d371e16bc8a1a3c58e477ce003e79a918a5dff95656",
+  "slug": "lal-ray-bil-2026-10-10-goals-mujaid-sadick-90064230-gte2"
  },
  "0x11e32f45bb12ed5305f678be079dcab75fdfd6e5077b4e902a08632a392f4ea9": {
   "created_at": "2026-11-18T19:51:34.437802Z",
@@ -351,6 +378,15 @@
   "sha256": "805845482896243dbce7dc3a7f9bae8b7486509000729b6533897b82e8472584",
   "slug": "will-terem-moffi-nice-be-the-top-goalscorer-of-the-2026-27-ligue-1-season"
  },
+ "0x3aea7e02c5a700dcb6692f3efb1ffc74fe2d6e01f5bc8848880cef967ca5e2a9": {
+  "created_at": "2026-10-10T11:22:21.215759Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jes\u00fas Areso: 3+ assists",
+  "revisions": 1,
+  "sha256": "ae1ed66d8a707ca26c47519018607c96c1a21517ede09de807b0b92d36a10c36",
+  "slug": "lal-ray-bil-2026-10-10-assists-jesus-areso-90097010-gte3"
+ },
  "0x3c669a703ba93b0a22ba5a9fb0ad901aec4a9ae98d008cbdb3c1920b6f4a23a9": {
   "created_at": "2026-10-13T15:43:42.433737Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -465,6 +501,7 @@
   "created_at": "2026-02-06T22:57:18.36657Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Inter Miami CF win the 2026 MLS Cup?",
   "revisions": 1,
   "sha256": "d6f522c00936c03b8c2049913f0da00091a5d704ee163919a2dedc8c2e2a932c",
@@ -570,6 +607,24 @@
   "revisions": 1,
   "sha256": "1fdc92a20f9e9bb537b72d34ec4f616ee93041f908dd28cc1414391d44073daa",
   "slug": "will-fredrikstad-finish-13th-in-norway-eliteserien-2026"
+ },
+ "0x5b6f376077c2559d2341dcce379097b7921d4d0a42a0f26d06611a8a384fd8a9": {
+  "created_at": "2026-09-27T06:00:10.429581Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 3 - 2 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-3-2"
+ },
+ "0x5d414000d3b4bb71f39c9b137f7d3684a31ef574c2064eec054d370c2dc9a6a9": {
+  "created_at": "2026-10-10T11:22:45.88613Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Be\u00f1at Gerenabarrena: 4+ shots",
+  "revisions": 1,
+  "sha256": "251d36daacd3906a9b71fd1323b9ba1eb56a6fa98b0691fe72c98c348e14cfcf",
+  "slug": "lal-ray-bil-2026-10-10-shots-benat-gerenabarrena-90139946-gte4"
  },
  "0x5fa97ffbcf9a74c2129f2e76b30cf5adb8ee530f8e992e81efbd6bee28a8e0a9": {
   "created_at": "2026-07-24T01:47:37.444501Z",
@@ -930,6 +985,15 @@
   "sha256": "6a8fe4d12b5ef7ba13a07d4b3c599f4ab922435a0c8a7167c4a8f18df6bcfcbf",
   "slug": "will-the-republican-party-candidate-win-the-2026-tn-03-house-election-by-35-40"
  },
+ "0x9748ba397fdcf8169ae19b04afc23001343b0f102967518820e2c5f6c281bca9": {
+  "created_at": "2026-10-10T11:22:40.154774Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 1+ shots",
+  "revisions": 1,
+  "sha256": "45e9e3ce2db9262bd5d0b09d36d8c481215765165422d5b5429e116395a10662",
+  "slug": "lal-ray-bil-2026-10-10-shots-ivan-balliu-90039917-gte1"
+ },
  "0x979edca565ace6aec9b7cc88757b1e54ab297b6fe6e728af03acfa03651da6a9": {
   "created_at": "2026-08-21T17:33:59.788962Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1121,6 +1185,15 @@
   "revisions": 1,
   "sha256": "db8d10fa23aaa52fdbb1be5eff5b13d72f9c3f7478d3f7ca8c44658de7870ce5",
   "slug": "cj-stroud-3099pt5-passing-yards-2026-27"
+ },
+ "0xaf3f6a033e1e0de50ca1c83989a72bef2603d721ee2596c6316ec76a02911da9": {
+  "created_at": "2026-11-27T21:38:27.185821Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Kiwoom DRX win the LCK 2027 season playoffs?",
+  "revisions": 1,
+  "sha256": "fcc74e9ae13f8f75d63f8036dbdd23a745d73ea5f302fc2bef73624690c5a97a",
+  "slug": "will-kiwoom-drx-win-the-lck-2027-season-playoffs"
  },
  "0xafb936f2ff6d432072ae6b29a2e443311fc8201054371f75866c320ace642da9": {
   "created_at": "2026-10-02T23:00:11.186101Z",
@@ -1419,6 +1492,7 @@
   "created_at": "2026-09-25T23:28:20.111435Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nithya Raman win the 2026 Los Angeles mayoral election by at least 20%?",
   "revisions": 1,
   "sha256": "bbdbbfc9f5e519c2b053958873e3f72fb68cc72de1d517e32ef2973171aa8ef2",
@@ -1526,6 +1600,15 @@
   "revisions": 1,
   "sha256": "5a49eca46374a36e7eda94077481d3a3fba0b36aacdfceff890b0c2062157775",
   "slug": "will-the-highest-score-achieved-on-humanitys-last-exam-in-2026-be-75-or-higher-20260723190142926"
+ },
+ "0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9": {
+  "created_at": "2026-11-27T23:00:35.184184Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $460 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-460-on-december-31-2026"
  },
  "0xe63b4081dcc780237e1e9b6cb82c1ac835a77cc2cd56667a599d595f93d89ba9": {
   "created_at": "2026-11-03T17:41:56.884805Z",

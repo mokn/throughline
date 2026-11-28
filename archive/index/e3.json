@@ -206,6 +206,7 @@
   "created_at": "2026-10-31T11:30:44.070544Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Liam Lawson achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -287,6 +288,7 @@
   "created_at": "2026-08-10T15:43:01.80851Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 MN-01 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "5564e959909f17bf2822780ffd7c8877bc95ba6c1a2d4e978354bc16b22e91ba",
@@ -1003,6 +1005,7 @@
   "created_at": "2026-09-09T15:42:40.854085Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Iran win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -1475,6 +1478,15 @@
   "sha256": "28798256b520c60345f8686a0dcde2a0829d985993d597607de0bfd610d91be7",
   "slug": "el1-wim-ste-2026-10-03-corners-odd-even"
  },
+ "0xb44e27051a47ae9a87a273fd9bc80154c78cf469969547e25dcea48145ecdde3": {
+  "created_at": "2026-10-10T11:22:16.93602Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Adri\u00e0 Pedrosa: 1+ assists",
+  "revisions": 1,
+  "sha256": "f722c704e1f00791c373ef605850361f2395a0d79e51208d90da8345059c80d0",
+  "slug": "lal-ray-bil-2026-10-10-assists-adria-pedrosa-90069726-gte1"
+ },
  "0xbbdddd29c2a58cea7357d668ebbf9ba25994e9be5a7569e8efc508c9cc936de3": {
   "created_at": "2026-07-02T18:53:20.638181Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1558,6 +1570,15 @@
   "revisions": 1,
   "sha256": "dc057930c93edea9f8fb3d5a6795dd3588964cffdda91bd94430f7aac935c025",
   "slug": "will-the-republican-party-candidate-win-the-2026-fl-21-house-election-by-15-20"
+ },
+ "0xc33f25e679542539f5e99283eea90a6339e0267418c94575b1894f5f100e8fe3": {
+  "created_at": "2026-10-10T11:22:27.315086Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Iv\u00e1n Balliu: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "a1649fff067af72c291d5792a6f7164275751ce1e8bef7b5fa739e727adc21dd",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-ivan-balliu-90039917-gte2"
  },
  "0xc3cc8c352850766845e919573e2df9a44a59aa11e4d6e7aefedf3cd5d769f2e3": {
   "created_at": "2026-08-07T20:34:02.080036Z",
@@ -1708,6 +1729,15 @@
   "revisions": 1,
   "sha256": "af8420ee9cd9806a902491393be02d27ae1ec8cd208a0a9535fa7db18b7d4536",
   "slug": "will-space-exploration-technologies-market-capitalization-be-between-2pt00t-and-2pt30t-at-the-end-of-december-2026"
+ },
+ "0xddb987a6e263e5507b988dbd6748309b9b7223091657a0e0611d05619dcd04e3": {
+  "created_at": "2026-09-27T06:44:12.887612Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Athletic Club O/U 5.5 Corners",
+  "revisions": 1,
+  "sha256": "551209eab630a9943a304182fd01f2b015e6073bf2018518ad528011e1e6f688",
+  "slug": "lal-ray-bil-2026-10-10-corners-team-away-5pt5"
  },
  "0xddbb077e05577c80fe9ffc24d8c15c0357ae20dae7eb29de51c4728b4326e6e3": {
   "created_at": "2026-09-29T00:22:00.825054Z",
@@ -1874,6 +1904,15 @@
   "revisions": 1,
   "sha256": "e403d49a450deb48a8a8a76f021f4b2f4ef531ce854904a2f9c5c933ed7a144a",
   "slug": "will-borussia-dortmund-finish-second-in-ucl-league-phase"
+ },
+ "0xf279ff91d871772d5b96cf26d7fc54481e62735b89058af72c0ec577776858e3": {
+  "created_at": "2026-10-10T11:22:30.27828Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 2+ goals + assists",
+  "revisions": 1,
+  "sha256": "7e9d7e1b3e233df506a2f7ca5cb2bba9bc37a0f1edd29e93a71e77f563a557a4",
+  "slug": "lal-ray-bil-2026-10-10-goals-plus-assists-peio-canales-90125361-gte2"
  },
  "0xf2b1aebff5f5a64ed52322fcac3cddb5766d23d836bbe73998bf069f4b8d2fe3": {
   "created_at": "2026-05-27T18:03:37.092588Z",

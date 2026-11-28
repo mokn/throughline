@@ -564,6 +564,7 @@
   "created_at": "2026-11-18T18:17:12.007596Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Tarik Skubal's next team be Los Angeles Angels?",
   "revisions": 1,
   "sha256": "1eb2ded67548885b65d6555a26e0b6706900363b07d79aa71c27292e00345b38",
@@ -1604,6 +1605,15 @@
   "revisions": 1,
   "sha256": "a286e869df89c4dbdc6430fc06dbf0f84f8b47bd77150f77d98db0abffe6afd6",
   "slug": "will-cmat-win-best-new-artist-at-the-69th-annual-grammy-awards-20260805190947855"
+ },
+ "0xe504f84819d658023d6b1f707299db51e9940df1c2fd6dc3312a101a001b8f88": {
+  "created_at": "2026-10-10T11:23:06.432988Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Roberto Navarro: 1+ shots on target",
+  "revisions": 1,
+  "sha256": "292d56edb4e51f9a4adff64a853f03ff63cdc5f123467ded96bb58518534251f",
+  "slug": "lal-ray-bil-2026-10-10-shots-on-target-roberto-navarro-90071726-gte1"
  },
  "0xe5c6691a569db1e4d13caf4a41dc9589ef05ec7ab61c493a744d59cb780c7c88": {
   "created_at": "2026-05-19T18:11:17.272024Z",

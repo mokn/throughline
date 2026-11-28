@@ -382,6 +382,7 @@
   "created_at": "2026-10-31T11:30:41.102204Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Sergio Perez achieve the fastest lap in Practice 1 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
@@ -598,6 +599,15 @@
   "revisions": 1,
   "sha256": "c12e97d270acbc2685a5229e6f547ee877996549315cd83aa653ce4a5a586390",
   "slug": "will-spy-reach-790-in-november-2026"
+ },
+ "0x5bd6c2e8f11c44b04b9be79160b8828510956c2af18176526d5428dbb8702cce": {
+  "created_at": "2026-09-27T06:00:10.007973Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Exact Score: Rayo Vallecano de Madrid 4 - 0 Athletic Club?",
+  "revisions": 1,
+  "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
+  "slug": "lal-ray-bil-2026-10-10-exact-score-4-0"
  },
  "0x5c0c12699b2c2b57b6b8df583383c2b8c2667cea2fd0ab35d44865eb5cee53ce": {
   "created_at": "2026-08-11T18:49:04.873482Z",
@@ -1078,6 +1088,7 @@
   "created_at": "2026-08-18T14:57:25.56028Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Nthabiseng Tshivenga be the next mayor of Ekurhuleni?",
   "revisions": 1,
   "sha256": "482277ed0d1065d4256ae2a635889837e011e4d5dc12dcc2ee6b9c2cff7a0071",
@@ -1087,6 +1098,7 @@
   "created_at": "2026-11-23T16:12:21.233573Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will rincyq have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",

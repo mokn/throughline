@@ -207,6 +207,7 @@
   "created_at": "2026-08-07T19:09:31.55775Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-03 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "fa7860a19c7590b49f634a4d18e90c2cb02cd2bb05872d8d8747defb57efe231",
@@ -624,6 +625,7 @@
   "created_at": "2026-08-07T19:09:31.872805Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Republican Party candidate win the 2026 CO-03 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "fa7860a19c7590b49f634a4d18e90c2cb02cd2bb05872d8d8747defb57efe231",
@@ -704,6 +706,15 @@
   "sha256": "e145b46f389ecf02ac2e87a2df28e5cf10d7ccf7a070a1879d61121493708f8f",
   "slug": "democratic-trifecta-odds-hit-60-by-december-31"
  },
+ "0x77e14b2f35486d12798e75968b488ff5f68b5620b486e5068753d4f401e38716": {
+  "created_at": "2026-10-10T11:22:07.018855Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Be\u00f1at Gerenabarrena: Anytime Goalscorer",
+  "revisions": 1,
+  "sha256": "d02a026ee0547864790bca6ec87ea587e788ed991090fbafef46796c0c0498df",
+  "slug": "lal-ray-bil-2026-10-10-ags-benat-gerenabarrena-90139946"
+ },
  "0x781fb28b633fa2f9731d6c6a5350072e4642e6473980950c267296ffd078dd16": {
   "created_at": "2026-11-07T12:30:19.89492Z",
   "first_seen": "2026-11-07T13:00:35Z",
@@ -740,6 +751,15 @@
   "revisions": 1,
   "sha256": "64f19459789b4b3b175271f2112f07eb9d05aa980125e82829877e2a5e101a69",
   "slug": "will-jean-luc-melenchon-win-the-third-most-votes-in-the-first-round-of-the-2027-french-presidential-election"
+ },
+ "0x7995c8c0fd0ed280d62701c59c2814343127acb4e8818cbae2afc80132b1e316": {
+  "created_at": "2026-09-27T07:00:39.095856Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid vs. Athletic Club: Rayo Vallecano de Madrid O/U 3.5",
+  "revisions": 1,
+  "sha256": "04128f643e92369a71990b3f6e03c2c928e1be14dedb21c0e7da9425d860f09f",
+  "slug": "lal-ray-bil-2026-10-10-team-total-home-3pt5"
  },
  "0x7c36090daf3bf2a75bca1a9183a8ba56aa102c877e0b36e245757e719ae78f16": {
   "created_at": "2026-10-27T16:57:57.11432Z",
@@ -1132,6 +1152,7 @@
   "created_at": "2026-09-02T21:58:37.372161Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Western Michigan Broncos advance to the 2026 MAC Championship Game?",
   "revisions": 1,
   "sha256": "999043ac8aeabbbef3ed71c9e4cd52e3613a8bd54e28381f42504e51cc912e13",
@@ -1543,6 +1564,15 @@
   "sha256": "25b2cfd47ad1f00c7c72db1622fa628d8b2e7b6479fe0b68efb07caf71dbbbb9",
   "slug": "will-apex-be-the-pgl-major-singapore-2026-mvp"
  },
+ "0xe119d4ca291dad1165de9a2cea889f0b22481abd7300833d575df598824cc716": {
+  "created_at": "2026-11-27T23:00:05.0154Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Apple (AAPL) close above $410 end of December?",
+  "revisions": 1,
+  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "slug": "aapl-above-410-on-december-31-2026"
+ },
  "0xe13a5073976055c4cb76ed5e441522f8c3e1b758e0b45da722371c4af75c4e16": {
   "created_at": "2026-10-15T20:35:58.800549Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1757,10 +1787,20 @@
   "created_at": "2026-08-12T14:54:38.73811Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Florida State have more than 5.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
   "slug": "will-florida-state-have-more-than-5pt5-wins-during-the-2026-cfb-season-20260810194016901"
+ },
+ "0xf5217d1fcf26a086faedf4872906fc6dabbca60963d8f4e3edab3c6a8f008516": {
+  "created_at": "2026-10-10T11:22:36.459866Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Sergio Camello: 4+ shots",
+  "revisions": 1,
+  "sha256": "e58d0888da80e573155352ba0a65391d4b95dd24005808e9a86ab77fea384ddf",
+  "slug": "lal-ray-bil-2026-10-10-shots-sergio-camello-90073571-gte4"
  },
  "0xf622997170e8bf3cbe5b2012476b8e2cfcbd2b69065f71fc9cccc4deb3b11b16": {
   "created_at": "2026-09-02T19:31:06.301341Z",

@@ -592,6 +592,7 @@
   "created_at": "2026-08-07T19:10:52.557025Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-06 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "b4c8ecc68602a43aeeaab058adf531f84dca2596a2984613dcef598fd9370187",
@@ -661,6 +662,15 @@
   "revisions": 1,
   "sha256": "a160b85d166d502d1fe30f03f16c63b5bc092c43623335ae128cd268fa485d5a",
   "slug": "will-the-republican-party-candidate-win-the-2026-idaho-senate-election-by-30-35"
+ },
+ "0x73532a9f0563b2b9b5383a7aaf85bf90727188d87290a4cc50bf1c8cf4efcca7": {
+  "created_at": "2026-10-10T11:22:12.152085Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Peio Canales: 3+ goals",
+  "revisions": 1,
+  "sha256": "9e6946e44516f9a23a7958122f5aa4b68d51209ae8ac5087b3c35988aabbcea2",
+  "slug": "lal-ray-bil-2026-10-10-goals-peio-canales-90125361-gte3"
  },
  "0x750a6a9509734262b9c97f78e3be12e614af096cc59e62506268ddae7b0aa1a7": {
   "created_at": "2026-03-26T00:58:41.793683Z",
@@ -843,6 +853,7 @@
   "created_at": "2026-11-23T22:23:43.879456Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will 100 Thieves go 3-2 in Stage 1 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "9f15992409677ff8dbdfa1e34b3e4ce2911d040a9c9274c42046435de9273b70",
@@ -1463,6 +1474,15 @@
   "revisions": 1,
   "sha256": "16c55733d0c2ce0fc3b6b92256dca445d6a1f8c9431088fba5579984ef74b4c5",
   "slug": "will-one-nation-win-the-third-most-seats-in-the-next-new-south-wales-state-election"
+ },
+ "0xe3dc2967cc441fff9e8f1c1289c4ca64b559a020d6ee4ff9dc4dd42f4c5f2ea7": {
+  "created_at": "2026-11-27T19:01:01.964297Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Nathan Fielder rank in Google\u2019s Top 5 Most Searched People in the US of 2026?",
+  "revisions": 1,
+  "sha256": "5a79542448a85a7790b055b8f9be8661e15668b167003a441f9c6362a06cf3d4",
+  "slug": "will-nathan-fielder-rank-in-googles-top-5-most-searched-people-of-2026-us"
  },
  "0xe4c45ab4a15617c3934fee54234b96cbfb86224813a8a2b997a87c6f3c6d83a7": {
   "created_at": "2026-08-28T05:57:32.294853Z",

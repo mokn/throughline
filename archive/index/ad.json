@@ -17,6 +17,15 @@
   "sha256": "ad360234c4c2300ba69cf6fc446e372fad519723df9551793341e81980f8d5b1",
   "slug": "will-felix-protocol-launch-a-token-by-march-31-2027"
  },
+ "0x04d619d5e101171bfdda6aa6a0005a25027b46af58594a12dbc0354db565e8ad": {
+  "created_at": "2026-11-27T21:10:03.624705Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will the next Claude Opus model (5.6+) debut at a score of at least 1545 by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "90941f03a84b26a527f85e09e89e8b78a515e5c3cdf323715b45ff7febf62a18",
+  "slug": "will-the-next-claude-opus-model-5pt6-debut-at-a-score-of-at-least-1545"
+ },
  "0x05942cac2832c3d9ea302ee36121fd15b6d1ff2f3c2982cf8faa2c832bd653ad": {
   "created_at": "2026-08-10T15:43:10.285463Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -270,6 +279,7 @@
   "created_at": "2026-10-13T15:55:51.251104Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Philadelphia 76ers reach the 2026 NBA Cup Knockout Rounds?",
   "revisions": 1,
   "sha256": "700ffbdf0224e505b2dd245ab3b22dc708562177b0d1a6f07b56c8156f9c6c27",
@@ -551,6 +561,15 @@
   "revisions": 1,
   "sha256": "cfc64e188beb72f6781e90cd3c4579850fbbb483c8263e85c2e1a48369a216f8",
   "slug": "will-denis-villeneuve-dune-part-three-win-best-director-at-the-84th-golden-globes"
+ },
+ "0x4680d1265a312a87ad127f05335b9c0256dbe78e2f5efbe1830693d16b47f7ad": {
+  "created_at": "2026-11-27T23:01:06.112551Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will SpaceX (SPCX) close above $190 end of December?",
+  "revisions": 1,
+  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "slug": "spcx-above-190-on-december-31-2026"
  },
  "0x47c00bed87e4377d296a04c2e21599f67524c75ed780c5d8e16b70f56ff415ad": {
   "created_at": "2026-09-09T02:44:18.136356Z",
@@ -873,6 +892,15 @@
   "sha256": "21436943e718a5b5363cd4600bd2fbde1aef544b7cb6c258a4fc4a96f24b693b",
   "slug": "will-pan-win-the-most-seats-in-the-2027-durango-congress-election"
  },
+ "0x6ff28935f9d39ad394a9bc1b315df53c32eff9dcda05c21bae1888fb14b96dad": {
+  "created_at": "2026-10-10T11:22:37.676274Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Mujaid Sadick: 5+ shots",
+  "revisions": 1,
+  "sha256": "d1b70e0cf534a452b88d64becd091bc2b0d2280bff858691d93664b015e2ffa5",
+  "slug": "lal-ray-bil-2026-10-10-shots-mujaid-sadick-90064230-gte5"
+ },
  "0x7324ac9a43eb13f623b5b3a72d6de036ffe36c2988506feefaf5326f34aecead": {
   "created_at": "2026-08-24T16:36:14.633707Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -881,6 +909,15 @@
   "revisions": 1,
   "sha256": "52f78363aecdc8829fee6ae52c480c8c290daf595d80ce3c89544b687f04dfd8",
   "slug": "will-maritimo-finish-15th-in-primeira-liga-2026-27"
+ },
+ "0x73338670828d521f38622445e8151117bc59896ff1f0c7eaf87f453e84ea13ad": {
+  "created_at": "2026-09-27T06:00:08.323575Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Rayo Vallecano de Madrid to win the second half?",
+  "revisions": 1,
+  "sha256": "f81f966c045f5672c854d628fd12794b430df92783a86c2f0f156868ef73b959",
+  "slug": "lal-ray-bil-2026-10-10-second-half-result-home"
  },
  "0x7449d191c4d518b7a32f61c93e982a7fc680fb71922b9ea8825a0275d85356ad": {
   "created_at": "2026-06-29T19:31:57.007077Z",
@@ -931,6 +968,7 @@
   "created_at": "2026-08-07T19:11:51.130056Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will the Democratic Party candidate win the 2026 CO-08 House election by 9%-12%?",
   "revisions": 1,
   "sha256": "527f9d527d47caae8cf03e32df010841c60fd2c5c6cd9dacef9f90bb87633195",
@@ -1249,6 +1287,15 @@
   "sha256": "8084705a0cb67f1d16096007b40285d108439e387a695c4dd67ead5b44a04e25",
   "slug": "will-the-republican-party-candidate-win-the-2026-nc-11-house-election-by-6-9"
  },
+ "0xb4b118a7e7a65cd88d99cb5ebcf1ec742a1cf1452e876e1550dec8b9df2117ad": {
+  "created_at": "2026-11-27T17:47:32.417773Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Another NATO Article 4 invocation by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "601789196c84ba846c723805336a29ae87a167d2ca95c6ebe9a972416263efbc",
+  "slug": "another-nato-article-4-invocation-by-june-30-2027"
+ },
  "0xb4e0348d3da0c2b6f921349d22de337d16a970f8764d37ad5f5e1afe06de89ad": {
   "created_at": "2026-08-11T19:10:44.94672Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1405,6 +1452,15 @@
   "revisions": 1,
   "sha256": "5fee3b5a261d7c7c8a3b3ada544afdd53f86e111cbd20a46c4ffcb54f61cb646",
   "slug": "f1-las-vegas-grand-prix-practice-3-fastest-lap-yuki-tsunoda-2026-11-20"
+ },
+ "0xd27cdf24b8c5e5dac693b24319001e829d8229c2b9c89af3ff10c3635ebe86ad": {
+  "created_at": "2026-10-10T11:22:18.451554Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Jorge de Frutos: 2+ assists",
+  "revisions": 1,
+  "sha256": "a8e04c1015dee864b65f5a88b389b09d9e6bae6638c02d7166cc833b02c17e66",
+  "slug": "lal-ray-bil-2026-10-10-assists-jorge-de-frutos-90083618-gte2"
  },
  "0xd4d5a24fab10c3452d6b1b21610d810672456ec80946d609a1a8c3491bb431ad": {
   "created_at": "2026-10-21T23:30:12.527952Z",

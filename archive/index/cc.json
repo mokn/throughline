@@ -388,6 +388,15 @@
   "sha256": "a63efa90989eda7e17873a6d515fb33703b306dbbdcbeccf8378959252525ce9",
   "slug": "george-pickens-1399pt5-receiving-yards-2026-27"
  },
+ "0x34f496e258b48a5b9dda34c4f771c1272bb87f482837ace1cfd6e010d676b3cc": {
+  "created_at": "2026-11-27T23:00:19.900358Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Google (GOOGL) close above $230 end of December?",
+  "revisions": 1,
+  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "slug": "googl-above-230-on-december-31-2026"
+ },
  "0x3606e8b57bb9a7c3162d654e4decd99106fbc67f2225f9bac8cf05ee48414acc": {
   "created_at": "2026-08-05T18:49:27.632222Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -922,6 +931,7 @@
   "created_at": "2026-09-09T15:42:43.582822Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Yemen win the 2027 AFC Asian Cup?",
   "revisions": 1,
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
@@ -1146,6 +1156,7 @@
   "created_at": "2026-11-23T16:12:53.366512Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Yatoro have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1288,6 +1299,15 @@
   "revisions": 1,
   "sha256": "20033560e3d802d225da65ec3dea2af6a51624ed5dba037248fd7816d52ed598",
   "slug": "will-nick-marsh-be-the-2026-d1-receiving-tds-leader"
+ },
+ "0xce561de04b574d13296f9e2b2d0ef16207de3b997ef0700c93e95937d3ab71cc": {
+  "created_at": "2026-11-27T22:06:45.155296Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Krasnoyarske by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "64d2f67884e2765f75c9fe5692310dcf05f6644dc1a78d358ffbebe0b3d803b4",
+  "slug": "will-russia-capture-all-of-krasnoyarske-by-march-31-2027"
  },
  "0xcff9fa4e53ceeeb4eab402939d1d8d5b3c8b511680450d19ced7d46c84832acc": {
   "created_at": "2026-08-05T10:54:42.905576Z",
@@ -1464,6 +1484,15 @@
   "revisions": 1,
   "sha256": "853dd1d0f31747193bc1f8835233b806c8a57d4b459dca8cc8cb0f45d6f0528b",
   "slug": "will-trump-pardon-richard-nixon-by-december-31"
+ },
+ "0xf031267817897ab98e70476870b8cf352e40dbc9c635ebcd646f8de2c44c12cc": {
+  "created_at": "2026-11-27T23:00:45.500139Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Netflix (NFLX) close above $120 end of December?",
+  "revisions": 1,
+  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "slug": "nflx-above-120-on-december-31-2026"
  },
  "0xf1ef7f353b9f74dbfdd4dcb6a081f47809e10af1ba0638c218e5f83716b9e9cc": {
   "created_at": "2026-11-03T21:32:32.459599Z",

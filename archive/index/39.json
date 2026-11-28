@@ -215,6 +215,7 @@
   "created_at": "2026-07-24T15:53:25.186684Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Samir Frank Quispe Caballero win the next Lima mayoral elections?",
   "revisions": 1,
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
@@ -264,6 +265,15 @@
   "revisions": 1,
   "sha256": "32d85d3df19bfe913dab5362d8eeabc4e437a48a9afb6576f9e524813b6c0034",
   "slug": "will-hapoel-beer-sheva-score-the-most-goals-in-the-uel-league-phase"
+ },
+ "0x2541830d6a9dee3e43f2005915bfb420fce19a51208c4b5cf58baae946644039": {
+  "created_at": "2026-11-27T23:00:33.224134Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Tesla (TSLA) close above $380 end of December?",
+  "revisions": 1,
+  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "slug": "tsla-above-380-on-december-31-2026"
  },
  "0x282ce6c97ce923e33bbe05eaa72d64d1fa9179e72f7a6de7cc30840106d5fb39": {
   "created_at": "2026-07-02T18:53:18.398659Z",
@@ -374,6 +384,15 @@
   "revisions": 1,
   "sha256": "99ba3609f4f45c52643f9a23c3ebb62a19311be84b3b3d4ea31866f624f38d8b",
   "slug": "el2-wal-cra-2026-10-03-first-to-score-away"
+ },
+ "0x3583d7a826f81b658562b2223f450a7b9126a79fa5f2f03ba5984409909ac539": {
+  "created_at": "2026-09-27T07:00:34.895165Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Spread: Rayo Vallecano de Madrid (-2.5)",
+  "revisions": 1,
+  "sha256": "88713db6689e8c4a3e019c9c786374c6d5cc0f17dc6c1c4be8fb281b5690bc67",
+  "slug": "lal-ray-bil-2026-10-10-spread-home-2pt5"
  },
  "0x362d156da5ac7f99aaad21b8dde3f8a02f7f82d1aacbab858734250fd3194739": {
   "created_at": "2026-08-24T16:41:01.491155Z",
@@ -1554,6 +1573,7 @@
   "created_at": "2026-11-18T18:17:29.019876Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-11-28T15:31:03Z",
   "question": "Will Teruaki Sato's next team be St. Louis Cardinals?",
   "revisions": 1,
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
@@ -1680,5 +1700,14 @@
   "revisions": 1,
   "sha256": "9cea4e0ec5218518b20c7156e24f68cb3ea836b094df8f49b2d8743c4e8d27de",
   "slug": "will-new-york-use-a-new-congressional-map-for-the-2026-united-states-midterm-elections"
+ },
+ "0xff70263ecb925f02e7d1f886c347da15e5c3907d0e053eff2f1eab3a3d7e5a39": {
+  "created_at": "2026-11-27T22:06:32.830909Z",
+  "first_seen": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-11-28T15:31:03Z",
+  "question": "Will Russia capture all of Krasnopodillya by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "1fc498c93faae47623c42a84a2e2e62b4eebb63bb8d0ef1e098fda6c15493bad",
+  "slug": "will-russia-capture-all-of-krasnopodillya-by-march-31-2027"
  }
 }
