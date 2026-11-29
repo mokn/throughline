@@ -194,6 +194,24 @@
   "sha256": "1458563aa4152c2f3071b7bcbae04151175fb41cecc803ace023c8e65779e8dc",
   "slug": "will-clarissa-be-nominated-for-best-casting-at-the-99th-academy-awards-20261013180153422"
  },
+ "0x1d91faff10a37ccb41fe37ba616b949a51165482e648e01c9376257eaa84b9f4": {
+  "created_at": "2026-11-28T21:48:17.351559Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) be released between January 4 and January 10, 2027?",
+  "revisions": 1,
+  "sha256": "5c2f9738ac0b68d1bab528fb3d58dae46abd0621a9b1f014315d6e0b325cce89",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-be-released-between-january-4-and-january-10-2027"
+ },
+ "0x1e20016206546dff46b98adfe02e7dd945c29063aa3dd7be83b21d56484ba1f4": {
+  "created_at": "2026-11-28T21:49:14.64487Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Colette Kress announced resignation or removal by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "120773d987acc609b2b0a974bfd4b83b51f36c1a971f68edb7fa0d9611468a4c",
+  "slug": "colette-kress-announced-resignation-or-removal-by-december-31-2027"
+ },
  "0x1e30b7009065e3fab1655fe0f4ac80d20be8f1171e16382e40b56a9f085cb8f4": {
   "created_at": "2026-11-24T05:00:03.835815Z",
   "first_seen": "2026-11-24T17:44:50Z",
@@ -700,6 +718,7 @@
   "created_at": "2026-08-12T14:48:32.283467Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Arizona State have more than 6.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",

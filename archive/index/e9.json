@@ -876,6 +876,7 @@
   "created_at": "2026-10-31T11:30:12.836223Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Charles Leclerc get pole position at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "6715815be2b96b04b74abcf5ee54adb9eb86210b63181fa726edce22c47f65bc",
@@ -1220,6 +1221,15 @@
   "revisions": 1,
   "sha256": "45d0e3782c446d32add909d78977bec294475dbd0396f79e2c8ccc8f6f3c3fa6",
   "slug": "will-israel-katz-be-the-next-prime-minister-of-israel"
+ },
+ "0xb34830677320cd2a0ecce0bdb4173c485462e94eb7831308782338cd3153cee9": {
+  "created_at": "2026-11-28T21:49:13.956758Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Colette Kress announced resignation or removal by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "120773d987acc609b2b0a974bfd4b83b51f36c1a971f68edb7fa0d9611468a4c",
+  "slug": "colette-kress-announced-resignation-or-removal-by-june-30-2027"
  },
  "0xb3dd9d2ac3e802fb87f8fb041f35286428424a217866b87840ce663f5ee26ce9": {
   "created_at": "2026-11-19T22:59:58.255872Z",

@@ -140,6 +140,7 @@
   "created_at": "2026-08-14T12:50:06.546004Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Johnny Chiang win the next Taichung Mayor election?",
   "revisions": 1,
   "sha256": "6893dbaf60f52d5db70fc487d6271c0be02d795ad16ac0858b14b9ea27182216",
@@ -465,6 +466,15 @@
   "revisions": 1,
   "sha256": "24169f8b0fce02e957e20bbb88ba46424831c478b6b6751f3bc96f2ccfbb5cda",
   "slug": "will-ivn-archivaldo-guzmn-salazar-be-arrested-in-2026"
+ },
+ "0x3c290a3a439644c06ab833bad080763ac8a4a54f9ca71c02ca044ad3ac161476": {
+  "created_at": "2026-11-28T21:55:47.121566Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will a 1+ Year Enrichment Moratorium be in a US-Iran deal before 2028?",
+  "revisions": 1,
+  "sha256": "98101728b29aebe64af9651ba505c36e17fcb9021a9d0bdc75db6ce23d56cc34",
+  "slug": "will-a-1-year-enrichment-moratorium-be-in-a-us-iran-deal-before-2028"
  },
  "0x3ecdfc8aae2d864095e0646cd4cfcc4438884687ec75080530bafc238d678876": {
   "created_at": "2026-07-20T19:25:24.186222Z",

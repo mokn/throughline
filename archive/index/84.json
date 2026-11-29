@@ -927,6 +927,7 @@
   "created_at": "2026-10-31T11:30:14.493273Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Oliver Bearman get pole position at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "6715815be2b96b04b74abcf5ee54adb9eb86210b63181fa726edce22c47f65bc",
@@ -1560,6 +1561,15 @@
   "sha256": "d0aaf65b8eb522999ea92fd10d22edc1e43ba6504fdbdb1fc46157c16cc4fa4d",
   "slug": "will-konyaspor-finish-15th-in-super-lig-2026-27"
  },
+ "0xd071e41804e114c5d690f206a682697f65a7fc7e4068bb4eebb8f5ca71d04784": {
+  "created_at": "2026-11-28T21:48:18.273984Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) be released between January 18 and January 24, 2027?",
+  "revisions": 1,
+  "sha256": "5c2f9738ac0b68d1bab528fb3d58dae46abd0621a9b1f014315d6e0b325cce89",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-be-released-between-january-18-and-january-24-2027"
+ },
  "0xd0d256d5a55bd287ea641fb47c1f2d18a2de8dc7d60a919a05c8ce47c2b61984": {
   "created_at": "2026-07-31T22:42:24.645696Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1797,6 +1807,15 @@
   "revisions": 1,
   "sha256": "3d9f4e83f2c7b83c0050f96f5513cc9bfd78ca24f1dbe0f4fdd6f98fad930d49",
   "slug": "will-tokyo-verdy-be-relegated-from-japan-j-league-2026-27"
+ },
+ "0xea6a597a30c145b85291dc437b79111e77b6fa66d2347f377524cdcc4e87ba84": {
+  "created_at": "2026-11-28T21:46:58.550962Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) debut at a score of at least 1490 by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "0b53e9a8276f2f98591888c16f3032a28e8f337d49b9e56597857cc6dcf1a3cc",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-debut-at-a-score-of-at-least-1490-by-june-30-2027"
  },
  "0xebcc1d63b4dd44a8a447a91143f2162ba8da41fb5e2af6dca9f425418e333d84": {
   "created_at": "2026-08-17T21:27:21.048356Z",

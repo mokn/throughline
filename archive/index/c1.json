@@ -1079,6 +1079,7 @@
   "created_at": "2026-09-02T21:58:07.225668Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Iowa Hawkeyes advance to the 2026 Big Ten Championship Game?",
   "revisions": 1,
   "sha256": "fd4c7e8ceedd980d34926e9e21652b32ffb8583154f3bbd149a27f1f589e512c",
@@ -1125,6 +1126,7 @@
   "created_at": "2026-07-31T21:51:49.982737Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Army Black Knights Win the 2026 American Conference?",
   "revisions": 1,
   "sha256": "345dd400340212ad1ddda839a7a40e3aa52b2c53e748726546ccee092a446a19",
@@ -1588,6 +1590,15 @@
   "revisions": 1,
   "sha256": "ef697cce15ffd241ee78cd15bc4a5746afea01d707e8942bf8d6bf8338be9966",
   "slug": "will-mike-vrabel-be-the-next-head-coach-fired-2026-27"
+ },
+ "0xd03ef62b8928311849a5fc7db8817ed46858ad4bbf95b29466a986cf3ceb8ec1": {
+  "created_at": "2026-11-28T21:47:40.919468Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "c8a05cd4c5b5e150a7b99cf7d5c53f08b2c947c4c356dbb1c2cb3d840bff6f51",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027"
  },
  "0xd157aab7653a011506f25556f6eb55cb5f6eee3b80102253f9bc48d28131e8c1": {
   "created_at": "2026-08-12T17:19:45.777244Z",

@@ -223,6 +223,15 @@
   "sha256": "33739024c74c5827c4bdd45b81eb7be05220ddf5459b8693417485289f565a4b",
   "slug": "will-croatia-be-the-jury-winner-in-the-eurovision-2027-grand-final"
  },
+ "0x24b788e6c1b920690c0a9e8cb3431a056349377bff135b0265d0b37531202692": {
+  "created_at": "2026-11-28T21:54:30.508464Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will Russia capture the Ukrposhta Post Office in Kostyantynivka by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "b52360a1e38398d2eb0215d9ca946251ac9463ad5cd23861e45aa7da2314b6bf",
+  "slug": "will-russia-capture-the-ukrposhta-post-office-in-kostyantynivka-by-march-31-2027"
+ },
  "0x25766cc90022f89b7e928e837a46fef3afc0a36773ef6e6780e2ab792cc41c92": {
   "created_at": "2026-11-23T16:32:45.535549Z",
   "first_seen": "2026-11-23T18:08:26Z",
@@ -935,6 +944,7 @@
   "created_at": "2026-09-02T21:58:41.258729Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Georgia Southern Eagles advance to the 2026 Sun Belt Championship Game?",
   "revisions": 1,
   "sha256": "78b24eb42d21ffefeb4ea00c712a17830ae06b8c8a0bc258d1f0140f82a20d23",

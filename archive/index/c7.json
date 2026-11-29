@@ -904,6 +904,7 @@
   "created_at": "2026-11-23T16:32:37.628897Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Lynn Vision qualify to the Playoffs at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "f020d664bb54e3af5de4a18c2decce3975a8e44c4ebaec671741ee74a523f163",
@@ -1015,6 +1016,7 @@
   "created_at": "2026-10-31T11:30:53.682566Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Kimi Antonelli achieve the fastest lap in Practice 3 at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "be0b4a24b1554279bd6b42d548a10e6ea839a313520bcf96d3d1995efc2db85d",
@@ -1042,6 +1044,7 @@
   "created_at": "2026-08-12T14:56:16.885265Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will LSU have more than 6.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
@@ -1267,6 +1270,15 @@
   "revisions": 1,
   "sha256": "9e279bd1d01b6b8c11b8cae876c9d032e97bcd808c82a48af56b00c7bed9a24c",
   "slug": "es2-gra-cdt-2026-11-07-team-total-away-3pt5"
+ },
+ "0xbda3a4da98eb1ade3da11c58894b8a1c58d479b0dadfba672db382a6783491c7": {
+  "created_at": "2026-11-28T21:48:30.644477Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) be released on December 29, 2026?",
+  "revisions": 1,
+  "sha256": "5c2f9738ac0b68d1bab528fb3d58dae46abd0621a9b1f014315d6e0b325cce89",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-be-released-on-december-29-2026"
  },
  "0xbf5d3bd26bbe251d1833ae672a22af9ca9639d712a02f6900eeaa7cc7f5c80c7": {
   "created_at": "2026-10-18T23:30:34.963628Z",

@@ -300,6 +300,15 @@
   "sha256": "b1672b61e3ef957d29baa256788d5156ff0a8e752aae3e61123e3f90e3283ae9",
   "slug": "will-the-new-york-giants-make-the-2027-nfl-playoffs"
  },
+ "0x254db5ade9b80890c2ee05b45706ff207e23458fc8b4bb13972f9cb7ed0570b9": {
+  "created_at": "2026-11-28T21:46:57.365444Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will the next Claude Sonnet model (5.6+) debut at a score of at least 1450 by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "0b53e9a8276f2f98591888c16f3032a28e8f337d49b9e56597857cc6dcf1a3cc",
+  "slug": "will-the-next-claude-sonnet-model-5pt6-debut-at-a-score-of-at-least-1450-by-june-30-2027"
+ },
  "0x2666b2c900cc0ed2c063ea1e0a0a7dac16ee4cc66de88f809d4ac68210aec5b9": {
   "created_at": "2026-09-09T19:44:38.562667Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1368,6 +1377,7 @@
   "created_at": "2026-08-28T19:43:45.753902Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Nashville SC win the 2026 MLS Eastern Conference?",
   "revisions": 1,
   "sha256": "eaf777950e049a2e80daac661f22587985e09b52d79dd38f53644ab7525d799c",

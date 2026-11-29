@@ -1111,6 +1111,15 @@
   "sha256": "da29d96ccccd91685879115e10bb340f67df70af1a3db1bd1c0529bda3121c4c",
   "slug": "will-the-mongolz-win-the-pgl-major-singapore-2026-1793811600000"
  },
+ "0x7fd52e13825eebe76fcf1d35ad7b9f6f4f0487c4b5deead49d927cfb3d0b3b04": {
+  "created_at": "2026-11-28T21:48:19.298464Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will there be no next Claude Sonnet model (5.6+) release by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c2f9738ac0b68d1bab528fb3d58dae46abd0621a9b1f014315d6e0b325cce89",
+  "slug": "will-there-be-no-next-claude-sonnet-model-5pt6-release-by-january-31-2027"
+ },
  "0x80204d78d53d2760e72a698fb355343b39f743a4ba43b4c769e4681b4a0bd504": {
   "created_at": "2026-11-23T03:02:04.827839Z",
   "first_seen": "2026-11-23T18:08:26Z",
@@ -1489,6 +1498,7 @@
   "created_at": "2026-08-12T17:18:18.311771Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Incheon United be runner-up in the 2026 K-League?",
   "revisions": 1,
   "sha256": "fd32c2f01d7bc3f9fdd0d859f746a3ed7e692373c9ef1a430d84dc884a6d96ca",

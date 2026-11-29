@@ -557,6 +557,7 @@
   "created_at": "2026-10-31T11:30:14.815708Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will George Russell get pole position at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "6715815be2b96b04b74abcf5ee54adb9eb86210b63181fa726edce22c47f65bc",
@@ -1400,6 +1401,15 @@
   "revisions": 1,
   "sha256": "0e371585787e2597b8903abfbbc1e6b1656eb9095a83b9967ced59d4949ba58b",
   "slug": "will-jose-maria-tapia-franco-win-the-2027-queretaro-governor-election-20260803173855626"
+ },
+ "0xc9419c5c0b34211a4cc14a77d8d2af9f9718724a1f90eaf1da2d7f4bb4c9797a": {
+  "created_at": "2026-11-28T21:55:48.265645Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will a \u22645% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal before 2028?",
+  "revisions": 1,
+  "sha256": "ca936cf3306270223ab25fb2977e952884fd5af4b00e97257aec22b5b2c158a0",
+  "slug": "will-a-5-uranium-enrichment-cap-1-year-be-in-a-us-iran-deal-before-2028"
  },
  "0xca760b8fd33609623e37498e18121285ab9c3fbe125c74bcfd872827d3f20e7a": {
   "created_at": "2026-09-04T19:49:14.248572Z",

@@ -349,6 +349,15 @@
   "sha256": "2ec1f89b619d89f02879be01e4c972cf776bc0167f89208a124515438710eb10",
   "slug": "will-ac-milan-finish-3rd-in-serie-a-2026-27"
  },
+ "0x3b19dec22e76c1dd2c95e5f433f368eae35fc6e31490c1200a9b9fb5b13b5698": {
+  "created_at": "2026-11-28T21:54:29.873497Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "Will Russia capture the Ukrposhta Post Office in Kostyantynivka by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "b52360a1e38398d2eb0215d9ca946251ac9463ad5cd23861e45aa7da2314b6bf",
+  "slug": "will-russia-capture-the-ukrposhta-post-office-in-kostyantynivka-by-december-31-2026"
+ },
  "0x3babe91f8d2fac44027f9ba7f0f1a59e61b72419828e6e517f96bbcf4e132498": {
   "created_at": "2025-10-09T23:26:01.349191Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -995,6 +1004,7 @@
   "created_at": "2026-08-12T15:02:42.924024Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will USC have more than 8.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",

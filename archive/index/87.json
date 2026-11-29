@@ -68,6 +68,7 @@
   "created_at": "2026-08-12T14:59:19.688163Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-29T15:33:28Z",
   "question": "Will Ohio State have more than 7.5 wins during the 2026 CFB season?",
   "revisions": 1,
   "sha256": "ab965a915401d9da99fdcedf380954dd27053e9f898cff4ca59e7b250a9912bb",
@@ -366,6 +367,15 @@
   "revisions": 1,
   "sha256": "7f1a461a69a9466d1779cc83fdae4a0e280062e7924a79d2f9304a7d490698b9",
   "slug": "will-owen-mccown-be-the-2026-d1-passing-tds-leader"
+ },
+ "0x3b7a0ad01a117f70aa59d3115023ca164c45ae5374e5c1c39c71c6910039fe87": {
+  "created_at": "2026-11-28T21:55:32.673632Z",
+  "first_seen": "2026-11-29T15:33:28Z",
+  "last_changed": "2026-11-29T15:33:28Z",
+  "question": "US bank failure by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "93928b6bd143fab4923ed6feae0f16689574e551298b6825cf4916f2be51ac11",
+  "slug": "us-bank-failure-by-january-31-2027-20261128"
  },
  "0x3f7f2194f4d512688378db3e64d521b9384919c54aac70d67a6aaf8e47813f87": {
   "created_at": "2026-08-24T16:37:47.138747Z",
