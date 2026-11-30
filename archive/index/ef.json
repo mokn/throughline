@@ -40,6 +40,7 @@
   "created_at": "2026-10-21T23:30:18.79086Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win the most seats in Badajoz in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "82f3ab707aab7186fa1110ce60e43215483108917ea8aa96f86f317e0e361cdf",
@@ -205,6 +206,7 @@
   "created_at": "2026-10-21T23:34:18.265857Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PSOE win the most seats in Cantabria in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "1a488a2f8b5a8d5a36d1d5cfe506ccb99d3da4b6f52534cdf88322efec15dc07",
@@ -425,6 +427,7 @@
   "created_at": "2026-10-28T02:38:45.187917Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Galo Almeida win the next Quito mayoral election?",
   "revisions": 1,
   "sha256": "1ad2c09579d8c1abb5e271e4408a4159ccc1b4cdc733ec80e72219f528820145",
@@ -1011,6 +1014,15 @@
   "revisions": 1,
   "sha256": "82279a9611221c71c26bb1f3d8e97e2c949e8752dc0913294d01b0f2036f5541",
   "slug": "will-the-democratic-party-candidate-win-the-2026-minnesota-gubernatorial-election-by-5-10"
+ },
+ "0x91cbd5a63bc518fe9fd0d31cd8d00cc5eca2eb77fa3eec8d5815a1c4112c7def": {
+  "created_at": "2026-11-30T19:07:05.268825Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Religion?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-religion"
  },
  "0x9619fb917db8fe3d8ee207d8f546480cbd7ab6f54a3f6055edbcac00868da7ef": {
   "created_at": "2026-08-10T20:08:58.717009Z",
@@ -1700,6 +1712,7 @@
   "created_at": "2026-09-18T00:05:14.142034Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meta be the second-best Math AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "39e6332c74717eed43e032eba5cb52088bec36ada36397fdcbeb742e859516b8",

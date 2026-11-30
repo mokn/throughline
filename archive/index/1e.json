@@ -77,6 +77,7 @@
   "created_at": "2026-10-20T05:41:54.108595Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Reve have the best Image Edit AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "76e4009825ca276c918d74a59694ec0643094f2ffb961d30e8f5fa08fe35414f",
@@ -962,6 +963,7 @@
   "created_at": "2026-10-01T00:10:12.325343Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will StepFun have the best AI model on LiveBench (Coding) at the end of November 2026?",
   "revisions": 1,
   "sha256": "41d72bf9e67967021046dbd840555a2061fdacf8dac2150402d9e9e7371ebc31",
@@ -1704,6 +1706,7 @@
   "created_at": "2026-11-12T19:23:11.472939Z",
   "first_seen": "2026-11-13T14:35:32Z",
   "last_changed": "2026-11-13T14:35:32Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Pedro S\u00e1nchez announced resignation or removal as PSOE leader by December 31, 2026?",
   "revisions": 1,
   "sha256": "55f13d5b35f5a6579a7a2e4d45a0ae0cd28920dc73926df7d73a61c242bade83",
@@ -2083,6 +2086,15 @@
   "revisions": 1,
   "sha256": "c82d8d891e7b28949feb6b6ab79b02aab62eb49b3c7f81e222283e94bac4ff2f",
   "slug": "will-nikolajus-lebedevicius-win-the-2026-northern-nalsia-district-by-election"
+ },
+ "0xf61b792e2fde83748827af38d80fb2de81d0d9b8a541898151d0144aef3fda1e": {
+  "created_at": "2026-11-30T15:35:34.433993Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a 8.5+ earthquake occur worldwide by December 31?",
+  "revisions": 1,
+  "sha256": "efce68e680ab1aaf8063e23d906f10245b401e7c4b59cf1d5c133f899535c1e7",
+  "slug": "will-a-8pt5-earthquake-occur-worldwide-by-december-31"
  },
  "0xf626eb0a746cb0e74da0a09cbf52750eb7c3200470b8ed9f08f4e90338265d1e": {
   "created_at": "2026-09-20T09:46:50.509117Z",

@@ -990,6 +990,15 @@
   "sha256": "65b9b8dafcb674292ef3ac9f0445c6f3f8043307dd3bba480393fdbe3d55ac80",
   "slug": "will-the-republican-party-candidate-win-the-2026-mo-08-house-election-by-40-45"
  },
+ "0x84e0d00b0aac53d9a200a6d9f4b9a5b3dee1a6e01882a53c6bdfd392f155b358": {
+  "created_at": "2026-11-30T16:50:09.39948Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a team from LCK (South Korea) win MSI 2027?",
+  "revisions": 1,
+  "sha256": "fca502f5689e978a288c7998b475d1cf2372ee789a87363ea07d8f90ad415f50",
+  "slug": "will-a-team-from-lck-south-korea-win-msi-2027"
+ },
  "0x8af272f0ad1d3871c79e8ff6b87cfdb60b20d19b9eda9859dcff88307f63ca58": {
   "created_at": "2026-08-10T23:56:15.185005Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1207,6 +1216,7 @@
   "created_at": "2026-10-21T23:54:17.997846Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the most seats in Toledo in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "9f7485d596d1c5aefda943f4ad3017e61a1881b9ddf757df1cac98cbe9ce0915",
@@ -1225,6 +1235,7 @@
   "created_at": "2026-10-22T00:02:32.638621Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will ERC win the most seats in Tarragona in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "04eb9c73950cb1a6101a27520a82c0fca2c4c8846a0944773f7791aab1884cd4",
@@ -1680,6 +1691,7 @@
   "created_at": "2026-10-13T19:32:23.316613Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Charles Leclerc finish third in the 2026 F1 Drivers' Championship?",
   "revisions": 1,
   "sha256": "e5cecb10f16500730333c425099a002340308e1f87f783e6782732af87669c41",

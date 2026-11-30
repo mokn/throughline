@@ -708,6 +708,7 @@
   "created_at": "2026-10-21T22:04:50.736841Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will BNG win exactly 1 seat in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "1daa6146677029c4b45911c5fe1cd8b198bfe13857bdaa218566b49e2806823d",
@@ -954,6 +955,15 @@
   "revisions": 1,
   "sha256": "f6e28ce3e554166d6f8da46e161360a9ac6cd9fa553abd47462ffaabcfeb41e1",
   "slug": "will-openai-have-the-1-ai-model-at-the-end-of-december-2026"
+ },
+ "0x878c7aa7a6e487a92af1e653219be69b820c031857116c58fe6e641d9d5b3cab": {
+  "created_at": "2026-11-30T15:25:38.415766Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will there be between 40 and 59 tornadoes in the US in December 2026?",
+  "revisions": 1,
+  "sha256": "40bc1eaf2ea251ee2e2e1b8c39ceaea21fc84829e2a1b09ec50995a7961f5617",
+  "slug": "will-there-be-between-40-and-59-tornadoes-in-the-us-in-december-2026"
  },
  "0x87de096eafda13dd2b6f759114a65b5397bd75cdf4d91bae9b651cf4e60f1eab": {
   "created_at": "2025-11-11T19:53:18.965155Z",
@@ -1343,6 +1353,7 @@
   "created_at": "2026-09-18T00:10:44.685886Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Thinky have the #1 AI model at the end of November 2026?",
   "revisions": 1,
   "sha256": "4a4fb70dbd40e2707835d46baeda85eefb48247fe0b25adfbc8b8904451d3d8d",
@@ -1666,6 +1677,7 @@
   "created_at": "2026-10-22T00:02:32.154325Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win the most seats in Tarragona in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "04eb9c73950cb1a6101a27520a82c0fca2c4c8846a0944773f7791aab1884cd4",
@@ -1704,6 +1716,7 @@
   "created_at": "2026-09-18T00:10:59.778215Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meituan be the #3 AI Lab at the end of November 2026 (Style Control On)?",
   "revisions": 1,
   "sha256": "228c322611dbd275ae64fe3b6bd80aa5edaa2a4a19f2c923c3d1299a593f188d",

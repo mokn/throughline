@@ -96,6 +96,7 @@
   "created_at": "2026-10-28T02:38:45.973487Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will C\u00e9sar D\u00edaz win the next Quito mayoral election?",
   "revisions": 1,
   "sha256": "1ad2c09579d8c1abb5e271e4408a4159ccc1b4cdc733ec80e72219f528820145",
@@ -326,6 +327,7 @@
   "created_at": "2026-08-27T12:23:56.465451Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Gabrielle Williams be the next Premier of Victoria?",
   "revisions": 1,
   "sha256": "40ed05be20b231c427180d319ba7af3e3e129f2e583a866560b2464b91d89c3b",
@@ -445,6 +447,7 @@
   "created_at": "2026-10-16T02:56:26.413361Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Gavin Newsom 2028 presidential odds leader on November 30?",
   "revisions": 1,
   "sha256": "12338eb608824b08eb9a332c46bedc3275280cfaf9a8f9f012b015686d8a952c",
@@ -1468,6 +1471,15 @@
   "sha256": "4b7d2cae40c1a31ad2d840f5218b77e27c7f45ad0bdac333b9cc8dbf03fda925",
   "slug": "will-blake-corum-finish-as-a-top-5-rb-in-the-2026-27-nfl-season"
  },
+ "0xdbf0f74e1b8c102f841bc9524c87e2197cb55b12c3fc9e344b9447907b84f939": {
+  "created_at": "2026-11-30T15:22:11.745787Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will NYC have between 4.75 and 6 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a9d19d01d613084fa37d940006c1b57c2e306aba381e3522204eba5c2b99a1af",
+  "slug": "will-nyc-have-between-4pt75-and-6-inches-of-precipitation-in-december"
+ },
  "0xddc7ae1e29925740e89075cb0ef8cfd2a3261ac837f9cf89e86c834942ba0639": {
   "created_at": "2026-06-30T23:26:38.778656Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1632,6 +1644,15 @@
   "revisions": 1,
   "sha256": "75df872b06de87b0394d721ae5b05072d321044f3f8d2d995a664ece249e9ec2",
   "slug": "will-hnk-gorica-finish-3rd-in-croatian-hnl-2026-27"
+ },
+ "0xf63ee206041cdfb0a5a325e7163b590b0aa498741d1a365df3e9864dd577df39": {
+  "created_at": "2026-11-30T15:19:21.718383Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will London have between 40-50mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "1a8cc842ba4d89028dd6ff641ac82c0eb56b91583d5de4865058d68a5edadd44",
+  "slug": "will-london-have-between-40-50mm-of-precipitation-in-december"
  },
  "0xf6805ee2c28eecdc88a5007b3e2e7c3b4a6eaee4dfdda749e4c5522031267a39": {
   "created_at": "2026-09-29T00:12:09.156655Z",

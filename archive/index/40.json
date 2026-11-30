@@ -364,6 +364,7 @@
   "created_at": "2026-09-18T00:02:06.465819Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will SpaceXAI have the best AI Agent at the end of November 2026?",
   "revisions": 1,
   "sha256": "c83291817cb833773fd3736da0180a8770b522a8719fc3c767182c907906f985",
@@ -667,6 +668,7 @@
   "created_at": "2026-10-21T23:52:39.959011Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win the most seats in Guadalajara in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "2a3f83ced9fb99babee410d214c4f683a493a7e6c90e9c3074107b22140914db",
@@ -1520,6 +1522,7 @@
   "created_at": "2026-10-31T11:30:59.889224Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Who will finish higher: Verstappen or Hadjar?",
   "revisions": 1,
   "sha256": "b73e7af3888b716d326a8c721d70dabd191b5b61d2f66bb4d397044bd2ba8c7f",
@@ -1753,6 +1756,15 @@
   "revisions": 1,
   "sha256": "01727ef88f0671c598fb77f3cdd5d06d87950a4b382ee2095782884dd618ae1c",
   "slug": "will-toy-story-5-win-best-animated-feature-film-at-the-99th-academy-awards-20260805190946295"
+ },
+ "0xf8d60c363e9a89be72b6a2c5d561b14daad50c82eb06314f08a0f7a4cf85db40": {
+  "created_at": "2026-11-30T15:22:11.095436Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will NYC have between 3.75 and 4.75 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a9d19d01d613084fa37d940006c1b57c2e306aba381e3522204eba5c2b99a1af",
+  "slug": "will-nyc-have-between-3pt75-and-4pt75-inches-of-precipitation-in-december"
  },
  "0xfa8a69b66a4ec46f2a4e0e933e5db53575360b44ae213d9d91cc3102f8c5cd40": {
   "created_at": "2026-10-25T04:00:47.397625Z",

@@ -584,10 +584,20 @@
   "sha256": "19694aff7cd94e7e2f472865d6d44217c4054c3aad9818a46c558918fc6d3bb9",
   "slug": "will-a-democratic-party-candidate-win-the-2026-ca-15-house-election-by-35-40"
  },
+ "0x4d2b5cde086807cd39a8d4b9d503ecd7a79d5618a73d1f849676e95591b41255": {
+  "created_at": "2026-11-29T22:36:19.333831Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will MrBeast be TIME Person of the Year 2026?",
+  "revisions": 1,
+  "sha256": "2a41dadc7ef95fd067cf83ab83411d788e838376d62bfa78ee5fb64c4aa02161",
+  "slug": "will-mrbeast-be-time-person-of-the-year-2026"
+ },
  "0x548f32bd3a87e221d5e5da8233beebd33e02075b468a609c7b725ca485c7b255": {
   "created_at": "2026-10-21T23:54:13.18367Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the most seats in Valencia in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "6bb861bc8e67f2fd91dcd154135b5b6763cbaec43315577879f3ddf33eaa8a9e",
@@ -947,10 +957,20 @@
   "created_at": "2026-10-21T23:52:17.667314Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win the most seats in Las Palmas in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "cecfdb5b03a07cca84aed636a9018ae6356cc8939f4d5102a855d59201420ee1",
   "slug": "will-broad-front-fa-win-the-most-seats-in-las-palmas-in-the-2026-spanish-general-election"
+ },
+ "0x9a1feb896723d8f4bba2a6a983f375bcc070cd5c6da73fac4f9e8e5ff0f9e155": {
+  "created_at": "2026-11-30T02:14:01.69991Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Netanyahu-Eisenkot rotation deal signed by December 31?",
+  "revisions": 1,
+  "sha256": "6a911c22ed93df7bf7745f86e00765b67e76dde95db47f7d3c312ff6eb3500e9",
+  "slug": "netanyahu-eisenkot-rotation-deal-signed-by-december-31-2026"
  },
  "0x9b0c3880af8b34f12a194410acc6885f873328fde91e8b13e0622eb8c8832355": {
   "created_at": "2026-08-10T23:36:31.101423Z",
@@ -1094,6 +1114,7 @@
   "created_at": "2026-09-18T00:09:45.274407Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meituan be the second-best AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "884c6e8e81433ab154a6687fd724dbc49935e9c0cc8fe78b4b9fc8753c1b87fc",
@@ -1521,6 +1542,7 @@
   "created_at": "2026-10-21T23:34:19.083041Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win the most seats in Cantabria in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "1a488a2f8b5a8d5a36d1d5cfe506ccb99d3da4b6f52534cdf88322efec15dc07",

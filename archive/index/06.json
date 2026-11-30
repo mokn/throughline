@@ -544,6 +544,7 @@
   "created_at": "2026-10-31T11:30:58.890313Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Who will finish higher: Perez or Bottas?",
   "revisions": 1,
   "sha256": "37b3384167d29b86601d12a125f80211fe6e9f2667022925790cc82e31617a5f",
@@ -596,6 +597,15 @@
   "revisions": 1,
   "sha256": "cd429ef641a71fa7a8029e283bdc5f8df3ef370de114857434981325e4784468",
   "slug": "will-iran-win-group-c-at-the-2027-afc-asian-cup"
+ },
+ "0x414bbcf7194831a7a87021a62c219454661297cc3d15038feea554906973ff06": {
+  "created_at": "2026-11-30T16:50:04.23693Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a team from LCS (North America) win First Stand 2027?",
+  "revisions": 1,
+  "sha256": "032ea74376f70aff8b62033970855b1a80f53d75d46d8d4722147cc57fa5e621",
+  "slug": "will-a-team-from-lcs-north-america-win-first-stand-2027"
  },
  "0x41b658d619a158c56f6b6d0867b3b0728feb177cebc9249b4d33857f79792306": {
   "created_at": "2026-08-04T18:39:57.446053Z",
@@ -739,6 +749,7 @@
   "created_at": "2026-10-31T11:30:27.164247Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Lando Norris achieve the fastest lap at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "662d7bf1c0e3994252201e902c3f9f369267a8e863b260fb3ae9aacf2d248597",
@@ -1722,6 +1733,7 @@
   "created_at": "2026-10-31T11:31:00.94433Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Who will finish higher: Norris or Verstappen?",
   "revisions": 1,
   "sha256": "5405332be95669431038edf4f7a452d02cf1555eb83b3975a9741b4f67953944",
@@ -1731,6 +1743,7 @@
   "created_at": "2026-10-21T23:30:27.431772Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Podemos win the most seats in \u00c1vila in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "ef1fe7a78a7d5bae60c8983777c086e3619df2f7626a4f5ae54d3346f8a1b313",

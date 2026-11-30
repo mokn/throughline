@@ -166,6 +166,15 @@
   "sha256": "35ab3490a4cd5fcca73f72450fbf2dc761a32a41662c7301daef98ae205084a0",
   "slug": "netanyahu-out-by-june-30-2027"
  },
+ "0x28b58e6b4a2060dd267a2c3d7aee344d439928e9e13915c074eba1c2bae7a63a": {
+  "created_at": "2026-11-30T15:35:34.914359Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a 9.0+ earthquake occur worldwide by December 31?",
+  "revisions": 1,
+  "sha256": "efce68e680ab1aaf8063e23d906f10245b401e7c4b59cf1d5c133f899535c1e7",
+  "slug": "will-a-9pt0-earthquake-occur-worldwide-by-december-31"
+ },
  "0x2a21a69c69a5f7d6205e6a8b69b00c178995290ab48893f6731c58338e42bb3a": {
   "created_at": "2026-10-06T15:23:45.234432Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -516,6 +525,7 @@
   "created_at": "2026-10-31T11:31:03.671341Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Alexander Albon finish on the podium at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "4520675c58da2004b1f842664cdae77c23884e70def03bfb26ceca7953c5ffb2",
@@ -570,6 +580,7 @@
   "created_at": "2026-10-01T00:10:24.401841Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meta have the best AI model on LiveBench (Mathematics) at the end of November 2026?",
   "revisions": 1,
   "sha256": "95ba3de01bebd2d941019bcf54957ea00e652adb94de994e9a371210ae58b34c",
@@ -655,6 +666,15 @@
   "revisions": 1,
   "sha256": "b30ea15a663b8f6988e41fbf1fdd242c2195673b5c45d9fe2fd2f25014e48432",
   "slug": "will-estrela-da-amadora-win-the-2026-27-primeira-liga-championship-20260701201425842"
+ },
+ "0x747ef95dea72233d3c7edcc4d3059c13f160f2303ab6318ff1cbc5906ae82b3a": {
+  "created_at": "2026-11-30T15:29:02.712789Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Seoul have 40mm or more of precipitation in December?",
+  "revisions": 1,
+  "sha256": "4946e8b357de8dcfb6c83c419ad19070ad64377b5e2d65ebf892249686a42b08",
+  "slug": "will-seoul-have-40mm-or-more-of-precipitation-in-december"
  },
  "0x753b27603913f1c8fd4df847f65b68f040ebabf37554256382461590f77e583a": {
   "created_at": "2026-10-24T03:36:09.581359Z",
@@ -1397,6 +1417,7 @@
   "created_at": "2026-10-21T23:29:43.217488Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PSOE win the most seats in Burgos in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "2b44b7f32a8f161b0806de3e3673de510a5510316db9d3fa577236a64f8446f0",
@@ -1638,6 +1659,7 @@
   "created_at": "2026-10-01T14:00:48.711836Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Tencent have the best Code Arena | WebDev AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "c88f629e5cf41e9acf1dae59d58f4c3552f9bac9c3bf46587e0ae67cdf7f657f",

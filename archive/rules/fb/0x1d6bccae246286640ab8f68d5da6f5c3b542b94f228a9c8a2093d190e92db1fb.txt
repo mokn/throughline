@@ -1,0 +1,42 @@
+This market will resolve according to which of the listed themes TIME’s 2026 Person of the Year falls under.
+
+The themes are defined as follows:
+- Democrats / Midterms: the U.S. Democratic Party, the 2026 U.S. midterm elections (including their voters or results), or Democratic or Democratic-caucusing U.S. politicians, officials or candidates (e.g. James Talarico, Zohran Mamdani, Abdul El-Sayed, Bernie Sanders).
+- Trump / Republicans: Donald Trump, his administration and its officials (e.g. JD Vance, Marco Rubio, Pete Hegseth, Steve Witkoff), the U.S. Republican Party, the MAGA movement, or Republican U.S. politicians, officials or candidates.
+- Tech / AI / Space: technology and the physical sciences, including artificial intelligence and AI products or models (e.g. ChatGPT), technology companies and people principally known for building or leading them (e.g. Sam Altman, Dario Amodei, Jensen Huang, Elon Musk), social media, mathematics, physics and engineering (e.g. a major mathematical breakthrough), and space exploration (e.g. NASA, the Artemis II mission and its crew, other astronauts, space agencies or space companies).
+- Iran / Middle East: conflicts, diplomacy or leaders in Iran, Israel, Gaza or elsewhere in the Middle East (e.g. Mojtaba Khamenei, Benjamin Netanyahu, Mohammad-Bagher Ghalibaf), including people from any country other than the United States who are recognized principally for fighting in, mediating or negotiating them (e.g. Shehbaz Sharif).
+- Russia / Ukraine: the Russia-Ukraine war or peace process, or Russian or Ukrainian leaders (e.g. Volodymyr Zelenskyy, Vladimir Putin), including people from any country other than the United States who are recognized principally for fighting in, mediating or negotiating it.
+- Religion: Pope Leo XIV, the Catholic Church, or other religious leaders, institutions or movements.
+- Protest / Activism: protesters, activists, whistleblowers, survivors, civil-rights or labor movements, or immigrant communities, recognized for activism or resistance rather than for holding office.
+- Other World Leaders: heads of state or government, politicians or political movements of countries other than the United States, Iran, Israel or other Middle Eastern countries, Russia or Ukraine, who are not recognized principally for a role covered by Iran / Middle East or Russia / Ukraine (e.g. Mark Carney, Xi Jinping, Lula da Silva, Péter Magyar).
+- Business / Economy: the economy, financial markets, trade or tariffs, central banks (e.g. Jerome Powell), crypto, or companies and business leaders outside technology.
+- Health / Climate: medicine, biotechnology and public health, including vaccines and treatments (e.g. Moderna’s cancer vaccine), disease outbreaks and the response to them (e.g. Ebola), and the people and organizations behind them, as well as climate, the environment or natural disasters.
+- Entertainment / Culture: music, film, TV, books, art, fashion, internet creators or celebrities (e.g. Bad Bunny, Taylor Swift, MrBeast, Nathan Fielder).
+- Sports: athletes, teams, coaches or sporting events (e.g. Alysa Liu, the 2026 FIFA World Cup, the 2026 Winter Olympics).
+- Other: TIME’s 2026 Person of the Year does not fall under any of the themes above.
+
+TIME’s 2026 Person of the Year falls under a theme if the person, group, concept, entity, or thing named Person of the Year matches that theme’s definition, based on the reasons TIME gives for the selection.
+
+If the Person of the Year falls under more than one theme, this market will resolve to the theme most directly related to the primary reason TIME gives for the selection in its official Person of the Year announcement and feature article. For example, if Sam Altman were named Person of the Year for his work leading OpenAI, this market would resolve to “Tech / AI / Space”, even if TIME also discussed his political activity.
+
+If TIME’s stated reasons do not make one qualifying theme clearly more relevant than the others, this market will resolve to the highest-ranked qualifying theme in the following order:
+1. Democrats / Midterms
+2. Trump / Republicans
+3. Tech / AI / Space
+4. Iran / Middle East
+5. Russia / Ukraine
+6. Religion
+7. Protest / Activism
+8. Other World Leaders
+9. Business / Economy
+10. Health / Climate
+11. Entertainment / Culture
+12. Sports
+
+If multiple people, groups, or things are explicitly named Person of the Year, they will be assessed together as a single selection, using the reasons TIME gives for the selection as a whole.
+
+If TIME uses language that does not refer to a specific, commonly-recognized, concept, group, entity, or thing (e.g. 2011’s “The Protester” or 2017’s “The Silence Breakers”), the TIME Person of the Year feature article will be used to determine the meaning of the language defining TIME Person of the Year, and which theme it falls under.
+
+If for any reason TIME’s 2026 Person of the Year is not announced by January 31, 2027, 11:59 PM ET, this market will resolve to “Other”.
+
+The resolution source for this market will be the TIME magazine cover or covers announcing the 2026 TIME Person of the Year; however, the TIME Person of the Year feature article may also be used.

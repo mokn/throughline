@@ -681,6 +681,15 @@
   "sha256": "d662e92b6a8453b83a765215d9acbd1d4ee5480fc2deb4cef91ca65d8ee5c2cd",
   "slug": "will-psoe-receive-between-28-and-30-of-the-vote-in-the-2026-spanish-general-election"
  },
+ "0x65b7afcb10691813512572ef92230ab964d010fcbea2e854e74d2441710c009e": {
+  "created_at": "2026-11-30T19:07:11.348005Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Health / Climate?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-health-climate"
+ },
  "0x6839be9d8dd015ce2af84204b3ae8a91f862ff03f3d35eeddf914a4ad522f49e": {
   "created_at": "2026-09-28T17:20:36.373445Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -694,6 +703,7 @@
   "created_at": "2026-10-22T00:03:24.073432Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the most seats in Salamanca in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "1250e65f3e7e04319a27c212c27e983ea43ab50bec0e0c217ad8a0d3b40af09d",
@@ -1100,6 +1110,7 @@
   "created_at": "2026-01-15T17:54:00.910218Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Ebba Busch be the next Prime Minister of Sweden?",
   "revisions": 1,
   "sha256": "73eca2b61cfe1940ae0496f263f3253fbc3af05918919f52f40b09cfc6e5a1df",
@@ -1290,6 +1301,15 @@
   "sha256": "012b52679b54d0e46768536ab34837af1b818bf237c514e7f1919f9a9058f7eb",
   "slug": "daejon-love-pleads-guilty-to-federal-crime-by-december-31-2026"
  },
+ "0xb795b9f41f91d1d89f8d6e41c8fef1f254b91571af55bc5a37d2aa5f244ca69e": {
+  "created_at": "2026-11-30T03:22:58.149447Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will RSA-2048 be factored by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1c88cc0bf8cf04099bf7a8b02294268eddfcbf492e283264ae7a31cb3b9f08f3",
+  "slug": "will-rsa-2048-be-factored-by-december-31-2027"
+ },
  "0xb7ef9d18b63343fbad336307da89e643774364bf46d860870713c00dfb88239e": {
   "created_at": "2026-11-17T02:44:28.430454Z",
   "first_seen": "2026-11-17T15:59:42Z",
@@ -1394,6 +1414,7 @@
   "created_at": "2026-10-21T23:30:19.236263Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Podemos win the most seats in Badajoz in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "82f3ab707aab7186fa1110ce60e43215483108917ea8aa96f86f317e0e361cdf",
@@ -1403,6 +1424,7 @@
   "created_at": "2026-09-18T00:14:49.527762Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will SpaceXAI have the best Text-to-Image AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "b66d92bcda8d23aacc6696b03ada2bba20df855eb7fb03a904fb06e3acc88462",
@@ -1478,6 +1500,7 @@
   "created_at": "2026-10-21T23:33:58.205786Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PP win the most seats in C\u00f3rdoba in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "7629268784f92eec9e358681d29811b59764d6e8e15be30b399b03fb3ebf7211",
@@ -1543,6 +1566,7 @@
   "created_at": "2026-10-21T22:04:23.844937Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Broad Front (FA) win fewer than 6 seats in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "67b95cd58a116360fb43aaa00e47f1615115e4b49af4b7bdff279cada77d95b3",

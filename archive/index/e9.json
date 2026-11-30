@@ -13,6 +13,7 @@
   "created_at": "2026-09-18T00:04:52.31697Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Xiaomi have the best Math AI model at the end of November 2026?",
   "revisions": 1,
   "sha256": "e42b7b3eb0f8878def7488dfe07d9dd831c6b3a14c572206c0323abe756602db",
@@ -160,6 +161,7 @@
   "created_at": "2026-10-21T23:29:45.052313Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Podemos win the most seats in Burgos in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "2b44b7f32a8f161b0806de3e3673de510a5510316db9d3fa577236a64f8446f0",
@@ -326,6 +328,7 @@
   "created_at": "2026-10-20T05:44:02.953303Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Tencent have the best Image-to-Video AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "978e2aa15004c6ae41e9ab8624dcb5e2e80ddd04404c6d856307ae3f3982f60f",
@@ -625,6 +628,15 @@
   "sha256": "67657cecaade89a04e307ff2e2003ca69278aa559505144a4c0944ba908d4a92",
   "slug": "will-the-democratic-party-win-the-ms-03-house-seat"
  },
+ "0x52d70fc6493a5d753c8b6544df53b527e56f06165279d4f6a4e952d48ce628e9": {
+  "created_at": "2026-11-30T15:19:22.685659Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will London have between 60-70mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "1a8cc842ba4d89028dd6ff641ac82c0eb56b91583d5de4865058d68a5edadd44",
+  "slug": "will-london-have-between-60-70mm-of-precipitation-in-december"
+ },
  "0x543ea2459431ce0a4ab2222acd5f5b88f93e2b46ad66511cd0b19875ec8fcce9": {
   "created_at": "2026-09-08T16:07:44.460518Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -758,6 +770,7 @@
   "created_at": "2026-10-21T23:58:06.120857Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Podemos win the most seats in M\u00e1laga in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "6c9274c8edf08d179ac6a72e1867c0be163d42db8c73231b4b86eb614db4cfd0",
@@ -1638,6 +1651,15 @@
   "revisions": 1,
   "sha256": "0d20795f21c0d9c0437fca8ce47de27b2fd39db17e71888884c1db73f1e97103",
   "slug": "will-manchester-city-finish-in-the-top-6-of-the-2026-27-english-premier-league-season"
+ },
+ "0xee3d7a77b5268ee4c5a453b67faac9b532dc989472169a0a9484b19f1a28f6e9": {
+  "created_at": "2026-11-30T15:21:14.333605Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Seattle have between 5.25 and 6 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a8c016c207ad5bfe013940fb0df4279fa0fe4ad63b701667afcc8e84304863d3",
+  "slug": "will-seattle-have-between-5pt25-and-6-inches-of-precipitation-in-december"
  },
  "0xf0a7c0a55ceb8f3e5ac409448bb5881f84c874d01f1b337043e34e522207cee9": {
   "created_at": "2026-11-13T00:30:10.831552Z",

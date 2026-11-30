@@ -970,6 +970,7 @@
   "created_at": "2026-08-05T16:45:06.726341Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Oregon be the number 1 ranked defense in CFB",
   "revisions": 1,
   "sha256": "8a3ed366bcc820c28eee81f19a9ef7f85bbf5dd4d0d4d1e777c5dcf993c4e4d8",
@@ -1073,6 +1074,7 @@
   "created_at": "2026-10-31T11:30:28.327695Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Carlos Sainz Jr. achieve the fastest lap at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "662d7bf1c0e3994252201e902c3f9f369267a8e863b260fb3ae9aacf2d248597",
@@ -1416,6 +1418,7 @@
   "created_at": "2026-10-31T11:31:05.355925Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Franco Colapinto finish on the podium at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "4520675c58da2004b1f842664cdae77c23884e70def03bfb26ceca7953c5ffb2",
@@ -1624,6 +1627,15 @@
   "sha256": "0ff9af4efe312d2172174e2fed189f4506929254df947341a1aeebc150e77ba5",
   "slug": "will-jackson-harris-be-the-2026-sec-receiving-tds-leader"
  },
+ "0xec7261fb07d571416c2b5921311e9b88f894be1624ed71b03115fb7569c303f9": {
+  "created_at": "2026-11-30T15:22:09.604029Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will NYC have between 2 and 3 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a9d19d01d613084fa37d940006c1b57c2e306aba381e3522204eba5c2b99a1af",
+  "slug": "will-nyc-have-between-2-and-3-inches-of-precipitation-in-december"
+ },
  "0xeccde4daca1ba5e826fd9feec46df201164b943cfefdd4e652bba35dbbb593f9": {
   "created_at": "2026-08-14T21:19:42.365659Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1674,6 +1686,7 @@
   "created_at": "2026-11-23T16:12:52.859564Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will tOfu have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1725,6 +1738,15 @@
   "revisions": 1,
   "sha256": "7c9fc063aaf9d81cae21f798a94bdd009819ac2b9e85431ff07ea692a24daf46",
   "slug": "clavicular-and-alexandria-ocasio-cortez-confirm-relationship-in-2026-20260813000143573"
+ },
+ "0xfda085eadcf59f53d2cde2863d1298f92609a9e211f5cddda5110515ad783ff9": {
+  "created_at": "2026-11-30T15:21:13.079941Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Seattle have between 3.5 and 4.75 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a8c016c207ad5bfe013940fb0df4279fa0fe4ad63b701667afcc8e84304863d3",
+  "slug": "will-seattle-have-between-3pt5-and-4pt75-inches-of-precipitation-in-december"
  },
  "0xff0d0cc0704961d65ae3799931cc9dd95a5c116804cf98635eb45d39ae00b8f9": {
   "created_at": "2026-09-08T21:10:50.810891Z",

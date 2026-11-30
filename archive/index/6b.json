@@ -251,6 +251,7 @@
   "created_at": "2026-10-01T00:10:47.537273Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meituan have the best AI model on LiveBench (Overall) at the end of November 2026?",
   "revisions": 1,
   "sha256": "edf665cffad448e3617d1ca47fb0529455cf1c45497311d745223579783d731f",
@@ -373,6 +374,15 @@
   "revisions": 1,
   "sha256": "4738dfabd2cbcf2d33642a2207bf3a82df4bac6b425225444098c6b4fe10ccd5",
   "slug": "will-juventus-record-74-or-more-points-in-the-2026-27-serie-a-season"
+ },
+ "0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b": {
+  "created_at": "2026-11-30T17:55:23.292691Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Pedro S\u00e1nchez out as PM of Spain by January 22, 2027?",
+  "revisions": 1,
+  "sha256": "78c7b3ac5ed4148d71b49a5afd021eb71d87ca4d5ed49b1bcab8551fca312fc7",
+  "slug": "pedro-snchez-out-as-pm-of-spain-by-january-22-2027"
  },
  "0x3286542679c3796789ab85b937bfb53ee9ff6bbf39dd7c41dae41098a0206d6b": {
   "created_at": "2026-11-18T21:07:50.230159Z",
@@ -1098,6 +1108,7 @@
   "created_at": "2026-10-01T00:10:10.35794Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Thinky have the best AI model on LiveBench (Coding) at the end of November 2026?",
   "revisions": 1,
   "sha256": "41d72bf9e67967021046dbd840555a2061fdacf8dac2150402d9e9e7371ebc31",
@@ -1183,6 +1194,7 @@
   "created_at": "2026-07-22T05:38:46.683975Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will the season series between the Jaguars and Titans end in a tie during the 2026-27 NFL regular season?",
   "revisions": 1,
   "sha256": "6210e4333437866b3c90576bbce87d2c01b94cb9d7eff03a301886075daa313f",
@@ -1205,6 +1217,15 @@
   "revisions": 1,
   "sha256": "83a31a26289d3ad88e6e9e61b647247a7d21bc1ecbbdec430b6bac347e5b69ca",
   "slug": "will-xai-have-a-1-ai-model-by-december-31-2026"
+ },
+ "0xa7d67047ffea13fe653f7c0726ada2e706ad7fee0548d0c7c709b0dc338ae16b": {
+  "created_at": "2026-11-30T15:33:29.034059Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will global temperature increase by less than 1.60\u00baC in December 2026?",
+  "revisions": 1,
+  "sha256": "0fdd19e5aa427a966b8ee631f165e80de12f625fad4292746c52f7e69545a287",
+  "slug": "will-global-temperature-increase-by-less-than-1pt60c-in-december-2026"
  },
  "0xa8b6dcc40de41670a4180d67620ffaadde57f87cb1ded107d8f54bcf8c6acb6b": {
   "created_at": "2026-08-10T23:57:13.171482Z",

@@ -50,6 +50,7 @@
   "created_at": "2026-10-22T22:20:17.266452Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PP win the Ceuta seat in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "adf5df776d0e167d0e635933cced16a8410aee0149e20e1e24fd26fdcff58f0d",
@@ -1479,6 +1480,7 @@
   "created_at": "2026-09-18T00:05:12.276133Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will OpenAI be the second-best Math AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "39e6332c74717eed43e032eba5cb52088bec36ada36397fdcbeb742e859516b8",
@@ -1575,6 +1577,15 @@
   "revisions": 1,
   "sha256": "77bd0e1a00598929cf5ad4e75f16da660dea12c96d0ccbca53550e207afb2b98",
   "slug": "will-bitcoin-reach-190000-by-december-31-2026-936-485-627"
+ },
+ "0xe8060d5340223d8b668ebef257a5c344f743be9d2adb28e4720f7c11b5d2da15": {
+  "created_at": "2026-11-30T15:37:26.674006Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Mexico this month?",
+  "revisions": 1,
+  "sha256": "4b0bd1fe38c84aec0dff061515d94d7f5ef831222218dbab38207a30d57384b1",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-mexico-this-month-20270103"
  },
  "0xea2187915d0e25d25288516204953c9dc0534029bb078245afa6b1ae5c34f915": {
   "created_at": "2026-08-21T17:34:48.828371Z",

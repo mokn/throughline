@@ -703,6 +703,7 @@
   "created_at": "2026-10-28T22:32:28.836088Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Shakira have the greatest number of monthly Spotify listeners this month?",
   "revisions": 1,
   "sha256": "4aab995aad134d9f1559de00ee381a74aa3606a18f6694213fa15ad2f3c3f797",
@@ -1042,6 +1043,7 @@
   "created_at": "2026-10-28T02:38:43.005444Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Harold Burbano win the next Quito mayoral election?",
   "revisions": 1,
   "sha256": "1ad2c09579d8c1abb5e271e4408a4159ccc1b4cdc733ec80e72219f528820145",
@@ -1192,6 +1194,15 @@
   "revisions": 1,
   "sha256": "e89c0c620191fa62d13e1bbac71abe464f2e2e36e1c5a77639ad15fc7865f9b4",
   "slug": "will-the-republican-party-candidate-win-the-2026-va-07-house-election-by-0-5"
+ },
+ "0xab99df04ec4d698770460a82b858f3add31af503a8c3dcee6c873d800c215551": {
+  "created_at": "2026-11-30T16:50:11.777527Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a team from LCS (North America) win MSI 2027?",
+  "revisions": 1,
+  "sha256": "fca502f5689e978a288c7998b475d1cf2372ee789a87363ea07d8f90ad415f50",
+  "slug": "will-a-team-from-lcs-north-america-win-msi-2027"
  },
  "0xadd0a8869646750ee143e3456c3193b072f0505587ae20e3d05891ee82d68951": {
   "created_at": "2026-09-02T21:57:46.20846Z",

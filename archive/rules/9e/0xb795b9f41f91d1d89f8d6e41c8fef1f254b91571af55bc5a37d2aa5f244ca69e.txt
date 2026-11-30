@@ -1,0 +1,7 @@
+This market will resolve to "Yes" if independently verifiable prime factors of the RSA-2048 challenge number are first publicly released between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+RSA-2048 refers to the 617-digit number published under that name by RSA Laboratories as part of the RSA Factoring Challenge.
+
+The prime factors are independently verifiable if they are publicly released in full and their product equals the RSA-2048 challenge number. Any method of factoring, including classical, AI-assisted, or quantum methods, will qualify. Announcements or claims that RSA-2048 has been factored that do not publicly release the prime factors will not qualify.
+
+The resolution sources for this market will be MysteryTwister, arXiv, the IACR Cryptology ePrint Archive, and IEEE Spectrum; however, a consensus of credible reporting may also be used.

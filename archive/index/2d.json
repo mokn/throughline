@@ -698,6 +698,7 @@
   "created_at": "2026-10-21T23:52:35.359672Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the most seats in Huelva in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "efce8142b1e8270ad4d7f1e1e64e58092dc3c8344fdf02cdb5581fed36420b85",
@@ -843,6 +844,15 @@
   "revisions": 1,
   "sha256": "50a18ec2e1b8d8c0fa8b360d4158e4825d7c667f7796be4a68e8cd466d560c7a",
   "slug": "will-spcx-reach-150-in-november-2026"
+ },
+ "0x75bdd9d026a2e57aaf547e48a2b405203e7c49db0ed97804b5c0704c8eb55f2d": {
+  "created_at": "2026-11-30T15:14:13.425634Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will US gas hit $3.35 (Low) in December?",
+  "revisions": 1,
+  "sha256": "7356b37303dc825a098eec63522681fa44144fe914410e7552ead53f93a12eb1",
+  "slug": "will-gas-hit-3pt35-low-by-december-31-2026"
  },
  "0x75c4cc26b135c65e68060bef469f11a86191a93c7fbbd76ea7aab3f0a2fca72d": {
   "created_at": "2026-09-09T15:45:41.699563Z",
@@ -1238,6 +1248,7 @@
   "created_at": "2026-09-18T00:10:50.225125Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Alibaba be the #2 AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "7fe4339662a907e2ae3dbcdc3fa27f68ed9569910e2c24016d99eeb87acaa7f8",
@@ -1283,6 +1294,7 @@
   "created_at": "2026-10-21T23:54:07.086457Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PP win the most seats in Valladolid in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "79dfccc9a00b7cb396e0e8e4622c70f024a85ad65036b24df899d44342fb3cf9",

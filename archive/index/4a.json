@@ -159,6 +159,15 @@
   "sha256": "b9041420d86f9cdc468fe8d322da6519bc069a0ddfaf2b6cf6a798e38b2ec964",
   "slug": "tetairoa-mcmillan-2pt5-receiving-touchdowns-2026-27"
  },
+ "0x1cf8c6fca323f998a3f6d2130c6521d79e6e3e4acd533a6e56274192c9e73a4a": {
+  "created_at": "2026-11-30T16:50:06.248538Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will RSA-1024 be factored by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "0ed33f0e12f8da238e1f7fc6a881dca5c5ad4a396457d057c9a926565737acfa",
+  "slug": "will-rsa-1024-be-factored-by-december-31-2027"
+ },
  "0x1d048121a2a3d641cbd78d02d02e3d0d24a137a8f23dc58debe13636b6b9c94a": {
   "created_at": "2026-10-21T17:11:13.069478Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -766,6 +775,7 @@
   "created_at": "2026-10-31T11:30:36.692166Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Red Bull achieve the fastest lap at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "1c4b2fae177f5a3ba27097c326268215c0784ccf4f4c11404e87641beed7768b",
@@ -1439,6 +1449,7 @@
   "created_at": "2026-10-08T00:01:32.342598Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Luka Mesec win the 2026 Ljubljana mayoral election?",
   "revisions": 1,
   "sha256": "7e2f4e277f827f89b038e3aa331253cce8c1673238161c53909b87e1a74f7f3f",
@@ -1613,6 +1624,7 @@
   "created_at": "2026-08-20T15:40:50.7861Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Extended listed on Kraken within 30 days of TGE?",
   "revisions": 1,
   "sha256": "63eed33ea4685c55d496fa3bc150c7e4a48abd1b5b1f47697a848d65c8e4c16f",
@@ -1742,6 +1754,7 @@
   "created_at": "2026-08-10T23:33:31.346965Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will George Kittle have 7.5+ receiving touchdowns in the 2026-27 NFL regular season?",
   "revisions": 1,
   "sha256": "f8b938d7f1209e8cc1ed707a2cff3100ba68614f927c23836e196eabdaffa684",

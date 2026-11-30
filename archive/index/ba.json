@@ -463,6 +463,7 @@
   "created_at": "2026-10-21T23:30:52.600696Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PSOE win the most seats in Albacete in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "5b2e0af108568d6035be94f38c11cdccba2753c8ee82f141c6000a588ef5b368",
@@ -1330,6 +1331,15 @@
   "revisions": 1,
   "sha256": "905399f4c4e446384b8537ce28a9991afc84b5ad63b0575408c7a4d4045c7471",
   "slug": "will-bournemouth-reach-the-2027-uefa-europa-league-round-of-16"
+ },
+ "0xbca2a4c8874146bab9b2f995a7ee0421a686b8ba5b4bb63e6d5742e3849a8bba": {
+  "created_at": "2026-11-30T16:50:02.535933Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a team from LPL (China) win First Stand 2027?",
+  "revisions": 1,
+  "sha256": "032ea74376f70aff8b62033970855b1a80f53d75d46d8d4722147cc57fa5e621",
+  "slug": "will-a-team-from-lpl-china-win-first-stand-2027"
  },
  "0xbd732154ead2ef38389ea47cc2541fb6e5b7f1af93909943035c0f0866ba10ba": {
   "created_at": "2026-11-27T15:16:48.405747Z",

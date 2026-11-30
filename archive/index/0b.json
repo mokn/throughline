@@ -779,6 +779,15 @@
   "sha256": "d445ce6d78c74a1e857b40f484670f5a03e4496914ba9f2e2e076cf93fcdf6c6",
   "slug": "trump-renames-ice-to-nice-by-december-31"
  },
+ "0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b": {
+  "created_at": "2026-11-30T15:17:56.069413Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Hong Kong have less than 5mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-less-than-5mm-of-precipitation-in-december"
+ },
  "0x68f7e62af0c99638a65fc849a6413253e1ceda0f8e15ad89f25e4fd79de7ec0b": {
   "created_at": "2026-08-25T05:03:17.194606Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -920,6 +929,7 @@
   "created_at": "2026-10-01T00:10:09.588584Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will ByteDance have the best AI model on LiveBench (Coding) at the end of November 2026?",
   "revisions": 1,
   "sha256": "41d72bf9e67967021046dbd840555a2061fdacf8dac2150402d9e9e7371ebc31",
@@ -1772,6 +1782,7 @@
   "created_at": "2026-10-01T00:10:23.977145Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Anthropic have the best AI model on LiveBench (Mathematics) at the end of November 2026?",
   "revisions": 1,
   "sha256": "95ba3de01bebd2d941019bcf54957ea00e652adb94de994e9a371210ae58b34c",
@@ -1809,6 +1820,7 @@
   "created_at": "2026-10-01T00:10:11.11013Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Mistral have the best AI model on LiveBench (Coding) at the end of November 2026?",
   "revisions": 1,
   "sha256": "41d72bf9e67967021046dbd840555a2061fdacf8dac2150402d9e9e7371ebc31",
@@ -1899,6 +1911,7 @@
   "created_at": "2026-08-12T00:15:10.533993Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Hammarby IF win the 2026 Allsvenskan (Sweden)?",
   "revisions": 1,
   "sha256": "e49dc1ecf4cc7f1c8827e7b1151e05dfc4150f96565b9129f29286fde5a83c90",

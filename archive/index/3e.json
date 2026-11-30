@@ -200,6 +200,7 @@
   "created_at": "2026-10-21T22:04:48.348085Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PNV win 7 or more seats in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "0861b0917557ce5a0ed6c49a96f98e143913679ae466f13d386ea5eaf6cc3f3c",
@@ -692,6 +693,15 @@
   "sha256": "5d9714e01187e1508d5b112758b82393fb145df3105cd5158da5d3b9c3c05783",
   "slug": "nba-2026-27-coach-of-the-year-tiago-splitter"
  },
+ "0x6c4364b0a75d4c62ed85006b5a765c1988d99ea40b264979c1f769a73828e33e": {
+  "created_at": "2026-11-30T19:07:08.312683Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Business / Economy?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-business-economy"
+ },
  "0x72853bf1b99f71f67679b1b1fd41253a4a1eb1d647e98eddde66d88bdf0e493e": {
   "created_at": "2026-08-23T16:45:20.300794Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -930,6 +940,7 @@
   "created_at": "2026-08-05T16:45:07.453018Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Miami be the number 1 ranked defense in CFB",
   "revisions": 1,
   "sha256": "8a3ed366bcc820c28eee81f19a9ef7f85bbf5dd4d0d4d1e777c5dcf993c4e4d8",
@@ -1121,6 +1132,7 @@
   "created_at": "2026-09-18T00:04:51.064132Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will OpenAI have the best Math AI model at the end of November 2026?",
   "revisions": 1,
   "sha256": "e42b7b3eb0f8878def7488dfe07d9dd831c6b3a14c572206c0323abe756602db",
@@ -1617,6 +1629,15 @@
   "sha256": "b6551d56cb9dae4fa659cb8db45e7990b41d971ea9c6113b0d4da7f516919f08",
   "slug": "tesla-roadster-delivered-by-december-31-2026"
  },
+ "0xf633471f60668c76db4c0f8a098cf7de59365790dfc7ce6e58c77ecde1e15c3e": {
+  "created_at": "2026-11-30T15:25:37.885965Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will there be between 25 and 39 tornadoes in the US in December 2026?",
+  "revisions": 1,
+  "sha256": "40bc1eaf2ea251ee2e2e1b8c39ceaea21fc84829e2a1b09ec50995a7961f5617",
+  "slug": "will-there-be-between-25-and-39-tornadoes-in-the-us-in-december-2026"
+ },
  "0xf6a16dd0ee315f43e75146b6b29fa6516b08cd082ddee0d7ddfbb7a99fc3023e": {
   "created_at": "2026-08-11T18:18:06.009131Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1630,6 +1651,7 @@
   "created_at": "2026-10-31T11:30:10.53789Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Mercedes have the highest constructor score at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "e9d057d2793b777ee57a9dc09cb1164b8a07abbe8a3f8d2fb966a39f59368ced",

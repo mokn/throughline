@@ -100,6 +100,15 @@
   "sha256": "5db3c1c80d35e51749fd14762d9783e72cc6fb4bdb4a6520c4d9c626a796ff1f",
   "slug": "will-kamala-harris-be-the-first-listed-democrat-to-announce-a-run-for-president-in-2028-20260709150125608"
  },
+ "0x13454641fd545eec19c8fd4f77087b3b59cff4abc29360286544fb0b8cb384b5": {
+  "created_at": "2026-11-30T16:50:11.258127Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a team from LCP (Asia-Pacific) win MSI 2027?",
+  "revisions": 1,
+  "sha256": "fca502f5689e978a288c7998b475d1cf2372ee789a87363ea07d8f90ad415f50",
+  "slug": "will-a-team-from-lcp-asia-pacific-win-msi-2027"
+ },
  "0x13e6a1ea5372748fdcc529a5aae76b513734ed039bfed04a4e9331a77d5f0bb5": {
   "created_at": "2026-10-09T16:34:25.799433Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -186,6 +195,7 @@
   "created_at": "2026-10-22T22:20:53.68146Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the third-most seats in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "9b182bb4c775a6602982c0b03c2a2cd679783ac3966f5fa812f4abd466d4d2ac",
@@ -498,6 +508,7 @@
   "created_at": "2026-10-21T23:52:16.02649Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PP win the most seats in Las Palmas in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "cecfdb5b03a07cca84aed636a9018ae6356cc8939f4d5102a855d59201420ee1",
@@ -613,6 +624,15 @@
   "revisions": 1,
   "sha256": "0b90793838b009e36545ae48fd06362b594e8600f48bb802803c86644736a51d",
   "slug": "will-the-democratic-party-candidate-win-the-2026-md-03-house-election-by-15-20"
+ },
+ "0x46375e6b364dd2226b5026e608e931c833f9533d6be62ec56c65df95df1799b5": {
+  "created_at": "2026-11-30T19:06:51.572025Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Democrats / Midterms?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-democrats-midterms"
  },
  "0x4699e2c9445219af101acbf3bdcbf6937a9835ce6d4d9081b63c0061173da0b5": {
   "created_at": "2026-08-19T15:50:31.693574Z",
@@ -840,6 +860,7 @@
   "created_at": "2026-10-20T05:44:05.752574Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Pruna have the best Image-to-Video AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "978e2aa15004c6ae41e9ab8624dcb5e2e80ddd04404c6d856307ae3f3982f60f",
@@ -1005,6 +1026,7 @@
   "created_at": "2026-10-31T11:31:07.389683Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Isack Hadjar finish on the podium at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "4520675c58da2004b1f842664cdae77c23884e70def03bfb26ceca7953c5ffb2",
@@ -1556,6 +1578,7 @@
   "created_at": "2026-09-18T00:04:53.067037Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Meta have the best Math AI model at the end of November 2026?",
   "revisions": 1,
   "sha256": "e42b7b3eb0f8878def7488dfe07d9dd831c6b3a14c572206c0323abe756602db",
@@ -1678,6 +1701,7 @@
   "created_at": "2026-10-20T05:44:01.149268Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Shengshu have the best Image-to-Video AI at the end of November 2026?",
   "revisions": 1,
   "sha256": "978e2aa15004c6ae41e9ab8624dcb5e2e80ddd04404c6d856307ae3f3982f60f",
@@ -1816,6 +1840,7 @@
   "created_at": "2026-07-14T02:36:15.613608Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Pachuca win the 2026 Liga MX Apertura?",
   "revisions": 1,
   "sha256": "b21eb88fedd03240a0fbc442c4ddc943466f764be59ef1d2d7628b62bf1d0790",

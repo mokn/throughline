@@ -591,6 +591,7 @@
   "created_at": "2026-02-26T15:36:09.58899Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Tennessee Titans win the 2026 AFC South?",
   "revisions": 1,
   "sha256": "3ab9fae5221f63caf1754e7f965f537c5d511c49ab73b23aeaf39df29584b75e",
@@ -839,6 +840,7 @@
   "created_at": "2026-10-31T11:30:27.455598Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Kimi Antonelli achieve the fastest lap at the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "662d7bf1c0e3994252201e902c3f9f369267a8e863b260fb3ae9aacf2d248597",
@@ -1329,6 +1331,7 @@
   "created_at": "2026-10-31T11:30:06.085838Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Isack Hadjar win the 2026 F1 Qatar Grand Prix?",
   "revisions": 1,
   "sha256": "6764ddea7cc6da598316d7e77a81d9134971229085e84f1f576d1e4add9ea818",
@@ -1526,10 +1529,20 @@
   "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
   "slug": "googl-above-270-on-december-31-2026"
  },
+ "0xe3e64d48491ee58b79afc24681b14ef519aaf518fe41b63c14c90610c9e27f2c": {
+  "created_at": "2026-11-30T15:22:08.7689Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will NYC have less than 2 inches of precipitation in December?",
+  "revisions": 1,
+  "sha256": "a9d19d01d613084fa37d940006c1b57c2e306aba381e3522204eba5c2b99a1af",
+  "slug": "will-nyc-have-less-than-2-inches-of-precipitation-in-december"
+ },
  "0xe5ee3b7dbd81b958017b1232e4b091c554eb3f22b809eab76fff8440fcdeda2c": {
   "created_at": "2026-08-10T23:56:10.956401Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Zay Flowers have 3.5+ receiving touchdowns in the 2026-27 NFL regular season?",
   "revisions": 1,
   "sha256": "f48e7ed9bfe47aa7bda266255c6cc8ca07e7219573b7e7e9a4bf47e3f1f6b700",
@@ -1617,6 +1630,15 @@
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",
   "slug": "will-total-votes-cast-in-the-2026-midterm-election-for-governor-of-nevada-be-between-975000-and-1050000"
+ },
+ "0xefde544188b1879b51a6024f853862cf3ace79539996753657e55ee4c805cb2c": {
+  "created_at": "2026-11-29T22:35:37.648527Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Adam Hamilton be TIME Person of the Year 2026?",
+  "revisions": 1,
+  "sha256": "2a41dadc7ef95fd067cf83ab83411d788e838376d62bfa78ee5fb64c4aa02161",
+  "slug": "will-adam-hamilton-be-time-person-of-the-year-2026"
  },
  "0xf09d01259a5483e322d40591e3937a0f9b2119ec4a0cd813adff02e95a2e7a2c": {
   "created_at": "2026-11-11T01:19:43.087632Z",
@@ -1706,6 +1728,7 @@
   "created_at": "2026-10-28T21:50:39.117637Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will the next Gemini Flash-Lite model (3.6+) be released on November 29, 2026?",
   "revisions": 1,
   "sha256": "0835ac2eadabadf1ce7cc1dec358ae4fb2c08ffbcb74aac5edf67f5cf85719e5",

@@ -556,6 +556,15 @@
   "sha256": "590fba2219bc837376e6323f31138d55620a90328cad743e5962cc9449f7513e",
   "slug": "scop-dun-hmi-2026-10-31-exact-score-2-1"
  },
+ "0x4e70b4637a68baa4cedbbd0c7ba3d7e5f209f9eaca217252e3f55d53fd2701d5": {
+  "created_at": "2026-11-30T17:55:21.660488Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Pedro S\u00e1nchez out as PM of Spain by January 7, 2027?",
+  "revisions": 1,
+  "sha256": "78c7b3ac5ed4148d71b49a5afd021eb71d87ca4d5ed49b1bcab8551fca312fc7",
+  "slug": "pedro-snchez-out-as-pm-of-spain-by-january-7-2027"
+ },
  "0x5097829dcdd061cc0b6cb47c5ca2c1ff3a1b7137145eefff4eb4f8a9b5c724d5": {
   "created_at": "2026-08-12T00:20:48.110798Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -934,6 +943,7 @@
   "created_at": "2026-10-28T22:32:51.354112Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Taylor Swift have the second-greatest number of monthly Spotify listeners this month?",
   "revisions": 1,
   "sha256": "8a7c7ed6de5a82959030855ff09dc5cffd623cb8dbc306bcdaa6263ab57fc80e",

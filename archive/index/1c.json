@@ -140,6 +140,15 @@
   "sha256": "0e30f4915030d90b5f162c59673f652e03d157a6a697c16fa9a0845055835353",
   "slug": "cdr-ca-mal1-2026-10-28-first-half-team-total-home-1pt5"
  },
+ "0x19e014d3fb3f978c5b01bfdefc4680ffd1b817c45c0e0aa411b4d1720495ad1c": {
+  "created_at": "2026-11-30T15:14:11.46164Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will US gas hit $3.80 (High) in December?",
+  "revisions": 1,
+  "sha256": "ce9d43ef9bd6d7ab2a52267d135520c8075fafb93ae2e40add6fa558f16a3235",
+  "slug": "will-gas-hit-3pt80-high-by-december-31-2026"
+ },
  "0x1b729217f6ffbcb1684787ea99c3075384ff419252f67e8e9e4c9ccd4614901c": {
   "created_at": "2026-10-05T23:00:43.739735Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -470,6 +479,7 @@
   "created_at": "2026-09-18T00:10:53.886865Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will MiniMax be the #2 AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "7fe4339662a907e2ae3dbcdc3fa27f68ed9569910e2c24016d99eeb87acaa7f8",
@@ -1023,6 +1033,7 @@
   "created_at": "2026-11-23T16:12:17.871884Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will bzm have the most kills at BLAST Slam IX Playoffs?",
   "revisions": 1,
   "sha256": "7722579377965263e3f3e08752e1c80df737510c459a000a819dcedd2a407343",
@@ -1737,6 +1748,7 @@
   "created_at": "2026-09-18T00:02:08.792349Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will DeepSeek have the best AI Agent at the end of November 2026?",
   "revisions": 1,
   "sha256": "c83291817cb833773fd3736da0180a8770b522a8719fc3c767182c907906f985",

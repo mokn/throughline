@@ -477,6 +477,7 @@
   "created_at": "2026-10-21T23:25:36.354092Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PP win the most seats in Catalonia in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "217b55826214c7d71b986cce782b9788cf1095ccaf72eeabfddb22aa3d414d6a",
@@ -1372,6 +1373,15 @@
   "sha256": "9bbf921365de254bf58b698698edda98ea277253f24f719b87c5fcdcc0bdf86e",
   "slug": "will-the-buffalo-bills-have-more-than-8pt5-wins-during-the-2026-nfl-season"
  },
+ "0x9c3e94694012dc800a102ac1dbb7ad83ce5b99b6bf6d5f7af81b86e4643162f3": {
+  "created_at": "2026-11-30T19:07:07.329637Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Other World Leaders?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-other-world-leaders"
+ },
  "0x9d41e8cea0258b67f856bab343e702f3248619530ceffb66811c52b6877b73f3": {
   "created_at": "2026-09-04T19:04:33.057371Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1413,6 +1423,7 @@
   "created_at": "2026-10-22T22:20:54.077019Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will PSOE win the third-most seats in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "9b182bb4c775a6602982c0b03c2a2cd679783ac3966f5fa812f4abd466d4d2ac",

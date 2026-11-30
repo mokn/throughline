@@ -570,6 +570,7 @@
   "created_at": "2026-09-18T00:10:57.326523Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Xiaomi be the #3 AI Lab at the end of November 2026 (Style Control On)?",
   "revisions": 1,
   "sha256": "228c322611dbd275ae64fe3b6bd80aa5edaa2a4a19f2c923c3d1299a593f188d",
@@ -1084,6 +1085,7 @@
   "created_at": "2026-08-06T21:37:31.349184Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will the Republican Party candidate win the 2026 AR-01 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "f3bb9c35905b43a988683fbf4fbc268233162b6af2837e9a5faf9dc8e3281a8c",
@@ -1422,6 +1424,7 @@
   "created_at": "2026-10-21T22:04:41.611366Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will EH Bildu win exactly 6 seats in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "00607fdeff771ae10850b1a777dd5e4679fa2e12095127e0bb59a017ef0494dc",
@@ -1535,6 +1538,15 @@
   "revisions": 1,
   "sha256": "b04a55519c26a516295ee887c43b5b90fa6e31b1f193eac7ee04b5e4438c2cb5",
   "slug": "will-the-democratic-party-candidate-win-the-2026-or-01-house-election-by-60-or-more"
+ },
+ "0xb2a6c840ece37a99137cee3771ca0d57ad97d3c0acc6999a229b73e5d0d4c965": {
+  "created_at": "2026-11-30T15:37:25.50502Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Japan this month?",
+  "revisions": 1,
+  "sha256": "4b0bd1fe38c84aec0dff061515d94d7f5ef831222218dbab38207a30d57384b1",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-japan-this-month-20270103"
  },
  "0xb6f549f8c2d11c7f21a6008a3928f4d090f2e311b106fd3bdd28c495223ad065": {
   "created_at": "2026-10-24T11:30:25.065828Z",
@@ -1884,6 +1896,7 @@
   "created_at": "2026-09-18T00:08:54.063357Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will StepFun have the best AI model at the end of November 2026?",
   "revisions": 1,
   "sha256": "e5ae53c626884a3f6cc8cc77074286501762ec2b8e6e21bd7d04cef6ecdf54ba",

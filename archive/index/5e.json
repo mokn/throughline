@@ -337,6 +337,15 @@
   "sha256": "18d89cd07debe8b6683a9d3564f9b3760a566102b2eba3b00173c493e70a37da",
   "slug": "nba-2026-27-bpg-leader-cooper-flagg"
  },
+ "0x32467fccb06b483753d0ced5732462dba2b59ea8e2a961a7a76caadf3f68fd5e": {
+  "created_at": "2026-11-30T15:33:29.701606Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will global temperature increase by between 1.60\u00baC and 1.64\u00baC in December 2026?",
+  "revisions": 1,
+  "sha256": "0fdd19e5aa427a966b8ee631f165e80de12f625fad4292746c52f7e69545a287",
+  "slug": "will-global-temperature-increase-by-between-1pt60c-and-1pt64c-in-december-2026"
+ },
  "0x3265111beca3011e4bcc72191dbf4a1b98ba16d471e0155233e588806e49f45e": {
   "created_at": "2026-11-12T18:40:57.123405Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -582,6 +591,15 @@
   "revisions": 1,
   "sha256": "827b9d8d8f032c8a1feda153c245b6df1281a611e07d0be53f6c8038f70299aa",
   "slug": "will-lnz-cherkasy-keep-the-most-clean-sheets-in-ukrainian-premier-league-2026-27"
+ },
+ "0x55a24068e5ab18a424d7b39d97604c69f45b9632ef9e0e8274d47c5b4a2e385e": {
+  "created_at": "2026-11-30T19:06:56.803098Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under Tech / AI / Space?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-tech-ai-space"
  },
  "0x55e5ecbcf5b4786f450ed3bf619005de2b15d855470a2e2422231fca94eedc5e": {
   "created_at": "2026-10-15T17:00:59.078757Z",
@@ -876,6 +894,15 @@
   "revisions": 1,
   "sha256": "fd6e3f4ca33fcd73ed6b724bd26a68d2e72b4e98b8d234ca8f81dace6bb2e2df",
   "slug": "will-fc-lausanne-sport-finish-3rd-in-swiss-super-league-2026-27"
+ },
+ "0x8463a0f1b628f0fef84f77de3d280f99ec6badf80f7b486c1c54f5ef00d8375e": {
+  "created_at": "2026-06-29T20:53:23.164427Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Nemanja \u0160arovi\u0107 win the next Serbia presidential election?",
+  "revisions": 1,
+  "sha256": "ab070f9edbc6770f2f897c855b465fdf959964e6a752d252937c8ffc3e6e5afa",
+  "slug": "will-nemanja-sarovic-win-the-next-serbia-presidential-election-20260629192336843"
  },
  "0x8528f2a516ab54107aa60aa4e90a4643b9a35ca933ff34513296bf2fd859cc5e": {
   "created_at": "2026-09-09T02:44:13.345608Z",
@@ -1198,6 +1225,7 @@
   "created_at": "2026-10-01T00:10:08.674646Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will DeepSeek have the best AI model on LiveBench (Coding) at the end of November 2026?",
   "revisions": 1,
   "sha256": "41d72bf9e67967021046dbd840555a2061fdacf8dac2150402d9e9e7371ebc31",
@@ -1345,6 +1373,7 @@
   "created_at": "2026-08-26T21:46:34.991937Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Djurg\u00e5rdens IF finish 3rd in the 2026 Allsvenskan (Sweden)?",
   "revisions": 1,
   "sha256": "e4df93d6040341dd05d996a49cb83ee995b6f5b0a26cf999df7f0fa82ef6356c",
@@ -1502,6 +1531,7 @@
   "created_at": "2026-10-21T23:25:37.601272Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vox win the most seats in Catalonia in the 2026 Spanish general election?",
   "revisions": 1,
   "sha256": "217b55826214c7d71b986cce782b9788cf1095ccaf72eeabfddb22aa3d414d6a",
@@ -1756,10 +1786,20 @@
   "sha256": "77bd0e1a00598929cf5ad4e75f16da660dea12c96d0ccbca53550e207afb2b98",
   "slug": "will-bitcoin-reach-140000-by-december-31-2026-131-829-299"
  },
+ "0xf1c28f21bdfae1bc5bf4ccba7ceeef6b7063e6adffd306f3924492fd2bb52a5e": {
+  "created_at": "2026-11-30T19:07:16.380276Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will TIME\u2019s 2026 Person of the Year fall under another theme?",
+  "revisions": 1,
+  "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
+  "slug": "will-times-2026-person-of-the-year-fall-under-another-theme"
+ },
  "0xf6b4b933aa9f12d76ad3c06a9403f6385d67dc6f3fb244a87fc2a1a34176855e": {
   "created_at": "2026-08-24T16:36:06.87852Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-11-30T19:12:27Z",
   "question": "Will Vasco da Gama finish 16th in the 2026 Brazil S\u00e9rie A?",
   "revisions": 1,
   "sha256": "f922c3fd03525828d7db129b005d56944f5d2acddc33f78940e4442df1b29d85",
@@ -1838,6 +1878,15 @@
   "revisions": 1,
   "sha256": "5606955ed94f1f5eb7b80c468bdea7db0ebc16e1fa3fcee0eb15e66f66c2e926",
   "slug": "ukr1-dyn-liv-2026-08-02-first-half-team-total-home-0pt5"
+ },
+ "0xfc202767b38e9025f03933de5edb521521a718abe80a5a1daf9d477f3a7fae5e": {
+  "created_at": "2026-11-29T22:36:01.493313Z",
+  "first_seen": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-11-30T19:12:27Z",
+  "question": "Will Xi Jinping be TIME Person of the Year 2026?",
+  "revisions": 1,
+  "sha256": "2a41dadc7ef95fd067cf83ab83411d788e838376d62bfa78ee5fb64c4aa02161",
+  "slug": "will-xi-jinping-be-time-person-of-the-year-2026"
  },
  "0xfd22b57853a3cb31f472f9b1e863ae83fbb65e6897df544a0cdace8f44e2815e": {
   "created_at": "2026-09-20T11:45:15.777941Z",
