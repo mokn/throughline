@@ -159,6 +159,7 @@
   "created_at": "2026-10-30T14:53:47.52231Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seoul have between 30-45mm of precipitation in November?",
   "revisions": 1,
   "sha256": "fd27468195c362fe1b19236c0b99cbaaae0a03ff0fea22b4ce0f3853842515c1",
@@ -1595,6 +1596,15 @@
   "revisions": 1,
   "sha256": "df692e49d5a09679ec69e6b7959bcd1f32f457558130b89eb3cf9176f319f375",
   "slug": "will-napoli-win-the-2026-27-uefa-champions-league-championship-20260701202025557"
+ },
+ "0xda8500f81edd79d4c6192e29a5a1bb7592477ad4ac274a845255b4ea3e13a44c": {
+  "created_at": "2026-09-27T09:00:17.838282Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 2 - 5 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-2-5"
  },
  "0xdbe7f6e1bbfd0112ed598783396750065d252b199bd5f85a92b5009ee3f0784c": {
   "created_at": "2026-08-11T19:09:45.759617Z",

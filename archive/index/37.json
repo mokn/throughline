@@ -456,6 +456,7 @@
   "created_at": "2026-10-25T04:01:50.530243Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $160 in November?",
   "revisions": 2,
   "sha256": "56092790747bb767f35cf1c4c7d9fcc6d0dbd93e9fbcef5aaeae54efe02bf28c",
@@ -730,6 +731,15 @@
   "sha256": "37d2037fcabc16dd54f60957c8020ccb5c545fb2e1052b040b8f8783abc4c53d",
   "slug": "will-iraq-win-group-d-at-the-2027-afc-asian-cup"
  },
+ "0x5a3feb816d8dd0e08a52997ed17399f9682135e2e37c5ffc8749e09536cae737": {
+  "created_at": "2026-07-31T23:02:26.737188Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Marty Supreme be the #1 searched movie on Google this year?",
+  "revisions": 1,
+  "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
+  "slug": "will-marty-supreme-be-the-1-searched-movie-on-google-this-year-20260730181459231"
+ },
  "0x5a838385b8a32ff77ac584a068576bc1fe5e488452a767c31519b55efe365537": {
   "created_at": "2026-08-26T21:46:05.861981Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1000,6 +1010,7 @@
   "created_at": "2026-11-23T16:32:48.282629Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will MIBR reach the Grand Final at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "217eab5d357f2fc0b0e7ea200a7b4619e30daa36eb6bdc4c7baea72eef4fa657",
@@ -1361,6 +1372,7 @@
   "created_at": "2026-08-10T15:02:49.069829Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KY-06 House election by 12%-15%?",
   "revisions": 1,
   "sha256": "0fa6d2a30d26a378514e352b6351fd007985069be7a1ce05d4ffacb429ec1f51",
@@ -1453,6 +1465,7 @@
   "created_at": "2026-10-30T22:00:06.062798Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Microsoft (MSFT) close above $510 end of November?",
   "revisions": 1,
   "sha256": "c846b05b0169bfef7fb45eb12b6ac41b4ba3a8f895b75f81c89f0f330885c392",
@@ -1761,6 +1774,7 @@
   "created_at": "2026-11-23T16:33:55.738689Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Denver Broncos by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -2006,6 +2020,24 @@
   "revisions": 1,
   "sha256": "139ed31ff18249b4b2124d8035769fa3318c82ac855e2431283b33c0056263e1",
   "slug": "will-willem-ii-finish-3rd-in-eredivisie-2026-27"
+ },
+ "0xfd70300d4fd5e79daa4f084b84600b7a7420a2e5fc73123ae04be42bd301d437": {
+  "created_at": "2026-11-30T20:52:38.451892Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Collatz Conjecture solved by end of 2027?",
+  "revisions": 1,
+  "sha256": "df6286c50e4976b9972d637dcd9f9eea8cf1d606f4c284552e6f3d6f11e4f880",
+  "slug": "collatz-conjecture-solved-by-end-of-2027"
+ },
+ "0xfd86c47c0701e0a65f53e94f8b8e5dfab46386ebca3f2fda369c298e24cf0337": {
+  "created_at": "2026-09-27T09:00:16.875196Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 0 - 4 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-0-4"
  },
  "0xfe7c4f6bee43bb8dddf802de00854c8564e4634b6df266cc866cc7db5d4a7037": {
   "created_at": "2026-10-14T13:20:05.793814Z",

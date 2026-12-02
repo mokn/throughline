@@ -55,6 +55,15 @@
   "sha256": "590fba2219bc837376e6323f31138d55620a90328cad743e5962cc9449f7513e",
   "slug": "scop-dun-hmi-2026-10-31-exact-score-2-0"
  },
+ "0x10615904cb7ecb4db12da4d65feb2a14d7e7dfdee6d85bf73238b99a72c7ee35": {
+  "created_at": "2026-12-01T17:43:04.710952Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will S&P 500 (SPY) hit (LOW) $720 in December?",
+  "revisions": 1,
+  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "slug": "will-spy-dip-to-720-in-december-2026"
+ },
  "0x12abafb6c669c5767ff0daa3650cf743c4891fff4f9a4733c73d91e636f29e35": {
   "created_at": "2026-08-18T14:19:46.38613Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -425,6 +434,15 @@
   "revisions": 1,
   "sha256": "93aeb190355546595a6ed0151006550d4d451a807839362667c8f61c0c4bffbd",
   "slug": "will-matt-gaetz-announce-a-presidential-run-before-2028-20260803143241661"
+ },
+ "0x40562eed879eef95a6b5deb7649d3b1648ba9b80bca7d1d7ef97c5fcdee23035": {
+  "created_at": "2026-11-30T19:35:42.650079Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will FUT go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-fut-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x415aa01128cd6bae11ae7bfa5b953a1ae2f005109975ecde0cc7a270c6747f35": {
   "created_at": "2026-11-25T05:01:11.286826Z",
@@ -1310,6 +1328,7 @@
   "created_at": "2026-10-25T04:01:10.30968Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron Technology, Inc. (MU) hit (HIGH) $960 in November?",
   "revisions": 1,
   "sha256": "474df0f7ed1916e4121d1fc9365d84a2cf5eef49b4e7342c52d7a2c815c621ce",
@@ -1412,6 +1431,7 @@
   "created_at": "2026-09-30T13:35:36.619023Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Space Exploration Technologies\u2019 market capitalization be less than $1.50T at the end of November 2026?",
   "revisions": 1,
   "sha256": "af8420ee9cd9806a902491393be02d27ae1ec8cd208a0a9535fa7db18b7d4536",
@@ -1598,6 +1618,7 @@
   "created_at": "2026-10-30T22:00:50.307853Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron (MU) close above $900 end of November?",
   "revisions": 1,
   "sha256": "0879adb174379c9520e975588210f34450b694c0deccd9f9b66e93975d64df83",
@@ -1762,6 +1783,7 @@
   "created_at": "2026-10-01T16:27:37.945364Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "US-Canada diplomatic agreement to lower tariffs by November 30?",
   "revisions": 1,
   "sha256": "4e2d993207d2b92e046e82fd4610cc2083f239e57700742a0c29b500c80f1044",

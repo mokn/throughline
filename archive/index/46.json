@@ -131,6 +131,7 @@
   "created_at": "2026-08-10T15:03:05.750392Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-06 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "7dfbadc5c8719be6d5a2d8ff0a87ccc1576e6880aa8d34e7e36b425343e70141",
@@ -381,6 +382,15 @@
   "revisions": 1,
   "sha256": "86334044fe3f3077688942f38a707264498af1892ec6f7115bcff1c9c20fdabc",
   "slug": "es2-gra-cdt-2026-11-07-spread-away-2pt5"
+ },
+ "0x40e65491c03eeecd9e919fc7748db26a1501eaeaf1bb7fab275032b35209e046": {
+  "created_at": "2026-09-28T06:00:03.239543Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Kryvbas Kryvyi Rih (-3.5)",
+  "revisions": 1,
+  "sha256": "f8e5f28f5c4c60d90225316baf4efd60c5c8958d1b8cca9a04b23765979ec3eb",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-away-3pt5"
  },
  "0x4226ab8cd87efafb3c0fb78a1ae66b8297a4099dd41082e7bc646733a26b0646": {
   "created_at": "2026-08-12T17:17:59.364557Z",
@@ -755,6 +765,7 @@
   "created_at": "2026-10-28T21:50:40.168975Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will there be no next Gemini Flash-Lite model (3.6+) release by November 30, 2026?",
   "revisions": 1,
   "sha256": "0835ac2eadabadf1ce7cc1dec358ae4fb2c08ffbcb74aac5edf67f5cf85719e5",
@@ -1035,6 +1046,7 @@
   "created_at": "2026-10-25T04:01:46.224297Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Silver (XAGUSD) hit (HIGH) $64 in November?",
   "revisions": 1,
   "sha256": "5652439fc155130d261ef845b9a88778a465008a0e335834acabe2f063b74c2a",
@@ -1076,6 +1088,15 @@
   "revisions": 1,
   "sha256": "caf8afff74cf136b1cee720ed06967480cf17544ea34a9ec45589ac7de190d35",
   "slug": "will-the-democratic-party-candidate-win-the-2026-tx-18-house-election-by-45-50"
+ },
+ "0xa794e1e684db4b72b266f78e5457f1b1b8897e1570fb910e5873da2d4770e246": {
+  "created_at": "2026-09-28T06:00:08.634956Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 3.5",
+  "revisions": 1,
+  "sha256": "e18c0b4f0ecb3b4149888f6da07aae82c115c3c1dfac323ecb1a4a9b40d25505",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-away-3pt5"
  },
  "0xa79d712a0827e70ae8763c95815bd0b168d269a20fb13952c56bc20f74c44a46": {
   "created_at": "2026-10-13T15:51:22.799325Z",
@@ -1322,6 +1343,7 @@
   "created_at": "2026-08-05T19:24:27.255206Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Massachusetts gubernatorial election by 15%-20%?",
   "revisions": 1,
   "sha256": "7c1e4db01448d57063b06afbde6a25db248937768ecedb36b235a3b89e2dfd18",

@@ -323,6 +323,7 @@
   "created_at": "2026-10-25T04:01:46.387131Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Silver (XAGUSD) hit (HIGH) $62 in November?",
   "revisions": 1,
   "sha256": "5652439fc155130d261ef845b9a88778a465008a0e335834acabe2f063b74c2a",
@@ -436,6 +437,7 @@
   "created_at": "2026-11-25T02:33:13.608054Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Oracle or any subsidiary default before 2028?",
   "revisions": 1,
   "sha256": "ac228c39cc4c88cf6ea008c6f6dda11f4aa0572b0f83fd70060b087228938280",
@@ -689,6 +691,7 @@
   "created_at": "2026-11-23T16:34:04.602896Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Philadelphia Eagles by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -877,6 +880,15 @@
   "revisions": 1,
   "sha256": "a445bec90d25241f6bdf21d154592b25f46b3fe0a1507f687b02819f8ad0affa",
   "slug": "will-the-season-series-between-the-ravens-and-browns-end-in-a-tie-during-the-2026-27-nfl-regular-season-20260717194026110"
+ },
+ "0x87fe134140b994106fafa713a86725ce4bc6667787f1123d92bb2f49ddec57f7": {
+  "created_at": "2026-09-28T06:00:02.537693Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Kryvbas Kryvyi Rih (-1.5)",
+  "revisions": 1,
+  "sha256": "cc2196182447d4c5a7bfc24e8d1151273f06fd9c9c630456435655d05dd91c5f",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-away-1pt5"
  },
  "0x898dadf08cabb75a000ffa5ff913b937c5610d8709c22f0263bd06d03be4a9f7": {
   "created_at": "2025-11-11T17:51:58.16087Z",

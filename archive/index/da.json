@@ -379,6 +379,7 @@
   "created_at": "2026-08-18T20:30:41.273142Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will a hurricane make landfall in New Jersey by November 30, 2026?",
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",
@@ -436,6 +437,7 @@
   "created_at": "2026-08-11T19:03:46.231723Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 WI-03 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "68078656399b932e8ee135c2cfcb60c9ebfbe886c94a9fa625a126a80196f434",
@@ -600,6 +602,7 @@
   "created_at": "2026-09-18T00:07:56.090925Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alibaba be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "6caba3304bc885851ad57900f1a3762a18c95c0779a6a22e7871340db1dd5576",
@@ -1431,6 +1434,7 @@
   "created_at": "2026-10-30T14:53:48.567616Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seoul have between 55-65mm of precipitation in November?",
   "revisions": 1,
   "sha256": "fd27468195c362fe1b19236c0b99cbaaae0a03ff0fea22b4ce0f3853842515c1",
@@ -1787,6 +1791,15 @@
   "revisions": 1,
   "sha256": "22fbf71e44bb333afa44042e75ed75545ce639ae1601678604cd7ade948c91bf",
   "slug": "2026-soccer-ligapro-serie-a-ecuador-runner-up-barcelona-sc"
+ },
+ "0xfa2b97cbe03a129b0d7172c5877f624a2671237dc54d9c3961c2c8b0e51b42da": {
+  "created_at": "2026-11-30T19:35:45.834277Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will FUT go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-fut-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0xfa2c97da0ad5f6bbfa37b180944a8e99d61e1e412a45dff6a3930d61eb3b9cda": {
   "created_at": "2026-09-02T21:58:22.598976Z",

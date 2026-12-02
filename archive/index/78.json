@@ -1549,6 +1549,15 @@
   "sha256": "16c55733d0c2ce0fc3b6b92256dca445d6a1f8c9431088fba5579984ef74b4c5",
   "slug": "will-greens-win-the-third-most-seats-in-the-next-new-south-wales-state-election"
  },
+ "0xd4dedef5ddc74e083f769cdc674d87438944e850783429509480333c9b06a178": {
+  "created_at": "2026-09-27T09:00:17.913304Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 3 - 4 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-3-4"
+ },
  "0xd76750693922b54855795f30ab3d8a8075e725ff2f2385b9a27d0820d11b9378": {
   "created_at": "2026-08-10T23:57:10.264242Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1737,6 +1746,7 @@
   "created_at": "2026-08-10T15:02:49.594124Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KY-06 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "0fa6d2a30d26a378514e352b6351fd007985069be7a1ce05d4ffacb429ec1f51",

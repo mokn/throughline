@@ -537,6 +537,15 @@
   "sha256": "e4c9af6743e8454ff5b09d3385e564e24646bc3c9ec54b48ac6ac1f3c17bf4f5",
   "slug": "will-apples-market-capitalization-be-between-5pt50t-and-6pt00t-at-the-end-of-2026-1785882876128"
  },
+ "0x50cf708ae7189b6c4714fee3d81a8d39314e7b8194d9db0b2c2261d5fff76234": {
+  "created_at": "2026-09-28T06:00:04.561562Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 2.5",
+  "revisions": 1,
+  "sha256": "8a8ffc9e3abbfa45d8449ebfeda98e7a78c43fb60155fe37c7347be1ae445801",
+  "slug": "ukr1-obo-kry-2026-10-10-total-2pt5"
+ },
  "0x51374c938b65e5829ce1696d43d79e9b5017483616da416e179979f118dae034": {
   "created_at": "2026-09-02T06:01:12.90141Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -629,6 +638,15 @@
   "revisions": 1,
   "sha256": "aea4da27af3ea10baecff6f8845eb2ed46edbdc2a23a6ba9595d9b9cba1516f6",
   "slug": "nba-2026-27-players-to-average-25-plus-ppg-kevin-durant"
+ },
+ "0x5e758b8d89112739d49ee92988ba56eda3ab23f09cacbb436f3bd479e158da34": {
+  "created_at": "2026-07-18T20:23:13.039547Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Peter Claffey be the #1 searched actor on Google this year?",
+  "revisions": 1,
+  "sha256": "fa6468ca85b46a9aeff21e48bc905d6d40204fc94c1ad2e5fc6635272cdb7ac9",
+  "slug": "will-peter-claffey-be-the-1-searched-actor-on-google-this-year-20260717224316180"
  },
  "0x5f9abcade6585cfeee165edf9237a174645110646b75e8637820cdeef1d50c34": {
   "created_at": "2026-08-05T10:57:22.640186Z",
@@ -1144,6 +1162,7 @@
   "created_at": "2026-09-18T00:09:47.770185Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic be the third-best AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3c625dbd28e95c8d99c084483b0d655c44cd085d6e0b43e8a534c944ef6ea23f",
@@ -1348,6 +1367,7 @@
   "created_at": "2026-10-30T22:00:16.952047Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta (META) close above $500 end of November?",
   "revisions": 1,
   "sha256": "ff8bbf7452edec5bb1081e36a2d1d32928c4102d0cc341739b8c062500d05ff5",
@@ -1464,6 +1484,15 @@
   "revisions": 1,
   "sha256": "288dd937d06b7c03a0e482b66f4a6c298d7da999405d5be081a19c68bad529d2",
   "slug": "claude-6-released-by-december-31-2026"
+ },
+ "0xc1a7611bfce10abc61f081f15659654178306ea07e1742dcb5fb5c5d45d97d34": {
+  "created_at": "2026-12-01T17:59:20.168356Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Israel x Syria diplomatic meeting by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "41254663981fa3180d82b9bfc36352ea177aca93a1c0987e5afe54ed9dfba639",
+  "slug": "israel-x-syria-diplomatic-meeting-by-december-31-2026"
  },
  "0xc514a4387e360cbb8b7dd4278e11c1238b48d14e6e739fcbd34e699114b5ae34": {
   "created_at": "2026-09-08T16:53:15.009941Z",
@@ -1810,6 +1839,7 @@
   "created_at": "2026-10-30T14:53:34.736978Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Hong Kong have between 25-35mm of precipitation in November?",
   "revisions": 1,
   "sha256": "7700111461687c11e0fbd54dad2e4d045c648522538eb76dddf9729bd9685076",
@@ -1823,6 +1853,15 @@
   "revisions": 1,
   "sha256": "9f243856d9a4220fee0c5a4660d4db103953d51fe8e78dd831e2b5a0a07fc181",
   "slug": "will-the-median-home-value-in-the-chicago-metro-be-between-303000-and-308000-on-december-31-2026"
+ },
+ "0xf5ff2051d3de0d4e53e9cc27907f7fbd5ba9819f53be9c4aa1d8f85ea82f0434": {
+  "created_at": "2026-09-28T06:00:05.066964Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 5.5",
+  "revisions": 1,
+  "sha256": "abed54669310e5471ace61669b5223dd8dca77caee6c0979221c8ac446bee62c",
+  "slug": "ukr1-obo-kry-2026-10-10-total-5pt5"
  },
  "0xf8192a28917a1d73b393b618dc7c17394690d4141e818908541e0dd6c7b2c634": {
   "created_at": "2026-08-21T19:50:48.236707Z",

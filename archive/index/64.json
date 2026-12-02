@@ -368,6 +368,7 @@
   "created_at": "2026-08-10T15:02:04.428022Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KS-04 House election?",
   "revisions": 1,
   "sha256": "5c47a457597ff2c8870de5a9d1bb3c480496f49042d4ade734f24d46c0cd96c0",
@@ -381,6 +382,15 @@
   "revisions": 1,
   "sha256": "e94ab8ba852cc091be8da9bcb1814c23c442982e27fdbc4405b54674d22cd04b",
   "slug": "2027-soccer-2-bundesliga-winner-spvgg-greuther-frth"
+ },
+ "0x41c03862dd29224cb190f45299532f67d5a51d601680ce6d96a3e8a324a3bb64": {
+  "created_at": "2026-09-28T06:00:03.416819Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Obolon Kyiv (-4.5)",
+  "revisions": 1,
+  "sha256": "02123fa2d231ce5684922efe539518a9e5c56d311c052ba9cb3a187a4504365a",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-home-4pt5"
  },
  "0x41db441fd76d4352e2cf9d063bb89633c083abbf624632ae653d0c29fdb3c664": {
   "created_at": "2026-10-12T18:37:05.103017Z",
@@ -946,6 +956,7 @@
   "created_at": "2026-10-30T22:00:53.169958Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) close above $80 end of November?",
   "revisions": 1,
   "sha256": "f6709d7317273929efbc55197b79dae5cf48d8677060b973e59762277f33226e",
@@ -1147,6 +1158,7 @@
   "created_at": "2026-09-18T00:09:48.928598Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alibaba be the third-best AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3c625dbd28e95c8d99c084483b0d655c44cd085d6e0b43e8a534c944ef6ea23f",
@@ -1488,6 +1500,15 @@
   "sha256": "922c8c583e3bf02e11cdbc9901cc158f0fda43ad0c314c17764ce186906a40c3",
   "slug": "will-on-video-primetime-win-best-original-song-motion-picture-at-the-84th-golden-globes"
  },
+ "0xdadc73e7ea0c87c382840d7a96f71a6cf0a4e5f0aea46a82299d3dadb7f60564": {
+  "created_at": "2026-09-28T06:00:12.019867Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv 2nd Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "1a52ba7c554934a255b324024ce01e109b4006443a70e12add9ccdad66b541b6",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-team-total-home-3pt5"
+ },
  "0xdca61cae5fc26850f7527a9bc65dbcdb4f557c20ea403923df858803ea174e64": {
   "created_at": "2026-05-11T21:03:36.790547Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1592,6 +1613,7 @@
   "created_at": "2026-10-28T22:31:56.726874Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump say \"Shark\" in November?",
   "revisions": 1,
   "sha256": "ff0f7753e231c7ceef773c19854a014a00da43fc2a8582ea38e4d58746d0bc9d",
@@ -1657,6 +1679,7 @@
   "created_at": "2026-09-30T13:36:41.780136Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alphabet\u2019s market capitalization be between $4.00T and $4.50T at the end of November 2026?",
   "revisions": 1,
   "sha256": "e727969551954ad5ce2fe1060c90fc17d67f4a83c03e5f0029c7cbba2d0f4e3b",

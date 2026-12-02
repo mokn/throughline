@@ -451,6 +451,7 @@
   "created_at": "2026-02-16T04:21:41.96274Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Extended FDV above $150M one day after launch?",
   "revisions": 1,
   "sha256": "99f2919bd1462241fc3eb918013fb9741479d8afd7ab354b72238ef64395a66a",
@@ -813,6 +814,15 @@
   "revisions": 1,
   "sha256": "0af97a0ef490e58cf4f647de8792752ff7c1e69999cc5f5494d158ca1b0420ce",
   "slug": "will-real-betis-finish-17th-in-laliga-2026-27"
+ },
+ "0x725a8fc9c6d5e3fd4914c67498cf64efccbfb93cfe7f5e5ef6a3460f6a053e23": {
+  "created_at": "2026-09-28T06:00:07.397494Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv O/U 2.5",
+  "revisions": 1,
+  "sha256": "cfe11643be4fd7591d4e26b7af01db2d52761c8d96b25f7a0b9723b0e61c399b",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-home-2pt5"
  },
  "0x78d0270277dd0384a18d7bd84ffc4bffd96ed5c8d5634fae6e4884ffebac8623": {
   "created_at": "2026-11-25T13:41:00.442937Z",

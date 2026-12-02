@@ -260,6 +260,7 @@
   "created_at": "2026-10-30T14:53:47.058015Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seoul have between 20-30mm of precipitation in November?",
   "revisions": 1,
   "sha256": "fd27468195c362fe1b19236c0b99cbaaae0a03ff0fea22b4ce0f3853842515c1",
@@ -293,6 +294,15 @@
   "revisions": 1,
   "sha256": "af16295b6ce8b552ea4ac73b2af568ff883c79aba7cde660c372c137bd4fc505",
   "slug": "will-li-wu-ying-chih-win-the-next-taitung-county-magistrate-election-202608131357161303"
+ },
+ "0x3268d39fde6ef1375974759637049f23c4ad8d860aeb9a6a1740348fdc83da22": {
+  "created_at": "2026-09-27T09:00:17.230581Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 1 - 4 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-1-4"
  },
  "0x3481602266abd873c7b59d588e95f5b86071af8f5af214e3b4464f896f699622": {
   "created_at": "2026-09-27T20:11:58.289199Z",
@@ -1675,6 +1685,7 @@
   "created_at": "2026-10-30T15:06:49.286594Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the peak wind gust in Wellington be 98 km/h or above in November?",
   "revisions": 1,
   "sha256": "bc4951e1484f95c38a44d5d4cc1754880bdc8beb544b9040e434820b5382f56f",
@@ -1800,6 +1811,15 @@
   "revisions": 1,
   "sha256": "4f332d37820451194ce6e19aa0ff665bc5422c0ef7ebdf243a28ff7d1273ade3",
   "slug": "will-emiliano-garcia-page-be-the-next-prime-minister-of-spain-20260625005710113"
+ },
+ "0xf77da1a72203d6025287e13fde18dcc6845917c6019ab2b795111db484565222": {
+  "created_at": "2026-12-01T17:41:52.993341Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $70 in December?",
+  "revisions": 1,
+  "sha256": "ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48",
+  "slug": "will-hood-dip-to-70-in-december-2026"
  },
  "0xf7a4785da032364ebeba7063a26e42c2d332977a65da422e70d04944e1805222": {
   "created_at": "2026-10-13T15:49:27.496695Z",

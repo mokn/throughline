@@ -410,6 +410,15 @@
   "sha256": "5e43c3006ed39280cd35241fdcbcafad13c4d5386a07123e0f77d091df2d50a1",
   "slug": "will-the-next-governing-coalition-of-new-zealand-include-labour-maori-nzf"
  },
+ "0x4a264483bbb641f12dee30b4bb6cca87e6609421aefc91e5b001239ecff8e054": {
+  "created_at": "2026-09-27T09:00:18.058617Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 4 - 3 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-4-3"
+ },
  "0x4b782861769b765b48d89415bb4348ae9c842c2704da2c1886fab11f5d400a54": {
   "created_at": "2026-10-13T20:02:49.602729Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -451,6 +460,7 @@
   "created_at": "2026-10-28T22:31:52.934829Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump say \"Autism\" in November?",
   "revisions": 1,
   "sha256": "ff0f7753e231c7ceef773c19854a014a00da43fc2a8582ea38e4d58746d0bc9d",
@@ -1149,6 +1159,7 @@
   "created_at": "2026-10-30T22:00:13.494327Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Google (GOOGL) close above $250 end of November?",
   "revisions": 1,
   "sha256": "bc8cb499fe09f2dff779394fd8cc975a1a1a92f91a6e547228b9be578feabc8e",
@@ -1254,6 +1265,7 @@
   "created_at": "2026-08-05T21:02:25.059805Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Wisconsin gubernatorial election by 12% or more?",
   "revisions": 1,
   "sha256": "d74dc8cd9b00067e5210e7cbd8f03c7062b6b6e2d03d9055dcac94f7c16de9a7",
@@ -1263,6 +1275,7 @@
   "created_at": "2026-10-25T04:01:04.738082Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $120 in November?",
   "revisions": 1,
   "sha256": "1ef0aa8dc3059377d8d4028031a31c768bb6c4fb67af919363aa483a1f960eb1",
@@ -1276,6 +1289,15 @@
   "revisions": 1,
   "sha256": "f826ffa43ef1004eb0a21dcb9380d325e577171ba4b1bd718361faa7e7ace243",
   "slug": "will-sporting-cp-reach-the-2027-uefa-champions-league-round-of-16"
+ },
+ "0xd8142d56b6b7d22786f318cbb9ed7b54cd0d6a7f25cf992888c60e4f1d0d4354": {
+  "created_at": "2026-12-01T17:41:55.120709Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will SpaceX (SPCX) hit (LOW) $125 in December?",
+  "revisions": 1,
+  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "slug": "will-spcx-dip-to-125-in-december-2026"
  },
  "0xdb7f5d087244f97c68eae7d3251fc1117a57aa508dfdbe2c76ef8ec8fbaeb154": {
   "created_at": "2026-08-19T13:45:06.620539Z",
@@ -1436,6 +1458,15 @@
   "sha256": "74358fa9735223cb326e7230b48307a8f45394688a57da6cf749a33020e43bbb",
   "slug": "cdr-cd17-car-2026-10-28-exact-score-5-5"
  },
+ "0xf41e358b72fad06220d98fde15917ab5296dc9c34743d24564d8a9907437d954": {
+  "created_at": "2026-12-01T17:31:06.344186Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Next Qwen Flash (3.9+) released by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "b4d7c0b034cdb4ba3b4c3ce239b580af7ca8b9c88ec9e591a69eec605b7ae802",
+  "slug": "next-qwen-flash-3pt9-released-by-january-31-2027"
+ },
  "0xf708d6652a477c59d7da116df8ff3d393b993e7037367b96cc33aa519cb48354": {
   "created_at": "2026-08-04T21:40:48.417206Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1498,6 +1529,7 @@
   "created_at": "2026-10-30T22:00:03.061499Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Apple (AAPL) close above $390 end of November?",
   "revisions": 1,
   "sha256": "cff6947d096b10f359e5f269e7c8906c8fcd76954d1d2f6a86cdac69dea26e3d",

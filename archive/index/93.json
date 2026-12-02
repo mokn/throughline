@@ -471,6 +471,7 @@
   "created_at": "2026-08-26T21:46:08.853973Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Djurg\u00e5rdens IF be relegated from the 2026 Allsvenskan (Sweden)?",
   "revisions": 1,
   "sha256": "52065ce93e1d20912bd2acd93b9c7b6776a6281363be221b3e0f40d7feb76956",
@@ -589,6 +590,7 @@
   "created_at": "2026-08-11T19:03:47.151999Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 WI-03 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "68078656399b932e8ee135c2cfcb60c9ebfbe886c94a9fa625a126a80196f434",
@@ -675,6 +677,15 @@
   "revisions": 1,
   "sha256": "15ece6a173fad03f62bad0a2b54e90d75d3fa33767ee277e19ed2e7e218ebbd6",
   "slug": "lal-ray-bil-2026-10-10-shots-yeray-alvarez-90029583-gte3"
+ },
+ "0x5659e553e1a8194d53a154d9e4f3888a6b43b365441c54d32ee79fc7c2bffa93": {
+  "created_at": "2026-09-28T06:00:11.710721Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "30c16adfaa806465cc5d5cd554c63447e755dc53006e1c9990a63653b8c2945a",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-team-total-home-1pt5"
  },
  "0x5a4b05ef393ff9babd90141413af3b8d526562d4ee99c84627b5edc35c6ef293": {
   "created_at": "2026-11-04T17:37:50.29981Z",
@@ -1325,6 +1336,15 @@
   "sha256": "6f9cb9251e7b024e318adeb9ed7097715f5e5516a89043b9fb827595408fa969",
   "slug": "will-japan-win-the-2027-afc-asian-cup"
  },
+ "0xb309e4ac92141390450a4a60674bd5816f37da71dc1a72130798163131ce9593": {
+  "created_at": "2026-09-28T06:00:08.448685Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 2.5",
+  "revisions": 1,
+  "sha256": "ad59670aa781e10d2d87af89702399749dd52691ba6ea58e77ad58af5b01cb30",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-away-2pt5"
+ },
  "0xb358ec6981ed6b1f5315db73fec2a46a9edc13429b2eb7d6428f74c196d51993": {
   "created_at": "2026-09-23T18:06:40.698518Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1640,6 +1660,7 @@
   "created_at": "2026-08-10T15:01:33.145866Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KS-01 House election?",
   "revisions": 1,
   "sha256": "b8cfd47afd5aaedc0f0a0f8a084a0c94f5ff326b56943bf093cafe80a56ef0b1",
@@ -1677,6 +1698,7 @@
   "created_at": "2026-10-30T22:00:37.987458Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Netflix (NFLX) close above $120 end of November?",
   "revisions": 1,
   "sha256": "250631af5f73fd8fc4a846a56726c72c8f2e9b1bd6a49f82a5b749fde9b53952",
@@ -1861,6 +1883,7 @@
   "created_at": "2026-08-18T20:30:38.264019Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will a hurricane make landfall in Texas by November 30, 2026?",
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",

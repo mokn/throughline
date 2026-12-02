@@ -232,6 +232,7 @@
   "created_at": "2026-11-23T16:33:53.795155Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Chicago Bears by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -804,6 +805,7 @@
   "created_at": "2026-08-11T19:03:36.512067Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 WI-06 House election?",
   "revisions": 1,
   "sha256": "507002d4bdc8e385102a546cdf9ddaca419ac49891ea9003d53d4e4670987391",
@@ -818,10 +820,20 @@
   "sha256": "46ee8417a4c8952b76317fcdc1083f16a251567742c471a509f8a9ad8b9d27aa",
   "slug": "will-senne-lammens-man-utd-record-the-most-clean-sheets-in-the-2026-27-premier-league-season"
  },
+ "0x69dc94e22bf9109a427522161c4b8415d8029014c29b9e79238866d479627ad3": {
+  "created_at": "2026-09-28T06:00:07.06846Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv O/U 0.5",
+  "revisions": 1,
+  "sha256": "b90ff169d7d7e65aab6f50f50680538982e9e1699f8d9e3baa85b6cb500e4325",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-home-0pt5"
+ },
  "0x6a5901c12a76c8e7e7a45c35c8123dda3ff127fc2203e28552c7134749b604d3": {
   "created_at": "2026-10-30T22:00:54.476321Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) close above $160 end of November?",
   "revisions": 1,
   "sha256": "f6709d7317273929efbc55197b79dae5cf48d8677060b973e59762277f33226e",
@@ -1091,6 +1103,7 @@
   "created_at": "2026-10-06T16:17:22.622306Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Tompkins County District Attorney out by November 30?",
   "revisions": 1,
   "sha256": "aab7360f3c5a3a1c6d3310527fc09d8cda270934e6505746a23bcc1893b203df",
@@ -1168,6 +1181,15 @@
   "sha256": "b20d94ee99f7b02e65232fd220a9314eec6ce11e7b37c754e6350f8967f8ecc4",
   "slug": "el1-bar-mkd-2026-10-03-second-half-team-total-home-2pt5"
  },
+ "0x912b428568e50f80f6f74a8f1315e8c8f30b55925442610904c8ea53a9369bd3": {
+  "created_at": "2026-09-28T06:00:02.713764Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Obolon Kyiv (-2.5)",
+  "revisions": 1,
+  "sha256": "2bbb8faf5dd8f63b37c7175592809128f1bd6dc3ac2c990dac399aac23f9c781",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-home-2pt5"
+ },
  "0x91dfa5a12918ba47e71c190ced8a3b643380958f53faf738123885c5ddc4f0d3": {
   "created_at": "2026-10-01T00:10:31.560742Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1177,6 +1199,15 @@
   "revisions": 1,
   "sha256": "95ba3de01bebd2d941019bcf54957ea00e652adb94de994e9a371210ae58b34c",
   "slug": "will-meituan-have-the-best-ai-model-on-livebench-mathematics-at-the-end-of-november-2026"
+ },
+ "0x92268f9b7706b49011112b00aba6800a135ab40521aa7342e7d091a48920a3d3": {
+  "created_at": "2026-09-27T09:00:17.413055Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 4 - 1 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-4-1"
  },
  "0x94b2bba04fe5837ed2ba70c694423f1601163f9ee5ec5d51d58b804c8578cad3": {
   "created_at": "2026-08-28T05:56:15.643185Z",
@@ -1355,6 +1386,15 @@
   "revisions": 1,
   "sha256": "da9b44d2c90d7d265bf9bd5d9788d95a504e289f4f0d0386b8b231a9ca7a863c",
   "slug": "will-eric-singleton-jrpt-be-the-2026-d1-receiving-yards-leader-20260803213023214"
+ },
+ "0xae80898b3b32f23b85fc2958ba13d3636bf251d29074ef09c3a749ad2c8c7ed3": {
+  "created_at": "2026-09-28T06:00:08.270526Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 1.5",
+  "revisions": 1,
+  "sha256": "96a02903d72126f9b6152e37c7097c2fb23542fc7b8f58fdbe47852ea5e02144",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-away-1pt5"
  },
  "0xaf1c52b59942d49cc888313faa9e30f6f1de9be650b9c794e734471028840bd3": {
   "created_at": "2026-08-12T17:25:09.585651Z",
@@ -1546,6 +1586,7 @@
   "created_at": "2026-10-25T04:01:52.229904Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will WTI Crude Oil (WTI) hit (LOW) $70 in November?",
   "revisions": 2,
   "sha256": "56092790747bb767f35cf1c4c7d9fcc6d0dbd93e9fbcef5aaeae54efe02bf28c",

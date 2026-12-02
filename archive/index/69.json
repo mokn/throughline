@@ -49,6 +49,7 @@
   "created_at": "2026-08-05T21:02:25.474323Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Wisconsin gubernatorial election by 9%-12%?",
   "revisions": 1,
   "sha256": "d74dc8cd9b00067e5210e7cbd8f03c7062b6b6e2d03d9055dcac94f7c16de9a7",
@@ -361,6 +362,7 @@
   "created_at": "2026-10-30T14:53:52.143027Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NYC have between 4.25 and 5.75 inches of precipitation in November?",
   "revisions": 1,
   "sha256": "f0b7b210f193bdac017bd7ec8975a5473454b9f5c5aa093e23a926f5d027dcb5",
@@ -473,6 +475,7 @@
   "created_at": "2026-10-25T04:00:42.349599Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Opendoor Technologies Inc. (OPEN) hit (LOW) $1.00 in November?",
   "revisions": 1,
   "sha256": "f80a43f2a6545b4a95994a7d3d27401de409b26ed7442a81f36d920bea34dbea",
@@ -533,6 +536,15 @@
   "sha256": "76586de2d5a8dc8fc2a1f16ee59ecab86d275124bfaa08c20f09853eca77ce1d",
   "slug": "will-the-democrats-win-the-colorado-senate-race-in-2026"
  },
+ "0x4071136c80b408a554214a8f5b7350c15298ab82a94f1d2d4bde79ea9986bb69": {
+  "created_at": "2026-12-01T17:40:43.203547Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $162 in December?",
+  "revisions": 1,
+  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "slug": "will-pltr-dip-to-162-in-december-2026"
+ },
  "0x41f17b5aaba97b2f8633c4b736117e1ef20b69ea8ba6f198bedeefb889755769": {
   "created_at": "2026-11-01T15:06:15.194245Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -555,6 +567,7 @@
   "created_at": "2026-10-25T04:00:24.342185Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $300 in November?",
   "revisions": 1,
   "sha256": "469b1b282cf721ea6e55933c07fc210034368da92957af0da862546a256f65b2",
@@ -605,6 +618,15 @@
   "revisions": 1,
   "sha256": "fb7177d58adae66b2d861467b4da58f31ad781a59a7234e99c73e7b476656345",
   "slug": "will-macva-be-relegated-from-serbian-superliga-2026-27"
+ },
+ "0x49f527b704f9f4bd5d80f4a8bf2dbf00033e5817d4c61dcf5798babebc25b169": {
+  "created_at": "2026-11-30T20:56:50.301386Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "CIRG announces RSA-2048 factored by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "7ec3f1360d8bf38cb0c5e3866e233a8c42ad2de611b5e7534a5b3fda985e7f88",
+  "slug": "cirg-announces-rsa-2048-factored-by-january-31-2027"
  },
  "0x4a42428d2ba56e1511518dd9558bcb7031c5302c50b1ac4ea8db5d15b6313769": {
   "created_at": "2026-08-24T16:39:34.886094Z",
@@ -746,6 +768,15 @@
   "sha256": "ed06588c89a77cbe87f782abaf1b319a956ed45a73e1d52c50543ab94ab75f9b",
   "slug": "will-nick-stewart-attend-a-us-x-iran-diplomatic-meeting-by-december-31-2026-20260812154221280"
  },
+ "0x5ace3149823effaa516039df3dd356ac13d81b3de80a8ee654779a7b97364769": {
+  "created_at": "2026-11-30T19:35:44.439461Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will BB Team (BetBoom) go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-bb-team-betboom-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
+ },
  "0x5b4331a1eec6f32e31226e0b304a5b9ada0273eb0a6dcc3d7197992015781c69": {
   "created_at": "2026-09-27T20:25:42.715313Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -773,6 +804,15 @@
   "revisions": 1,
   "sha256": "5cfd70f51480de938abc14471b21f2755f8d7c1c170e2a3badcd281655eb74a6",
   "slug": "will-the-democratic-party-candidate-win-the-2026-minnesota-senate-election-by-10-15"
+ },
+ "0x5e44eaab3e0f818f8761704aa2e80b3ca2dfaceade12d0eee10cc5d469993269": {
+  "created_at": "2026-07-17T22:45:06.7707Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Vozinha be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-vozinha-be-the-1-searched-person-on-google-this-year-20260717214426314"
  },
  "0x5f9f33738690231346d57fbd4b74d58a8c83c5fcf28810d8cc40ebf7e54ab269": {
   "created_at": "2026-08-11T18:18:14.633946Z",
@@ -1227,6 +1267,7 @@
   "created_at": "2026-08-18T20:30:41.724138Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will a hurricane make landfall in Connecticut by November 30, 2026?",
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",
@@ -1295,6 +1336,15 @@
   "revisions": 1,
   "sha256": "1e14e5a98c4b07ff77afb753044a96d7adcf413da05e592429a2d42b96194283",
   "slug": "will-deportivo-pasto-be-relegated-from-colombia-primera-a-2026"
+ },
+ "0xa906877a4657cb828c23424e97dcb9cdfefc5cff8c2a9cc2443e7da0769b3269": {
+  "created_at": "2026-07-17T22:45:06.372648Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Inde Navarrette be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-inde-navarrette-be-the-1-searched-person-on-google-this-year-20260717214426312"
  },
  "0xabb6a95c1e7bd86e21cf0009f858701c1a7cec0593e2a75e7c870ac664ee3369": {
   "created_at": "2026-02-19T21:19:21.789984Z",
@@ -1428,6 +1478,7 @@
   "created_at": "2026-08-10T15:03:07.011497Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-06 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "7dfbadc5c8719be6d5a2d8ff0a87ccc1576e6880aa8d34e7e36b425343e70141",
@@ -1521,6 +1572,7 @@
   "created_at": "2026-11-25T05:01:47.243101Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SK hynix (SKHY) hit (HIGH) $114 in December?",
   "revisions": 1,
   "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
@@ -1696,6 +1748,7 @@
   "created_at": "2026-10-30T14:53:42.755286Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seattle have between 5.75 and 6.75 inches of precipitation in November?",
   "revisions": 1,
   "sha256": "f939c182747f053eef902cb85a808994e113c2d38e68162a7a02dba146dfb09e",
@@ -1844,6 +1897,7 @@
   "created_at": "2026-06-26T15:28:00.311556Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will MSCI downgrade Indonesia to Frontier Market status by November 30?",
   "revisions": 1,
   "sha256": "76342dda80c60895b44ca918b567b2ddd07342706e3252655571847a567b733e",

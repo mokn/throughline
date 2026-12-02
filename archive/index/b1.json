@@ -537,6 +537,7 @@
   "created_at": "2026-09-18T00:09:52.438461Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Nvidia be the third-best AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3c625dbd28e95c8d99c084483b0d655c44cd085d6e0b43e8a534c944ef6ea23f",
@@ -560,6 +561,15 @@
   "revisions": 1,
   "sha256": "0dd152e2930bbb585cf9a783956713754cc9d0b85853536cc3413bc1ee8c23ba",
   "slug": "will-liverpool-keep-the-most-clean-sheets-in-premier-league-2026-27"
+ },
+ "0x4f9f7a2d179c5497b5b191e48dac158bdaa8722248aff77c612a9e2524e44bb1": {
+  "created_at": "2026-09-28T06:00:04.898971Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 4.5",
+  "revisions": 1,
+  "sha256": "3e28a15c4acfa9d663b6855d52a392e1dc340875ae7b83773447477920f966ed",
+  "slug": "ukr1-obo-kry-2026-10-10-total-4pt5"
  },
  "0x5000b26688b9e1a8460bfd1321953d78b422adf29463d9dfcae68119252c4fb1": {
   "created_at": "2026-08-26T21:46:51.559905Z",
@@ -1366,6 +1376,7 @@
   "created_at": "2026-10-30T22:00:24.526878Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla (TSLA) close above $390 end of November?",
   "revisions": 1,
   "sha256": "4d1b646137460330bd30f8c47f78f142941598bae0e92f3c8aed0bf50b0736e7",
@@ -1479,6 +1490,7 @@
   "created_at": "2026-11-25T02:33:18.814941Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Core Scientific or any subsidiary default before 2028?",
   "revisions": 1,
   "sha256": "52176e369fb717ed82ddffb4e09e30473d787d1f60e079d4d198ec1a9e8d4003",

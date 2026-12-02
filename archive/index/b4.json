@@ -79,6 +79,7 @@
   "created_at": "2026-11-23T22:39:02.673697Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will FlyQuest record 3 or more aces at the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "aa423b3bca9401756817a32766f4788e9e8335b0a88bdc2c51b33d74066dc09a",
@@ -1238,6 +1239,7 @@
   "created_at": "2026-10-30T22:00:09.463726Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon (AMZN) close above $200 end of November?",
   "revisions": 1,
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",
@@ -1365,6 +1367,15 @@
   "revisions": 1,
   "sha256": "1b278ee7a1a558845b1a507fd53521c041b5944801b6731deaee62b991ac24e2",
   "slug": "will-alfajer-play-for-eternal-fire-in-2027"
+ },
+ "0xc7874b14872337a2219b605209ae99cdc28568ce7215bbd1e3fc9c43ade4c6b4": {
+  "created_at": "2026-09-27T09:00:16.508671Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 1 - 1 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-1-1"
  },
  "0xc7a0ea4ff8b1c21d6307661b55b61e483fe06fd87e932c107450888411a077b4": {
   "created_at": "2026-08-07T20:32:46.550122Z",

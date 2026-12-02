@@ -294,6 +294,15 @@
   "sha256": "d77450e9abfd01b559e57e744a3a2dade45a491b9f311b6529b854aad09286c0",
   "slug": "nba-teams-30-plus-wins-2026-27-memphis-grizzlies"
  },
+ "0x2967342bab03b4ea04125bfdc32069dd0befa78774c8b1757dfedf40cf6981dc": {
+  "created_at": "2026-09-28T06:00:10.823088Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "28f60a0446fa326e5a4b17f01c6ce837d0228dbb40db7c892459a868f6f7fb14",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-total-1pt5"
+ },
  "0x2a1aebd67e3b28f92a9a6ffa41a4b686375fe5548c3aef626d29db0baf3c83dc": {
   "created_at": "2026-10-10T11:22:11.982009Z",
   "first_seen": "2026-11-28T15:31:03Z",
@@ -428,6 +437,7 @@
   "created_at": "2026-10-25T04:00:27.690187Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $216 in November?",
   "revisions": 1,
   "sha256": "dc830ecd15d06429f059dad964112ae07599fbb6b7cdc4bd3003c50d1f561ad2",
@@ -492,6 +502,7 @@
   "created_at": "2026-02-24T20:10:29.553884Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Malik Evans win The Bachelorette Season 22?",
   "revisions": 1,
   "sha256": "1a3c17e41f542689bdab987dd31b24b8e10bab9fa3874f687fd1f9179094f025",
@@ -772,6 +783,15 @@
   "sha256": "724f64b6744ae0778b46b344b2c48e58bf0820cf168bc1842da649cab4f9da0e",
   "slug": "will-unrwa-win-the-nobel-peace-prize-in-2027"
  },
+ "0x6bc3c3135d8a9d815983658398678104d2bfc37137602933f4f2dc4762bdd6dc": {
+  "created_at": "2026-12-01T17:43:04.760924Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will South Korea ETF (EWY) hit (LOW) $146 in December?",
+  "revisions": 1,
+  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "slug": "will-ewy-dip-to-146-in-december-2026"
+ },
  "0x6d9847d4e0ba6a069f1a8cf5174023f83b6befd469069228b6895287fd8300dc": {
   "created_at": "2026-10-13T15:50:12.037224Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -879,6 +899,7 @@
   "created_at": "2026-11-26T16:12:57.521821Z",
   "first_seen": "2026-11-26T16:54:13Z",
   "last_changed": "2026-11-26T16:54:13Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Zohran Mamdani say \"Five Borough\" during his next livestream?",
   "revisions": 1,
   "sha256": "5af4d222277d83623b4ce7707eaca102ee12bedb9833bfc160110414f36d2133",
@@ -897,6 +918,7 @@
   "created_at": "2026-10-25T04:01:10.11588Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,020 in November?",
   "revisions": 1,
   "sha256": "474df0f7ed1916e4121d1fc9365d84a2cf5eef49b4e7342c52d7a2c815c621ce",
@@ -988,6 +1010,7 @@
   "created_at": "2026-10-01T00:11:07.711531Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic\u2019s valuation be between $1.75T and $2.00T at the end of November 2026?",
   "revisions": 1,
   "sha256": "b48be2799d5ef917ec956889177e5dc7ad6854112822db6b6435d34d5fe14a17",
@@ -1255,6 +1278,7 @@
   "created_at": "2026-09-18T00:07:54.669232Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Z.ai be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "6caba3304bc885851ad57900f1a3762a18c95c0779a6a22e7871340db1dd5576",

@@ -419,10 +419,10 @@
  "0x304d0fa4874853ab011215531cdd12d05f05a4e4ffe7fc3da40076b742dc358f": {
   "created_at": "2026-02-12T20:34:23.597355Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-02T02:29:19Z",
   "question": "Lisa Murkowski leaves the Republican Party in 2026?",
-  "revisions": 1,
-  "sha256": "711f01857087600122da8ef03d05a13a6d9348d50831ed6205cea2cafe57c093",
+  "revisions": 2,
+  "sha256": "b4fc8f6ef14700f3a3ac49dc97418a76db3f38298801456c48193fd461215d7f",
   "slug": "lisa-murkowski-leaves-the-republican-party-in-2026"
  },
  "0x319883f4999312906806ef2c9ecc4d2be9e40fcf75bf61fc6e776635766a238f": {
@@ -525,6 +525,15 @@
   "revisions": 1,
   "sha256": "7b75aef1cb5b409b5f3c1686ab8bf7d16de2dd3c731016b82f2933764a00cdf5",
   "slug": "will-adam-driver-be-nominated-for-best-actor-at-the-99th-academy-awards"
+ },
+ "0x43c33db3af3b879f1d9e2bdd6520609b9db21874ffe21e921ddcb0cbfc2bb38f": {
+  "created_at": "2026-09-28T06:00:04.400342Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 1.5",
+  "revisions": 1,
+  "sha256": "2a45fa0a5b06aee2175d57fe24bcabb5f39eed1fb5e5811fb8582558add4b7e5",
+  "slug": "ukr1-obo-kry-2026-10-10-total-1pt5"
  },
  "0x4408e08c75e73c34e4a9d0f96148d5c154fc780d39c99ef32867eb15ec7c278f": {
   "created_at": "2026-08-11T14:10:59.655874Z",
@@ -701,6 +710,15 @@
   "revisions": 1,
   "sha256": "6094599d2f952d8f6c5be881d96d2a5ebdf2276710bd33fe66a0c964cd8058aa",
   "slug": "general-mills-q2-organic-net-sales-growth-neg-1pt5-to-0"
+ },
+ "0x56caaf2202bdcad3e60dc06bbfcefece7cdfe9de2c386cd3494a7456c308f68f": {
+  "created_at": "2026-12-01T17:41:52.808453Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Airbnb, Inc. (ABNB) hit (LOW) $176 in December?",
+  "revisions": 1,
+  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "slug": "will-abnb-dip-to-176-in-december-2026"
  },
  "0x57ac9a6ae58fc4ce71e0d2928ac41d9487380698ee2eb0549310ed1c0a7a0d8f": {
   "created_at": "2026-09-02T20:14:51.306633Z",
@@ -1028,6 +1046,15 @@
   "sha256": "77723388953fea16630f6726d68af60bdcd8cbbd6e47827c75798d496f5c7f37",
   "slug": "will-stephen-a-smith-announce-a-presidential-run-before-2027"
  },
+ "0x784362aac6070f78f110f47f1a96c9b1f598b6db512dc2da98a1caf06602e48f": {
+  "created_at": "2026-09-28T06:00:07.712886Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv O/U 4.5",
+  "revisions": 1,
+  "sha256": "592624c75ca74cc8747d4533cfe7382ed27e429550820bbef032ac9bd605914c",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-home-4pt5"
+ },
  "0x7870acd8c4420327b1ebe11832ac569d4f46d64e58e9d3be18a08e62e4e3518f": {
   "created_at": "2026-08-12T14:59:24.042844Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1070,6 +1097,7 @@
   "created_at": "2026-10-30T14:53:44.556568Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NYC have less than 2 inches of precipitation in November?",
   "revisions": 1,
   "sha256": "f0b7b210f193bdac017bd7ec8975a5473454b9f5c5aa093e23a926f5d027dcb5",
@@ -1234,6 +1262,7 @@
   "created_at": "2026-10-30T22:00:20.156506Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta (META) close above $720 end of November?",
   "revisions": 1,
   "sha256": "ff8bbf7452edec5bb1081e36a2d1d32928c4102d0cc341739b8c062500d05ff5",
@@ -1271,6 +1300,7 @@
   "created_at": "2026-08-18T20:30:39.844356Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will a hurricane make landfall in South Carolina by November 30, 2026?",
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",
@@ -1476,6 +1506,15 @@
   "revisions": 1,
   "sha256": "e9f6b4902a9c34d1b53a266420ca0754e7a80254b19761c4f48eb86b076beb05",
   "slug": "will-russia-capture-oleksiievo-druzhkivka-by-march-31-2027"
+ },
+ "0xb379ae8ecfc76eff04c043d56da32e670796a8af0227bbbc4ae984418c83e38f": {
+  "created_at": "2026-12-01T17:40:40.992386Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $290 in December?",
+  "revisions": 1,
+  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "slug": "will-googl-dip-to-290-in-december-2026"
  },
  "0xb4585bf9eb68f9bc718241ff7872729c5b5bc01515c458027fbf018dc4d0b78f": {
   "created_at": "2026-08-07T19:09:13.848201Z",
@@ -1796,6 +1835,7 @@
   "created_at": "2026-10-30T22:00:02.737193Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Apple (AAPL) close above $370 end of November?",
   "revisions": 1,
   "sha256": "cff6947d096b10f359e5f269e7c8906c8fcd76954d1d2f6a86cdac69dea26e3d",

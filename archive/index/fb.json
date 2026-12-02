@@ -355,6 +355,15 @@
   "sha256": "f9cca596f70ad37c31b5b54872528a59e4ab808ed51c60666bb657a02d8e1780",
   "slug": "malik-willis-2449pt5-passing-yards-2026-27"
  },
+ "0x2a4e51a9ab65f0893f909f188ce08bc00a67738ce01a0061eaec7fc6e3e594fb": {
+  "created_at": "2026-09-27T09:00:04.71427Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih end in a draw?",
+  "revisions": 1,
+  "sha256": "bd43f4c30055fcebc33ceacde6fd6fe5442e8a5ea2e8f6c49f2da369b8936872",
+  "slug": "ukr1-obo-kry-2026-10-10-draw"
+ },
  "0x2b26706820757dabdabb611cdbfb085399e9baefe81bfdfee6cafd36d637acfb": {
   "created_at": "2026-11-25T10:55:25.621942Z",
   "first_seen": "2026-11-25T17:14:03Z",
@@ -399,6 +408,15 @@
   "revisions": 1,
   "sha256": "1ea268eab1c17a8ed4b4f285d3a0b256b7239d53baaeec9f504c5ec14732a9cc",
   "slug": "will-ousainou-darboe-win-the-2026-gambian-presidential-election"
+ },
+ "0x2ebbfb9b58127b62b8cc2cc1846d5714755806c67b866c330ee12aa9a7f437fb": {
+  "created_at": "2026-07-31T23:02:26.455538Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will One Battle After Another be the #1 searched movie on Google this year?",
+  "revisions": 1,
+  "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
+  "slug": "will-one-battle-after-another-be-the-1-searched-movie-on-google-this-year-20260730181459229"
  },
  "0x2f339ee4302c078d97bd2038e53d540e1796eddcf31237073206196f99ad23fb": {
   "created_at": "2026-07-20T19:21:11.539897Z",
@@ -1201,6 +1219,7 @@
   "created_at": "2026-08-05T19:24:26.578596Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Massachusetts gubernatorial election by 0%-5%?",
   "revisions": 1,
   "sha256": "7c1e4db01448d57063b06afbde6a25db248937768ecedb36b235a3b89e2dfd18",
@@ -1220,6 +1239,7 @@
   "created_at": "2026-09-18T00:03:50.254242Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceXAI be the third-best AI Agent Lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3b0b458c80f28d407f04d1dbd9b3366c19b7b32365c26188d8466a06dfe1b19a",
@@ -1341,6 +1361,7 @@
   "created_at": "2026-10-25T04:00:36.225478Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $204 in November?",
   "revisions": 1,
   "sha256": "6fe3148cf281b45c622b21f6c573b49c208c3daad3287b0ae6aeda18ffcdd246",
@@ -1501,6 +1522,7 @@
   "created_at": "2026-10-30T22:00:10.10022Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon (AMZN) close above $240 end of November?",
   "revisions": 1,
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",
@@ -1537,6 +1559,7 @@
   "created_at": "2026-10-25T04:01:52.796567Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will WTI Crude Oil (WTI) hit (LOW) $40 in November?",
   "revisions": 2,
   "sha256": "56092790747bb767f35cf1c4c7d9fcc6d0dbd93e9fbcef5aaeae54efe02bf28c",
@@ -1631,6 +1654,7 @@
   "created_at": "2026-10-30T22:00:37.116017Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Netflix (NFLX) close above $80 end of November?",
   "revisions": 1,
   "sha256": "250631af5f73fd8fc4a846a56726c72c8f2e9b1bd6a49f82a5b749fde9b53952",
@@ -1892,10 +1916,20 @@
   "sha256": "2c137567e23fca07fcb238b403dbfae262978406843eda45c74a302369cde538",
   "slug": "will-the-democratic-party-candidate-win-the-2026-rhode-island-gubernatorial-election-by-5-10"
  },
+ "0xf646445ba7722e5466988c2ea0d7a38c0479339345558e7d4b2379a286cc6dfb": {
+  "created_at": "2026-11-30T19:35:52.480857Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Ninjas in Pyjamas go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-ninjas-in-pyjamas-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
+ },
  "0xf73117099351d461f83c8d22d3bdc3a8d33be8af7f5dc3fda8763ea567668cfb": {
   "created_at": "2026-08-11T18:14:09.881126Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 NE-03 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "41fa9e79b5b804f34e2e23bc763f0af3476a1aace9c5d405b98896bc6f9a4c58",

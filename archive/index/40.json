@@ -678,6 +678,7 @@
   "created_at": "2026-08-18T14:12:17.541515Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Nebraska be between 750,000 and 800,000?",
   "revisions": 1,
   "sha256": "c9e2a3249293ca8eeb4a0c2f446e561b31e2e61fbf6a6eee4f6478c936827904",
@@ -1343,6 +1344,15 @@
   "sha256": "b3ffeeba09f89a4d2acd201984e0d3da3267b68e16e5ca4bb8c13dee022cf686",
   "slug": "will-a-democratic-party-candidate-win-the-2026-ca-19-house-election-by-40-45"
  },
+ "0xccd2f4ddbc88c444b0264b1ed3db19552ddbab0a69576b1b1426110eb6fdb740": {
+  "created_at": "2026-09-28T06:00:05.238784Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 6.5",
+  "revisions": 1,
+  "sha256": "11b7be306f8fe8938ef2fba16b2d732672bdbdf1bd0cd75c8246254f29d79068",
+  "slug": "ukr1-obo-kry-2026-10-10-total-6pt5"
+ },
  "0xcd02a4d3e48ac1d89fa951169bb547f9316f1dc0590f35bf270fcd3761a65e40": {
   "created_at": "2026-08-10T23:38:02.955174Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1677,6 +1687,7 @@
   "created_at": "2026-10-28T17:01:14.69827Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Over $2M committed to the over.computer public sale?",
   "revisions": 1,
   "sha256": "ce37d60c2c286441472b4d3a68e81f7d8949f9996a8c99e9ce053b0f596a1857",

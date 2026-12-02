@@ -223,6 +223,7 @@
   "created_at": "2026-10-01T00:11:08.568122Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic\u2019s valuation be at least $2.25T at the end of November 2026?",
   "revisions": 1,
   "sha256": "b48be2799d5ef917ec956889177e5dc7ad6854112822db6b6435d34d5fe14a17",
@@ -658,6 +659,15 @@
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
   "slug": "will-the-republican-party-candidate-win-the-2026-ms-04-house-election-by-10-20"
  },
+ "0x5ef8db83a185f11dbed8bd8f505da61121635adce432917a7dea843fcc268db3": {
+  "created_at": "2026-09-28T06:00:10.332108Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "167d50740f2a4bfc4c00b808802e2ad2663cc68a004d619079da32553e8ea815",
+  "slug": "ukr1-obo-kry-2026-10-10-first-half-team-total-away-3pt5"
+ },
  "0x610bf0cd88337e1266b9698a71dd7a2880f63880c2231a906d30b2acbda6c6b3": {
   "created_at": "2026-11-13T00:30:41.060125Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -841,6 +851,15 @@
   "revisions": 1,
   "sha256": "978e2aa15004c6ae41e9ab8624dcb5e2e80ddd04404c6d856307ae3f3982f60f",
   "slug": "will-pika-have-the-best-image-to-video-ai-at-the-end-of-november-2026"
+ },
+ "0x7c2772393f2f865697610d70eff8ccd458d3acfb6733386e17275961f79384b3": {
+  "created_at": "2026-09-28T06:00:11.188788Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: 2nd Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "6ca05fc7380636bf90547718e900a680dd63e3ae86cfb7af919f2e505b4384f6",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-total-3pt5"
  },
  "0x7c75f4a12a6976334fa9c52a9299a83371cb91e533a0f32064b2ab6229fa61b3": {
   "created_at": "2025-11-19T22:51:11.740156Z",
@@ -1555,6 +1574,7 @@
   "created_at": "2026-10-30T15:06:48.724931Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the peak wind gust in Wellington be 84 to 97 km/h in November?",
   "revisions": 1,
   "sha256": "bc4951e1484f95c38a44d5d4cc1754880bdc8beb544b9040e434820b5382f56f",

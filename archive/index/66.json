@@ -400,6 +400,7 @@
   "created_at": "2026-09-18T00:03:52.935266Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Xiaomi be the third-best AI Agent Lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3b0b458c80f28d407f04d1dbd9b3366c19b7b32365c26188d8466a06dfe1b19a",
@@ -1040,6 +1041,15 @@
   "revisions": 1,
   "sha256": "ea3843f09e8979c7cca5999d5331d36e7da292a0a7bab05eaea183424d7ce857",
   "slug": "emeka-egbuka-8pt5-receiving-touchdowns-2026-27"
+ },
+ "0x8eeae53562c06fa81b784175cbe3b8f95fdcaa6ee066271a3c0b3b26fe8a3266": {
+  "created_at": "2026-11-30T20:53:29.925387Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Yang-Mills mass gap solved next, by end of 2030?",
+  "revisions": 1,
+  "sha256": "df45f50239d06e11ebb6c58b5007fe7740523bc9c922804a0c1114ead6910ac0",
+  "slug": "yang-mills-mass-gap-solved-next-by-end-of-2030"
  },
  "0x8f9658400571e2ed23b41631564d4664617957bc0ce7285547aed14bf54af966": {
   "created_at": "2026-11-01T15:01:29.176666Z",

@@ -58,6 +58,7 @@
   "created_at": "2026-08-11T18:14:09.193283Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 NE-03 House election by 45%-50%?",
   "revisions": 1,
   "sha256": "41fa9e79b5b804f34e2e23bc763f0af3476a1aace9c5d405b98896bc6f9a4c58",
@@ -256,6 +257,15 @@
   "sha256": "1c3fafca01e3939b741bb2455b4b741dc33c89930ab31665c1a7716c8e25b7bb",
   "slug": "will-katie-pavlich-be-the-next-white-house-press-secretary-2027"
  },
+ "0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980": {
+  "created_at": "2026-12-01T15:50:50.866864Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Next Grok Model (4.8+) released by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "1b7785c5cc4c324c26909f629b898780ec7483f45488fb3046da73b4bbf700aa",
+  "slug": "next-grok-model-4pt8-released-by-december-31-2026"
+ },
  "0x2b15e35719fc0dfd958e57c70f50a2e2279c1dca73bfb2857cb179597b5b3e80": {
   "created_at": "2026-10-29T20:54:43.660122Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -442,6 +452,15 @@
   "sha256": "2c7afe3d253f2e4487b2e746ebe825dd7642287362dcd2f54a77a02c95b126eb",
   "slug": "cdr-bad-cdt-2026-10-28-exact-score-4-4"
  },
+ "0x3e184548ff8a6ccae3924af15e15029d100d2004cb343a58a80065ae09709080": {
+  "created_at": "2026-09-28T06:00:11.871492Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv 2nd Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "e5cc25cb9520de40ad9b64623d398b7ac27dd12169d5504be96995d00a7b1dde",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-team-total-home-2pt5"
+ },
  "0x40249d25f830ea7e88f01d5a41a118f1982adf9786588002a823b38cb3f24d80": {
   "created_at": "2026-01-28T15:29:10.767068Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -557,6 +576,7 @@
   "created_at": "2026-10-25T04:00:11.837617Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (LOW) $208 in November?",
   "revisions": 1,
   "sha256": "5451ae83f164cc796c03688dce3e406716c97de25afc55542c5925b4e1e1eb22",
@@ -594,6 +614,7 @@
   "created_at": "2026-10-25T04:01:42.471138Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Gold (XAUUSD) hit (HIGH) $4,200 in November?",
   "revisions": 1,
   "sha256": "badfadf3b38d8e2299ac8895cf304b8bc05ddede9b61c1a1cdb2e538964458f9",
@@ -738,6 +759,15 @@
   "sha256": "0aba46a10a8e08371f434af405f7f583a7e84dba8ef34c99f7df70b10b93f519",
   "slug": "will-saeed-jalili-be-head-of-state-in-iran-end-of-2026"
  },
+ "0x6af64101d9d56b574a7cefb9a3d4ed85187386d3fd955c956a0700b46c057e80": {
+  "created_at": "2026-12-01T17:41:54.33258Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will SpaceX (SPCX) hit (HIGH) $140 in December?",
+  "revisions": 1,
+  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "slug": "will-spcx-reach-140-in-december-2026-from-december-1"
+ },
  "0x6d7af21873601ec56ae33d86408e7cc15b04b1397954591a24d49a8d868e3180": {
   "created_at": "2026-11-14T00:31:31.669015Z",
   "first_seen": "2026-11-14T13:31:33Z",
@@ -855,6 +885,7 @@
   "created_at": "2026-10-30T22:00:06.568749Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Microsoft (MSFT) close above $555 end of November?",
   "revisions": 1,
   "sha256": "c846b05b0169bfef7fb45eb12b6ac41b4ba3a8f895b75f81c89f0f330885c392",
@@ -1007,6 +1038,15 @@
   "sha256": "b277f6b0b183022b8a8d83147eefbb7c852df0f5ca28eace60f856b71d0545d7",
   "slug": "will-zhao-leji-be-the-next-general-secretary-of-the-chinese-communist-party"
  },
+ "0x955bfeab186491b914fc9e2475cebe179f0d647090e43b525b532a15e9e2bf80": {
+  "created_at": "2026-07-17T22:47:17.300965Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Warren Buffett be the #1 searched passing on Google this year?",
+  "revisions": 1,
+  "sha256": "e5fd6ceba548aad9e1cbd48ca2390ddbfc8ccd90aaef035379c61776d230cdb1",
+  "slug": "will-warren-buffett-be-the-1-searched-passing-on-google-this-year-20260717220846826"
+ },
  "0x9845a7a9f3454f83df3e9cb45c6147864a7c02fa4a0eea68d7d1706cad0a4180": {
   "created_at": "2026-07-14T16:58:14.375998Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1092,6 +1132,7 @@
   "created_at": "2026-10-27T16:42:58.318587Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will South Korea ETF (EWY) hit (HIGH) $168 in November?",
   "revisions": 1,
   "sha256": "aa033054bc4e6eee478381e2d05184e386602f7815f06580f02dfc1cac649bb5",
@@ -1110,6 +1151,7 @@
   "created_at": "2026-10-25T04:01:32.880855Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will South Korea ETF (EWY) hit (HIGH) $162 in November?",
   "revisions": 1,
   "sha256": "aa033054bc4e6eee478381e2d05184e386602f7815f06580f02dfc1cac649bb5",
@@ -1700,6 +1742,15 @@
   "revisions": 1,
   "sha256": "bfc9b15c395c59f705e403758630e6f9dcf2d46d22ea7ef8e454db516484bf94",
   "slug": "will-gyori-eto-fc-keep-the-most-clean-sheets-in-nb-i-hungary-2026-27"
+ },
+ "0xf5edffee42205f4983d8a82498fe486dab047748c7033992f63c82f36c35ea80": {
+  "created_at": "2026-11-30T20:43:36.682945Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "P vs NP solved by December 31, 2026?",
+  "revisions": 1,
+  "sha256": "3ea47fd725aa8be0d611d2ef335641c4b65e9e2f3aaf321a323f82bc13085165",
+  "slug": "p-vs-np-solved-by-december-31-2026"
  },
  "0xf7a79f57252bae728bbe11c0dc77889a7e5c28e97c63b52dd3d8097f4122b280": {
   "created_at": "2026-08-10T14:53:14.173115Z",

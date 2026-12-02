@@ -1,0 +1,7 @@
+This market will immediately resolve to "Yes" if any Volmex 1-minute candle for the Bitcoin Volmex Implied Volatility 30 Day Index (BVIV) between the creation of this market and the specified date, 11:59 PM ET, has a final "High" or "Low" value equal to or beyond (above for ↑ High values, below for ↓ Low values) the listed value. Otherwise, this market will resolve to "No".
+
+If the Bitcoin Volmex Implied Volatility 30 Day Index chart becomes unavailable or Volmex discontinues the index, this market will remain open for up to 2 calendar days (ET) after the specified date; if data remains unavailable at that point, this market will resolve based on the data published up to that point. No substitute index or data provider will be used.
+
+The resolution source for this market is Volmex, specifically the Bitcoin Volmex Implied Volatility 30 Day Index "High" and "Low" values available at https://charts.volmex.finance/symbol/BVIV, with the chart set to "1m" on the top bar.
+
+Please note that the outcome of this market depends solely on the Bitcoin Volmex Implied Volatility 30 Day Index as displayed on Volmex. Values from other data providers or other indexes will not be considered for the resolution of this market.

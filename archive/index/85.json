@@ -589,6 +589,7 @@
   "created_at": "2026-11-25T05:00:54.486882Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $174 in December?",
   "revisions": 1,
   "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
@@ -866,6 +867,7 @@
   "created_at": "2026-08-11T19:03:30.593352Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 WI-08 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "5cc1832a65f1114784fb270e3465bbf6c4949b068730da5b95e65a6597f9c9ba",
@@ -1372,6 +1374,7 @@
   "created_at": "2026-08-11T18:14:08.295429Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 NE-03 House election by 60%-65%?",
   "revisions": 1,
   "sha256": "41fa9e79b5b804f34e2e23bc763f0af3476a1aace9c5d405b98896bc6f9a4c58",
@@ -1427,6 +1430,7 @@
   "created_at": "2026-08-10T15:01:48.137149Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KS-03 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "5da5dc05a0ead64a62a95dbebd6122077c48c5619837aa72f556507b866f2860",
@@ -1477,6 +1481,15 @@
   "revisions": 1,
   "sha256": "a1220b8fb1b36d8df77347784b6ed80cbbe6a6ea6bc9f8e832ca5f748810515f",
   "slug": "will-mina-the-hollower-win-best-audio-design-at-the-2026-game-awards-1785857786758"
+ },
+ "0xd81a7dcecd1b4396c0a6264b7ceaf7c60f5faea370c570b4d3da211b47d72885": {
+  "created_at": "2026-09-27T09:00:16.228593Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 0 - 0 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-0-0"
  },
  "0xd8e4484971dc78f997f3ecb75c41f942f2b2f0d2f12ecc827770f42ade8a7c85": {
   "created_at": "2026-07-24T02:06:46.83561Z",

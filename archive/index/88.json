@@ -112,6 +112,7 @@
   "created_at": "2026-08-10T15:02:04.108127Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KS-04 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "5c47a457597ff2c8870de5a9d1bb3c480496f49042d4ade734f24d46c0cd96c0",
@@ -555,6 +556,7 @@
   "created_at": "2026-10-25T04:00:14.974666Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (HIGH) $340 in November?",
   "revisions": 1,
   "sha256": "7e9c837a6f7d0e1da1d5dc33a2b56d73efaf9a333a25b58f371381f0e4ec0168",
@@ -745,6 +747,15 @@
   "sha256": "2e6f7a62e8474216b8c0a4f307bb289a661ea100875445fd085228060fd7749e",
   "slug": "elon-musk-of-tweets-december-2026-320-339"
  },
+ "0x6018d8b948c625d47d7ad6d922eea9392acb2c3030da804f4ea4948a36f9dd88": {
+  "created_at": "2026-12-01T05:15:01.645117Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Bitcoin transaction fees hit 1% of miner revenue on any day in December?",
+  "revisions": 1,
+  "sha256": "aef8ec57053c5ab5bae9d17a450924e03c4107b1e60c0dfd28843aa43c8cc3b7",
+  "slug": "will-bitcoin-transaction-fees-hit-1-of-miner-revenue-on-any-day-in-december-2026"
+ },
  "0x62652d209f0456b8aa860e47aa173525beec9df67dcc2d227c3c98bb32fb6688": {
   "created_at": "2026-05-19T05:00:56.79275Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -916,6 +927,7 @@
   "created_at": "2026-10-30T22:00:02.274111Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Apple (AAPL) close above $340 end of November?",
   "revisions": 1,
   "sha256": "cff6947d096b10f359e5f269e7c8906c8fcd76954d1d2f6a86cdac69dea26e3d",
@@ -1467,6 +1479,7 @@
   "created_at": "2026-08-10T15:03:05.477005Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-06 House election by 45% or more?",
   "revisions": 1,
   "sha256": "7dfbadc5c8719be6d5a2d8ff0a87ccc1576e6880aa8d34e7e36b425343e70141",

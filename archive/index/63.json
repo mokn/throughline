@@ -114,6 +114,7 @@
   "created_at": "2026-10-25T04:01:50.905234Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $140 in November?",
   "revisions": 2,
   "sha256": "56092790747bb767f35cf1c4c7d9fcc6d0dbd93e9fbcef5aaeae54efe02bf28c",
@@ -297,6 +298,7 @@
   "created_at": "2026-10-25T04:00:31.222353Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Netflix, Inc. (NFLX) hit (HIGH) $95 in November?",
   "revisions": 1,
   "sha256": "02416e4dbb17a54b6faab1955271dfac5c86f13bd304d9ebdf57f3210cf8160b",
@@ -443,6 +445,7 @@
   "created_at": "2026-08-04T18:19:22.941246Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Massachusetts Senate election by 20%-25%?",
   "revisions": 1,
   "sha256": "e851181ffcb6e640d87cbd746e380271924f0fdc535ca2cefd0d62f588c668c8",
@@ -529,6 +532,15 @@
   "revisions": 1,
   "sha256": "a045889b124fc1fc8b1870a06355ca351e356d751297ca1e46c2edd9762fde25",
   "slug": "2027-soccer-2-bundesliga-runner-up-vfl-osnabrck"
+ },
+ "0x408e7ab60e93b8f18246b9718213d8edbf6fd17f4a0722812f38e83d689be263": {
+  "created_at": "2026-11-30T19:35:46.451849Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Nemiga go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-nemiga-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x435cff753edd3b9a2542931f6bb9fd00ef27a3ed3948e023d9feb12b9e4eec63": {
   "created_at": "2026-08-20T22:34:50.322955Z",
@@ -825,6 +837,7 @@
   "created_at": "2026-10-25T04:00:14.249838Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (HIGH) $380 in November?",
   "revisions": 1,
   "sha256": "7e9c837a6f7d0e1da1d5dc33a2b56d73efaf9a333a25b58f371381f0e4ec0168",
@@ -1028,6 +1041,7 @@
   "created_at": "2026-10-30T14:53:48.032709Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seoul have between 45-55mm of precipitation in November?",
   "revisions": 1,
   "sha256": "fd27468195c362fe1b19236c0b99cbaaae0a03ff0fea22b4ce0f3853842515c1",
@@ -1334,6 +1348,15 @@
   "sha256": "0de38cea47412da1462e0d095f4fe45ab39f4dcf8fdb52d3c6c4568fd45109f1",
   "slug": "el1-not-bla-2026-09-26-team-total-away-3pt5"
  },
+ "0xa7e548437b852af3fa9e91a234b8e2feb8d62d55ce02866daab64f1a92181163": {
+  "created_at": "2026-09-27T09:00:15.028361Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv leading at halftime?",
+  "revisions": 1,
+  "sha256": "4f13bd83acafbf122ce1aeaf273ea287b884fbf221ee0b20c51a8acb095a4c84",
+  "slug": "ukr1-obo-kry-2026-10-10-halftime-result-home"
+ },
  "0xa8905e6adaf725f664ae9a2ba649d70f2487e9b49b13a464ca480738399bbe63": {
   "created_at": "2026-08-05T15:23:46.939306Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1617,6 +1640,7 @@
   "created_at": "2026-10-25T04:00:41.280588Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $3.00 in November?",
   "revisions": 1,
   "sha256": "f80a43f2a6545b4a95994a7d3d27401de409b26ed7442a81f36d920bea34dbea",

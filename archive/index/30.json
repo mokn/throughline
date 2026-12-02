@@ -300,6 +300,7 @@
   "created_at": "2026-10-25T04:00:01.324253Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Apple (AAPL) hit (HIGH) $384 in November?",
   "revisions": 1,
   "sha256": "8ded059cf267e615ccfe6a1f5e27337406924aa1ce8579a9b47daeba3b95e9fc",
@@ -318,6 +319,7 @@
   "created_at": "2026-10-30T15:05:50.950339Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX have exactly 14 launches in November 2026?",
   "revisions": 1,
   "sha256": "7cc9112477929624de52a931f16d72d6d9201995015c6127e1f6fa773d9986a7",
@@ -705,6 +707,7 @@
   "created_at": "2026-09-22T14:44:00.069734Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Next Grok Model (4.8+) released by November 30, 2026?",
   "revisions": 1,
   "sha256": "1b7785c5cc4c324c26909f629b898780ec7483f45488fb3046da73b4bbf700aa",
@@ -1082,6 +1085,7 @@
   "created_at": "2026-09-30T13:36:04.911Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta\u2019s market capitalization be between $2.00T and $2.25T at the end of November 2026?",
   "revisions": 1,
   "sha256": "9e99434225854e2d5c146f80f6908d5318e8d4d5ad9086fc35aae2fb5d890c47",
@@ -1415,6 +1419,7 @@
   "created_at": "2026-10-29T16:40:37.224824Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $240 in November?",
   "revisions": 1,
   "sha256": "7e9c837a6f7d0e1da1d5dc33a2b56d73efaf9a333a25b58f371381f0e4ec0168",
@@ -1482,6 +1487,15 @@
   "revisions": 1,
   "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",
   "slug": "will-adi-altschuler-be-the-next-israeli-minister-of-interior"
+ },
+ "0xbd82ea79f6983e589476977fd99230bd86a1a219f62e37fbeebcb84556a16b30": {
+  "created_at": "2026-11-30T19:35:47.152992Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Natus Vincere go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-natus-vincere-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0xbebc9cbe3a0f816b64a258f762bf75da266337490caa25ad3534db9f86de9530": {
   "created_at": "2026-08-18T14:58:36.045302Z",
@@ -1748,6 +1762,7 @@
   "created_at": "2026-10-28T16:40:38.504732Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta Platforms, Inc. (META) hit (LOW) $500 in November?",
   "revisions": 1,
   "sha256": "bba1a4c2163514bd9b7dda94119ee56f2fbd9d42c75cce8d8a2189025e1eb1fd",
@@ -1761,6 +1776,15 @@
   "revisions": 1,
   "sha256": "011d52202cdf5c342989e6570b6242cf99f500e1a33896c2d44d30f33f317736",
   "slug": "will-7-candidates-appear-on-the-first-round-ballot-of-the-2027-french-presidential-election"
+ },
+ "0xddbfbc994a3b608f0b362fd25576d316623e19d69aca194492cb232c0d0c1130": {
+  "created_at": "2026-09-28T06:00:04.726455Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 3.5",
+  "revisions": 1,
+  "sha256": "beaa06933dfd1f9fd5122e6ab25ac29937f4b44b13dc0e0dbe4a417c05f95a97",
+  "slug": "ukr1-obo-kry-2026-10-10-total-3pt5"
  },
  "0xdf552f518d1b4ba2904ec019c3e6a776eaf9666abe35d819a7386b910c140730": {
   "created_at": "2026-08-10T23:56:17.805414Z",
@@ -1969,6 +1993,7 @@
   "created_at": "2026-10-28T17:01:12.548402Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Over $750k committed to the over.computer public sale?",
   "revisions": 1,
   "sha256": "ce37d60c2c286441472b4d3a68e81f7d8949f9996a8c99e9ce053b0f596a1857",

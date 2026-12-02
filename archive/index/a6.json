@@ -406,6 +406,15 @@
   "sha256": "f28b5ae481d8300b4fd040b773b8db725e90c91c52666a623a2099f49d712958",
   "slug": "will-the-ecb-announce-a-25-bps-increase-at-the-december-2026-meeting"
  },
+ "0x27aea69ddcd8b7831a69ab613ab322f739485cc604321bf3234cbeb29678b5a6": {
+  "created_at": "2026-11-30T19:35:38.176494Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Vitality go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-vitality-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
+ },
  "0x281cce04522177cab7797f82e2a0ed6498e4b4e512260e38cd59e6b8132dcba6": {
   "created_at": "2026-10-20T23:04:25.485563Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -748,6 +757,15 @@
   "sha256": "ed4802b85f507b60dcfef02360e14fa507444c5ec02783308482d5dbe5a2b1fa",
   "slug": "will-putin-and-zelenskyy-meet-next-in-ukraine"
  },
+ "0x71035b74182a60d140c9f51f16701a268eff14f934ad541d1283df49720df9a6": {
+  "created_at": "2026-09-28T06:00:03.625951Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Kryvbas Kryvyi Rih (-4.5)",
+  "revisions": 1,
+  "sha256": "f18e683e1c49b48bf91b8353b7f9a698992909d2f911dafe39deb6b8b1db153e",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-away-4pt5"
+ },
  "0x72249314cb0220184ae91a6ada8ab57161789b76e925baeac4b5b756a038cba6": {
   "created_at": "2026-08-12T17:25:09.213409Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -941,6 +959,15 @@
   "revisions": 1,
   "sha256": "277e436042b550ed4332d3ef43d3f748ca2c91565bacc9afc7dc95171fe3316f",
   "slug": "will-modern-sport-be-relegated-from-egypt-premier-league-2026-27"
+ },
+ "0x8f03370629406646f4c12998ba3eb5540a72b2a01441bab6c01a1aa61ebe98a6": {
+  "created_at": "2026-07-01T15:53:18.663302Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Aleksandra \u0160timac be the next Prime Minister of Serbia?",
+  "revisions": 1,
+  "sha256": "1f0ec6de7b3591563ecc808031d74ff0b25f9c198be54887ee79e5e9a9a4d42c",
+  "slug": "will-aleksandra-stimac-be-the-next-prime-minister-of-serbia-20260629223938666"
  },
  "0x902b1172b435b0d18320cf1b8ae4d7574a9d252dba5bbb4970694972d61c1fa6": {
   "created_at": "2026-08-25T00:09:29.380813Z",
@@ -1177,6 +1204,7 @@
   "created_at": "2026-10-30T22:00:17.114474Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta (META) close above $520 end of November?",
   "revisions": 1,
   "sha256": "ff8bbf7452edec5bb1081e36a2d1d32928c4102d0cc341739b8c062500d05ff5",
@@ -1241,6 +1269,7 @@
   "created_at": "2026-10-30T22:00:09.773662Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon (AMZN) close above $220 end of November?",
   "revisions": 1,
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",

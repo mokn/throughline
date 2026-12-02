@@ -335,6 +335,15 @@
   "sha256": "a7c8b6ea21eba38f8f8bafae01726673b6e6b7c31f656332e73e514aa37c3780",
   "slug": "will-william-nylander-win-the-2026-27-ted-lindsay-award"
  },
+ "0x327e3b227625e85a70c4a38d2f91134111195ee7b17e3b7a7b0c1617409f3fac": {
+  "created_at": "2026-11-30T20:45:47.400553Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "P vs NP proven unequal by end of 2027?",
+  "revisions": 1,
+  "sha256": "232c5b1fc1ef449dbd964681eb3d50931c1c3b9f76bec402c4c2ee987ccd8e7f",
+  "slug": "p-vs-np-proven-unequal-by-end-of-2027"
+ },
  "0x32dd341c7047a4d15ad3b356d8741770631fc370439aa7f65664cfab61fef8ac": {
   "created_at": "2026-10-02T23:00:26.019936Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -614,6 +623,7 @@
   "created_at": "2026-08-10T15:01:47.316408Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KS-03 House election by 30% or more?",
   "revisions": 1,
   "sha256": "5da5dc05a0ead64a62a95dbebd6122077c48c5619837aa72f556507b866f2860",
@@ -823,6 +833,15 @@
   "revisions": 1,
   "sha256": "1d00648056dcff9b598a22c445d2b97d737252b5b7009af739642b36a8efc665",
   "slug": "spl-riy-hil-2026-10-16-second-half-total-0pt5"
+ },
+ "0x6e9cc46aca860e3614efcc6cfb701bad54eb010f94426b410d4fc9db48910eac": {
+  "created_at": "2026-07-31T23:05:58.827435Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will James Talarico be the #1 searched person on Google in the US this year?",
+  "revisions": 1,
+  "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
+  "slug": "will-james-talarico-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940439"
  },
  "0x6eb51fa6f6c2c976d35f43b595efe78e67663b3828506065647b945103a42aac": {
   "created_at": "2026-08-10T23:57:10.553521Z",
@@ -1170,6 +1189,7 @@
   "created_at": "2026-09-30T13:36:04.350028Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta\u2019s market capitalization be between $1.75T and $2.00T at the end of November 2026?",
   "revisions": 1,
   "sha256": "9e99434225854e2d5c146f80f6908d5318e8d4d5ad9086fc35aae2fb5d890c47",
@@ -1309,6 +1329,7 @@
   "created_at": "2026-11-26T16:12:59.821235Z",
   "first_seen": "2026-11-26T16:54:13Z",
   "last_changed": "2026-11-26T16:54:13Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Zohran Mamdani say \"Christmas\" during his next livestream?",
   "revisions": 1,
   "sha256": "5af4d222277d83623b4ce7707eaca102ee12bedb9833bfc160110414f36d2133",
@@ -1355,6 +1376,7 @@
   "created_at": "2026-10-25T16:37:15.399216Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will WTI Crude Oil (WTI) hit (HIGH) $125 in November?",
   "revisions": 2,
   "sha256": "56092790747bb767f35cf1c4c7d9fcc6d0dbd93e9fbcef5aaeae54efe02bf28c",
@@ -1438,6 +1460,7 @@
   "created_at": "2026-10-31T00:24:32.59231Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump meet with Luiz In\u00e1cio Lula da Silva by November 30, 2026?",
   "revisions": 1,
   "sha256": "17ecc63402c8b7ef3861161dc27b2e72becf2036d67cafe384ac9615350a6309",
@@ -1902,6 +1925,7 @@
   "created_at": "2026-08-18T14:33:37.426186Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Massachusetts be less than 2,200,000?",
   "revisions": 1,
   "sha256": "6a8781f0e00f862e060fa2aeb7f788020ef3d9964a61d138e230f922a220a82c",

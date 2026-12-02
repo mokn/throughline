@@ -265,6 +265,15 @@
   "sha256": "217eab5d357f2fc0b0e7ea200a7b4619e30daa36eb6bdc4c7baea72eef4fa657",
   "slug": "will-vitality-reach-the-grand-final-at-pgl-major-singapore-2026"
  },
+ "0x258545be634157e17ab3ce0d257ce88f416b36cd6c05bbddc74c8b18a1f8e0e5": {
+  "created_at": "2026-11-30T20:46:39.490713Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Legendre's Conjecture solved by end of 2028?",
+  "revisions": 1,
+  "sha256": "0594fc895e6d7cee8e573da509ec7f20bac157d29fedd8e5017b9e6f23bc5471",
+  "slug": "legendres-conjecture-solved-by-end-of-2028"
+ },
  "0x2805d92330d891435ecaefdc20263fcbc2320e5536fc8cd38581aba9591f46e5": {
   "created_at": "2026-07-08T21:29:05.679203Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -296,6 +305,7 @@
   "created_at": "2026-08-26T21:46:08.978387Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will IF Brommapojkarna be relegated from the 2026 Allsvenskan (Sweden)?",
   "revisions": 1,
   "sha256": "52065ce93e1d20912bd2acd93b9c7b6776a6281363be221b3e0f40d7feb76956",
@@ -369,6 +379,7 @@
   "created_at": "2026-10-30T22:00:14.509305Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Google (GOOGL) close above $310 end of November?",
   "revisions": 1,
   "sha256": "bc8cb499fe09f2dff779394fd8cc975a1a1a92f91a6e547228b9be578feabc8e",
@@ -623,6 +634,15 @@
   "sha256": "1d05dec27710d48ebaf8089fabbf1b577f7570642b4ebd8dac47987764b8c38d",
   "slug": "will-brad-marchand-record-80-points-in-the-2026-27-regular-season"
  },
+ "0x5d5752f22dc3ec8d0bf8a72be2cbbd08edf99afeb800cfadfe9b04e7e4800ee5": {
+  "created_at": "2026-11-30T20:46:40.136239Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Hadwiger-Nelson Problem solved by end of 2028?",
+  "revisions": 1,
+  "sha256": "898c3dfaddf1e8cec439015ca1f4216d8abea78a93f25e33ff198b51d6bc666b",
+  "slug": "hadwiger-nelson-problem-solved-by-end-of-2028"
+ },
  "0x5d7e7fdf48a66d25a0ec3bf2510543512f78a81b97805a437fea00576f2eb5e5": {
   "created_at": "2026-10-27T16:52:16.880507Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -722,6 +742,15 @@
   "revisions": 1,
   "sha256": "d0ff1c9b3d556694dfb8a32b59aeddf0335585b682d6284ce58d85583af41df4",
   "slug": "will-francis-ngannou-return-to-the-ufc-by-december-31-2026"
+ },
+ "0x63905cc4cc1baed9b895a44ae3e0d846adc1164b10a1c06616193781228f5ce5": {
+  "created_at": "2026-09-27T09:00:16.440157Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 0 - 2 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-0-2"
  },
  "0x642c8c72a60f1c9819a13812dfeb21f09df9776e6b7206e24bfde70709fdf4e5": {
   "created_at": "2026-09-08T16:56:24.348465Z",
@@ -1247,6 +1276,15 @@
   "sha256": "2c1ababe2f127c94c66cd7d4a9cf9609bbada4b5dea683f3a551a40b41c4a40a",
   "slug": "will-sean-omalley-fight-petr-yan-next"
  },
+ "0xbe01f9037d3e815d10b6c00e2896b5e1412f6e8e626acbabb33b9c775b5082e5": {
+  "created_at": "2026-09-28T06:00:09.511327Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv 1st Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "343f9f23f3e939f48f59b8db6782a2ef51ec1189b6e0525e5019bf1fe529a9c5",
+  "slug": "ukr1-obo-kry-2026-10-10-first-half-team-total-home-2pt5"
+ },
  "0xbf4856f8a0143e9aef055da85755b53fbd22640eade20649c30ab2001ca61fe5": {
   "created_at": "2026-08-24T16:36:14.39042Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1418,6 +1456,7 @@
   "created_at": "2025-11-27T17:26:36.367718Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Extended FDV above $1B one day after launch?",
   "revisions": 1,
   "sha256": "99f2919bd1462241fc3eb918013fb9741479d8afd7ab354b72238ef64395a66a",

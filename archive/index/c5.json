@@ -490,6 +490,15 @@
   "sha256": "998cfb8e4e8b2f71e8c2e811727055f6fe0d0e48fbfb504a942284e942b25521",
   "slug": "pro-football-single-season-passing-touchdowns-record-broken-2026-27"
  },
+ "0x488535119990467ba225ad54b0752ba4a715a61ed7ef871fe13780caae2231c5": {
+  "created_at": "2026-12-01T10:43:57.615014Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Next Claude Haiku (5.6+) released by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "5d82efe2a4285ecd93b7a22665f9a19016205c09bc5eabc9c40f855db424dad4",
+  "slug": "next-claude-haiku-5pt6-released-by-march-31-2027"
+ },
  "0x49353e6e2165c6db006f64b8504725766f490aa777ed3b10c1f7e641eeaf24c5": {
   "created_at": "2026-10-13T19:52:14.037296Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -926,6 +935,7 @@
   "created_at": "2026-08-10T15:02:54.766762Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-03 House election by 5%-15%?",
   "revisions": 1,
   "sha256": "60bbd318ffe74637f3c83d3acb4f80ac2ba496c1213d70deffa9137cf26e1ca8",
@@ -1403,6 +1413,7 @@
   "created_at": "2026-08-05T20:16:16.625124Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Nebraska gubernatorial election by 5%-10%?",
   "revisions": 1,
   "sha256": "e72f081f269eb83da4e815009e291507ce52a6d9a9649eb6de95ff2e39add450",

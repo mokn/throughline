@@ -86,6 +86,7 @@
   "created_at": "2026-10-30T14:53:49.210868Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NYC have between 3 and 3.5 inches of precipitation in November?",
   "revisions": 1,
   "sha256": "f0b7b210f193bdac017bd7ec8975a5473454b9f5c5aa093e23a926f5d027dcb5",
@@ -168,6 +169,7 @@
   "created_at": "2026-08-11T19:03:49.824912Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 WI-01 House election by 12% or more?",
   "revisions": 1,
   "sha256": "190178864566e40349dbf6b4597f4e4ee56e8413bd4fa25fd28ce017b2a0f91d",
@@ -777,6 +779,15 @@
   "sha256": "23daf1a4dc06c5e27916c778bed2654d84ecce5a09b1e283bd715b30ae8bf9e8",
   "slug": "ukr1-met-kar-2026-11-07-first-half-total-1pt5"
  },
+ "0x5d428828fd9d03a88231e53788c66493f4672f9ac3011a5df42339ada6089482": {
+  "created_at": "2026-11-30T20:46:35.313656Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Yang-Mills mass gap solved by end of 2028?",
+  "revisions": 1,
+  "sha256": "91520c87d8c59308a022d878e409eecce6d713aab6bf5fd1a0294fa07c04acc7",
+  "slug": "yang-mills-mass-gap-solved-by-end-of-2028"
+ },
  "0x60c0bbe533d69fcfba3acdbbae01b85c919ef16b659eaa4bcbf9ef552f56b682": {
   "created_at": "2026-05-27T18:03:37.462761Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -863,6 +874,7 @@
   "created_at": "2026-09-18T00:03:48.985743Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic be the third-best AI Agent Lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "3b0b458c80f28d407f04d1dbd9b3366c19b7b32365c26188d8466a06dfe1b19a",
@@ -1441,6 +1453,15 @@
   "sha256": "bf8f0f9a4b1ddfcd664d1d5cfbbdfa7075b23779e6534d42cbd744d5147ce836",
   "slug": "will-the-democratic-party-win-the-sc-01-house-seat"
  },
+ "0xc565db617f50484fd325d00401c2ac260a3385994202326cb64f45ebbc067f82": {
+  "created_at": "2026-09-28T06:00:12.362585Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "7bdaddd2f8dcc0b61bd70a75d943f560af60f516d1ff816402e2d3ca6107fda3",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-team-total-away-1pt5"
+ },
  "0xc615cf14dd2bfc6a9ea93d62ad5cab7ee6c1d10085bb6a4b38ba314ad3eb7d82": {
   "created_at": "2026-01-28T15:31:54.128226Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1464,6 +1485,7 @@
   "created_at": "2026-11-23T16:34:00.685258Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Los Angeles Rams by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -1708,6 +1730,15 @@
   "revisions": 1,
   "sha256": "d091208590b735cf3dd31c4a4ac6a1dcf9d5b2258dbb0ec3062993225971238e",
   "slug": "will-steven-stamkos-win-the-2026-27-art-ross-trophy"
+ },
+ "0xf8442c7eb24bf4de94c18aa3e0ccae324fe9e9ed4c150c2562dc59074a3b7982": {
+  "created_at": "2026-09-27T09:00:16.988652Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 2 - 2 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-2-2"
  },
  "0xf8c1527bad54900d864f57641923ca69d0e8857726b2ddae06225ae405c29d82": {
   "created_at": "2026-09-04T19:52:04.629161Z",

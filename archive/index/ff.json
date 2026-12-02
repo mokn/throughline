@@ -22,6 +22,7 @@
   "created_at": "2026-11-23T16:32:48.87453Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will The MongolZ reach the Grand Final at PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "217eab5d357f2fc0b0e7ea200a7b4619e30daa36eb6bdc4c7baea72eef4fa657",
@@ -58,6 +59,7 @@
   "created_at": "2026-08-10T15:01:49.205964Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KS-03 House election?",
   "revisions": 1,
   "sha256": "5da5dc05a0ead64a62a95dbebd6122077c48c5619837aa72f556507b866f2860",
@@ -158,6 +160,7 @@
   "created_at": "2026-08-05T21:02:26.645935Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Wisconsin gubernatorial election by 0%-3%?",
   "revisions": 1,
   "sha256": "d74dc8cd9b00067e5210e7cbd8f03c7062b6b6e2d03d9055dcac94f7c16de9a7",
@@ -624,6 +627,15 @@
   "sha256": "dd98fe7152ca02c256a897489b80027381de4ac0e65762f926a93ba77735ce79",
   "slug": "will-the-worlds-2026-grand-final-end-3-0"
  },
+ "0x64d53cbcd3a37d72cfc48be34a1a9fd53162f76dd478313e5c2f6537be46daff": {
+  "created_at": "2026-11-30T20:52:36.51876Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Yang-Mills mass gap solved by end of 2027?",
+  "revisions": 1,
+  "sha256": "8af6bbf94d7a5868e8accb44199e54509808597dd096c3bc59493aa602937b6f",
+  "slug": "yang-mills-mass-gap-solved-by-end-of-2027"
+ },
  "0x66eda6a239962d4f30860920e086d0ebbaf8a58cb7a95c9dc2b7487076ed24ff": {
   "created_at": "2026-08-18T14:09:14.359744Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -689,6 +701,15 @@
   "revisions": 1,
   "sha256": "6d712d5e0ece63058443fc4b46ae4302204a2ee1ed53e975e294fd0bfa696a4f",
   "slug": "nba-teams-30-plus-wins-2026-27-miami-heat"
+ },
+ "0x70169f809b66fe154476293ec923fe56de38a35d38c12e5b3e11ac5ac0939fff": {
+  "created_at": "2026-12-01T17:40:42.462697Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Meta Platforms, Inc. (META) hit (LOW) $600 in December?",
+  "revisions": 1,
+  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "slug": "will-meta-dip-to-600-in-december-2026"
  },
  "0x70289a9d8baceba31df0940d6183b7c74b41212b70cb3374c1dd13d535ab87ff": {
   "created_at": "2026-09-08T16:53:17.202442Z",
@@ -1035,6 +1056,15 @@
   "revisions": 1,
   "sha256": "40fa02ce9fd4c54bf39935954282c18bbce3d0e70234f1a850979a7c577ee4d1",
   "slug": "will-snowflake-q3-product-revenue-be-above-1pt62b"
+ },
+ "0x95a26fcc6fc8b8566ab6ca328b6b09ae11e4982d3166b8d22f491029468a4aff": {
+  "created_at": "2026-09-27T09:00:17.711255Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 4 - 2 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-4-2"
  },
  "0x96307a5d65398262afc4925b9be30d6e2522237a3587c7e88b3945fb9e8900ff": {
   "created_at": "2026-08-25T21:38:52.164855Z",
@@ -1392,6 +1422,15 @@
   "sha256": "f3d1ef290f9a56e5a3b507157041da24e80a0c11d5fa0ce68027e4fe81c72fa8",
   "slug": "will-the-republican-party-candidate-win-the-2026-fl-09-house-election-by-5-10"
  },
+ "0xb9bc2c4e136b55401dca03c7d5d5295e6bf84afa06a12e163aab21f99b5460ff": {
+  "created_at": "2026-09-27T09:00:18.286525Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 5 - 3 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-5-3"
+ },
  "0xba2bc8c0eb0e484f587445375de7459c6e73ed08ab331ee83ebbf7f27dd7ccff": {
   "created_at": "2026-10-26T06:00:18.104381Z",
   "first_seen": "2026-11-11T14:22:59Z",
@@ -1527,6 +1566,7 @@
   "created_at": "2026-08-10T15:02:35.73409Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-03 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",

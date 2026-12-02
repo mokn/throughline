@@ -69,6 +69,7 @@
   "created_at": "2026-10-25T04:01:29.090698Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will S&P 500 (SPY) hit (HIGH) $770 in November?",
   "revisions": 1,
   "sha256": "c12e97d270acbc2685a5229e6f547ee877996549315cd83aa653ce4a5a586390",
@@ -262,6 +263,7 @@
   "created_at": "2026-09-30T20:37:16.780329Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Valve add sticker trade-ups by November 30, 2026?",
   "revisions": 1,
   "sha256": "38339d7ee800bfe67dfa22c64d88992fc6129fd9c83a62f8e90a970cb30cb282",
@@ -1429,6 +1431,7 @@
   "created_at": "2026-10-30T22:00:25.938528Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla (TSLA) close above $440 end of November?",
   "revisions": 1,
   "sha256": "4d1b646137460330bd30f8c47f78f142941598bae0e92f3c8aed0bf50b0736e7",
@@ -1456,6 +1459,7 @@
   "created_at": "2026-08-10T15:01:44.166486Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KS-02 House election by 15%-18%?",
   "revisions": 1,
   "sha256": "3997cd16d5afbeec1de2bf022d2d95ac87ef8594275a75c19f9983e7e70b5663",
@@ -1511,10 +1515,20 @@
   "created_at": "2026-08-10T15:03:01.390071Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-04 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "34b607526486f2abedc0b156280b50aacc0d3e0b00ab25cbb0995b558e1046f8",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ma-04-house-election-by-15-20"
+ },
+ "0xd40eb21000a8ae972aa60c63581c3aabbe1465af3b88eaff7ad24e48ed4f40f4": {
+  "created_at": "2026-09-27T09:00:18.114795Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 5 - 2 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-5-2"
  },
  "0xd905c4dabf70dcacb7224532892240e0e62c09343c545095f234f244cce992f4": {
   "created_at": "2026-10-13T15:43:06.77617Z",
@@ -1693,6 +1707,15 @@
   "revisions": 1,
   "sha256": "470150210ad949dfb9f64229c8bb2cedc2e8e72582450723fb8c73a77e97634f",
   "slug": "will-so-easy-to-fall-in-love-olivia-dean-win-song-of-the-year-at-the-69th-annual-grammy-awards-20260805190947579"
+ },
+ "0xed17a65872db35d28f46604889162440a059ddcf95272486d9f484f2c5c031f4": {
+  "created_at": "2026-11-30T19:35:47.585037Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Astralis go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-astralis-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0xed4aac0e74b39193e47b4ca7236672b14de81a86d0d98698ef36761fc420a1f4": {
   "created_at": "2026-09-04T19:29:08.581639Z",

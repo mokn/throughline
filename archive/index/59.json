@@ -304,6 +304,7 @@
   "created_at": "2026-10-02T18:13:57.122119Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Pete Hegseth out as Secretary of Defense by November 30?",
   "revisions": 1,
   "sha256": "bb14ca52cdd1807caddb123c265fffa7822c7476eba00a2d1e2f4d8f7898ed9f",
@@ -353,6 +354,15 @@
   "revisions": 1,
   "sha256": "5742d4c50bf4305b8138f5f5275729554e10321f08f2fb455755b094c41d37a4",
   "slug": "will-amazon-have-the-best-ai-agent-at-the-end-of-december-2026"
+ },
+ "0x3418bf3a220a9cb7d86e5e6349ec182e172d39333a9f7a2087725241f423d159": {
+  "created_at": "2026-12-01T17:43:05.555867Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will South Korea ETF (EWY) hit (LOW) $140 in December?",
+  "revisions": 1,
+  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "slug": "will-ewy-dip-to-140-in-december-2026"
  },
  "0x358aa8147391b06bc338c51110ab838105fb2c9eea055acd6524d550086cfb59": {
   "created_at": "2026-02-05T20:58:46.163552Z",
@@ -756,6 +766,7 @@
   "created_at": "2026-10-25T04:00:27.539548Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $224 in November?",
   "revisions": 1,
   "sha256": "dc830ecd15d06429f059dad964112ae07599fbb6b7cdc4bd3003c50d1f561ad2",
@@ -894,6 +905,7 @@
   "created_at": "2026-11-27T17:43:04.678737Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will South Korea ETF (EWY) hit (HIGH) $144 in December?",
   "revisions": 1,
   "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
@@ -949,6 +961,7 @@
   "created_at": "2026-08-10T15:03:16.252647Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-09 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "7361b38a6d4067aed1e2c79e89875d576f7a01426b0a83b508200e4a8b9e1481",
@@ -1077,6 +1090,7 @@
   "created_at": "2026-08-10T15:01:43.619967Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KS-02 House election by 21% or more?",
   "revisions": 1,
   "sha256": "3997cd16d5afbeec1de2bf022d2d95ac87ef8594275a75c19f9983e7e70b5663",
@@ -1448,6 +1462,7 @@
   "created_at": "2026-08-18T14:19:27.733531Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Kansas be 1,200,000 or more?",
   "revisions": 1,
   "sha256": "53f93883ae62da294f92c9b3b9925b2c3e20b80cb9758eb508234cb036a9ed93",
@@ -1701,6 +1716,15 @@
   "sha256": "670567cd2de26a88df8ec954444553e458d69dece84ed6740da257ad8a243bb4",
   "slug": "will-enrique-augusto-rodriguez-morales-win-the-next-maynas-mayoral-elections-20260811165718001"
  },
+ "0xecc599d273ee606e67fee38f99f52629c8008a696475ef3bd8988592f33b0159": {
+  "created_at": "2026-09-28T06:00:08.100545Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 0.5",
+  "revisions": 1,
+  "sha256": "7d873f7a3769232ccc41a2e473a770d960577391f9afd6b9ed515753dac88e5d",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-away-0pt5"
+ },
  "0xecf4c83657e67bea1d6507fc3198c918751355d805bc5f47d994335a740aee59": {
   "created_at": "2026-10-13T19:59:46.276256Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1779,6 +1803,7 @@
   "created_at": "2026-08-24T16:33:20.974282Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Deportivo Maip\u00fa be promoted to Liga Profesional (Argentina)?",
   "revisions": 1,
   "sha256": "1b811de71c5b9320fc03e68b24adb1d5c77462efd9812c10a394e58b7b348637",

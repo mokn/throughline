@@ -908,6 +908,7 @@
   "created_at": "2026-10-25T04:01:00.138821Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $165 in November?",
   "revisions": 1,
   "sha256": "b897c73fdc996b07255e6a1f447e9126f523f692b365d453bc3eaf58ccacbc58",
@@ -1488,6 +1489,7 @@
   "created_at": "2026-08-05T20:16:17.046429Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Nebraska gubernatorial election by 0%-5%?",
   "revisions": 1,
   "sha256": "e72f081f269eb83da4e815009e291507ce52a6d9a9649eb6de95ff2e39add450",
@@ -1630,6 +1632,15 @@
   "revisions": 1,
   "sha256": "bc0baff55dd52810e9efb0af7d3ae7d56062eaf2fe32e0c4c7d5c055520aa2fe",
   "slug": "will-bunyodkor-be-relegated-from-uzbekistan-super-league-2026"
+ },
+ "0xdeb3184fc7d92a35c68d40bfe9358a24cd9ceab5524030d2278acd0048432162": {
+  "created_at": "2026-12-01T17:05:59.401706Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Sheikh Hasina return to Bangladesh by December 31?",
+  "revisions": 1,
+  "sha256": "93cb00c709b3d2309e85c6575e0000e8a85688269b59050ac0e69cd7764a6f4e",
+  "slug": "will-sheikh-hasina-return-to-bangladesh-by-december-31"
  },
  "0xdf6f0a91b1810f88a6e016005323d0b391c2236e9548f56b9d0ac721fd072962": {
   "created_at": "2026-09-20T09:15:49.49459Z",

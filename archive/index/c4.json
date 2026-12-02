@@ -41,6 +41,7 @@
   "created_at": "2026-09-18T00:07:59.099763Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Mistral be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "6caba3304bc885851ad57900f1a3762a18c95c0779a6a22e7871340db1dd5576",
@@ -127,6 +128,7 @@
   "created_at": "2026-10-25T04:00:35.392506Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $234 in November?",
   "revisions": 1,
   "sha256": "6fe3148cf281b45c622b21f6c573b49c208c3daad3287b0ae6aeda18ffcdd246",
@@ -305,6 +307,15 @@
   "sha256": "19d9b288bd0bcd0d2c52d1030255a13a162d3a817fc0b6f4364a082a9f3456be",
   "slug": "lal-ray-bil-2026-10-10-goals-alvaro-garcia-90068565-gte2"
  },
+ "0x343d15ae04dea07673692745286a57953f6a7b48b946e3ef88ee98457dcbe0c4": {
+  "created_at": "2026-09-28T06:00:09.012045Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 5.5",
+  "revisions": 1,
+  "sha256": "25d24a8a61b6a9cb08c1303e763e5bb3a8147492232e78f1b5798597ba6007cd",
+  "slug": "ukr1-obo-kry-2026-10-10-team-total-away-5pt5"
+ },
  "0x34b24a2a06bd183c5c27c68d52084f0d3a4450e00c405ff83c5998f67e0c85c4": {
   "created_at": "2026-08-04T18:21:27.839419Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -351,6 +362,15 @@
   "revisions": 1,
   "sha256": "c0747a8969270ab90abb6f9e32fb986bd2d29a07638d06cea87e9392ce55b654",
   "slug": "rashee-rice-75pt5-receptions-2026-27"
+ },
+ "0x3f6f6c8db87365afe7876230103eab5340415d655c85e2b2863918fda7b2a3c4": {
+  "created_at": "2026-09-28T06:00:10.497092Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: Both Teams to Score in Second Half",
+  "revisions": 1,
+  "sha256": "93f4c876b267793b4851c8fe6a0854d46c5690d9c8804c6d8227c0b5a2129ef0",
+  "slug": "ukr1-obo-kry-2026-10-10-btts-second-half"
  },
  "0x40a65209ece5f153cb090c3e90a4f831842bde60dddd13132332f0a3d8bc40c4": {
   "created_at": "2026-01-02T21:07:07.101155Z",
@@ -425,6 +445,15 @@
   "revisions": 1,
   "sha256": "32ae6e1c94a11d725f1e5c6eafae92bb7152b8e9ef3235c0923ee786a7cbde58",
   "slug": "will-the-philadelphia-flyers-win-the-2026-27-nhl-metropolitan-division"
+ },
+ "0x555e89a289013e76cdbf5246af96059558d351b2ac9847784aa9e00171bd2fc4": {
+  "created_at": "2026-09-28T06:00:12.511239Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih 2nd Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "cf50a4ef410782518f6f94c60a2d0af22940675b341386a6e541215e00d8bb30",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-team-total-away-2pt5"
  },
  "0x5565c96397c45c81997cd97d79b84c794e80d74c88a5d9dbdb64c40f4deadfc4": {
   "created_at": "2026-08-11T18:33:36.654447Z",
@@ -829,6 +858,7 @@
   "created_at": "2026-10-25T04:00:31.777234Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Netflix, Inc. (NFLX) hit (HIGH) $80 in November?",
   "revisions": 1,
   "sha256": "02416e4dbb17a54b6faab1955271dfac5c86f13bd304d9ebdf57f3210cf8160b",
@@ -1022,6 +1052,7 @@
   "created_at": "2026-08-10T15:03:07.797822Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-06 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "7dfbadc5c8719be6d5a2d8ff0a87ccc1576e6880aa8d34e7e36b425343e70141",
@@ -1375,6 +1406,7 @@
   "created_at": "2026-08-11T18:13:22.607991Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 NE-01 House election by 9%-12%?",
   "revisions": 1,
   "sha256": "8ff5579c80a4f7871789a92a22265302b81896b0b04b52a1f26b303ae9333ee2",
@@ -1408,6 +1440,15 @@
   "revisions": 1,
   "sha256": "4053bd43b33b85e4e223695998569801c0b29104d63ec4c73dbbbcf886dde2b9",
   "slug": "el1-bro-wyc-2026-10-03-first-half-team-total-away-3pt5"
+ },
+ "0xc48b3fdbb616331189c43efcea277f9b603d538599f5756319f99361999aecc4": {
+  "created_at": "2026-09-28T06:00:06.725036Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "2b83d0b4b161a791b5d7d286d564cf5c6d2add7b954d463c13219fa30f1db0a2",
+  "slug": "ukr1-obo-kry-2026-10-10-first-half-total-3pt5"
  },
  "0xc6355ba1921dff592d4f1c24f078505a754b7af0ee14dad025ba42e663cfb5c4": {
   "created_at": "2026-09-20T08:47:25.310547Z",
@@ -1488,6 +1529,7 @@
   "created_at": "2026-08-05T21:02:27.429384Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Wisconsin gubernatorial election by 3%-6%?",
   "revisions": 1,
   "sha256": "d74dc8cd9b00067e5210e7cbd8f03c7062b6b6e2d03d9055dcac94f7c16de9a7",

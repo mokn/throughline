@@ -319,6 +319,7 @@
   "created_at": "2026-10-21T17:09:17.733988Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Next DeepSeek Flash released by November 30, 2026?",
   "revisions": 1,
   "sha256": "8115f3620e089cb73193b7feba7aec1b8b7219882d1fad7219cd2edf8b3520c7",
@@ -544,6 +545,15 @@
   "sha256": "829da7ea91b5b7bb48faffab742a911cc8a839b4aed3a7c09d70781a19aabc5a",
   "slug": "will-lecce-keep-the-most-clean-sheets-in-serie-a-2026-27"
  },
+ "0x47859cf0dbf229631688b8c0895cc728ae5d0a29b777d16e794e8b253b95e7e9": {
+  "created_at": "2026-07-01T15:53:18.533139Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Sarah El Sarag be the next Prime Minister of Serbia?",
+  "revisions": 1,
+  "sha256": "1f0ec6de7b3591563ecc808031d74ff0b25f9c198be54887ee79e5e9a9a4d42c",
+  "slug": "will-sarah-el-sarag-be-the-next-prime-minister-of-serbia-20260629223938665"
+ },
  "0x47c160ef68d32681a7b157f8769d56a39757b8855d007a0b3e76c74eed11bae9": {
   "created_at": "2025-12-15T23:29:53.638794Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -702,10 +712,20 @@
   "sha256": "bd52d5b72d3055f3ab287e696d3800416399994d7a891ed16f959ba4c8d2700c",
   "slug": "will-sturm-graz-keep-the-most-clean-sheets-in-austrian-bundesliga-2026-27"
  },
+ "0x5ef36b1d2a97f955b5576407c4a98d6d81eb08af65adeaad8fe1cbeb45189be9": {
+  "created_at": "2026-07-17T22:45:05.221966Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Mojtaba Khamenei be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-mojtaba-khamenei-be-the-1-searched-person-on-google-this-year-20260717214426306"
+ },
  "0x5fccfd5026b3d6798e8509b2afa51e7b5fd1e5cc28b056a5dcee9c63aaeb19e9": {
   "created_at": "2026-10-25T04:01:41.906394Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Gold (XAUUSD) hit (HIGH) $4,500 in November?",
   "revisions": 1,
   "sha256": "badfadf3b38d8e2299ac8895cf304b8bc05ddede9b61c1a1cdb2e538964458f9",
@@ -761,6 +781,7 @@
   "created_at": "2026-11-25T05:01:52.69773Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) hit (HIGH) $130 in December?",
   "revisions": 1,
   "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
@@ -1040,6 +1061,15 @@
   "revisions": 1,
   "sha256": "91fc1ae8a779d4e7836224c7adfe95d42bb3428826bf7d77bae865bdcf125aa1",
   "slug": "will-nacional-finish-3rd-in-primeira-liga-2026-27"
+ },
+ "0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9": {
+  "created_at": "2026-12-01T17:30:57.108272Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Next GPT Luna (6.1+) released by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "bb75a5794f3d1ac7de6e40a98cff97e5b2152850c19a794ee766edac11311cde",
+  "slug": "next-gpt-luna-6pt1-released-by-january-31-2027"
  },
  "0x8bec53ba65f283d79a787477ce856df14ab996d4d9b906cb2469685ddfa558e9": {
   "created_at": "2026-10-01T14:01:03.481549Z",

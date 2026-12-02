@@ -146,6 +146,15 @@
   "sha256": "b355c714b3b4da797a700abe6b77baafc353cfe267ee946a1dc9c687e68f4f84",
   "slug": "kroger-q3-identical-sales-without-fuel-growth-less-than-0"
  },
+ "0x1730999b1a569de48bbd273cf6ca88eef849eb9b9a780b4816107427c3d95fee": {
+  "created_at": "2026-12-01T15:43:25.841746Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Next Claude Opus (5.6+) released by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "8042e2bf0f1e10c7fe02b083e2b4e2d9a9eb9ddcb28a9222457f53fdc0ffb2ef",
+  "slug": "next-claude-opus-released-by-january-31-2027"
+ },
  "0x17b4c6007874ebfae4d38b5968faf31200636a063d3216ad687eec09f1944eee": {
   "created_at": "2026-11-13T00:30:06.859599Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -347,6 +356,7 @@
   "created_at": "2026-11-25T05:01:18.761061Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $110 in December?",
   "revisions": 1,
   "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
@@ -578,6 +588,7 @@
   "created_at": "2026-11-16T18:47:02.642884Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "30-32 votes for Chris Van Hollen for Senate Democratic Leader?",
   "revisions": 1,
   "sha256": "2c2e348be86bd282d38b9736b960acc70f9928b8acbcf43c4b88421de2ff8510",
@@ -707,6 +718,7 @@
   "created_at": "2026-08-10T15:02:02.03822Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 KS-04 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "5c47a457597ff2c8870de5a9d1bb3c480496f49042d4ade734f24d46c0cd96c0",

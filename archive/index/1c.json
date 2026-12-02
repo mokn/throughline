@@ -731,6 +731,15 @@
   "sha256": "53f2cccdd30dbf0bb4cea2f99e8b9fc7d6214c4e1a9821a8454c8f513dd6f1b8",
   "slug": "will-sd-huesca-be-promoted-to-laliga-2026-27"
  },
+ "0x7271460f5365169188536b3778f0a1d9b256596c8d9fb813dc7b458b71a6941c": {
+  "created_at": "2026-12-01T17:43:05.822834Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will South Korea ETF (EWY) hit (HIGH) $158 in December?",
+  "revisions": 1,
+  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "slug": "will-ewy-reach-158-in-december-2026"
+ },
  "0x7343fc9d9cc2b29f7fe3c2695d3dbcfb1eb6a128c2f7096069db22a17b90cc1c": {
   "created_at": "2026-10-27T02:14:11.029533Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -899,6 +908,15 @@
   "revisions": 1,
   "sha256": "7a24a14e0028b9730c6235ea3f91630556148abac9a82c869e48388d5f706979",
   "slug": "will-the-republican-party-candidate-win-the-2026-ga-09-house-election-by-45-or-more"
+ },
+ "0x90b51271845a1f8d4df55e42aeacbe6e991f5d2e17a419c86943f4c140953e1c": {
+  "created_at": "2026-07-17T22:45:05.719173Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Andy Burnham be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-andy-burnham-be-the-1-searched-person-on-google-this-year-20260717214426308"
  },
  "0x91927b6497c12f6a00fa765e2816a792342cd98b36813383e4349a309d7a551c": {
   "created_at": "2026-11-03T17:40:58.536429Z",
@@ -1179,6 +1197,7 @@
   "created_at": "2026-10-25T04:01:07.162915Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $60 in November?",
   "revisions": 1,
   "sha256": "1ef0aa8dc3059377d8d4028031a31c768bb6c4fb67af919363aa483a1f960eb1",
@@ -1591,6 +1610,7 @@
   "created_at": "2026-10-31T00:24:29.427834Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump meet with Mohammed bin Salman by November 30, 2026?",
   "revisions": 1,
   "sha256": "17ecc63402c8b7ef3861161dc27b2e72becf2036d67cafe384ac9615350a6309",
@@ -1615,10 +1635,20 @@
   "sha256": "1458563aa4152c2f3071b7bcbae04151175fb41cecc803ace023c8e65779e8dc",
   "slug": "will-the-odyssey-be-nominated-for-best-casting-at-the-99th-academy-awards-20261013180153422"
  },
+ "0xec55a10cdd25103620408f030ddc81ff939339cd69fd98453b94f87c11664f1c": {
+  "created_at": "2026-09-28T06:00:10.004416Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih 1st Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "a8049e0adbf81be6fce76a2b2ed9fd002336ea3fba183965ed6a08b8e78e7771",
+  "slug": "ukr1-obo-kry-2026-10-10-first-half-team-total-away-1pt5"
+ },
  "0xee83e7c12e6b01bc3dd924bf947fa8f8f04569aad0ba1421ae45029adda6c61c": {
   "created_at": "2026-10-30T22:00:32.127773Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NVIDIA (NVDA) close above $250 end of November?",
   "revisions": 1,
   "sha256": "21268d5d05ea261a7e1b7d42706f2aa87e4fd3ce2de5efda81fc2ea3f2b59783",
@@ -1719,6 +1749,7 @@
   "created_at": "2026-10-29T16:41:47.881236Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $84 in November?",
   "revisions": 1,
   "sha256": "b16950b2d1aaf777db9e7cc3ef2d8177eed6e1c3dc99d923d72a1538d201430d",

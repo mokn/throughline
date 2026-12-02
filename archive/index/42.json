@@ -49,6 +49,7 @@
   "created_at": "2026-10-28T22:31:57.666881Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump say \"Nazi\" in November?",
   "revisions": 1,
   "sha256": "ff0f7753e231c7ceef773c19854a014a00da43fc2a8582ea38e4d58746d0bc9d",
@@ -807,6 +808,7 @@
   "created_at": "2026-11-23T16:33:54.794113Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Cleveland Browns by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -907,6 +909,7 @@
   "created_at": "2026-10-30T22:00:45.412736Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Opendoor (OPEN) close above $1.00 end of November?",
   "revisions": 1,
   "sha256": "f1d681860fd29af5aee01b791e68c79c7526c80dca0c268feec07d296b263b5e",
@@ -1082,6 +1085,7 @@
   "created_at": "2026-11-23T22:39:05.868389Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will PVISION (PARIVISION) record 3 or more aces at the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "aa423b3bca9401756817a32766f4788e9e8335b0a88bdc2c51b33d74066dc09a",
@@ -1122,6 +1126,15 @@
   "revisions": 1,
   "sha256": "68964fb86d9f09f22688b7e15974b63470029652859b042ea15337057c68261d",
   "slug": "barcelona-uefa-negreira-verdict-announced-by-february-28-2027"
+ },
+ "0xa5799fbdd5aae45963f12b0a8fea5cce9a0a1f6c173f9d6a31cc175abc724442": {
+  "created_at": "2026-09-27T09:00:15.6445Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: Second half draw?",
+  "revisions": 1,
+  "sha256": "89e44853793f1458bcb6c978253bf9eaa6b3429c184b2c92894278412899f8d7",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-result-draw"
  },
  "0xa9750f9ce227ad7793fd129e5d5b095c738828e9bd6401b43c73f4bb82660f42": {
   "created_at": "2026-09-27T20:09:29.389451Z",
@@ -1576,6 +1589,15 @@
   "sha256": "353d103b9848aa03a8a505a6d407073e6ca8596ba2fd180f266498b52fa009af",
   "slug": "enl-gat-tam-2026-10-23-spread-away-3pt5"
  },
+ "0xe810959eb6633a8bca208084914380a26c6fc988b1b4587ddc33c65ed3f41a42": {
+  "created_at": "2026-12-01T23:14:24.224031Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Warren Buffett rank in Google\u2019s Top 5 Most Searched Passings of 2026?",
+  "revisions": 1,
+  "sha256": "b3205b5badb15d09868806514a8e1813fdaa64b3a4738077c42c0fb055cc505d",
+  "slug": "will-warren-buffett-rank-in-googles-top-5-most-searched-passings-of-2026"
+ },
  "0xe8137d4a16417ba159be1e08864a41f6e1661b49d54addcf68bb9d4e91987042": {
   "created_at": "2026-11-25T00:02:31.432038Z",
   "first_seen": "2026-11-25T17:14:03Z",
@@ -1700,10 +1722,10 @@
  "0xf330a7e554e9eed9723f6f9037e0a3bdd6e4b47a5cb901a243e95613d0981a42": {
   "created_at": "2026-09-09T23:53:39.681998Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-02T02:29:19Z",
   "question": "Fetterman leaves the Democrats by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "97d3be539a3a72d5bb14e428d1f67d576b4b0765a1bb28396b5db9da7b50f152",
+  "revisions": 2,
+  "sha256": "18912c139fb2c4f6fb61f9ea44e4829be7d787ab58009c34ce890f77a7698404",
   "slug": "fetterman-leaves-the-democrats-by-december-31-2026"
  },
  "0xf476990c297b3d8cdabd22391c54e95c168e64c80d82edcdbe5b66873ba2ce42": {

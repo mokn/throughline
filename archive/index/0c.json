@@ -51,6 +51,7 @@
   "created_at": "2026-10-30T22:00:09.934619Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon (AMZN) close above $230 end of November?",
   "revisions": 1,
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",
@@ -490,6 +491,7 @@
   "created_at": "2026-10-25T04:00:24.15807Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $315 in November?",
   "revisions": 1,
   "sha256": "469b1b282cf721ea6e55933c07fc210034368da92957af0da862546a256f65b2",
@@ -778,6 +780,7 @@
   "created_at": "2026-10-30T22:00:45.253531Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Opendoor (OPEN) close above $0.50 end of November?",
   "revisions": 1,
   "sha256": "f1d681860fd29af5aee01b791e68c79c7526c80dca0c268feec07d296b263b5e",
@@ -833,6 +836,7 @@
   "created_at": "2026-10-25T04:00:03.021369Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Apple (AAPL) hit (LOW) $312 in November?",
   "revisions": 1,
   "sha256": "8ded059cf267e615ccfe6a1f5e27337406924aa1ce8579a9b47daeba3b95e9fc",
@@ -968,6 +972,7 @@
   "created_at": "2026-10-30T22:00:54.149318Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) close above $140 end of November?",
   "revisions": 1,
   "sha256": "f6709d7317273929efbc55197b79dae5cf48d8677060b973e59762277f33226e",
@@ -1109,6 +1114,15 @@
   "revisions": 1,
   "sha256": "04fc74a93ac29a459fe3f50dc4d2b012331720bd2e2149fe2e99beb9f182a2ea",
   "slug": "will-sk-slovan-bratislava-finish-10th-in-slovak-nike-liga-2026-27"
+ },
+ "0x96ecfacb9489d39cbdc940321ab461da9348a844e188a92941cad21b2590100c": {
+  "created_at": "2026-12-01T17:41:52.594216Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Airbnb, Inc. (ABNB) hit (LOW) $180 in December?",
+  "revisions": 1,
+  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "slug": "will-abnb-dip-to-180-in-december-2026"
  },
  "0x98ad6c2547329fb293935b9cf1de6af884ca991e62ad31c7fee5b2e7f32b7b0c": {
   "created_at": "2026-07-24T15:53:24.974883Z",
@@ -1593,6 +1607,7 @@
   "created_at": "2026-10-25T04:00:27.018046Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $248 in November?",
   "revisions": 1,
   "sha256": "dc830ecd15d06429f059dad964112ae07599fbb6b7cdc4bd3003c50d1f561ad2",
@@ -1642,6 +1657,15 @@
   "revisions": 1,
   "sha256": "c68f80fb6a732ff55972be1b72692465c9ec73f689374b5e497716c3537fde74",
   "slug": "will-jagiellonia-bialystok-finish-the-uel-league-phase-with-the-best-goal-differential"
+ },
+ "0xf66e6ee771a21e7aaddae121b9d290ea51b93cafbf482f0b605143482814d30c": {
+  "created_at": "2026-11-30T19:35:43.800558Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Falcons go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-falcons-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0xf71ad16876626b936924a4c27447815c5e8e4ad64e2feeeecc75b89a89399e0c": {
   "created_at": "2026-08-29T00:31:46.004639Z",

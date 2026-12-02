@@ -1,0 +1,13 @@
+This market will resolve to "Yes" if any player joins or leaves the listed team's active CS2 starting roster (defined as the players listed with status "Starter" in the Players table on the listed team's HLTV team page, https://www.hltv.org) between market creation and the start of IEM Kraków 2027. Otherwise, this market will resolve to "No".
+
+The start of IEM Kraków 2027 is the start of its first official match, including Stage 1, currently scheduled for January 27, 2027. If IEM Kraków 2027 is postponed, this deadline will move with it. If IEM Kraków 2027 is canceled or has not started by March 31, 2027, 11:59 PM ET, this market will resolve based on roster changes that occur before that time.
+
+The relevant roster is whichever starting lineup is listed on the resolution source at market creation.
+
+For the purpose of this market, "roster change" refers to any official signing, transfer, loan, benching to inactive/reserve, release, retirement, or departure of a player from the active starting lineup, and any addition of a player to the active starting lineup. Coach or staff changes, name changes or aliases referring to the same player, and temporary stand-ins (shown with a stand-in marker such as [SI] on HLTV) do not count. This includes adding new players (transfers, free agent signings, or loans), removing players (to bench/inactive, free agency, or other teams), or any change resulting in a different active starting roster on HLTV.
+
+A qualifying roster change must occur within this market's timeframe and be reflected in the resolution source. Once the change appears in the resolution source, it must remain live for at least 48 continuous hours to be valid. This 48-hour period may finish after the deadline, so long as the change itself occurred on or before the deadline. If the change is reverted or removed before 48 hours have elapsed, it will not count toward resolution.
+
+If the listed team disbands or releases its CS2 roster within this market's timeframe, this will count as a roster change.
+
+The primary resolution source for this market will be HLTV; however, a consensus of credible reporting may also be used.

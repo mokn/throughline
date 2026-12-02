@@ -260,6 +260,7 @@
   "created_at": "2026-10-25T04:01:37.345054Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will US Dollar Index (DXY) hit (HIGH) 105.00 in November?",
   "revisions": 1,
   "sha256": "08d2b061d4fa8b9799e948f4fff2cc2b7776a2ea3d26a544e009fcf1f9fc6a3e",
@@ -840,6 +841,7 @@
   "created_at": "2026-10-25T04:01:24.195755Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) hit (HIGH) $150 in November?",
   "revisions": 1,
   "sha256": "50a18ec2e1b8d8c0fa8b360d4158e4825d7c667f7796be4a68e8cd466d560c7a",
@@ -1322,6 +1324,7 @@
   "created_at": "2026-10-28T21:51:30.135084Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the next Grok model (4.8+) be released on November 30, 2026?",
   "revisions": 1,
   "sha256": "4d0e126bfd8ed87e9fbeb93802811dd3c6297048960e5a1cf28efdc4eaa9fe51",
@@ -1613,6 +1616,15 @@
   "revisions": 1,
   "sha256": "e5a0fedb43a257e8b07e225fdb933bc58e2d67bab8e6e0ccbfd6366733ad1028",
   "slug": "will-utah-jazz-advance-to-the-western-conference-finals-in-the-2027-nba-playoffs"
+ },
+ "0xe77afd61b9b1153c5a4410a51803165436bdd2d95f73eabfd3e3351982212c2d": {
+  "created_at": "2026-09-28T06:00:04.208282Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 0.5",
+  "revisions": 1,
+  "sha256": "d112dde677f4e8f20a54c8fa0b20fcb9c7620b288bcfd3679a4ec92879586e53",
+  "slug": "ukr1-obo-kry-2026-10-10-total-0pt5"
  },
  "0xe7e1e7b237e235fb93d629ecee71e7f29c2b54228fb21589211dbd3ce023ea2d": {
   "created_at": "2026-08-17T21:24:09.607902Z",

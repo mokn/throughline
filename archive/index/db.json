@@ -78,6 +78,7 @@
   "created_at": "2026-10-25T04:00:48.85925Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $40 in November?",
   "revisions": 1,
   "sha256": "b16950b2d1aaf777db9e7cc3ef2d8177eed6e1c3dc99d923d72a1538d201430d",
@@ -96,6 +97,7 @@
   "created_at": "2026-02-24T20:10:14.387195Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Brad Ledford win The Bachelorette Season 22?",
   "revisions": 1,
   "sha256": "1a3c17e41f542689bdab987dd31b24b8e10bab9fa3874f687fd1f9179094f025",
@@ -550,6 +552,7 @@
   "created_at": "2026-10-02T14:20:04.372467Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the next Google Gemini Pro model be released by November 30, 2026?",
   "revisions": 1,
   "sha256": "c27aedd20c6d7bcc0b44476511d45f12d9faa39cd5ab4d19580da683e334c313",
@@ -916,6 +919,7 @@
   "created_at": "2026-11-23T22:37:57.382048Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Senzu record a 1v5 clutch at the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "b58f9d79b2a7caf61d36707be1e55e742b6d89b37eaa8309f62ec3f3b908d1f3",
@@ -1596,6 +1600,15 @@
   "revisions": 1,
   "sha256": "9a12710298380565c06d9b7c342e222d3fe3817f8f1d7dd27ffaf892ead0b111",
   "slug": "over-30m-humans-verified-on-world-network-by-december-31"
+ },
+ "0xf6cdf6e988a01c70615374c5c5b466d579144a99a304f0d20064f7cadb40d2db": {
+  "created_at": "2026-12-01T17:41:53.116245Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Airbnb, Inc. (ABNB) hit (HIGH) $204 in December?",
+  "revisions": 1,
+  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "slug": "will-abnb-reach-204-in-december-2026"
  },
  "0xf7b5ffd42b4f7731af435d8622a0cd2e8e8dad79549ec595837da4f8f6fec9db": {
   "created_at": "2026-08-10T23:57:35.623678Z",

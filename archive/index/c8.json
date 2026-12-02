@@ -8,6 +8,15 @@
   "sha256": "0c2aadc6d2b21f24b2682cfa9f21f1a5691423174ffb471309cc4232c83124be",
   "slug": "will-the-democratic-party-candidate-win-the-2026-or-03-house-election-by-60-65"
  },
+ "0x02e10169cffa9a303cac5b6a7576dc35fda44f059381e76a46f45b90b7bdf1c8": {
+  "created_at": "2026-11-30T20:46:36.939241Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Collatz Conjecture solved by end of 2028?",
+  "revisions": 1,
+  "sha256": "e94a6518516a563b31bce605ba2ddd1db01164ac76b9ce0229242d4451399f84",
+  "slug": "collatz-conjecture-solved-by-end-of-2028"
+ },
  "0x065642092d404a9451555b2ff12546bc93610e0093c9d3405e3b90723198e7c8": {
   "created_at": "2026-08-07T19:14:09.344379Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -73,6 +82,15 @@
   "revisions": 1,
   "sha256": "7257616e722dabe4a9253e255bf62ab12d2713e5f7f26e97ef092d5d83c21399",
   "slug": "will-the-republican-party-candidate-win-the-2026-fl-15-house-election-by-0-5"
+ },
+ "0x0c0bd1abfcc3892b472f3faed370f4c97e967ddb6ab6d5dbe27d937306e4e6c8": {
+  "created_at": "2026-09-27T09:00:17.044075Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 3 - 1 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-3-1"
  },
  "0x0c6f1c2ae3b5d37c1ea77ff392e8ecf3b10434bc5afffed909a13866fa0309c8": {
   "created_at": "2026-11-23T22:37:10.803123Z",
@@ -529,6 +547,7 @@
   "created_at": "2026-11-25T05:01:58.365294Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will S&P 500 (SPY) hit (HIGH) $740 in December?",
   "revisions": 1,
   "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
@@ -1025,6 +1044,7 @@
   "created_at": "2026-10-28T17:01:17.615499Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Over $15M committed to the over.computer public sale?",
   "revisions": 1,
   "sha256": "ce37d60c2c286441472b4d3a68e81f7d8949f9996a8c99e9ce053b0f596a1857",
@@ -1385,6 +1405,7 @@
   "created_at": "2026-08-10T15:01:48.672257Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KS-03 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "5da5dc05a0ead64a62a95dbebd6122077c48c5619837aa72f556507b866f2860",

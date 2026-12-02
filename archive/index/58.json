@@ -63,6 +63,15 @@
   "sha256": "2ef4f973747ebae47896b5fb059b907027efd1e541560dfcd4ad338416844a7a",
   "slug": "will-rick-caruso-win-the-california-governor-election-in-2026"
  },
+ "0x04ef01ed13b526aa4ea75c6ebcdf00aeb86a937048bf694a38676de6162d7758": {
+  "created_at": "2026-09-27T09:00:17.651902Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 3 - 3 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-3-3"
+ },
  "0x065b8ae2d4851739621e6f654921acc4e74042055930fd2253aefbc357c6d658": {
   "created_at": "2026-08-10T23:57:44.346725Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -427,6 +436,15 @@
   "revisions": 1,
   "sha256": "07bb15b8f167f9e630ea17210f5a884e37ecb148a7e225c61553133e576e44fb",
   "slug": "will-mathieu-boisvert-win-the-2026-saint-hyacinthebagotacton-by-election-1793634152236"
+ },
+ "0x38ad888fd5eb2a3ceebc48de9ad395fdcf9572cd68b46f44a1e0590ef8d75458": {
+  "created_at": "2026-12-01T17:41:54.584937Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will SpaceX (SPCX) hit (LOW) $135 in December?",
+  "revisions": 1,
+  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "slug": "will-spcx-dip-to-135-in-december-2026"
  },
  "0x396b535aa31e56ac8cef5b26f271eb5c132b3dbe6e10988d49f88d63fc3bfd58": {
   "created_at": "2026-02-19T00:42:44.88935Z",
@@ -858,6 +876,7 @@
   "created_at": "2026-10-25T04:00:22.674126Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla, Inc. (TSLA) hit (HIGH) $450 in November?",
   "revisions": 1,
   "sha256": "469b1b282cf721ea6e55933c07fc210034368da92957af0da862546a256f65b2",
@@ -1362,6 +1381,7 @@
   "created_at": "2026-10-27T14:06:42.000117Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Next Israeli government formed by November 30, 2026?",
   "revisions": 1,
   "sha256": "a0b7e9bf61d6e8b8bc623f97f99f4ab95e2d52b32e038c36fd2daab6eac04f98",
@@ -1417,6 +1437,7 @@
   "created_at": "2026-10-25T04:00:24.701975Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $270 in November?",
   "revisions": 1,
   "sha256": "469b1b282cf721ea6e55933c07fc210034368da92957af0da862546a256f65b2",

@@ -114,6 +114,7 @@
   "created_at": "2026-08-18T14:33:37.842599Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Massachusetts be between 2,500,000 and 2,650,000?",
   "revisions": 1,
   "sha256": "6a8781f0e00f862e060fa2aeb7f788020ef3d9964a61d138e230f922a220a82c",
@@ -515,6 +516,15 @@
   "revisions": 1,
   "sha256": "eb6ab207921e402274f9621f6344d555ab6abb7a26df38e0bafe962af2c7acb3",
   "slug": "will-slavia-prague-keep-the-most-clean-sheets-in-chance-liga-czechia-2026-27"
+ },
+ "0x462f5d70ca8674ce16d7959ffbc9d7734e76459806fe3ced897bed1513f0b883": {
+  "created_at": "2026-11-30T19:35:37.465562Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will FURIA go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-furia-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x4779ef409eaa27d5a2fe54c7fc57bf45edae1619a62a35f34026a7fb23c5bd83": {
   "created_at": "2026-09-23T18:06:44.751698Z",
@@ -1598,6 +1608,7 @@
   "created_at": "2026-08-05T16:32:43.853428Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will an Independent Candidate win the 2026 Nebraska Senate election by 0%-3%?",
   "revisions": 1,
   "sha256": "e151339fa694da247fd57cd8c23f64305a8fb86da911c6845dd5a786ebc5580d",
@@ -1616,6 +1627,7 @@
   "created_at": "2026-08-10T15:03:01.994859Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-04 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "34b607526486f2abedc0b156280b50aacc0d3e0b00ab25cbb0995b558e1046f8",
@@ -1862,6 +1874,7 @@
   "created_at": "2026-10-30T14:53:37.346992Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will London have between 30-40mm of precipitation in November?",
   "revisions": 1,
   "sha256": "1ff8df5a7ceca73e9ff37fb030d5ad016bd80cbb0703ec4474478f6b13950dc0",

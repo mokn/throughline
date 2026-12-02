@@ -230,6 +230,7 @@
   "created_at": "2026-08-18T14:12:17.000209Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Nebraska be between 650,000 and 700,000?",
   "revisions": 1,
   "sha256": "c9e2a3249293ca8eeb4a0c2f446e561b31e2e61fbf6a6eee4f6478c936827904",
@@ -271,6 +272,15 @@
   "revisions": 1,
   "sha256": "e5d7dce37d188a83784c67b0f61788919119d6e4cd74d7d0d3ac2e0049d923ee",
   "slug": "will-coreweave-announce-bankruptcy-by-december-31-2028"
+ },
+ "0x2ba14322150aaa4726e9f9fc377edd42d6f1ed3d2677d15bcdcf942d75b93eec": {
+  "created_at": "2026-11-30T19:35:43.192207Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Nemiga go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-nemiga-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x2cf6225b65b8234a4b39c71285b18c5f81a5db25d50b8085d8ba0c6dbffd64ec": {
   "created_at": "2026-10-02T18:00:00.591401Z",
@@ -802,6 +812,7 @@
   "created_at": "2026-11-23T16:33:55.270561Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Dallas Cowboys by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -1133,6 +1144,7 @@
   "created_at": "2026-10-30T15:05:50.403503Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX have exactly 13 launches in November 2026?",
   "revisions": 1,
   "sha256": "7cc9112477929624de52a931f16d72d6d9201995015c6127e1f6fa773d9986a7",
@@ -1506,6 +1518,15 @@
   "revisions": 1,
   "sha256": "07e67ab253eb85b0e06078d35baf06b7bc3420870ca0721e39e066ec0da42f83",
   "slug": "will-samuel-ersson-record-4-shutouts"
+ },
+ "0xe35b831e5e66ad603110a9fbfbf21acb7dd6f41e0449c1bcb641d51ee5a58cec": {
+  "created_at": "2026-11-30T19:35:41.135616Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Vitality go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-vitality-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0xe4caa69a6fcc3ec5656a32d2e822e8cbdc6416178eaeb87e2e2006391c62e9ec": {
   "created_at": "2025-07-08T19:06:22.604902Z",

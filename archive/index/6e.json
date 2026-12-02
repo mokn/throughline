@@ -180,6 +180,7 @@
   "created_at": "2026-08-11T19:03:36.601677Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 WI-07 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "87bbfc53db7ead91681831aa0b3e3744fb6e7f8c7080534e81215672f6f482dd",
@@ -1088,6 +1089,15 @@
   "sha256": "746e2bf4b002485cbabc33f0478660e9922d40bceb0a2bf24e74afffe3b0f0b1",
   "slug": "will-the-5-year-treasury-yield-dip-below-4pt40-before-2027"
  },
+ "0x8dfbd53bee27975a73a3bfaf292ba322a6c336a3a0332d127c36c92c4627146e": {
+  "created_at": "2026-11-30T20:46:33.831545Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "P vs NP solved by end of 2028?",
+  "revisions": 1,
+  "sha256": "7e88703925bff9a914964e282a5a24a3b4feb789b02756630e9d7e81497c3b04",
+  "slug": "p-vs-np-solved-by-end-of-2028"
+ },
  "0x8ffbe1ea849f27bdbaab29408a79533c21c550ae5728e15ba4df94b0fe08fb6e": {
   "created_at": "2026-08-05T18:34:53.37182Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1442,6 +1452,15 @@
   "sha256": "0c08ea78c7960cc37264f74c0fee595bf1e493d407bde9000a39a51bfffca469",
   "slug": "will-ruccy-judith-oscco-polar-win-the-next-arequipa-mayoral-elections-20260811165718015"
  },
+ "0xc7f8c2e2f4ae287b515f3b085eaf8fa25c7f1284eb0114d105545dae68d2616e": {
+  "created_at": "2026-07-31T23:02:26.873524Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Jailer 2 be the #1 searched movie on Google this year?",
+  "revisions": 1,
+  "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
+  "slug": "will-jailer-2-be-the-1-searched-movie-on-google-this-year-20260730181459232"
+ },
  "0xc9096b19b125b12575cbffb8021c10d78d8649077e7225e3ef25fcbc3284906e": {
   "created_at": "2026-08-12T17:25:56.900576Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1692,6 +1711,15 @@
   "revisions": 1,
   "sha256": "014b2be8045315e125c7e1ee763a36d2fe43de29f9622b310e238db9fe4d06f5",
   "slug": "2027-soccer-ligue-2-winner-dijon-fco"
+ },
+ "0xf5c42f0e687257516266519781dd54a738b31b3be59c2a03569f76fa2090036e": {
+  "created_at": "2026-07-17T22:45:06.225598Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Alice Huang be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-alice-huang-be-the-1-searched-person-on-google-this-year-20260717214426311"
  },
  "0xfd1fea47f243cac26efdf48c190285d22568f987e16fb57b5615360d9c39266e": {
   "created_at": "2026-11-25T14:07:54.517365Z",

@@ -1,0 +1,24 @@
+[
+ {
+  "after": "This market will resolve to \u201cYes\u201d if Lisa Murkowski leaves, or announces that she is leaving, the Republican Party by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn official announcement from Murkowski that she will leave the Republican Party, join a separate party, or become an independent within this market\u2019s timeframe will be sufficient to resolve this market to \u201cYes\u201d, regardless of when the announced party switch is intended to take effect or whether Murkowski intends to continue caucusing with the Republican Party.\n\nThe primary resolution source for this market will be official information from Lisa Murkowski; however, a consensus of credible reporting may also be used.",
+  "before": "This market will resolve to \u201cYes\u201d if Lisa Murkowski leaves, or announces that she is leaving, the Republican Party by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAn official announcement from Murkowski that she will leave the Republican Party, join a separate party, or become an independent within this market\u2019s timeframe will be sufficient to resolve this market to \u201cYes\u201d, regardless of when the announced party switch is intended to take effect or whether Murkowski intends to continue caucusing with the Republican Party.\n\nThe primary resolution source for this market will be official information from Lisa Murkowski; however, a consensus of credible reporting may also be used.",
+  "conditionId": "0x304d0fa4874853ab011215531cdd12d05f05a4e4ffe7fc3da40076b742dc358f",
+  "question": "Lisa Murkowski leaves the Republican Party in 2026?",
+  "revision": 2,
+  "seen": "2026-12-02T02:29:19Z",
+  "sha256_after": "b4fc8f6ef14700f3a3ac49dc97418a76db3f38298801456c48193fd461215d7f",
+  "sha256_before": "711f01857087600122da8ef03d05a13a6d9348d50831ed6205cea2cafe57c093",
+  "slug": "lisa-murkowski-leaves-the-republican-party-in-2026"
+ },
+ {
+  "after": "This market will resolve to \u201cYes\u201d if John Fetterman officially announces that he is leaving, or formally leaves, the Democratic Party by the specified date. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAnnouncements from Fetterman that he will join the Republican Party, become an independent, join another political party, or otherwise cease to be a member of the Democratic Party will qualify. A consensus of credible reporting that Fetterman has formally left the Democratic Party will also suffice.\n\nStatements criticizing the Democratic Party, voting with Republicans, endorsing Republican candidates, describing himself as bipartisan or independent-minded, or expressing disagreement with Democratic Party positions will not qualify unless accompanied by an official announcement that he is leaving the Democratic Party or a consensus of credible reporting that he has formally left the Democratic Party.\n\nThe primary resolution source for this market will be official information from John Fetterman; however, a consensus of credible reporting may also be used.",
+  "before": "This market will resolve to \u201cYes\u201d if John Fetterman officially announces that he is leaving, or formally leaves, the Democratic Party by December 31, 2026 at 11:59 PM ET. Otherwise, this market will resolve to \u201cNo\u201d.\n\nAnnouncements from Fetterman that he will join the Republican Party, become an independent, join another political party, or otherwise cease to be a member of the Democratic Party will qualify. A consensus of credible reporting that Fetterman has formally left the Democratic Party will also suffice.\n\nStatements criticizing the Democratic Party, voting with Republicans, endorsing Republican candidates, describing himself as bipartisan or independent-minded, or expressing disagreement with Democratic Party positions will not qualify unless accompanied by an official announcement that he is leaving the Democratic Party or a consensus of credible reporting that he has formally left the Democratic Party.\n\nThe primary resolution source for this market will be official information from John Fetterman; however, a consensus of credible reporting may also be used.\n",
+  "conditionId": "0xf330a7e554e9eed9723f6f9037e0a3bdd6e4b47a5cb901a243e95613d0981a42",
+  "question": "Fetterman leaves the Democrats by December 31, 2026?",
+  "revision": 2,
+  "seen": "2026-12-02T02:29:19Z",
+  "sha256_after": "18912c139fb2c4f6fb61f9ea44e4829be7d787ab58009c34ce890f77a7698404",
+  "sha256_before": "97d3be539a3a72d5bb14e428d1f67d576b4b0765a1bb28396b5db9da7b50f152",
+  "slug": "fetterman-leaves-the-democrats-by-december-31-2026"
+ }
+]

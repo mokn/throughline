@@ -317,6 +317,15 @@
   "sha256": "aca04e61ad929f09f54de11445cad4ce34996f96bc7bd75708a6812ebd4de6dd",
   "slug": "will-rafael-lopez-aliaga-win-the-next-lima-mayoral-elections"
  },
+ "0x2d44ca3a117b23f6c5557b20aca45acdfbb289944e39a79b865f71bbcba42b57": {
+  "created_at": "2026-12-01T18:13:09.733903Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Ilhan Omar federally charged by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "cbd458dee1c9d6470dfd228d9aab2b24c9bd57afad68fe6e7aada465c4ef52ce",
+  "slug": "ilhan-omar-federally-charged-by-june-30-2027"
+ },
  "0x2dab8bd84aefc07ee468fc105c6793db51356ec2cb75f829db37b5b45a8d7557": {
   "created_at": "2026-08-11T19:11:25.891836Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1132,6 +1141,7 @@
   "created_at": "2026-07-28T20:47:59.628317Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will there be 4-6 hurricanes during the Atlantic Hurricane Season in 2026?",
   "revisions": 1,
   "sha256": "0d1ba210e24b73e1aaffb685d02513651a55b03bcbaae0cc8bffbfbff6a9a09a",
@@ -1940,6 +1950,7 @@
   "created_at": "2026-08-10T15:02:51.061093Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-06 House election by 6% or more?",
   "revisions": 1,
   "sha256": "0fa6d2a30d26a378514e352b6351fd007985069be7a1ce05d4ffacb429ec1f51",
@@ -1996,6 +2007,7 @@
   "created_at": "2026-08-05T19:24:27.705671Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Massachusetts gubernatorial election by 25%-30%?",
   "revisions": 1,
   "sha256": "7c1e4db01448d57063b06afbde6a25db248937768ecedb36b235a3b89e2dfd18",

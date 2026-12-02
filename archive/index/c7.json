@@ -31,6 +31,7 @@
   "created_at": "2026-02-24T20:10:27.331972Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Lew Evans win The Bachelorette Season 22?",
   "revisions": 1,
   "sha256": "1a3c17e41f542689bdab987dd31b24b8e10bab9fa3874f687fd1f9179094f025",
@@ -141,6 +142,7 @@
   "created_at": "2026-10-25T04:01:38.753138Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will US Dollar Index (DXY) hit (LOW) 101.00 in November?",
   "revisions": 1,
   "sha256": "08d2b061d4fa8b9799e948f4fff2cc2b7776a2ea3d26a544e009fcf1f9fc6a3e",
@@ -279,6 +281,7 @@
   "created_at": "2026-07-28T20:47:59.518212Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will there be 1-3 hurricanes during the Atlantic Hurricane Season in 2026?",
   "revisions": 1,
   "sha256": "0d1ba210e24b73e1aaffb685d02513651a55b03bcbaae0cc8bffbfbff6a9a09a",
@@ -334,6 +337,7 @@
   "created_at": "2026-09-07T15:51:10.861043Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Russia x Ukraine ceasefire agreement by November 30, 2026?",
   "revisions": 1,
   "sha256": "eafd5b41ca24c0f8a1ba6f9cfd04cfeb4929a9bbf56db685c59cbd22f21ffaa9",
@@ -445,6 +449,7 @@
   "created_at": "2026-10-01T00:11:06.536121Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic\u2019s valuation be between $1.25T and $1.50T at the end of November 2026?",
   "revisions": 1,
   "sha256": "b48be2799d5ef917ec956889177e5dc7ad6854112822db6b6435d34d5fe14a17",
@@ -713,10 +718,20 @@
   "created_at": "2026-08-20T09:36:04.655383Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Greens win the second-most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "58216af731f7bb1b23a81467f77631aa6970b54f1cecd9f9177433e97dc14c86",
   "slug": "will-greens-win-the-second-most-seats-in-the-next-victorian-state-election"
+ },
+ "0x6afa307e523f4e36a5c25fcdeb24e1349a42988e9b54804a6f5d5bf63aadc2c7": {
+  "created_at": "2026-12-01T17:40:41.168003Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Microsoft Corporation (MSFT) hit (HIGH) $480 in December?",
+  "revisions": 1,
+  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "slug": "will-msft-reach-480-in-december-2026"
  },
  "0x6b896538012b1d7a3c2c614975e76a211a9c527f742530b4a2f5caa606b68dc7": {
   "created_at": "2026-10-13T15:43:47.540574Z",
@@ -804,6 +819,7 @@
   "created_at": "2026-08-10T15:03:01.123864Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-04 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "34b607526486f2abedc0b156280b50aacc0d3e0b00ab25cbb0995b558e1046f8",
@@ -877,6 +893,7 @@
   "created_at": "2026-09-22T19:15:28.834971Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the lowest St. Louis river level be -3.00 to -1.01 ft by November 30?",
   "revisions": 1,
   "sha256": "9d3f0c76d24ba4fd1bb04cc425105713dc81a44587357c8c093c2dae7cf66ced",
@@ -910,6 +927,15 @@
   "revisions": 1,
   "sha256": "f020d664bb54e3af5de4a18c2decce3975a8e44c4ebaec671741ee74a523f163",
   "slug": "will-lynn-vision-qualify-to-the-playoffs-at-pgl-major-singapore-2026"
+ },
+ "0x8245d3229f28742226cfef45d4fda7d255ae1979a3f463c731445286a9d457c7": {
+  "created_at": "2026-09-27T09:00:16.815945Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 3 - 0 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-3-0"
  },
  "0x85168f91b1b102b82b313d314cb805444b5c1e0ce49c5a55d948409b96ab85c7": {
   "created_at": "2026-08-11T17:53:33.613616Z",
@@ -1130,6 +1156,7 @@
   "created_at": "2026-10-25T04:01:14.447271Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will MicroStrategy (MSTR) hit (HIGH) $190 in November?",
   "revisions": 1,
   "sha256": "e85d05457496bba4b9ea9c101023b9e1c7638dbb53b4f591e92d6f3001ff0a3f",
@@ -1420,6 +1447,15 @@
   "revisions": 1,
   "sha256": "a68d845e159e05897a25a06c1f08e9ea89013f3a01c361a9f8c295095f62ac15",
   "slug": "will-trumps-approval-rating-hit-25-in-2026"
+ },
+ "0xd43b439be35be77af65ab82842bdc6f273585dba4468480f391f59ecfeabc4c7": {
+  "created_at": "2026-09-27T09:00:18.233804Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 4 - 4 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-4-4"
  },
  "0xd4bd86589677b7c860060f413f5403bd8aceb393652d4c592ef6e138b01f06c7": {
   "created_at": "2026-10-15T17:02:01.868802Z",

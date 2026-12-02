@@ -264,6 +264,7 @@
   "created_at": "2026-10-30T22:00:09.301315Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Amazon (AMZN) close above $190 end of November?",
   "revisions": 1,
   "sha256": "713af8f1a7db833afad164cbb52997349ba12a433d104607975a97817df353be",
@@ -755,6 +756,7 @@
   "created_at": "2026-10-25T04:00:59.164151Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $185 in November?",
   "revisions": 1,
   "sha256": "b897c73fdc996b07255e6a1f447e9126f523f692b365d453bc3eaf58ccacbc58",
@@ -1220,6 +1222,15 @@
   "sha256": "213ec5a4b46654b73a756d331006ff725a47377f0261f451f599f45fadf0d9fe",
   "slug": "will-racing-santander-record-40-or-more-points-in-the-2026-27-laliga-season"
  },
+ "0xa858514b5bfca4bfd9e78310cb5eafdd526fb9634daaabea44c875fed3b6b2ab": {
+  "created_at": "2026-12-01T17:41:52.795834Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $105 in December?",
+  "revisions": 1,
+  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "slug": "will-coin-dip-to-105-in-december-2026"
+ },
  "0xa8c5c3c33fb5207047228c7b2fea32c0fe66b3a87f4bb330fb15d22495f362ab": {
   "created_at": "2026-08-04T21:41:03.569187Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1310,6 +1321,15 @@
   "revisions": 1,
   "sha256": "5f5887e24e0e6001c07acfef73436be488fa70337059f0ed145b069edb066bd0",
   "slug": "f1-brazilian-grand-prix-driver-podium-bearman-2026-11-08"
+ },
+ "0xb6bc6e2de8bf2011584118e11eb49a6acd4e29fd1a6655c94a0ae58d2c34a5ab": {
+  "created_at": "2026-07-31T23:06:00.201691Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Dario Amodei be the #1 searched person on Google in the US this year?",
+  "revisions": 1,
+  "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
+  "slug": "will-dario-amodei-be-the-1-searched-person-on-google-in-the-us-this-year-20260730192940446"
  },
  "0xb7a0b3989a551c756b0321df40ed8da3b9a6d6bba9527f2ed7075682e571b9ab": {
   "created_at": "2026-11-18T21:30:02.087671Z",
@@ -1404,6 +1424,15 @@
   "revisions": 1,
   "sha256": "946130a0602738c694db6720f1d537cf7c07735bddeafc55e1def9584c354909",
   "slug": "will-dune-part-three-be-nominated-for-best-costume-design-at-the-99th-academy-awards-20261013180153422"
+ },
+ "0xc6db64b21525ba9ed98cf120a176c1e72f0667c5b39f2cbda970609c76d7f9ab": {
+  "created_at": "2026-09-28T06:00:11.370546Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: 2nd Half O/U 4.5",
+  "revisions": 1,
+  "sha256": "b4665a261b50a4bc377e83303f57b101d5dd7077db4893c87152c25d38d9e95a",
+  "slug": "ukr1-obo-kry-2026-10-10-second-half-total-4pt5"
  },
  "0xc95981da2ef67b18aa7941eaf78281ceab6894c0a53f34169cf9e4e7f3aeaaab": {
   "created_at": "2026-11-23T03:02:35.753764Z",
@@ -1529,6 +1558,7 @@
   "created_at": "2026-11-23T16:34:07.573105Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Tennessee Titans by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",
@@ -1565,6 +1595,7 @@
   "created_at": "2026-08-05T19:24:26.355293Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Massachusetts gubernatorial election?",
   "revisions": 1,
   "sha256": "7c1e4db01448d57063b06afbde6a25db248937768ecedb36b235a3b89e2dfd18",

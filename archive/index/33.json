@@ -297,6 +297,7 @@
   "created_at": "2026-10-03T15:46:18.354345Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will there be 4 or more US aircraft carriers in CENTCOM on November 30, 2026?",
   "revisions": 1,
   "sha256": "04d2da1f6c445dc82323ff620781f0af5b42d2b0509257c496d4fcff3153a131",
@@ -468,6 +469,15 @@
   "sha256": "5f4dfac74b2eed837524b31ea291001fa3392bd7c44847a501ab792a0681f4a3",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ia-03-house-election-by-9-12"
  },
+ "0x573cc6e9015018a6c2f6b3dab47f172295fd7a415bf1fa621184f942ca694933": {
+  "created_at": "2026-09-28T06:00:05.441532Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: O/U 7.5",
+  "revisions": 1,
+  "sha256": "9635fd23f0bfa47aabfb1436aee09db29896928f5a1a334f5501bfaa440fe338",
+  "slug": "ukr1-obo-kry-2026-10-10-total-7pt5"
+ },
  "0x5b33871f3b7c42f9102d36efbda3002fba5107a49a3b1d0edc27815a3657f733": {
   "created_at": "2026-04-20T22:36:52.573105Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -601,6 +611,7 @@
   "created_at": "2026-09-18T00:07:53.943139Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Anthropic be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "6caba3304bc885851ad57900f1a3762a18c95c0779a6a22e7871340db1dd5576",
@@ -741,6 +752,7 @@
   "created_at": "2026-08-11T19:03:43.140292Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 WI-04 House election by 55%-60%?",
   "revisions": 1,
   "sha256": "c7be1a92d2e14c8b47126d1e3b2a9fd2882f5f55301ee43b060aaaa511c64ece",
@@ -802,6 +814,15 @@
   "revisions": 1,
   "sha256": "f80dfeefa46105a9a9fb0d53eb207384ac0ff09d5e4877a7b0496c326a176db6",
   "slug": "will-argentinos-juniors-finish-28th-in-liga-profesional-argentina-2026"
+ },
+ "0x874162992eeb9fdd82283b343542453c20880ce985d58d0c105945ca2d1e5e33": {
+  "created_at": "2026-11-30T19:35:49.352493Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Ninjas in Pyjamas go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
+  "slug": "will-ninjas-in-pyjamas-go-0-3-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x8847fe3918395731c690f7220a61d79e20dd421592fce8b17436cc560178ed33": {
   "created_at": "2026-09-04T19:52:15.104218Z",
@@ -1545,6 +1566,7 @@
   "created_at": "2026-10-25T04:01:24.01658Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX (SPCX) hit (HIGH) $155 in November?",
   "revisions": 1,
   "sha256": "50a18ec2e1b8d8c0fa8b360d4158e4825d7c667f7796be4a68e8cd466d560c7a",
@@ -1626,6 +1648,7 @@
   "created_at": "2026-08-24T16:33:21.239954Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Deportivo Mor\u00f3n be promoted to Liga Profesional (Argentina)?",
   "revisions": 1,
   "sha256": "1b811de71c5b9320fc03e68b24adb1d5c77462efd9812c10a394e58b7b348637",
@@ -1645,6 +1668,7 @@
   "created_at": "2026-10-30T22:00:19.307674Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Meta (META) close above $660 end of November?",
   "revisions": 1,
   "sha256": "ff8bbf7452edec5bb1081e36a2d1d32928c4102d0cc341739b8c062500d05ff5",

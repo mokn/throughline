@@ -22,6 +22,7 @@
   "created_at": "2026-09-18T00:07:57.668096Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will DeepSeek be the third-best Code Arena | WebDev AI lab at the end of November 2026?",
   "revisions": 1,
   "sha256": "6caba3304bc885851ad57900f1a3762a18c95c0779a6a22e7871340db1dd5576",
@@ -94,6 +95,7 @@
   "created_at": "2026-11-25T05:00:11.011938Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Microsoft Corporation (MSFT) hit (LOW) $480 in December?",
   "revisions": 1,
   "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
@@ -126,6 +128,15 @@
   "revisions": 1,
   "sha256": "cf4774923e319b46eee73531d2dcdd48fe68127421fa9015b5d301571afeb47b",
   "slug": "mex-que-mon1-2026-09-05-total-0pt5"
+ },
+ "0x167f55bdfdb890332e758fb93ed4de3499bb77760165f4593d38d30c2350680e": {
+  "created_at": "2026-09-28T06:00:02.892732Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Spread: FK Kryvbas Kryvyi Rih (-2.5)",
+  "revisions": 1,
+  "sha256": "d993ad191c23c6909a746044d71e617ae8205dd1e23c8747be2ab12360995ba8",
+  "slug": "ukr1-obo-kry-2026-10-10-spread-away-2pt5"
  },
  "0x186ec31617195815dbb23ea3c052c4868dd6dd6df022d3eccb6672bc6c7dc70e": {
   "created_at": "2026-10-02T23:00:13.115004Z",
@@ -361,6 +372,7 @@
   "created_at": "2026-10-30T14:53:46.510676Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Seoul have less than 20mm of precipitation in November?",
   "revisions": 1,
   "sha256": "fd27468195c362fe1b19236c0b99cbaaae0a03ff0fea22b4ce0f3853842515c1",
@@ -504,6 +516,15 @@
   "revisions": 1,
   "sha256": "45d0e3782c446d32add909d78977bec294475dbd0396f79e2c8ccc8f6f3c3fa6",
   "slug": "will-yair-lapid-be-the-next-prime-minister-of-israel"
+ },
+ "0x480968239fd8eb97a2c6a9f94679fccc04cd86f8aa7d1218aba799f6c69ab80e": {
+  "created_at": "2026-09-27T09:00:17.107996Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 4 - 0 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-4-0"
  },
  "0x489f7deaf7697506cce73385f035772ac37998c6d3da979d1e68a66d8560250e": {
   "created_at": "2026-08-10T23:57:46.340687Z",
@@ -944,6 +965,15 @@
   "sha256": "30306f42c9f250fbad36154023aa8a126a985463622b8314b9f59f405de2bf7d",
   "slug": "will-the-republican-party-win-the-il-13-house-seat"
  },
+ "0x8516d61bc10766416098feffe337dc4279ae5a1a8fedc6fa39b6f9e8eaf4260e": {
+  "created_at": "2026-12-01T17:40:42.895585Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $168 in December?",
+  "revisions": 1,
+  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "slug": "will-pltr-dip-to-168-in-december-2026"
+ },
  "0x8730667940904d7c09174f89450ee13bd6d38c03f27604e317524c88707ea60e": {
   "created_at": "2026-09-02T21:51:30.127264Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -994,6 +1024,7 @@
   "created_at": "2026-10-30T22:00:50.791658Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron (MU) close above $960 end of November?",
   "revisions": 1,
   "sha256": "0879adb174379c9520e975588210f34450b694c0deccd9f9b66e93975d64df83",
@@ -1748,6 +1779,7 @@
   "created_at": "2026-11-23T16:34:00.192583Z",
   "first_seen": "2026-11-23T18:08:26Z",
   "last_changed": "2026-11-23T18:08:26Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Daniel Jones sign with the Los Angeles Chargers by January 11, 2027?",
   "revisions": 1,
   "sha256": "9f19545cad3d9ba6a1831e94c3388b3ad78499e6d18dbbba79f85e8c15b2e7e2",

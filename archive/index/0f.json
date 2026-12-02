@@ -335,6 +335,15 @@
   "sha256": "1df1678ccd4a12afff2cdd00f88e6b8eb49b3c5ffab86e32b9dec07850840131",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ga-05-house-election-by-55-60"
  },
+ "0x2babfad04bfc361eb85f62620b5cab6ffc8a0164e5a2b1ded9338d2ad156460f": {
+  "created_at": "2026-11-30T21:22:40.418684Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+  "revisions": 1,
+  "sha256": "db219000ea56e69a407df11bf13135571fafc94dcc55a04035cefd2bb2429900",
+  "slug": "us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
+ },
  "0x2e22c5b9dbbc6439b46199c716b6c1930b2df511473e41b98134f335ddbc910f": {
   "created_at": "2026-10-21T22:04:28.111544Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -392,6 +401,15 @@
   "revisions": 1,
   "sha256": "c1df377d5e98a64abe74b5fa98d5acb81eb0c9321b016944af87cb9fdfcbc30f",
   "slug": "cma-2026-fvoty-lainey-wilson"
+ },
+ "0x33dd28316229231cf9141d98ada4f1681701b6da2765067b276ce932e9317c0f": {
+  "created_at": "2026-09-28T06:00:10.175456Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih 1st Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "126c1cb85f3b8d2d916ab1b7a3f481996e630ad0974940a0027c5a972f127a07",
+  "slug": "ukr1-obo-kry-2026-10-10-first-half-team-total-away-2pt5"
  },
  "0x3727847db4f85c58e618b9ca64b382d791716a9f8a84546c6338ba8a85637e0f": {
   "created_at": "2026-08-24T16:34:59.23802Z",
@@ -635,6 +653,7 @@
   "created_at": "2026-10-25T04:01:09.324688Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron Technology, Inc. (MU) hit (HIGH) $1,260 in November?",
   "revisions": 1,
   "sha256": "474df0f7ed1916e4121d1fc9365d84a2cf5eef49b4e7342c52d7a2c815c621ce",
@@ -923,6 +942,7 @@
   "created_at": "2026-10-30T22:00:36.852217Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Netflix (NFLX) close above $70 end of November?",
   "revisions": 1,
   "sha256": "250631af5f73fd8fc4a846a56726c72c8f2e9b1bd6a49f82a5b749fde9b53952",
@@ -1533,6 +1553,7 @@
   "created_at": "2026-10-28T17:01:18.138004Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Over $20M committed to the over.computer public sale?",
   "revisions": 1,
   "sha256": "ce37d60c2c286441472b4d3a68e81f7d8949f9996a8c99e9ce053b0f596a1857",
@@ -1632,6 +1653,7 @@
   "created_at": "2026-08-04T18:19:23.15562Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 Massachusetts Senate election by 25%-30%?",
   "revisions": 1,
   "sha256": "e851181ffcb6e640d87cbd746e380271924f0fdc535ca2cefd0d62f588c668c8",
@@ -1677,6 +1699,7 @@
   "created_at": "2026-10-25T04:00:46.389427Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $72 in November?",
   "revisions": 1,
   "sha256": "b16950b2d1aaf777db9e7cc3ef2d8177eed6e1c3dc99d923d72a1538d201430d",

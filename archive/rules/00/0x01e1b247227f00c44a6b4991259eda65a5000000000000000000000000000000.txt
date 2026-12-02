@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if the total US effective tariff rate for Q4 of 2026 is at least equal to or higher than the listed figure. Otherwise, this market will resolve to "No".
+
+The total effective tariff rate will be the number reported by the Federal Reserve Bank of St. Louis in the chart titled: "Federal government current tax receipts: Taxes on production and imports: Customs duties/Current payments to the rest of the world: Imports of goods*100" for Q4 of 2026. This data can be found here: https://fred.stlouisfed.org/graph/?g=1wn5e.
+
+In the event that this data is not published by March 31, 2027, this market will resolve to "No".
+
+Revisions to the published tariff rate after initial publication will not be considered unless the initial data is clearly erroneous (such as due to a technical error or typographical error).
+
+The resolution source for this market will be the Federal Reserve Bank of St. Louis.

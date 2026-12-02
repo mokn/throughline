@@ -39,10 +39,20 @@
   "created_at": "2026-11-16T18:35:34.010723Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Extended FDV above $100M one day after launch?",
   "revisions": 1,
   "sha256": "99f2919bd1462241fc3eb918013fb9741479d8afd7ab354b72238ef64395a66a",
   "slug": "extended-fdv-above-100m-one-day-after-launch-1794847845750"
+ },
+ "0x0682573749d008df7ca6b05875c887d0e6b91b4f20a92ea8bc51be7b0f72005a": {
+  "created_at": "2026-11-30T19:35:45.017237Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Legacy go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
+  "revisions": 1,
+  "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
+  "slug": "will-legacy-go-3-0-in-stage-3-of-the-pgl-major-singapore-2026"
  },
  "0x0787109e0c32d2354a4b7fcf36afd703bc2c87d461225b22c734cba31ef0af5a": {
   "created_at": "2026-08-05T10:44:35.065171Z",
@@ -57,6 +67,7 @@
   "created_at": "2026-10-30T15:05:51.426727Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will SpaceX have exactly 15 launches in November 2026?",
   "revisions": 1,
   "sha256": "7cc9112477929624de52a931f16d72d6d9201995015c6127e1f6fa773d9986a7",
@@ -79,6 +90,15 @@
   "revisions": 1,
   "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
   "slug": "will-amzn-dip-to-224-in-december-2026"
+ },
+ "0x0b8ff9491990232bba7ee6e0da91489ce4ae5b1e09333edadcc5b12f32974b5a": {
+  "created_at": "2026-12-01T17:41:53.089981Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $140 in December?",
+  "revisions": 1,
+  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "slug": "will-coin-reach-140-in-december-2026"
  },
  "0x0c8507a2a73a810c13fe4e3dadb7e3bcb547974b91eb17d8b86b7102dc118e5a": {
   "created_at": "2026-08-06T15:43:58.951751Z",
@@ -878,6 +898,7 @@
   "created_at": "2026-08-11T19:03:30.829126Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 WI-08 House election by 3% or more?",
   "revisions": 1,
   "sha256": "5cc1832a65f1114784fb270e3465bbf6c4949b068730da5b95e65a6597f9c9ba",
@@ -1135,6 +1156,7 @@
   "created_at": "2026-10-25T04:00:35.887042Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $216 in November?",
   "revisions": 1,
   "sha256": "6fe3148cf281b45c622b21f6c573b49c208c3daad3287b0ae6aeda18ffcdd246",
@@ -1219,6 +1241,7 @@
   "created_at": "2026-08-11T19:03:41.111969Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 WI-05 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "47704f31b1a0ba2b3b5799179481daea9c571d0e61b0b154e9a73354044e704e",
@@ -1589,6 +1612,7 @@
   "created_at": "2026-10-30T22:00:07.131705Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Microsoft (MSFT) close above $615 end of November?",
   "revisions": 1,
   "sha256": "c846b05b0169bfef7fb45eb12b6ac41b4ba3a8f895b75f81c89f0f330885c392",

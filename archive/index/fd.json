@@ -12,6 +12,7 @@
   "created_at": "2026-08-24T16:38:17.830339Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Molde finish 3rd in the 2026 Norway Eliteserien?",
   "revisions": 1,
   "sha256": "c39995b81026889ab38537f9b279ba8820b8630638ae057bbfcb695384bf877d",
@@ -517,6 +518,7 @@
   "created_at": "2026-08-05T16:32:42.810795Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Nebraska Senate election by 9%-12%?",
   "revisions": 1,
   "sha256": "e151339fa694da247fd57cd8c23f64305a8fb86da911c6845dd5a786ebc5580d",
@@ -545,6 +547,7 @@
   "created_at": "2026-10-28T17:01:23.490919Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Over $40M committed to the over.computer public sale?",
   "revisions": 1,
   "sha256": "ce37d60c2c286441472b4d3a68e81f7d8949f9996a8c99e9ce053b0f596a1857",
@@ -595,6 +598,15 @@
   "revisions": 1,
   "sha256": "e3462d79670e24534052cc2bd195d9d9d3219df2f1bb27547a9a115ec0661031",
   "slug": "kyren-williams-first-to-1000-rushing-yards-2026-27"
+ },
+ "0x4c93d71d75a424c0bf604779e47d29c9fe9088f692564a1bc863995cb28fdffd": {
+  "created_at": "2026-09-27T09:00:16.928894Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Exact Score: FK Obolon Kyiv 1 - 3 FK Kryvbas Kryvyi Rih?",
+  "revisions": 1,
+  "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
+  "slug": "ukr1-obo-kry-2026-10-10-exact-score-1-3"
  },
  "0x4db625c84f55fc943529309a9144df489995fa2d0d5784d9dd7767ec491ac0fd": {
   "created_at": "2026-01-28T15:39:57.485225Z",
@@ -919,6 +931,15 @@
   "sha256": "135a5801fbd3cefbbd4014166ffa05dba4660da17d4fd37f5522a83a13e1014d",
   "slug": "will-egnatia-record-the-most-clean-sheets-in-the-uecl-league-phase"
  },
+ "0x70f4cbecaa7a407f30cdaa626e31f5d7e203a1e78d9171e2862bfd1537b274fd": {
+  "created_at": "2026-07-17T22:45:05.869734Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Sanju Samson be the #1 searched person on Google this year?",
+  "revisions": 1,
+  "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
+  "slug": "will-sanju-samson-be-the-1-searched-person-on-google-this-year-20260717214426309"
+ },
  "0x7119a2df6f39a923c5a1c8d2b061111d4e109ca387ee1d0d8bed0313912aa1fd": {
   "created_at": "2026-11-13T00:30:16.250666Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -1231,6 +1252,15 @@
   "revisions": 1,
   "sha256": "590fba2219bc837376e6323f31138d55620a90328cad743e5962cc9449f7513e",
   "slug": "scop-dun-hmi-2026-10-31-exact-score-3-5"
+ },
+ "0x96605c21640b9342a5ba3619939c0f304fe928b2d54c6ae5ea73ca848ecd1bfd": {
+  "created_at": "2026-07-18T20:23:11.816235Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Michael Johnston be the #1 searched actor on Google this year?",
+  "revisions": 1,
+  "sha256": "fa6468ca85b46a9aeff21e48bc905d6d40204fc94c1ad2e5fc6635272cdb7ac9",
+  "slug": "will-michael-johnston-be-the-1-searched-actor-on-google-this-year-20260717224316174"
  },
  "0x96cf9206f86a4680f70c210db152232c5030538013f2149953e91003a908ebfd": {
   "created_at": "2026-09-20T08:44:29.616834Z",
@@ -1678,6 +1708,7 @@
   "created_at": "2026-08-10T15:02:55.006847Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Democratic Party candidate win the 2026 MA-03 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "60bbd318ffe74637f3c83d3acb4f80ac2ba496c1213d70deffa9137cf26e1ca8",
@@ -1854,6 +1885,7 @@
   "created_at": "2026-08-18T20:30:42.172393Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will a hurricane make landfall in Massachusetts by November 30, 2026?",
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",

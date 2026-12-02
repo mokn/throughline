@@ -163,6 +163,7 @@
   "created_at": "2026-11-25T05:01:58.837791Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will S&P 500 (SPY) hit (HIGH) $720 in December?",
   "revisions": 1,
   "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
@@ -648,6 +649,15 @@
   "sha256": "10bcb0f24420a33290c8ed3296697132123a1c4354122063e28f0f0e38e9378f",
   "slug": "trevor-lawrence-3524pt5-passing-yards-2026-27"
  },
+ "0x5e641657307cfa14aad031e0338cb6fcc545dced01e1be230a9c0328bfffef5e": {
+  "created_at": "2026-12-01T17:41:54.394493Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will SK hynix (SKHY) hit (LOW) $120 in December?",
+  "revisions": 1,
+  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "slug": "will-skhy-dip-to-120-in-december-2026"
+ },
  "0x5f18a2399d214215045b9e9e9ae2b565c00dd6313a2b853999aaad2dc9fbf85e": {
   "created_at": "2026-02-23T23:56:23.064421Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -725,6 +735,7 @@
   "created_at": "2026-10-28T22:31:53.882323Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Trump say \"Third Term\" in November?",
   "revisions": 1,
   "sha256": "ff0f7753e231c7ceef773c19854a014a00da43fc2a8582ea38e4d58746d0bc9d",
@@ -937,6 +948,7 @@
   "created_at": "2026-10-30T22:00:50.951886Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Micron (MU) close above $980 end of November?",
   "revisions": 1,
   "sha256": "0879adb174379c9520e975588210f34450b694c0deccd9f9b66e93975d64df83",
@@ -1735,6 +1747,7 @@
   "created_at": "2026-10-25T04:01:05.522799Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $100 in November?",
   "revisions": 1,
   "sha256": "1ef0aa8dc3059377d8d4028031a31c768bb6c4fb67af919363aa483a1f960eb1",

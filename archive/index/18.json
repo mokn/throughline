@@ -510,6 +510,7 @@
   "created_at": "2026-08-05T16:32:43.386855Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will the Republican Party candidate win the 2026 Nebraska Senate election by 3%-6%?",
   "revisions": 1,
   "sha256": "e151339fa694da247fd57cd8c23f64305a8fb86da911c6845dd5a786ebc5580d",
@@ -1014,6 +1015,7 @@
   "created_at": "2026-10-25T04:00:14.768962Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (HIGH) $350 in November?",
   "revisions": 1,
   "sha256": "7e9c837a6f7d0e1da1d5dc33a2b56d73efaf9a333a25b58f371381f0e4ec0168",
@@ -1151,6 +1153,15 @@
   "sha256": "49518e5eb2b2b64a43a84f44294200e021249fe4e63ad53d8a582f840880e474",
   "slug": "scop-ran-abe-2026-10-31-exact-score-3-2"
  },
+ "0xad028f7812bbfb0b2178ca29cd4f0425398656e2bf81b05ad7e9517979031618": {
+  "created_at": "2026-12-01T17:41:52.933889Z",
+  "first_seen": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-02T02:29:19Z",
+  "question": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $48 in December?",
+  "revisions": 1,
+  "sha256": "5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74",
+  "slug": "will-rklb-dip-to-48-in-december-2026"
+ },
  "0xad06fe8015f17d90a7ec7efa6ef980371fc05087de1a6645f244e96094053318": {
   "created_at": "2026-11-13T00:29:06.601455Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -1173,6 +1184,7 @@
   "created_at": "2026-08-24T16:33:28.015526Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will Temperley be promoted to Liga Profesional (Argentina)?",
   "revisions": 1,
   "sha256": "1b811de71c5b9320fc03e68b24adb1d5c77462efd9812c10a394e58b7b348637",
@@ -1383,6 +1395,7 @@
   "created_at": "2026-10-30T22:00:29.457478Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-02T02:29:19Z",
   "question": "Will NVIDIA (NVDA) close above $150 end of November?",
   "revisions": 1,
   "sha256": "21268d5d05ea261a7e1b7d42706f2aa87e4fd3ce2de5efda81fc2ea3f2b59783",

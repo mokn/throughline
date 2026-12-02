@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if the Cryptography Incident Review Group (CIRG) publishes a statement on its official website (https://cirg.org) stating that RSA-2048 has been factored, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+RSA-2048 refers to the 617-digit number published under that name by RSA Laboratories as part of the RSA Factoring Challenge. For this market, a statement that any other RSA modulus of 2048 bits or more has been factored will also count. The statement must be published within this market's timeframe; the factoring itself may have occurred at any time.
+
+The statement must be attributed to CIRG as a group and state, as fact and in CIRG's own voice, that such a modulus has been factored. The prime factors do not need to be published, and no independent verification is required. Any method of factoring, including classical, AI-assisted, or quantum methods, will qualify.
+
+A statement that only describes a method capable of factoring such a modulus, that relays claims by others without CIRG itself stating that such a modulus has been factored, or that is conditional or hedged (for example, that a factorization is possible, expected, or under review) will not count. Statements about RSA moduli shorter than 2048 bits, such as RSA-1024, and statements about other cryptosystems will not count. Posts or comments by individual CIRG members in a personal capacity will not count.
+
+A statement counts from the time it is first publicly available on cirg.org, as established by the date shown with the statement, archived copies of the page, or credible reporting. A statement that is later edited or removed will still count.
+
+The resolution source for this market will be CIRG's official website (https://cirg.org); credible reporting may be used to confirm when a statement was published.
