@@ -274,6 +274,7 @@
   "created_at": "2026-08-07T19:13:35.987725Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-02 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "fad96cfec9de836aef914df4f712794ac6448178f6e1ed0737ad230c5ff86052",
@@ -638,6 +639,7 @@
   "created_at": "2026-08-10T20:04:59.073136Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Ewa-May Karlsson be the next Regional Board Chair of Region V\u00e4sterbotten?",
   "revisions": 1,
   "sha256": "2eade0107c470a7b007c2e5e8c3e3da19d9312d0b1395fa241d4f4ac49d2b405",
@@ -1028,6 +1030,7 @@
   "created_at": "2026-08-11T18:18:17.465Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-09 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "b49c82b57fec09083c45331ff12ec20ed7fdce5fd3a90e10d81531c72cb6cbe8",
@@ -1057,6 +1060,7 @@
   "created_at": "2025-12-22T18:49:47.330209Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Drake be the top artist for 2026?",
   "revisions": 1,
   "sha256": "096f845843467432645710b0368dfba2d6cb62eeec1d355afc9ec42148b1d1ca",
@@ -1497,6 +1501,7 @@
   "created_at": "2026-08-11T18:18:26.767533Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-10 House election by 60%-65%?",
   "revisions": 1,
   "sha256": "7b7d38b0b7bc389bd19313b6aa7ebec72ad0a14d821334c9c301af0d1a047596",
@@ -1624,10 +1629,10 @@
  "0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f": {
   "created_at": "2026-11-27T23:00:57.968592Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $560 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-560-on-december-31-2026"
  },
  "0xebf5d89a258199582738cf283c30077fc9d28af6cf7c15fb8431a3a53cfc332f": {
@@ -1667,6 +1672,15 @@
   "revisions": 1,
   "sha256": "7dfbadc5c8719be6d5a2d8ff0a87ccc1576e6880aa8d34e7e36b425343e70141",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ma-06-house-election-by-5-15"
+ },
+ "0xeef9f2c8acbc677dc1ecbcf488f0a19241448bef51f671df19f95de76eddb92f": {
+  "created_at": "2026-08-05T20:47:19.390774Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will any Portuguese city host the final of the 2030 FIFA World Cup?",
+  "revisions": 1,
+  "sha256": "eccc32fa8c07b1e4b52c10598b223344bfd3f3e06a93794e9c177b40ca5d043b",
+  "slug": "will-any-portuguese-city-host-the-final-of-the-2030-fifa-world-cup-20260805200159834"
  },
  "0xf0b993ac5eb317351e0c24042ef306b2309db78adbddf826e2fe404676da4f2f": {
   "created_at": "2026-11-23T22:39:43.362254Z",

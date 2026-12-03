@@ -76,10 +76,10 @@
  "0x0cb796e446e826354745b673cda7c8abb4b65c0b9d41a177919a23050b3d4569": {
   "created_at": "2026-11-27T23:00:27.58583Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $680 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-680-on-december-31-2026"
  },
  "0x0df6e7929de29b7d4fbdf47c4972d2f9ccd80e061ab321f406847547ece99769": {
@@ -372,6 +372,7 @@
   "created_at": "2026-10-01T00:03:21.230734Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn B200 Index be between $8.50 and $9.00 on November 30, 2026?",
   "revisions": 1,
   "sha256": "5e3de6122f745412a1d76200143b4562a3e943402ee9ca67d45dca8e5e3b544c",
@@ -539,10 +540,10 @@
  "0x4071136c80b408a554214a8f5b7350c15298ab82a94f1d2d4bde79ea9986bb69": {
   "created_at": "2026-12-01T17:40:43.203547Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $162 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-162-in-december-2026"
  },
  "0x41f17b5aaba97b2f8633c4b736117e1ef20b69ea8ba6f198bedeefb889755769": {
@@ -772,6 +773,7 @@
   "created_at": "2026-11-30T19:35:44.439461Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will BB Team (BetBoom) go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
@@ -818,6 +820,7 @@
   "created_at": "2026-08-11T18:18:14.633946Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-07 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "3e1ddc03cdfd3bce01dc8bf3ca6c099d7407cdfc8e0d73431f1cd3b650a3265a",
@@ -1592,6 +1595,7 @@
   "created_at": "2026-08-18T14:12:49.181576Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the first round of the 2026 midterm election for Senator from Mississippi be between 1,000,000 and 1,100,000?",
   "revisions": 1,
   "sha256": "4e15abc6af570331b294dff5b3843f612d36196bc85ea59e58803741deab5e19",
@@ -1600,10 +1604,10 @@
  "0xc4efdc1c532a2d71dc052fd7ebc6b7134b0b0acaa82b805ada2f14e69ae30069": {
   "created_at": "2026-11-27T23:00:54.64915Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor (OPEN) close above $3.00 end of December?",
-  "revisions": 1,
-  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "revisions": 2,
+  "sha256": "3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2",
   "slug": "open-above-3-on-december-31-2026"
  },
  "0xc52fe1da9fa1028208b35de9c45da24e5828dd50fead7c507788a204ec854969": {
@@ -2062,6 +2066,7 @@
   "created_at": "2026-08-04T18:28:18.680288Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 New Jersey Senate election by 6%-9%?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",

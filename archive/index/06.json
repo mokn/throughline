@@ -149,10 +149,10 @@
  "0x0b067e98195bf7b28b1d8b5c0f6219c8b15f403a0800bc98c4d05ea7f1820d06": {
   "created_at": "2026-11-25T05:00:17.053151Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (HIGH) $272 in December?",
-  "revisions": 1,
-  "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
+  "revisions": 2,
+  "sha256": "4cd71c4dfc2e8e6c4d80d896dd14cdba18534757165384865dd9c113846f42ec",
   "slug": "will-amzn-reach-272-in-december-2026"
  },
  "0x0b4fdc620f5aeafbfa8603a7fe9f3dd2dbae70e73aa157c8c94275676043ce06": {
@@ -241,6 +241,7 @@
   "created_at": "2026-09-30T20:13:23.284067Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "AWS service disrupted by November 30?",
   "revisions": 1,
   "sha256": "a9cd68efb3bca1baa73fbb324234610b709d04618051849a2bab1da86226362a",
@@ -1169,6 +1170,7 @@
   "created_at": "2026-10-22T17:37:55.236221Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Katharine Berkoff win the women's 100m backstroke at the 2026 World Aquatics Swimming Championships (25m)?",
   "revisions": 1,
   "sha256": "3e886635334d0b8c00e1399296081cceeee4b54fa03f38acfce41b0d35b4c82b",
@@ -1195,10 +1197,10 @@
  "0xa4c1614f5f7de53116dcfa52ce7a9881794621efb357d1bfb6e816390f042606": {
   "created_at": "2026-11-25T05:01:40.151361Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (HIGH) $120 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-reach-120-in-december-2026"
  },
  "0xa5ebb7bc7d97090ce6761cefda2900455436be114c5db9f9548ee1135d5e8a06": {
@@ -1658,6 +1660,7 @@
   "created_at": "2026-08-11T18:18:16.881884Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-09 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "b49c82b57fec09083c45331ff12ec20ed7fdce5fd3a90e10d81531c72cb6cbe8",
@@ -1666,10 +1669,10 @@
  "0xe05b8ef8a58574b6f97698439983958b1dc2e03cc7be92f18e95796c1bb76206": {
   "created_at": "2026-11-27T23:00:04.478301Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $390 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-390-on-december-31-2026"
  },
  "0xe1e219ecfed2cf1df4a64e3a43d1a60b62e5ee5d53c7d8408b9960365329dc06": {

@@ -703,6 +703,7 @@
   "created_at": "2026-10-10T19:00:24.506849Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will FC Slovan Liberec vs. FC Ban\u00edk Ostrava end in a draw?",
   "revisions": 1,
   "sha256": "c67f99728ae4c3b8c21cd8ccb495ae70ebeae76a864a4998e65bb9ff277dddf3",
@@ -816,10 +817,10 @@
  "0x7f54936973114652e6c7dd4f637c7cee7db1b4227903126d912573c5715fde4e": {
   "created_at": "2026-11-25T05:00:01.924424Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) hit (HIGH) $408 in December?",
-  "revisions": 1,
-  "sha256": "14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e",
+  "revisions": 2,
+  "sha256": "7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a",
   "slug": "will-aapl-reach-408-in-december-2026"
  },
  "0x7f5f070532dea3c8d00f8501bece3833ffa00294a712a47b38d1e5ee79cd7f4e": {

@@ -67,6 +67,7 @@
   "created_at": "2026-08-04T18:28:19.26258Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 New Jersey Senate election by 12%-15%?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",
@@ -363,10 +364,10 @@
  "0x47c84135d5079e505f8cb816d938bf9707ab1352ee0c1d99111735cb25bce475": {
   "created_at": "2026-11-27T23:00:54.382826Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor (OPEN) close above $2.50 end of December?",
-  "revisions": 1,
-  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "revisions": 2,
+  "sha256": "3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2",
   "slug": "open-above-2pt5-on-december-31-2026"
  },
  "0x4914bfdd892a48c341b5e0f41ec10475a815f2277273110b16f95e21084bfe75": {
@@ -521,10 +522,10 @@
  "0x5f8088ae2c9ba35c0499c43362cb1fc565a1b1d0a5bb88a548c7b36d86ce1175": {
   "created_at": "2026-11-25T17:43:04.743794Z",
   "first_seen": "2026-11-26T16:54:13Z",
-  "last_changed": "2026-11-26T16:54:13Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will South Korea ETF (EWY) hit (LOW) $114 in December?",
-  "revisions": 1,
-  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "revisions": 2,
+  "sha256": "f8e3721953ee1ca533a5ea5f39483f6bd520bfbcdf881ec96524aaae928e62d5",
   "slug": "will-ewy-dip-to-114-in-december-2026"
  },
  "0x5fe96e357f80e04eb4192a9c403f6a2ffa199b0a7ecdd308b79dfe6d0ea73975": {
@@ -1104,6 +1105,15 @@
   "sha256": "8840ac4333ed939eeb19925b1050821fa51fc02783f43eaf857110e41abe1548",
   "slug": "will-clemson-make-college-football-playoff-quarterfinals-20260803204558942"
  },
+ "0xa7bf57c685b87376b9cce78632caa5f651ba9355fdb5d461a28d7719a5456b75": {
+  "created_at": "2026-07-01T15:53:19.212823Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will \u017deljko Huba\u010d be the next Prime Minister of Serbia?",
+  "revisions": 1,
+  "sha256": "1f0ec6de7b3591563ecc808031d74ff0b25f9c198be54887ee79e5e9a9a4d42c",
+  "slug": "will-zeljko-hubac-be-the-next-prime-minister-of-serbia-20260629223938670"
+ },
  "0xa7ecb1e34642e58d479e209fa45e558e140c0fbfdcdf8663e0dd967736f8c575": {
   "created_at": "2026-08-05T11:09:15.038714Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1280,6 +1290,7 @@
   "created_at": "2026-08-11T18:16:54.570386Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-02 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "31e7cf8b2b660206eeb8800bf42d823a8c3647cc7a9f1ee7f614c0f6e268f9db",

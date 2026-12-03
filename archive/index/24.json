@@ -763,10 +763,10 @@
  "0x662323a89b5a50103dfa4d8b8898c6545ab5d610b543cdf0d98a13ee3e355824": {
   "created_at": "2026-11-25T05:00:05.352625Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) hit (LOW) $304 in December?",
-  "revisions": 1,
-  "sha256": "14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e",
+  "revisions": 2,
+  "sha256": "7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a",
   "slug": "will-aapl-dip-to-304-in-december-2026"
  },
  "0x6775046beeba4b837d37554debc867e1e5982efe47de53a047f8b17343675824": {
@@ -890,10 +890,10 @@
  "0x6ed14e6607cbf907929ee277e1ac0bba0d8607431e1ce0730aec6ba53b439224": {
   "created_at": "2026-11-25T05:00:35.853903Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla, Inc. (TSLA) hit (HIGH) $435 in December?",
-  "revisions": 1,
-  "sha256": "6ce1712027598d432cef08acea8ae93a1123d96e6955d7ecd603a17c5e93877a",
+  "revisions": 2,
+  "sha256": "c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53",
   "slug": "will-tsla-reach-435-in-december-2026"
  },
  "0x6f455f293258e25ea6be71d33e64bff8928deadfd2b353d5647091a1acc6fc24": {
@@ -1543,6 +1543,7 @@
   "created_at": "2026-08-11T18:17:43.053829Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-04 House election by 0%-10%?",
   "revisions": 1,
   "sha256": "03530dc4a1f530757407d89c854a33eae10e52688cf99cf40f1c87ac10a7778a",
@@ -1663,6 +1664,7 @@
   "created_at": "2026-11-19T19:21:32.390374Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"The Great Divide - Noah Kahan\" be the top album in the US for 2026?",
   "revisions": 1,
   "sha256": "e34c6a37d8149fee4042cea4949c38c43d52167bfba42824282b91ca056f10a4",

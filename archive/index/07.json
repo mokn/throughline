@@ -449,10 +449,10 @@
  "0x36bfd56fb28ee0bbf47f4ea2da0f98b18089ffebd8c93f3edd21d131d45ab907": {
   "created_at": "2026-11-25T05:00:24.516187Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $240 in December?",
-  "revisions": 1,
-  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "revisions": 2,
+  "sha256": "93d5473e79984a0c05897777bd26e402ea51f3ffb681ee2f818f07b85c5f945e",
   "slug": "will-googl-dip-to-240-in-december-2026"
  },
  "0x36c0e4db50485a7a235e6b57dcb4f67d2ae011513a8a2870b5e9125e04322c07": {
@@ -504,10 +504,10 @@
  "0x3f54a5efe64166cd7a303dcc3dc2b4f513dfe663696d68ec60427f6db8c3f307": {
   "created_at": "2026-12-01T17:43:04.850893Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (LOW) $3.40 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-dip-to-3-40-in-december-2026"
  },
  "0x407e1b08f6885ced5ea7c124cc272730ef10a204802c2d774819680856c36a07": {
@@ -821,6 +821,7 @@
   "created_at": "2026-08-11T18:27:06.97137Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NV-02 House election by 9%-12%?",
   "revisions": 1,
   "sha256": "9138b133967a336bbc02de8a269b64d89c25894873e2af0c00a09e064ebffc58",
@@ -1198,10 +1199,10 @@
  "0xa133a8471a31758660a4fd66b1d804f98fc8bb90f9d1352c931128a8184d7607": {
   "created_at": "2026-11-25T05:00:22.610984Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (HIGH) $310 in December?",
-  "revisions": 1,
-  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "revisions": 2,
+  "sha256": "93d5473e79984a0c05897777bd26e402ea51f3ffb681ee2f818f07b85c5f945e",
   "slug": "will-googl-reach-310-in-december-2026"
  },
  "0xa3cf2f907d0935b26aa7500ab1de4b255ad15a27e8a24bf99e04276b9d5b0c07": {
@@ -1669,16 +1670,17 @@
  "0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07": {
   "created_at": "2026-11-27T23:00:32.285178Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $340 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-340-on-december-31-2026"
  },
  "0xe68a6fb00fb5b6860c09105aca8a703d461b00c942c3ca52d13584ae4acadb07": {
   "created_at": "2026-08-04T18:38:01.990983Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Tennessee Senate election by 35%-40%?",
   "revisions": 1,
   "sha256": "30e4b519f89b1621bb0f706003813f9299ae1f90c18e45bf82d051eaee2495f8",

@@ -1,0 +1,9 @@
+The first round of the presidential election is scheduled to take place in France on April 18, 2027.
+
+This market will resolve according to the official voter turnout rate in the first round of the specified election, defined as the total number of votes cast divided by the total number of eligible voters (see 2022 example: https://www.resultats-elections.interieur.gouv.fr/presidentielle-2022/FE.html).
+
+If the reported value falls exactly between two brackets, this market will resolve to the higher bracket.
+
+If the results of this election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.
+
+The resolution source for this market will be official information published by the French government, specifically the Ministry of the Interior (Ministère de l'Intérieur) (e.g., https://www.resultats-elections.interieur.gouv.fr/).

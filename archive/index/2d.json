@@ -11,10 +11,10 @@
  "0x0079b62209c9b8f3c394fea475924d061711609b806ba1cdd1befcb5686f712d": {
   "created_at": "2026-11-25T05:01:33.77971Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron Technology, Inc. (MU) hit (HIGH) $840 in December?",
-  "revisions": 1,
-  "sha256": "f911bd04aa9b49f829443a73c3c39c776d51d2a96119dbed1c150bd77c20ce52",
+  "revisions": 2,
+  "sha256": "0da0425274b50f099200641c8ae808bea3b45ffb60b3abaec06d55d7069291d6",
   "slug": "will-mu-reach-840-in-december-2026"
  },
  "0x02195193b0c9dfb42fd9e34127375acca73e2fd495f6fb60d04d898057b9fb2d": {
@@ -29,10 +29,10 @@
  "0x04557a1f8d2c9e44a6679f343577e99ee1510b38795df8579f9b453c0f06e12d": {
   "created_at": "2026-11-27T23:00:32.498521Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $350 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-350-on-december-31-2026"
  },
  "0x06a27c2810eaca94b53e7a17f15ad47761399ba445a6b02039b2679da203262d": {
@@ -653,6 +653,7 @@
   "created_at": "2026-08-07T19:13:20.928637Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-01 House election by 0%-10%?",
   "revisions": 1,
   "sha256": "1f0043d89bf9651806af4510ad5d3b1f2582c5b1d22db8c06805be13d2692302",
@@ -1147,10 +1148,10 @@
  "0xaa18fab1994ec00a57f0e036d0d665b1baa0f377d53a827a7ed194addd3d9f2d": {
   "created_at": "2026-11-25T05:00:56.41968Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $126 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-126-in-december-2026"
  },
  "0xaa9dcf412d29d88cb70b9dce5cd5f49d7c25a37eba8608f983eb8109a460792d": {
@@ -1724,6 +1725,7 @@
   "created_at": "2026-08-11T18:18:03.704542Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-05 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "51eb4ba54d635c7a11d31a75f960c43c37c63e8efa2df878b20dd6545ef42fd2",

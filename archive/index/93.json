@@ -229,10 +229,10 @@
  "0x194e4e0a4692318b71074b8c4b5aa064e52108d205c9d24450f924fda8b64393": {
   "created_at": "2026-11-25T05:00:49.264792Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix, Inc. (NFLX) hit (LOW) $55 in December?",
-  "revisions": 1,
-  "sha256": "39328c60a168d0a570c8c48615ce2f22a8568ae464f72e2a1d996d3da6c72908",
+  "revisions": 2,
+  "sha256": "fa5c668efd8da78f34bd3ffa76eece1338231cf56b397e267f8b5f58d4843463",
   "slug": "will-nflx-dip-to-55-in-december-2026"
  },
  "0x19e435cf10e58b144e2fee3b6f259163660cce0c9299019ae8ee84c45082e193": {
@@ -534,10 +534,10 @@
  "0x47099ea7f798526afbee0bea3f1812bad263fe039ce3f69e7cf602102f25a093": {
   "created_at": "2026-11-25T05:01:25.168525Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $95 in December?",
-  "revisions": 1,
-  "sha256": "ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48",
+  "revisions": 2,
+  "sha256": "8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df",
   "slug": "will-hood-reach-95-in-december-2026"
  },
  "0x475271944519411451b495bcb65d1ecebeafcabfc2640d5af85589c538096b93": {
@@ -1090,10 +1090,10 @@
  "0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793": {
   "created_at": "2026-11-25T05:00:31.854652Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (LOW) $500 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-dip-to-500-in-december-2026"
  },
  "0x9cdf78bc4c86b6b327e7064c20b1bd6eb5ad66481f9eb12f509b7574ef11b093": {
@@ -1358,10 +1358,10 @@
  "0xb384093442d3b55a2c1127c7185715ade9a9ad00f870767e485637cc989b6893": {
   "created_at": "2026-11-25T05:02:10.358089Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (HIGH) 106.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-reach-106-50-in-december-2026"
  },
  "0xb55ad3118e6a0978da85907b3ba4576e5308724301cdd86cbe3913b7e3b26593": {
@@ -1442,6 +1442,7 @@
   "created_at": "2026-08-04T18:22:54.661175Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Mississippi Senate election by 25%-30%?",
   "revisions": 1,
   "sha256": "cef535ade829f324af4e22805e93ce3d5bfb5f1c3d5ad9fc584590408751139c",

@@ -246,6 +246,7 @@
   "created_at": "2026-08-12T17:26:52.226626Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Philadelphia Union be runner-up in the 2026 MLS?",
   "revisions": 1,
   "sha256": "5ff8ec7b015d01e1413ba7097b7d9b58266e938754d56aff0ba1ebfb52ea82fc",
@@ -636,6 +637,7 @@
   "created_at": "2026-08-11T18:26:51.046729Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-04 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",
@@ -1040,10 +1042,10 @@
  "0x91254e5990a7769b9fd8d8442e3c55d1d9c4dcb713235633d4b4df79d873cd2a": {
   "created_at": "2026-11-27T23:00:58.962719Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $640 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-640-on-december-31-2026"
  },
  "0x969f9e135d4ee71f915ce7a01e9d8a2bbeac94a487d90c44dd725269e540dd2a": {
@@ -1180,6 +1182,7 @@
   "created_at": "2026-09-02T19:39:12.303504Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 TN-08 House election?",
   "revisions": 1,
   "sha256": "45eb826016c9476cc7fce4ab6fe9d7f493e4d2d87229345ddac3f8bd985520d8",
@@ -1600,10 +1603,10 @@
  "0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a": {
   "created_at": "2026-11-27T23:00:28.30932Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $740 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-740-on-december-31-2026"
  },
  "0xee3e8fe6563ac4dd9076279793e7fdb4b3a3d18cf33735d4ce36ed0551422e2a": {
@@ -1648,6 +1651,7 @@
   "created_at": "2026-08-10T15:49:51.388979Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-01 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "e3ee8f643f9d6b2e92b87814e869c25061f5ce137e27dc046954db6d33fb5929",

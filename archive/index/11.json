@@ -329,10 +329,10 @@
  "0x28cb5b751764ca063a77cfe4baabf22e6a8dd9ff5934a51fd026ef5b709bcc11": {
   "created_at": "2026-11-27T23:00:09.514144Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $450 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-450-on-december-31-2026"
  },
  "0x28d0980045a0cf2c39c5d5e1e399340323352fa09138340b459ce7abf2c22c11": {
@@ -422,6 +422,7 @@
   "created_at": "2026-10-01T00:03:47.455718Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn RTX 5090 Index be less than $0.55 on November 30, 2026?",
   "revisions": 1,
   "sha256": "d784690074a47bbf487a57b05a115a8ac22373a63e6982a4b72a24cd204f08e3",
@@ -542,10 +543,10 @@
  "0x3fb80476769fddc84c5baf9691fde729943101fb47985ff44428f2ee090d6911": {
   "created_at": "2026-11-25T05:01:59.571296Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will S&P 500 (SPY) hit (LOW) $690 in December?",
-  "revisions": 1,
-  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "revisions": 2,
+  "sha256": "d64b2bd215d06bb27366576e5149ebbcb46b69b88b9ffb0f4989cd61ac1397fb",
   "slug": "will-spy-dip-to-690-in-december-2026"
  },
  "0x3ff66bd58b959983d9571937a0fc7641c36069735ae8bdb8b918a5ca1cd6af11": {
@@ -589,10 +590,10 @@
  "0x4b6fc6986bcbf198f8e5d715253988934c4137befc5385312160acacb54fb711": {
   "created_at": "2026-11-27T23:00:48.356285Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir (PLTR) close above $162 end of December?",
-  "revisions": 1,
-  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "revisions": 2,
+  "sha256": "8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a",
   "slug": "pltr-above-162-on-december-31-2026"
  },
  "0x4c0c3f5a16ad00c8c9eee0bef4f9a3c54082421775fed7b550dddcf6d64cce11": {
@@ -833,6 +834,7 @@
   "created_at": "2026-10-22T17:37:55.866633Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Kylie Masse win the women's 100m backstroke at the 2026 World Aquatics Swimming Championships (25m)?",
   "revisions": 1,
   "sha256": "3e886635334d0b8c00e1399296081cceeee4b54fa03f38acfce41b0d35b4c82b",
@@ -1255,6 +1257,7 @@
   "created_at": "2026-11-25T13:41:08.367048Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will GitHub's longest critical incident in December 2026 be less than 1 hour?",
   "revisions": 1,
   "sha256": "43114806b6ae3628198917aedd971d392759c5ccb203cb3b080fce42a0ea8f16",
@@ -1459,6 +1462,7 @@
   "created_at": "2026-08-11T19:19:54.705381Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-06 House election by 40% or more?",
   "revisions": 1,
   "sha256": "b2d7e710b9a078beb57a8941b321e1cc60fae149a2c6349427e761cb173df301",
@@ -1505,6 +1509,7 @@
   "created_at": "2026-05-27T17:43:33.302281Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"Iceman - Drake\" be the top album for 2026?",
   "revisions": 1,
   "sha256": "8537551c9b3119014e67cd3bba0e6b2cd02829422578865cc08d74d6f6b8edd8",
@@ -1577,10 +1582,10 @@
  "0xd6a4b47335355c1906fa17a8364348067b940d8a8a70da31aa7bbae440b0b111": {
   "created_at": "2026-12-01T17:41:52.358991Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $56 in December?",
-  "revisions": 1,
-  "sha256": "5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74",
+  "revisions": 2,
+  "sha256": "5c19cb2ef507ab6423b1daefe491414de40b7efce8aa4028439bb276513dccdf",
   "slug": "will-rklb-dip-to-56-in-december-2026"
  },
  "0xd70bfb63d7285606978ee3fb0244da61a5b8d2a6e09b58caa34ec1ca63f64011": {

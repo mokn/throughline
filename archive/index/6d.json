@@ -248,6 +248,7 @@
   "created_at": "2026-11-30T19:35:42.484326Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will MOUZ go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
@@ -1055,10 +1056,10 @@
  "0x87c9227a106490203adb36583d1e325a9adc9fdc46fb71c15a1d2aa7829fb46d": {
   "created_at": "2026-11-27T23:01:04.470481Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $120 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-120-on-december-31-2026"
  },
  "0x8887318f4d1924e4e4b8573550e349cbfcf90f4b0d9051ab28514dd9bc84e46d": {
@@ -1397,6 +1398,7 @@
   "created_at": "2026-11-25T05:02:29.763365Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (HIGH) $3.60 in December?",
   "revisions": 1,
   "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",

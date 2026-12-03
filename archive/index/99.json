@@ -112,6 +112,7 @@
   "created_at": "2026-08-11T19:19:55.824113Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-06 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "b2d7e710b9a078beb57a8941b321e1cc60fae149a2c6349427e761cb173df301",
@@ -224,6 +225,7 @@
   "created_at": "2026-08-04T18:38:04.408924Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 Tennessee Senate election?",
   "revisions": 1,
   "sha256": "30e4b519f89b1621bb0f706003813f9299ae1f90c18e45bf82d051eaee2495f8",
@@ -263,6 +265,7 @@
   "created_at": "2026-10-15T13:20:27.144433Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Snowflake Q3 Product revenue be above $1.7B?",
   "revisions": 1,
   "sha256": "40fa02ce9fd4c54bf39935954282c18bbce3d0e70234f1a850979a7c577ee4d1",
@@ -298,10 +301,10 @@
  "0x2e51679354fbb4784f835a151e3201859e84b2d2f6408c37a78bdff04c7b4b99": {
   "created_at": "2026-11-27T23:00:45.049279Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $100 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-100-on-december-31-2026"
  },
  "0x2ed858c7594d8b9e2bad10b0c465f86ccdbdeb16a9e9295331d52e719db09b99": {
@@ -1764,6 +1767,7 @@
   "created_at": "2026-10-14T20:18:59.091485Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: 1st Half O/U 2.5",
   "revisions": 1,
   "sha256": "69212feca561a0217da8ad0a9616e3d121e589f057616f580dd04161847ca706",
@@ -1799,10 +1803,10 @@
  "0xf8cb3410bb4f006d947f5d550a32d51af0a4cbad560d096cbbee3a59a3a59c99": {
   "created_at": "2026-12-01T17:41:54.854435Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $130 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-130-in-december-2026"
  },
  "0xf9ca8565daadacabef7bb73a78a7835fb9529b1ed7b71c7897ae1fc884492d99": {

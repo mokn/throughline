@@ -170,10 +170,10 @@
  "0x16891ce01223a6377c3f643292051628ef767e1dfb439f3f306ef50982006c8f": {
   "created_at": "2026-11-27T23:00:43.103788Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $20 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-20-on-december-31-2026"
  },
  "0x180397434f4331628109d945fd3ca33fea3b8164f7e8fc3d9953da5f3038c48f": {
@@ -604,10 +604,10 @@
  "0x4d19a024a105ca32bd6f2e77b9fbea4df1156e315ad70c4cd38280826266118f": {
   "created_at": "2026-11-27T23:00:43.599155Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $40 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-40-on-december-31-2026"
  },
  "0x4d752fc9cbd5390318f6ea577d66866bad984378ff65297931f3c7f1152e4a8f": {
@@ -714,10 +714,10 @@
  "0x56caaf2202bdcad3e60dc06bbfcefece7cdfe9de2c386cd3494a7456c308f68f": {
   "created_at": "2026-12-01T17:41:52.808453Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Airbnb, Inc. (ABNB) hit (LOW) $176 in December?",
-  "revisions": 1,
-  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "revisions": 2,
+  "sha256": "0320d8d15b4c7c17b3681ab9c4b1c64646802c1dd6290d89e7da3fb43e569951",
   "slug": "will-abnb-dip-to-176-in-december-2026"
  },
  "0x57ac9a6ae58fc4ce71e0d2928ac41d9487380698ee2eb0549310ed1c0a7a0d8f": {
@@ -858,10 +858,10 @@
  "0x67092b51fe2a25a09e4825dc96f885d01db0b3411dda288ba192ac052cd4588f": {
   "created_at": "2026-11-27T23:01:03.707306Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $90 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-90-on-december-31-2026"
  },
  "0x67e52585f89cb4a5365fbdfd20b8d7360d0814eef869bdb5e779cbe8aea7c48f": {
@@ -887,6 +887,7 @@
   "created_at": "2026-07-15T00:39:53.481Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Die With A Smile \u2013 Lady Gaga & Bruno Mars be the top song for 2026?",
   "revisions": 1,
   "sha256": "87e4cd3b40a999cbae984eafe021d354a16f59ccd5c8044e2f29ed382a2b2474",
@@ -904,10 +905,10 @@
  "0x6dd0875c4ebac5687387ae5f3d1467efdf7efc1c4694c1feb65e1ad1b8057f8f": {
   "created_at": "2026-11-25T05:01:39.879408Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (HIGH) $130 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-reach-130-in-december-2026"
  },
  "0x6eb62d7fd9000a2a7d629957df250849bf38a86f97d6ae539b57367f7d367f8f": {
@@ -1171,6 +1172,7 @@
   "created_at": "2026-08-11T18:18:15.702588Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-07 House election by 6% or more?",
   "revisions": 1,
   "sha256": "3e1ddc03cdfd3bce01dc8bf3ca6c099d7407cdfc8e0d73431f1cd3b650a3265a",
@@ -1510,10 +1512,10 @@
  "0xb379ae8ecfc76eff04c043d56da32e670796a8af0227bbbc4ae984418c83e38f": {
   "created_at": "2026-12-01T17:40:40.992386Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $290 in December?",
-  "revisions": 1,
-  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "revisions": 2,
+  "sha256": "93d5473e79984a0c05897777bd26e402ea51f3ffb681ee2f818f07b85c5f945e",
   "slug": "will-googl-dip-to-290-in-december-2026"
  },
  "0xb4585bf9eb68f9bc718241ff7872729c5b5bc01515c458027fbf018dc4d0b78f": {
@@ -1549,6 +1551,7 @@
   "created_at": "2026-08-18T14:12:12.509108Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Governor of Nevada be between 900,000 and 975,000?",
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",
@@ -1780,6 +1783,7 @@
   "created_at": "2026-09-02T19:39:10.855192Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-08 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "45eb826016c9476cc7fce4ab6fe9d7f493e4d2d87229345ddac3f8bd985520d8",

@@ -2,7 +2,9 @@ This market will resolve to "Yes" if the Close price for SpaceX (SPCX) on the fi
 
 If the two specified prices are exactly equal, this market will resolve to "No".
 
-Closing prices will be used exactly as published by Pyth, without rounding.
+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
+
+Pyth's prices for SpaceX (SPCX), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for SpaceX (SPCX) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
 
 If SpaceX (SPCX) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
 

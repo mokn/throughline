@@ -279,6 +279,7 @@
   "created_at": "2026-08-11T19:00:08.463235Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-02 House election by 40% or more?",
   "revisions": 1,
   "sha256": "dad259cd3db196ea6d4f37604caaf66ceec9e01f151fef7bb593bbe1a52dc8a5",
@@ -343,6 +344,7 @@
   "created_at": "2026-08-07T19:13:50.700534Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-03 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "37f0d637b8992c2a3ea63fa00901e4f872642e3bbfb4489ac26d460a081508a4",
@@ -523,10 +525,10 @@
  "0x42a598451682a47efe0d8464995a851341cfa460702f5a42b1f253e4f51fb186": {
   "created_at": "2026-11-25T05:02:11.837166Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (LOW) 103.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-dip-to-103-50-in-december-2026"
  },
  "0x42a842fefa2f593e11dcb3fd2dad3c77a531a1cc419dff1d7b75e4de0704ea86": {
@@ -726,6 +728,7 @@
   "created_at": "2026-06-12T17:43:09.648372Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Bruno Mars be the third most streamed artist for 2026?",
   "revisions": 1,
   "sha256": "37de356309177cadf18c272c072dde7c43f87a7c5cdc0810244d8d451f3d1c27",
@@ -1006,6 +1009,7 @@
   "created_at": "2026-08-11T18:27:08.507148Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-02 House election by 6% or more?",
   "revisions": 1,
   "sha256": "9138b133967a336bbc02de8a269b64d89c25894873e2af0c00a09e064ebffc58",
@@ -1490,6 +1494,15 @@
   "sha256": "4f379f46af5f5d9540893d7dccb70e37203a5fdb79c30aa765a9331f0623b504",
   "slug": "lal-ray-bil-2026-10-10-assists-sergio-camello-90073571-gte2"
  },
+ "0xcf2cbe5e9415802d8722e870ce1233af43fcc6c4b326303fc7dbbaf656a81286": {
+  "created_at": "2025-11-12T16:38:06.101271Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Minions & Monsters be the top grossing movie of 2026?",
+  "revisions": 1,
+  "sha256": "f436ce2b7a29c43172c6aff3a2db61f0e55e28296d30ec9730904044c27a5048",
+  "slug": "will-minions-monsters-be-the-top-grossing-movie-of-2026"
+ },
  "0xd02e25c7ab3266bd0f56bfa7ae754f0c045f4334a8e6a6259a6c98319b281286": {
   "created_at": "2026-01-28T04:53:59.031663Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1503,10 +1516,10 @@
  "0xd0c1ebb3c576e854ee900bca0982bdcab483aacae083c56752aefaa66beb1f86": {
   "created_at": "2026-11-27T23:00:07.863717Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $405 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-405-on-december-31-2026"
  },
  "0xd13d5fd6e266cdbd99ab4cef766cebe9aa92fd285f7a8e3b66ecd17c9a3edb86": {
@@ -1549,10 +1562,10 @@
  "0xe077143149b6126f0548d3558e8870e606d77b46407b6fae731e48277ebac186": {
   "created_at": "2026-11-27T23:00:50.595758Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir (PLTR) close above $180 end of December?",
-  "revisions": 1,
-  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "revisions": 2,
+  "sha256": "8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a",
   "slug": "pltr-above-180-on-december-31-2026"
  },
  "0xe118457a9774444d51f8530c5b4842714a400820536d24856c60ad3962059286": {
@@ -1604,10 +1617,10 @@
  "0xedeed72be4d0a8f54ccd995a2ac9eecc02e64d7002aac7eecf50e3a618a9e986": {
   "created_at": "2026-11-27T23:00:15.811595Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon (AMZN) close above $260 end of December?",
-  "revisions": 1,
-  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "revisions": 2,
+  "sha256": "129580682b5ba0450768ce1e16a1f9f0be168aac4f2742ca485a37d20db2631a",
   "slug": "amzn-above-260-on-december-31-2026"
  },
  "0xf1203e6cfec0da6dd05f75c31a073b6e8aa0aefab07488a36dccd2a422cbfd86": {
@@ -1623,6 +1636,7 @@
   "created_at": "2026-08-11T19:19:24.506312Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-05 House election by 15%-18%?",
   "revisions": 1,
   "sha256": "a7deb76b7140349cfdb29b75bbce40b264a09dc1144d795088467b421528a5ba",

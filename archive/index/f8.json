@@ -29,10 +29,10 @@
  "0x0abf100ed64f6480892678270a23521feb3599a846057a6fef205fdd0d0893f8": {
   "created_at": "2026-11-25T05:02:05.65065Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will South Korea ETF (EWY) hit (LOW) $128 in December?",
-  "revisions": 1,
-  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "revisions": 2,
+  "sha256": "f8e3721953ee1ca533a5ea5f39483f6bd520bfbcdf881ec96524aaae928e62d5",
   "slug": "will-ewy-dip-to-128-in-december-2026"
  },
  "0x0bb932ee2d75dd9f4aeb008b4f3ecc4767fe52c7df1c7a439d3b968e1a0c6af8": {
@@ -434,10 +434,10 @@
  "0x5409c3055a531c6e0c48705740cf2d6e358515be7d55872ee1ea369e26d5bdf8": {
   "created_at": "2026-11-25T05:00:23.986407Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $260 in December?",
-  "revisions": 1,
-  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "revisions": 2,
+  "sha256": "93d5473e79984a0c05897777bd26e402ea51f3ffb681ee2f818f07b85c5f945e",
   "slug": "will-googl-dip-to-260-in-december-2026"
  },
  "0x590dd7b042f31acbe0853775c104b4ce6879362932aa6b5948c5952e34f0f6f8": {
@@ -943,10 +943,10 @@
  "0x938ac46ad37fd5d7228b9a35d0e15fb553a9749b888c0fbda75ba8bc3b1863f8": {
   "created_at": "2026-11-27T17:40:42.706483Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (HIGH) $740 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-reach-740-in-december-2026"
  },
  "0x9491ede41573b5c58be84b8ea4940616fe78566ea403f979bb455342700149f8": {
@@ -981,6 +981,7 @@
   "created_at": "2026-10-01T00:03:30.76582Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn H100 Index be less than $2.25 on November 30, 2026?",
   "revisions": 1,
   "sha256": "2ffb9e06c36a6be459fa6f21484720c04ad81ce30e5846c2fd7c3ff343f86d17",
@@ -1166,10 +1167,10 @@
  "0xb9cc8d22351f9b8cfcfb184130f7a21a898f3cca358baf7f02c03b6e8391dcf8": {
   "created_at": "2026-11-25T05:01:17.017323Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $135 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-reach-135-in-december-2026"
  },
  "0xbbded1cb6d6861c3fdcb829a8429d1d43ba6008584b0d9c809f6f4fbfd62cef8": {
@@ -1491,6 +1492,7 @@
   "created_at": "2026-08-24T16:34:33.920284Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Santos be relegated from the 2026 Brazil S\u00e9rie A?",
   "revisions": 1,
   "sha256": "8851925d939ca4e743dfbd3ab360f445307a81257e6f394d59ff4a24f2cef82e",
@@ -1637,6 +1639,7 @@
   "created_at": "2026-02-06T22:57:17.262154Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Los Angeles FC win the 2026 MLS Cup?",
   "revisions": 1,
   "sha256": "d6f522c00936c03b8c2049913f0da00091a5d704ee163919a2dedc8c2e2a932c",

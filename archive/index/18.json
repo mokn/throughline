@@ -529,6 +529,7 @@
   "created_at": "2026-08-11T18:16:40.202038Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-01 House election by 45% or more?",
   "revisions": 1,
   "sha256": "18fe8a865d3c7a4a0c8222ef60d76aaf949aa89269a8cb5b48e699b98f006fcb",
@@ -1090,10 +1091,10 @@
  "0xa3550156cba688fadfc8d4d2858a890b364d6675806ea9985029fa53e754ee18": {
   "created_at": "2026-11-27T23:00:40.303841Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $200 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-200-on-december-31-2026"
  },
  "0xa74124056be33a4fa85e1732c0270345fb0000ec2c60cbe159b00321a91d8818": {
@@ -1156,10 +1157,10 @@
  "0xad028f7812bbfb0b2178ca29cd4f0425398656e2bf81b05ad7e9517979031618": {
   "created_at": "2026-12-01T17:41:52.933889Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $48 in December?",
-  "revisions": 1,
-  "sha256": "5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74",
+  "revisions": 2,
+  "sha256": "5c19cb2ef507ab6423b1daefe491414de40b7efce8aa4028439bb276513dccdf",
   "slug": "will-rklb-dip-to-48-in-december-2026"
  },
  "0xad06fe8015f17d90a7ec7efa6ef980371fc05087de1a6645f244e96094053318": {
@@ -1212,6 +1213,7 @@
   "created_at": "2026-07-29T21:47:14.032466Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will hate that i made you love me \u2013 Ariana Grande be the #2 song for 2026?",
   "revisions": 1,
   "sha256": "3187f0b97b0837596613849dbb9fa3297a4403741404e021084e06875d7bdc01",
@@ -1303,6 +1305,7 @@
   "created_at": "2026-08-11T18:26:51.596534Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-04 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",
@@ -1385,10 +1388,10 @@
  "0xc970f5949f91fc3e1f951ae0ee9e1da7678b8232a6598a72a0efe4c3b4cced18": {
   "created_at": "2026-11-27T23:01:03.225944Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $70 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-70-on-december-31-2026"
  },
  "0xc9b19f041fbe67a56168e723b19aa080f5886d26fa35a925b9b95cff1b7e5518": {

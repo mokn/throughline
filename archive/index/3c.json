@@ -735,10 +735,10 @@
  "0x5623942301ff3bec8988a2eff15ead677145030cf5c6a5bcd1df689b38768d3c": {
   "created_at": "2026-11-25T05:02:31.490107Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (LOW) $2.20 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-dip-to-2-20-in-december-2026"
  },
  "0x57a3afeee7934e904e1e431232a8be7ff979595cf38807657606d6362adb6e3c": {
@@ -1309,10 +1309,10 @@
  "0x962a05013f59bf65a914b8d9f095911367a5e2b81e3267e1234b5a0d70396d3c": {
   "created_at": "2026-11-25T05:00:10.762145Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (HIGH) $495 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-reach-495-in-december-2026"
  },
  "0x969645695c96c4f9092c8855d996b5bc21bc474865bba8ba291cb0a62d2ec13c": {
@@ -1676,6 +1676,7 @@
   "created_at": "2026-10-14T20:19:00.553138Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: FC Slovan Liberec O/U 0.5",
   "revisions": 1,
   "sha256": "a179611946f9e9b2c14c9a70ff3b28dbb9e1bf234d8fed14e8c09899ac7e1cf0",
@@ -1819,6 +1820,7 @@
   "created_at": "2025-12-22T18:49:52.442866Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Ariana Grande be the top artist for 2026?",
   "revisions": 1,
   "sha256": "096f845843467432645710b0368dfba2d6cb62eeec1d355afc9ec42148b1d1ca",

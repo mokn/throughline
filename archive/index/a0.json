@@ -226,6 +226,7 @@
   "created_at": "2026-08-24T16:36:07.515846Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Internacional finish 16th in the 2026 Brazil S\u00e9rie A?",
   "revisions": 1,
   "sha256": "f922c3fd03525828d7db129b005d56944f5d2acddc33f78940e4442df1b29d85",
@@ -722,6 +723,7 @@
   "created_at": "2026-08-11T18:26:51.862109Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-04 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",
@@ -1060,6 +1062,15 @@
   "sha256": "75664d9e4f3dd8d54a04056afa9e7af0f7ea10129c62b032620debf37b1443a2",
   "slug": "will-western-kentucky-hilltoppers-advance-to-the-2026-conference-usa-championship-game"
  },
+ "0x85fc0a528c6ac622683aa076ebe2e355b3df26e4e4bad725cecc6a75c90e79a0": {
+  "created_at": "2025-11-12T16:38:07.699708Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Backrooms be the top grossing movie of 2026?",
+  "revisions": 1,
+  "sha256": "f436ce2b7a29c43172c6aff3a2db61f0e55e28296d30ec9730904044c27a5048",
+  "slug": "will-backrooms-be-the-top-grossing-movie-of-2026"
+ },
  "0x899b2420b3a56bbeff7fd623180a9cb07c474ef37c93107307413cef8a9d19a0": {
   "created_at": "2026-10-13T15:57:21.790114Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1290,6 +1301,7 @@
   "created_at": "2026-08-11T18:26:57.186217Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-03 House election by 25% or more?",
   "revisions": 1,
   "sha256": "7ef1f138aaffbd0e8197fd801a543f94df37d9971dda0931a4ee08968721b67e",
@@ -1361,10 +1373,10 @@
  "0xb1a7ceb202e8c7b09bdc703ad8461d6051c6818b5eb0a880758065c33785f6a0": {
   "created_at": "2026-11-27T23:00:37.832146Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $100 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-100-on-december-31-2026"
  },
  "0xb44da1afa8894a6116201583fd7657203cf3c4b2d3a8f85217a64771119f26a0": {
@@ -1741,10 +1753,10 @@
  "0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0": {
   "created_at": "2026-11-25T05:02:30.767809Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (LOW) $2.80 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-dip-to-2-80-in-december-2026"
  },
  "0xe53868b94f61e68303f70182d3ebeb21d2e59a3dd973b33cef2c0d5e218659a0": {

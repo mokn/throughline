@@ -114,10 +114,10 @@
  "0x12c93d57c6431bb82572182dd69d1f6d3da485e22b42161eed1d4447726f677f": {
   "created_at": "2026-11-25T05:00:36.931319Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $375 in December?",
-  "revisions": 1,
-  "sha256": "6ce1712027598d432cef08acea8ae93a1123d96e6955d7ecd603a17c5e93877a",
+  "revisions": 2,
+  "sha256": "c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53",
   "slug": "will-tsla-dip-to-375-in-december-2026"
  },
  "0x12d861e2e94f34536f2b40e578008610956edef1a6152ea6debf35582d9bef7f": {
@@ -391,6 +391,7 @@
   "created_at": "2026-11-25T13:41:09.306913Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will GitHub's longest critical incident in December 2026 be between 1 and 3 hours?",
   "revisions": 1,
   "sha256": "43114806b6ae3628198917aedd971d392759c5ccb203cb3b080fce42a0ea8f16",
@@ -855,10 +856,10 @@
  "0x743633b4dd4fc6c716db3029e177f058b8310ac9338bd15ba9aeaa52bbb5337f": {
   "created_at": "2026-11-25T05:00:29.980201Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (LOW) $540 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-dip-to-540-in-december-2026"
  },
  "0x74d56b7f4b59f704a5a2289b83bbcac646dcd76ebdcc141fafbfd89b89dac97f": {
@@ -1124,10 +1125,10 @@
  "0xa10456d81fed2494e205fe025ba4aa121e89dbdd231ac73439578927b1a1807f": {
   "created_at": "2026-11-27T23:00:32.96612Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $370 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-370-on-december-31-2026"
  },
  "0xa2fc5d9a65d15e99ee902178e459b7614ff39ea3b216aae57bf3c2ed784f4e7f": {

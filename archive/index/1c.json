@@ -734,10 +734,10 @@
  "0x7271460f5365169188536b3778f0a1d9b256596c8d9fb813dc7b458b71a6941c": {
   "created_at": "2026-12-01T17:43:05.822834Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will South Korea ETF (EWY) hit (HIGH) $158 in December?",
-  "revisions": 1,
-  "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
+  "revisions": 2,
+  "sha256": "f8e3721953ee1ca533a5ea5f39483f6bd520bfbcdf881ec96524aaae928e62d5",
   "slug": "will-ewy-reach-158-in-december-2026"
  },
  "0x7343fc9d9cc2b29f7fe3c2695d3dbcfb1eb6a128c2f7096069db22a17b90cc1c": {
@@ -1032,10 +1032,10 @@
  "0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c": {
   "created_at": "2026-11-25T05:01:26.192121Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $80 in December?",
-  "revisions": 1,
-  "sha256": "ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48",
+  "revisions": 2,
+  "sha256": "8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df",
   "slug": "will-hood-reach-80-in-december-2026"
  },
  "0x9cd9e65f82dacb8d7ab553d2c0f41b1e74ed514f7daecddc41b04ac386ca481c": {
@@ -1114,10 +1114,10 @@
  "0xa408fc0156e957a92b5687c1723741dcaf80430a9e7a0ae965f6856af5a67e1c": {
   "created_at": "2026-11-25T05:01:59.322917Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will S&P 500 (SPY) hit (LOW) $700 in December?",
-  "revisions": 1,
-  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "revisions": 2,
+  "sha256": "d64b2bd215d06bb27366576e5149ebbcb46b69b88b9ffb0f4989cd61ac1397fb",
   "slug": "will-spy-dip-to-700-in-december-2026"
  },
  "0xa47cc31177922ac5d1f8622c7e908b79c9bda1a3de036e02704ffe0d44a3dd1c": {
@@ -1400,6 +1400,7 @@
   "created_at": "2026-08-11T19:00:13.096222Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-03 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "6a8fe4d12b5ef7ba13a07d4b3c599f4ab922435a0c8a7167c4a8f18df6bcfcbf",

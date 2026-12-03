@@ -793,6 +793,7 @@
   "created_at": "2026-08-11T19:19:54.940627Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-06 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "b2d7e710b9a078beb57a8941b321e1cc60fae149a2c6349427e761cb173df301",
@@ -866,6 +867,7 @@
   "created_at": "2026-07-29T21:47:13.75182Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Beauty And A Beat \u2013 Justin Bieber & Nicki Minaj be the #2 song for 2026?",
   "revisions": 1,
   "sha256": "3187f0b97b0837596613849dbb9fa3297a4403741404e021084e06875d7bdc01",
@@ -1532,10 +1534,10 @@
  "0xdfeb5f7f457fb5d45c3218f767c72b42c8e77a42e80de8dc504440e7ed1fa770": {
   "created_at": "2026-11-25T05:02:00.953666Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will S&P 500 (SPY) hit (LOW) $650 in December?",
-  "revisions": 1,
-  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "revisions": 2,
+  "sha256": "d64b2bd215d06bb27366576e5149ebbcb46b69b88b9ffb0f4989cd61ac1397fb",
   "slug": "will-spy-dip-to-650-in-december-2026"
  },
  "0xe2c7c5cf180092ef78eb0725577f9dd5ba0b23622a622d1d61eca9ec4709e470": {
@@ -1579,6 +1581,7 @@
   "created_at": "2026-11-25T21:33:59.603763Z",
   "first_seen": "2026-11-26T16:54:13Z",
   "last_changed": "2026-11-26T16:54:13Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Trump pardon anyone by December 31, 2026?",
   "revisions": 1,
   "sha256": "6e8b7d236b70a066565443e3ddff6b2def055bc96839f1432a353e25c6801d96",
@@ -1625,10 +1628,10 @@
  "0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570": {
   "created_at": "2026-11-25T05:01:45.792986Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SK hynix (SKHY) hit (HIGH) $150 in December?",
-  "revisions": 1,
-  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "revisions": 2,
+  "sha256": "5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729",
   "slug": "will-skhy-reach-150-in-december-2026"
  },
  "0xea914d7ca5b4ac38298b1dc0e02de8e71a3241a65571ccf9dc352dadb2955170": {

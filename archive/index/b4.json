@@ -422,6 +422,7 @@
   "created_at": "2026-08-04T18:38:02.671047Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Tennessee Senate election by 25%-30%?",
   "revisions": 1,
   "sha256": "30e4b519f89b1621bb0f706003813f9299ae1f90c18e45bf82d051eaee2495f8",
@@ -919,10 +920,10 @@
  "0x89d11ef2fa6f9c25123eccdb009b535a8f79d35ee2b187b6d18c9423f3b33fb4": {
   "created_at": "2026-11-27T23:00:22.452993Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Google (GOOGL) close above $330 end of December?",
-  "revisions": 1,
-  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "revisions": 2,
+  "sha256": "da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115",
   "slug": "googl-above-330-on-december-31-2026"
  },
  "0x8b15f044ed0f8b599eb15ff38359a0b22ce4f7db71716cae965ddf072d0fb0b4": {
@@ -1034,6 +1035,7 @@
   "created_at": "2026-08-18T14:22:32.902378Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Tennessee be between 1,800,000 and 2,000,000?",
   "revisions": 1,
   "sha256": "4139ab388e9d8006d81ed389847252aec077efde587d1c2b565eeafa1aec012e",
@@ -1538,10 +1540,10 @@
  "0xdbc70a356a65f7a543bc09bdfa46f08f1d3caa7875a32b6435e99ae1abbbdfb4": {
   "created_at": "2026-11-25T05:01:47.480593Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SK hynix (SKHY) hit (LOW) $108 in December?",
-  "revisions": 1,
-  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "revisions": 2,
+  "sha256": "5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729",
   "slug": "will-skhy-dip-to-108-in-december-2026"
  },
  "0xdea955e2197419bf77081078cda7c56b14d47aaebc14e99513b380133f90beb4": {

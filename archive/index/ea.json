@@ -31,6 +31,7 @@
   "created_at": "2026-10-10T19:00:27.811394Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 2 - 4 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -40,6 +41,7 @@
   "created_at": "2026-08-18T14:12:13.07489Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Governor of Nevada be between 1,050,000 and 1,125,000?",
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",
@@ -415,6 +417,7 @@
   "created_at": "2026-08-11T18:27:08.231358Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-02 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "9138b133967a336bbc02de8a269b64d89c25894873e2af0c00a09e064ebffc58",
@@ -523,10 +526,10 @@
  "0x3f59733272557f75f2a18bc3db35c7ef6f26a23abb27fb3e7edfff196276a8ea": {
   "created_at": "2026-11-25T05:02:25.205679Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (LOW) $32 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-dip-to-32-in-december-2026"
  },
  "0x423d72a52afb2752594d1071bdfd214408cbdffbd9299290c295b21303de44ea": {
@@ -944,6 +947,7 @@
   "created_at": "2026-08-18T14:12:13.97836Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Governor of Nevada be 1,350,000 or more?",
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",
@@ -988,10 +992,10 @@
  "0x9742a96271ea168ab8c410d4e6a9a458414bef550a256f943d35f73ac19589ea": {
   "created_at": "2026-12-01T17:43:05.100536Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (LOW) $42 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-dip-to-42-in-december-2026"
  },
  "0x9826d29e277c919a16a57ebb9967241495ed9631fbe9352262dc5441466c5eea": {
@@ -1294,10 +1298,10 @@
  "0xc6f0b0313a96e0363ed84662c1fd0bfd03a05b9da8f1a286e68e3dbb97a3f7ea": {
   "created_at": "2026-11-25T05:00:41.853377Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $192 in December?",
-  "revisions": 1,
-  "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
+  "revisions": 2,
+  "sha256": "02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4",
   "slug": "will-nvda-reach-192-in-december-2026"
  },
  "0xc715894915d1dbe68e6f5e54c11351c86457166fd5e64dc745ffbcd0a2a5f1ea": {
@@ -1331,10 +1335,10 @@
  "0xc93f613c8b1a5db286950167dea6344f1219de0e42d5c747c29c93823c1761ea": {
   "created_at": "2026-11-27T23:00:03.072697Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $330 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-330-on-december-31-2026"
  },
  "0xcbcc3350f25382f085720e81a9858716640a2c59bd3eefa65a55cbbf7e383aea": {

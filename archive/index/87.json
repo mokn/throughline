@@ -216,10 +216,10 @@
  "0x21701b2b4d2ec961646c64c9cfcb2f0a6c1d20865de7c4656d4fbc2c25e28887": {
   "created_at": "2026-12-01T17:40:42.631877Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $174 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-174-in-december-2026"
  },
  "0x21c8f4c021a2901f870c9c7f7321fcd228fed7099098e6a4ceb15751487ea487": {
@@ -888,16 +888,17 @@
  "0x89429a467f28802b719e39a1321fab9ec8ed215e30c298fc97ed38f104c0ed87": {
   "created_at": "2026-11-27T23:00:34.466389Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $430 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-430-on-december-31-2026"
  },
  "0x89c25e4ac3d20c35a048c4daf8c3e7362cd1527e743153f5c1163856f4343c87": {
   "created_at": "2026-08-11T18:16:56.163056Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-02 House election by 6% or more?",
   "revisions": 1,
   "sha256": "31e7cf8b2b660206eeb8800bf42d823a8c3647cc7a9f1ee7f614c0f6e268f9db",

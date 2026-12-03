@@ -344,6 +344,7 @@
   "created_at": "2026-08-10T15:49:52.101493Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-01 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "e3ee8f643f9d6b2e92b87814e869c25061f5ce137e27dc046954db6d33fb5929",
@@ -856,6 +857,15 @@
   "sha256": "2c46ae081a4de584f90579bb8366c8000156286eca399ef7c070b7fcc499372e",
   "slug": "will-ashton-jeanty-finish-as-a-top-5-flex-in-the-2026-27-nfl-season"
  },
+ "0x83ac99b995e6aa67ae16dcff9379400b1bb7deaa5d6a12688d7834577060142c": {
+  "created_at": "2026-07-01T15:53:19.086715Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Milica Vasiljevi\u0107 Blagojevi\u0107 be the next Prime Minister of Serbia?",
+  "revisions": 1,
+  "sha256": "1f0ec6de7b3591563ecc808031d74ff0b25f9c198be54887ee79e5e9a9a4d42c",
+  "slug": "will-milica-vasiljevic-blagojevic-be-the-next-prime-minister-of-serbia-20260629223938669"
+ },
  "0x8511f953009ae7ee9d719d6b857eda1efc020b8dc35ed3d1c14827b5f26f1c2c": {
   "created_at": "2026-09-09T15:41:06.942374Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1137,10 +1147,10 @@
  "0xadedd70fb1e3bae51ec3bd403a704ce5ab05799a764cb9df03bff25ff29f952c": {
   "created_at": "2026-11-25T05:00:48.725019Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix, Inc. (NFLX) hit (HIGH) $65 in December?",
-  "revisions": 1,
-  "sha256": "39328c60a168d0a570c8c48615ce2f22a8568ae464f72e2a1d996d3da6c72908",
+  "revisions": 2,
+  "sha256": "fa5c668efd8da78f34bd3ffa76eece1338231cf56b397e267f8b5f58d4843463",
   "slug": "will-nflx-reach-65-in-december-2026"
  },
  "0xb1f1a81ad77ab05bf26a7ffa62f35fff78fac29a6d41b0efc3ca94ea64e82c2c": {
@@ -1525,19 +1535,19 @@
  "0xe2b2c742e69690c50bd38153d2c302221e50b87dc8b3650a7b2698d9ed20e52c": {
   "created_at": "2026-11-27T23:00:27.113107Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $640 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-640-on-december-31-2026"
  },
  "0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c": {
   "created_at": "2026-11-27T23:00:20.904968Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Google (GOOGL) close above $270 end of December?",
-  "revisions": 1,
-  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "revisions": 2,
+  "sha256": "da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115",
   "slug": "googl-above-270-on-december-31-2026"
  },
  "0xe3e64d48491ee58b79afc24681b14ef519aaf518fe41b63c14c90610c9e27f2c": {
@@ -1638,6 +1648,7 @@
   "created_at": "2026-08-18T14:12:12.743529Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Governor of Nevada be between 975,000 and 1,050,000?",
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",

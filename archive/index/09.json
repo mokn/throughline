@@ -406,6 +406,7 @@
   "created_at": "2026-08-11T18:18:38.005254Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-12 House election?",
   "revisions": 1,
   "sha256": "6c6dc94d95eaeb04b91c0a96581ed7a416138e5d4824f9bfbea9b6b6cea82326",
@@ -678,6 +679,15 @@
   "sha256": "20c277c105a6567aad4e22527df703688bc3ea7326ad0d9814a33addf4e62b2d",
   "slug": "will-wadi-degla-keep-the-most-clean-sheets-in-egypt-premier-league-2026-27"
  },
+ "0x6764c56ef72b0fab0d07c764d54b93dfd95e906916c99c1abd4290842c3a5209": {
+  "created_at": "2026-12-02T23:12:35.891601Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Crude Oil reach a new all-time high by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "f5d9f2293f78205d5b97b16105dc17fc89bfea34ac6c930c7d0093b6a9529600",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-june-30-2027"
+ },
  "0x68ff1d99973229dfd962121debdb4a2e73b2281f73a4c36aecd37134cbe0f009": {
   "created_at": "2026-08-10T15:45:36.673192Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -853,6 +863,7 @@
   "created_at": "2026-08-28T19:43:52.651368Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Los Angeles FC win the 2026 MLS Western Conference?",
   "revisions": 1,
   "sha256": "4a90d1c2db75f71506fc1c06af80b3b34de1196dd77e8d2509aaaf525e038ab9",
@@ -1194,6 +1205,7 @@
   "created_at": "2026-08-10T20:04:59.514454Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Hans-Inge Smetana be the next Regional Board Chair of Region V\u00e4sterbotten?",
   "revisions": 1,
   "sha256": "2eade0107c470a7b007c2e5e8c3e3da19d9312d0b1395fa241d4f4ac49d2b405",
@@ -1322,10 +1334,10 @@
  "0xbc9edab52560781830625251f0363cc84bf6c97aae9515a1e6f2343175b5ae09": {
   "created_at": "2026-11-25T05:02:28.592327Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (HIGH) $4.60 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-reach-4-60-in-december-2026"
  },
  "0xbcf4f492e81b81cc88479957a615054d46db80a0b35e736a18193949c62f2a09": {
@@ -1360,6 +1372,7 @@
   "created_at": "2026-10-10T19:00:27.511083Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 3 - 2 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -1497,10 +1510,10 @@
  "0xd3f6d0003bfed4b3646f68a022ec45bc11b33e631fad3d4f40b838d70d1de909": {
   "created_at": "2026-11-27T23:00:04.044456Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $370 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-370-on-december-31-2026"
  },
  "0xd496e7a9c9b9e49ec950c5e6538cda00821530c43ae750839a17ef7a8219fa09": {
@@ -1866,6 +1879,7 @@
   "created_at": "2026-08-07T19:13:20.369232Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-01 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "1f0043d89bf9651806af4510ad5d3b1f2582c5b1d22db8c06805be13d2692302",

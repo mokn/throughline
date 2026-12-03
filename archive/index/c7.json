@@ -347,6 +347,7 @@
   "created_at": "2026-08-11T18:18:14.161757Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-07 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "3e1ddc03cdfd3bce01dc8bf3ca6c099d7407cdfc8e0d73431f1cd3b650a3265a",
@@ -727,10 +728,10 @@
  "0x6afa307e523f4e36a5c25fcdeb24e1349a42988e9b54804a6f5d5bf63aadc2c7": {
   "created_at": "2026-12-01T17:40:41.168003Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (HIGH) $480 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-reach-480-in-december-2026"
  },
  "0x6b896538012b1d7a3c2c614975e76a211a9c527f742530b4a2f5caa606b68dc7": {
@@ -1698,10 +1699,10 @@
  "0xf7dfeeba8e359eddea54f0a739f5e57c6add56d34b91d7269cbf9036f8e412c7": {
   "created_at": "2026-11-25T05:00:09.953585Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (HIGH) $540 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-reach-540-in-december-2026"
  },
  "0xf7dff9b321fd7d0a41669da5fa768efcdceb743787a0560d6fa93592fdb1dec7": {

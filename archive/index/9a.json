@@ -346,10 +346,10 @@
  "0x36615edb589c440c203fa922577bc0164ad1ba6337b22fa7ec38284a43a13c9a": {
   "created_at": "2026-11-25T05:00:12.047399Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (LOW) $420 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-dip-to-420-in-december-2026"
  },
  "0x36c8f956116bc91e03d2b0d1fedd6f85f0483fb6262f9aa0cf8ce2a43a2d7e9a": {
@@ -1278,6 +1278,7 @@
   "created_at": "2026-10-10T19:00:28.02789Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 5 - 1 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -1451,6 +1452,7 @@
   "created_at": "2026-10-14T20:18:56.743096Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: O/U 8.5",
   "revisions": 1,
   "sha256": "1eef4ee7a5495996960bdee9eccc34c8faca5f9428b103bb3afb60c1382b5ec3",
@@ -1579,10 +1581,10 @@
  "0xd3d430772b57d60fa68848f8a278c32f98b40d368de20bd58ea159dba839d69a": {
   "created_at": "2026-11-25T05:00:04.841607Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) hit (LOW) $320 in December?",
-  "revisions": 1,
-  "sha256": "14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e",
+  "revisions": 2,
+  "sha256": "7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a",
   "slug": "will-aapl-dip-to-320-in-december-2026"
  },
  "0xd6697f2db701f3defe42f936a96eb0dfa2d1ad459c60183bc22e4882fc88a69a": {
@@ -1851,10 +1853,10 @@
  "0xf82c92026b3c35fba8a784df66c1099ce4a01715e51e4ffb838976ab583c7b9a": {
   "created_at": "2026-11-25T05:01:58.096302Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will S&P 500 (SPY) hit (HIGH) $750 in December?",
-  "revisions": 1,
-  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "revisions": 2,
+  "sha256": "d64b2bd215d06bb27366576e5149ebbcb46b69b88b9ffb0f4989cd61ac1397fb",
   "slug": "will-spy-reach-750-in-december-2026"
  },
  "0xf9a9cfa51bb09b07cd205c1f7339478368fc9efefb7f334fdd1bcb15078b879a": {

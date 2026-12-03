@@ -679,10 +679,10 @@
  "0x671382b04b9744948522f6da879d7935c17b19f38cc879b71386e6e8c2ebf632": {
   "created_at": "2026-11-27T23:00:54.091613Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor (OPEN) close above $2.00 end of December?",
-  "revisions": 1,
-  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "revisions": 2,
+  "sha256": "3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2",
   "slug": "open-above-2-on-december-31-2026"
  },
  "0x68aea89f7e5655a443de983bd7dfe30b76c2653b1ca72bf5f4fb2f892d050532": {
@@ -822,6 +822,15 @@
   "revisions": 1,
   "sha256": "c8a05cd4c5b5e150a7b99cf7d5c53f08b2c947c4c356dbb1c2cb3d840bff6f51",
   "slug": "will-the-next-claude-sonnet-model-5pt6-debut-in-the-top-10-of-the-text-arena-leaderboard-by-june-30-2027"
+ },
+ "0x76ac9ffdd8c0d73b772805b1f7ca47643da06147725e1b0562634e1833c23f32": {
+  "created_at": "2025-11-12T16:38:08.13969Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Hoppers be the top grossing movie of 2026?",
+  "revisions": 1,
+  "sha256": "f436ce2b7a29c43172c6aff3a2db61f0e55e28296d30ec9730904044c27a5048",
+  "slug": "will-hoppers-be-the-top-grossing-movie-of-2026"
  },
  "0x76b26781297276faab994945c5e4676fca46dae48366c7280446d5ab1a443432": {
   "created_at": "2026-09-02T06:01:13.086892Z",
@@ -1419,6 +1428,7 @@
   "created_at": "2026-08-11T18:27:06.162672Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NV-02 House election by 18% or more?",
   "revisions": 1,
   "sha256": "9138b133967a336bbc02de8a269b64d89c25894873e2af0c00a09e064ebffc58",
@@ -1698,6 +1708,7 @@
   "created_at": "2026-08-11T18:18:18.233843Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-09 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "b49c82b57fec09083c45331ff12ec20ed7fdce5fd3a90e10d81531c72cb6cbe8",

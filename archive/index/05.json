@@ -214,10 +214,10 @@
  "0x20066729540d3f159eef966e53e11b1ac552458b8e27d03271a45d174a973f05": {
   "created_at": "2026-11-27T23:00:15.062383Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon (AMZN) close above $230 end of December?",
-  "revisions": 1,
-  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "revisions": 2,
+  "sha256": "129580682b5ba0450768ce1e16a1f9f0be168aac4f2742ca485a37d20db2631a",
   "slug": "amzn-above-230-on-december-31-2026"
  },
  "0x22c34c2485be17eec3ed09a0ca033b3edbffef9da0de03a343803e457a3fea05": {
@@ -289,6 +289,7 @@
   "created_at": "2025-12-22T18:49:51.972373Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will BTS be the top artist for 2026?",
   "revisions": 1,
   "sha256": "096f845843467432645710b0368dfba2d6cb62eeec1d355afc9ec42148b1d1ca",
@@ -320,6 +321,15 @@
   "revisions": 1,
   "sha256": "ccb8879158ef90861aaabec99fd9702fa14954638e189b20ee82874bda0422a4",
   "slug": "nba-players-to-be-traded-before-the-2027-trade-deadline-dyson-daniels"
+ },
+ "0x2e96ac1c97ca2b41f9f9bb823adab342e9eeabf9aa4e762a7bf6574fac3ce205": {
+  "created_at": "2026-12-02T23:12:42.065335Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "f5d9f2293f78205d5b97b16105dc17fc89bfea34ac6c930c7d0093b6a9529600",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-december-31-2027"
  },
  "0x2f9a406a02bb1874ae1014abdffc08946617af55b0d9d65aaf0c96a5f05ce705": {
   "created_at": "2026-09-08T16:52:57.243996Z",
@@ -491,10 +501,10 @@
  "0x44e6c982b65cab5633fe27cbb0d809a4d24c73111f5b48f75821d8bd5b8eea05": {
   "created_at": "2026-11-25T05:00:55.712096Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $144 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-144-in-december-2026"
  },
  "0x452d2cb84594f0e63830b3e0f5748264d9911ba351468adf86f111385dfd0805": {
@@ -595,6 +605,7 @@
   "created_at": "2026-10-01T00:04:59.544801Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn A100 Index be between $0.50 and $0.75 on November 30, 2026?",
   "revisions": 1,
   "sha256": "5fa9ae6d4c24fdff920e2265b57e397fe5bc3dd2d5402d86b20a32e9649b4f62",
@@ -696,6 +707,7 @@
   "created_at": "2026-10-14T20:18:56.312725Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: O/U 7.5",
   "revisions": 1,
   "sha256": "85e4162209fb594ba33cbf22f0bcfd3aff75e5389538ad3da7ed2e46010823c0",

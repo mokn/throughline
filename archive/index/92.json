@@ -1253,10 +1253,10 @@
  "0xcc582d99a53d246c307555c4efc0f218938e87bf5e02fdf433b319338ce68c92": {
   "created_at": "2026-11-27T23:00:15.29946Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon (AMZN) close above $240 end of December?",
-  "revisions": 1,
-  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "revisions": 2,
+  "sha256": "129580682b5ba0450768ce1e16a1f9f0be168aac4f2742ca485a37d20db2631a",
   "slug": "amzn-above-240-on-december-31-2026"
  },
  "0xcd2902393fa3e389a7d8b239abc5d57fa6b83d447ed0520840c70c6b2ecf5792": {
@@ -1440,6 +1440,7 @@
   "created_at": "2026-06-12T17:39:25.111469Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Bad Bunny be the second most streamed artist for 2026?",
   "revisions": 1,
   "sha256": "a191ef1c8dd8eec275715b9ab835b911a1665ca590291bf2e88f6ce62103c5a7",

@@ -514,10 +514,10 @@
  "0x45880e151d44ab5e831f5b5e6b51a5283b4ea02dedcdbccf3bc5481d850e16e8": {
   "created_at": "2026-11-30T17:44:13.402046Z",
   "first_seen": "2026-11-30T19:12:27Z",
-  "last_changed": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (HIGH) 107.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-reach-107-50-in-december-2026"
  },
  "0x46f2f457e14ee9021ebd0ef4c27eacd98fdceaf7f2938b484e2551e9e3275ae8": {
@@ -550,10 +550,10 @@
  "0x4d73d2f860851dc236489d909b88eb2692320c92e6f4090b095e8f8c3a139be8": {
   "created_at": "2026-11-27T23:01:05.878925Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $180 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-180-on-december-31-2026"
  },
  "0x4fccbacf3917707f08020a30a1cb02306a1ebdb14268b0bd835be444240b4ae8": {
@@ -891,16 +891,17 @@
  "0x7a8cb78573f8b7dd9438d156e6c5892d613540c7830f11507e67479ec0224ae8": {
   "created_at": "2026-11-25T05:01:41.881606Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (LOW) $50 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-dip-to-50-in-december-2026"
  },
  "0x7be52087f397a99f0943922e08255c398cf4c84f41b4273ac2d423bf638695e8": {
   "created_at": "2026-08-10T15:50:23.755288Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-04 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
@@ -1186,6 +1187,7 @@
   "created_at": "2026-07-29T21:47:13.280965Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Man I Need \u2013 Olivia Dean be the #2 song for 2026?",
   "revisions": 1,
   "sha256": "3187f0b97b0837596613849dbb9fa3297a4403741404e021084e06875d7bdc01",
@@ -1282,10 +1284,10 @@
  "0xa6f366eda63ade6c140aedb05c4ac6c1fcbf94b12f9a069745bcd0bfb6dfd8e8": {
   "created_at": "2026-11-27T23:01:04.949664Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $140 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-140-on-december-31-2026"
  },
  "0xa7f1708a52e9da7239ec2fff1afb83280a9eef8f94966513a47fcf4be704ebe8": {

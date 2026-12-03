@@ -49,6 +49,7 @@
   "created_at": "2026-11-30T19:35:45.017237Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Legacy go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
@@ -85,19 +86,19 @@
  "0x0ab62131a57ddefddb6717a604bd610733a7369437e68a62a7b944059f26ce5a": {
   "created_at": "2026-11-25T05:00:18.654378Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (LOW) $224 in December?",
-  "revisions": 1,
-  "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
+  "revisions": 2,
+  "sha256": "4cd71c4dfc2e8e6c4d80d896dd14cdba18534757165384865dd9c113846f42ec",
   "slug": "will-amzn-dip-to-224-in-december-2026"
  },
  "0x0b8ff9491990232bba7ee6e0da91489ce4ae5b1e09333edadcc5b12f32974b5a": {
   "created_at": "2026-12-01T17:41:53.089981Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $140 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-reach-140-in-december-2026"
  },
  "0x0c8507a2a73a810c13fe4e3dadb7e3bcb547974b91eb17d8b86b7102dc118e5a": {
@@ -400,6 +401,7 @@
   "created_at": "2026-10-10T19:00:26.709198Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 1 - 2 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -756,10 +758,10 @@
  "0x58d6cf879697bf4093c53c876f3d0953e9f19b4b93d03b4baa910088118c085a": {
   "created_at": "2026-11-25T05:02:22.5656Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (HIGH) $52 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-reach-52-in-december-2026"
  },
  "0x59003c306eb12bb7548992ef2359c8f8dd870ff606091a40aa5d63bbc57fc45a": {
@@ -859,10 +861,10 @@
  "0x6184922be40203f695841bc1ac41715285937e05c3104794a7a1fad6b3e7785a": {
   "created_at": "2026-11-27T23:00:44.560078Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $80 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-80-on-december-31-2026"
  },
  "0x6194800e1a6bfd4ad4bdf679a80dd5a122a6d6f92686ea67ebfe7c8ffa28915a": {
@@ -1147,6 +1149,7 @@
   "created_at": "2026-08-18T14:12:12.215155Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Governor of Nevada be less than 900,000?",
   "revisions": 1,
   "sha256": "81e883fd472e791e1169121518c54634e91c7f3d6f32577fd408192ad69fa3ec",
@@ -1566,6 +1569,7 @@
   "created_at": "2026-10-14T20:18:58.115503Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: 1st Half O/U 0.5",
   "revisions": 1,
   "sha256": "d2ca63a405e09abfaa1e5fa9fd46dab5647655ea7619f84dd7b806e79a9e00c6",
@@ -1748,10 +1752,10 @@
  "0xe20220aa65bee50f44f99668caad38a5b7b0d384a9ba3839ec4221a831ee995a": {
   "created_at": "2026-11-25T05:01:30.015538Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $30 in December?",
-  "revisions": 1,
-  "sha256": "ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48",
+  "revisions": 2,
+  "sha256": "8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df",
   "slug": "will-hood-dip-to-30-in-december-2026"
  },
  "0xe3baa245e6ea1e88ecb18bf6a3178669fcf84e219f62bc32ecac20834f59e85a": {

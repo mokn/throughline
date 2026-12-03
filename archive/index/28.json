@@ -75,10 +75,10 @@
  "0x0d6f0d7a3f0c83a86f5699e6e9ac2d2d351d1a71c708be9e13a1f142f1831c28": {
   "created_at": "2026-11-27T17:40:43.739549Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $204 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-reach-204-in-december-2026"
  },
  "0x0ec13e5cf59f42c05bdf654b06027d1d7bc8ce91c523ace637599ec5079be328": {
@@ -214,10 +214,10 @@
  "0x1f527fc49367584f7e89be2bddaa3a0fd344ab3a19f1cd5bfe5dba92e72ea828": {
   "created_at": "2026-11-25T05:02:17.230207Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Gold (XAUUSD) hit (HIGH) $3,700 in December?",
-  "revisions": 1,
-  "sha256": "9f72f971185c7c0531b9682dcbb307c2e231446300037dfe2a704e5bdda6676f",
+  "revisions": 2,
+  "sha256": "137c15b8da7c33ce4a47b0c50a7bdcaceee0a07801d4c790cede9a22822044f2",
   "slug": "will-xauusd-reach-3700-in-december-2026"
  },
  "0x213505cf51289b856acf38db627b250f0392ee4fd299363db38e4712fd842e28": {
@@ -1788,10 +1788,10 @@
  "0xf833298cba41de830445cb1d5561e1940038491b8b9307aa790575907d950728": {
   "created_at": "2026-11-27T23:00:34.7196Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $440 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-440-on-december-31-2026"
  },
  "0xf8a6569c7ae9978d1be448480e820e8fab015a255f359fbca34b91cf3570e128": {
@@ -1844,6 +1844,7 @@
   "created_at": "2026-10-22T20:20:29.261141Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Israel x Lebanon diplomatic meeting by November 30, 2026?",
   "revisions": 1,
   "sha256": "29469088b5a81636c259e8162261094e20b5f0b82f558b2e2bc0385d2d4fe18e",

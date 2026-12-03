@@ -395,6 +395,7 @@
   "created_at": "2026-08-10T15:49:52.801449Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-01 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "e3ee8f643f9d6b2e92b87814e869c25061f5ce137e27dc046954db6d33fb5929",
@@ -1071,10 +1072,10 @@
  "0x800ef9792adc62c0b4641cb92a482a930a6c5c236334dd6571364d67d806b8fb": {
   "created_at": "2026-11-27T23:00:40.584272Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $210 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-210-on-december-31-2026"
  },
  "0x80884dc4fe1b7d6012a490e360f1909c941a93c3a59678c5a0d80935ee4c84fb": {
@@ -1568,10 +1569,10 @@
  "0xc182f1147495daf0c1dc0a4005ad12db0ad25ab9ccc3cd187b7f91857ce201fb": {
   "created_at": "2026-11-27T23:00:26.350015Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $580 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-580-on-december-31-2026"
  },
  "0xc52ba82e39540efba699637cb087c51e80df36327baf4b2829f68e75aa3abafb": {
@@ -1920,6 +1921,7 @@
   "created_at": "2026-11-30T19:35:52.480857Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Ninjas in Pyjamas go 3-0 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "23647516efa091c455d6dfac217cd307ca7305544d512f64e4db36ffb05dac34",
@@ -1938,10 +1940,10 @@
  "0xf7e23301981ac48750fd35a9dec9bc3421997a8c7718460531d05b25895796fb": {
   "created_at": "2026-11-25T05:01:40.610919Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (HIGH) $100 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-reach-100-in-december-2026"
  },
  "0xf9c091bb67900aeff731269fff9ce5c5845ed87ebbe5dbb873b2dde22ab334fb": {

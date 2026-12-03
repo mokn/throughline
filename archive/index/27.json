@@ -49,6 +49,7 @@
   "created_at": "2026-08-11T18:18:31.785926Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-11 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "dec6b62618e6d05295001ec9ecae646eca186f8481581411438e08867dc69647",
@@ -105,10 +106,10 @@
  "0x102dbbd63b23be097341fdee05ec044b61d1d24588c5a8034102dfc6ac5b8e27": {
   "created_at": "2026-11-27T23:01:00.271201Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $740 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-740-on-december-31-2026"
  },
  "0x14286604f6d399adfa30862f29f797a353ff8b4fb8bbd38410a7ae1cfee1c127": {
@@ -226,6 +227,7 @@
   "created_at": "2025-12-22T18:49:48.863536Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Bruno Mars be the top artist for 2026?",
   "revisions": 1,
   "sha256": "096f845843467432645710b0368dfba2d6cb62eeec1d355afc9ec42148b1d1ca",
@@ -494,10 +496,10 @@
  "0x4c402c09bf9b9ddc366bc8e5f6bafda3d32c31b22ceef1ee684471c5b7e14827": {
   "created_at": "2026-11-27T23:00:27.364242Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $660 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-660-on-december-31-2026"
  },
  "0x4cdda74ec64a09c16dc1ee70e9272d3352d07441cc349edb7a1a701139f54f27": {
@@ -1109,6 +1111,7 @@
   "created_at": "2026-09-02T19:39:10.049747Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-08 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "45eb826016c9476cc7fce4ab6fe9d7f493e4d2d87229345ddac3f8bd985520d8",
@@ -1793,10 +1796,10 @@
  "0xedca51a1dd344f802877d23b10c9ce3eb12629670497e2de07e00b43470bb727": {
   "created_at": "2026-11-25T05:00:04.07578Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) hit (LOW) $344 in December?",
-  "revisions": 1,
-  "sha256": "14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e",
+  "revisions": 2,
+  "sha256": "7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a",
   "slug": "will-aapl-dip-to-344-in-december-2026"
  },
  "0xf18cb2aee19b793d09c6bec38ec7061a17b1f1ee04e2ccfce096e1e27f8b3f27": {

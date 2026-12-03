@@ -407,6 +407,7 @@
   "created_at": "2026-03-04T15:36:23.19472Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Isack Hadjar win the 2026 Action of the Year?",
   "revisions": 1,
   "sha256": "406e5982512d752d8d29bbbfd79b7e581c2a6460702606c02917c93883c730b1",
@@ -851,6 +852,7 @@
   "created_at": "2026-10-14T20:18:55.847176Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: O/U 6.5",
   "revisions": 1,
   "sha256": "ab6874503164e43aed92830c29e0f5a23f848e95c1e972b84fbf3dd20e13cf19",
@@ -1313,10 +1315,10 @@
  "0xae1822ee45c0a2265e1d0aa7540d03a743a28af862d2d203c132cd48df0d53c3": {
   "created_at": "2026-11-25T05:01:28.487418Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Robinhood Markets, Inc. (HOOD) hit (LOW) $50 in December?",
-  "revisions": 1,
-  "sha256": "ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48",
+  "revisions": 2,
+  "sha256": "8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df",
   "slug": "will-hood-dip-to-50-in-december-2026"
  },
  "0xafc67b1f00c263b0189cbd3506fed054699ba738f62d093ebb9e0d3c229cc2c3": {
@@ -1587,10 +1589,10 @@
  "0xcfecabc76d3f4beb00729cd8362b11f488ddacc6eaffd8ede193d5298179f4c3": {
   "created_at": "2026-11-25T05:00:53.776045Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $192 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-reach-192-in-december-2026"
  },
  "0xd11ac1f0784d2ebd33ee876e3e899d10c89687db8fd69a4d6632a7c6e97464c3": {

@@ -168,10 +168,10 @@
  "0x100ba11c83f15f518bff2cd3fce1d65075ae8eef3dac871eeec13ef9cbbbc672": {
   "created_at": "2026-11-25T05:00:55.933782Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $138 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-138-in-december-2026"
  },
  "0x1055606644e2930e461d5494ff30c9d254c0c6d0ba4b60f46982f29bd2e1fa72": {
@@ -500,6 +500,7 @@
   "created_at": "2026-10-14T20:18:49.622428Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Spread: FC Ban\u00edk Ostrava (-2.5)",
   "revisions": 1,
   "sha256": "f5483e1a09dc56e222dca452def4ef6576fb6bb1e3fc4460f355f9d79b8d92c2",
@@ -1292,6 +1293,7 @@
   "created_at": "2026-03-04T15:36:26.863897Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Lando Norris win the 2026 Action of the Year?",
   "revisions": 1,
   "sha256": "406e5982512d752d8d29bbbfd79b7e581c2a6460702606c02917c93883c730b1",
@@ -1586,6 +1588,7 @@
   "created_at": "2026-08-10T15:49:54.979054Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 MS-02 House election by 45% or more?",
   "revisions": 1,
   "sha256": "544fcb6d6974a2043b6f6f045b7e0660a94c8294aeba3cb2d95878e2c747422f",

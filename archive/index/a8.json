@@ -628,16 +628,17 @@
  "0x704090966d023ab4574b08f7ea5b4be8fa7a3fa098deca44abdd8e77806983a8": {
   "created_at": "2026-11-25T05:01:17.33958Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $130 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-reach-130-in-december-2026"
  },
  "0x72d0c186a7ce609d0945abf247aa18112745c60da72f9d47ff65f9eb0b4a4fa8": {
   "created_at": "2026-10-14T20:19:09.950121Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: FC Ban\u00edk Ostrava 1st Half O/U 3.5",
   "revisions": 1,
   "sha256": "51ef4f84b73b6e807f07047926cc786fb071a23439d834f40cb9ca28e98db382",
@@ -942,6 +943,15 @@
   "sha256": "59097d6070ae27d464dfd9b59206721f26133aee7c7b249fef9de506af5787a6",
   "slug": "will-antony-real-betis-record-the-most-assists-in-the-2026-27-la-liga-season"
  },
+ "0x9b7894f51f9c6cdd44fd6ea864d9eecff05c11afd7c28f93a73a777b5e0105a8": {
+  "created_at": "2026-08-05T20:47:19.592593Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will any Moroccan city host the final of the 2030 FIFA World Cup?",
+  "revisions": 1,
+  "sha256": "eccc32fa8c07b1e4b52c10598b223344bfd3f3e06a93794e9c177b40ca5d043b",
+  "slug": "will-any-moroccan-city-host-the-final-of-the-2030-fifa-world-cup-20260805200159835"
+ },
  "0x9bbde7ed3a9125e1dcb854ab3b0ef99b329fd0ae7bc56bc192e6a508b77192a8": {
   "created_at": "2026-11-16T22:29:24.934747Z",
   "first_seen": "2026-11-17T15:59:42Z",
@@ -1085,6 +1095,7 @@
   "created_at": "2026-08-24T16:33:11.397074Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Chungbuk Cheongju be promoted to K-League?",
   "revisions": 1,
   "sha256": "612577467fcea908a82e9784d02f825bb44ec9bd990c1d2157b88e82054bf052",
@@ -1407,16 +1418,17 @@
  "0xd2b2dc703505e01672ca6a5bbbbc56360e5de1b8b1b26cb59ecc98f206e5aaa8": {
   "created_at": "2026-11-27T23:00:33.966307Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $410 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-410-on-december-31-2026"
  },
  "0xd3804f66b36d36f47008adc2126ae0213a02a92cc54d4e0a1c4ec39f2229bea8": {
   "created_at": "2026-10-10T19:00:28.478112Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 4 - 4 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -1592,6 +1604,7 @@
   "created_at": "2026-10-10T19:00:26.200465Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Exact Score: FC Slovan Liberec 0 - 0 FC Ban\u00edk Ostrava?",
   "revisions": 1,
   "sha256": "5a217acc4dc1a24558b7344d5d882e82cf059923b54a4c23d09834b05a2ecb5f",
@@ -1710,10 +1723,10 @@
  "0xef60ceb6162e2076602317419810efa8d60e58d0a0045f7716dab444ce27dfa8": {
   "created_at": "2026-11-25T05:01:54.575488Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $90 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-90-in-december-2026"
  },
  "0xf0d26dca4ec8a2ba43ee6ff5b296e49afc051470efb3fabd6cc171f17c023ea8": {

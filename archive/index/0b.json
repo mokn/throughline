@@ -23,6 +23,7 @@
   "created_at": "2026-08-11T18:18:28.066014Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-10 House election by 0%-35%?",
   "revisions": 1,
   "sha256": "7b7d38b0b7bc389bd19313b6aa7ebec72ad0a14d821334c9c301af0d1a047596",
@@ -482,6 +483,7 @@
   "created_at": "2026-08-06T15:44:04.999663Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Shenzhen NINJAS IN PYJAMAS make a roster change by December?",
   "revisions": 1,
   "sha256": "c5a6d0450a1c1e01b2eba2c4c93140e732a6701907212bd722bc0fafc6357171",
@@ -536,6 +538,7 @@
   "created_at": "2026-10-14T20:18:50.002068Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Spread: FC Slovan Liberec (-3.5)",
   "revisions": 1,
   "sha256": "3a7b2b33f3f8b866dd438c9cf2c088c9d70e4252cb48b46254d57d78d61b4366",
@@ -609,10 +612,10 @@
  "0x4c92b7d6b0f2cfd9d29c99bf6b4597064163a5c0dbab190dfedab802e7c27c0b": {
   "created_at": "2026-11-27T23:00:03.554867Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $350 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-350-on-december-31-2026"
  },
  "0x4d2fcd0c582bcf322bafa8ba0a2c5170a12020a7caf06105fe68c37976438f0b": {
@@ -1474,6 +1477,7 @@
   "created_at": "2026-08-11T18:18:07.823223Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-06 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "1ff635705889c4559bf184442b9212b0fd495f71e391030dfecdbf5c5cddf19d",
@@ -1530,6 +1534,7 @@
   "created_at": "2026-08-06T15:44:04.046257Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Xi'an Team WE make a roster change by December?",
   "revisions": 1,
   "sha256": "c5a6d0450a1c1e01b2eba2c4c93140e732a6701907212bd722bc0fafc6357171",
@@ -1714,10 +1719,10 @@
  "0xd1fae86187e382c339535c262299309aef351439e2d2df8fea907b6e83ad1b0b": {
   "created_at": "2026-11-25T05:02:29.296533Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (HIGH) $4.00 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-reach-4-00-in-december-2026"
  },
  "0xd2c704b5f3841d453d6d2ede1ff91e67ae893649365456c4c40dab8f586b9e0b": {

@@ -18,6 +18,15 @@
   "sha256": "c20cf79d70fa449ec62729bc9b8ed4d1e89f310da651b5cd7000d8107d736eeb",
   "slug": "will-baidu-be-the-second-best-ai-lab-at-the-end-of-january-2027"
  },
+ "0x062387a9b41e16b2afdf994f8f3918eaecba0dbc68d336e8d3415004bb34bb81": {
+  "created_at": "2026-12-02T23:24:18.72206Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Crude Oil reach a new all-time high by September 30, 2027?",
+  "revisions": 1,
+  "sha256": "f5d9f2293f78205d5b97b16105dc17fc89bfea34ac6c930c7d0093b6a9529600",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-september-30-2027"
+ },
  "0x063e77fd1a42151e036d66e2cf437ceeca0b93578a4b48784979b2a60a967681": {
   "created_at": "2026-09-04T19:06:36.114806Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -57,10 +66,10 @@
  "0x0bbbf50de4e91faeb52161cc51edf79609fd81bd94a02eb410adb7e1ad690481": {
   "created_at": "2026-11-27T23:00:48.900513Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir (PLTR) close above $166 end of December?",
-  "revisions": 1,
-  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "revisions": 2,
+  "sha256": "8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a",
   "slug": "pltr-above-166-on-december-31-2026"
  },
  "0x0bf97fae7c986b3d5b1d1ba4da4c58d0aa9e17ce5142d772ab97699090720f81": {
@@ -171,10 +180,10 @@
  "0x167235ce1856a7388c1ec23357c0f36caae0da2154de05aa00a3383eef890281": {
   "created_at": "2026-11-25T05:01:13.143371Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Airbnb, Inc. (ABNB) hit (LOW) $164 in December?",
-  "revisions": 1,
-  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "revisions": 2,
+  "sha256": "0320d8d15b4c7c17b3681ab9c4b1c64646802c1dd6290d89e7da3fb43e569951",
   "slug": "will-abnb-dip-to-164-in-december-2026"
  },
  "0x16bf2bc7b1dfd4c384cd98cf5e035bcec83c6bd210afb4f43e577240f53ace81": {
@@ -299,10 +308,10 @@
  "0x26d73a43662742c8332c76c2fa445c8991eeaecb188e7453ba13450489109b81": {
   "created_at": "2026-11-25T05:02:30.259347Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (LOW) $3.20 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-dip-to-3-20-in-december-2026"
  },
  "0x27a25290f5a2e2ff16c95da4e5c6226b4a5065dfb9dc71d208bfc9194a120f81": {
@@ -662,10 +671,10 @@
  "0x4d32e39a9b2f8073ac24fcd96abfbd25355a2caf1c78165660dfa50f04c70681": {
   "created_at": "2026-11-25T05:00:54.009481Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $186 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-reach-186-in-december-2026"
  },
  "0x4fb12f25f0f89eb0cf2072d5b4e287fd8ec3ea95b4260bc9465a397d08ab1c81": {
@@ -1245,6 +1254,7 @@
   "created_at": "2026-10-15T13:20:16.147189Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Salesforce Q3 current RPO growth (CC) be above 17%?",
   "revisions": 1,
   "sha256": "329566eb352165304c170cc53447438271c51e0a07e3a88e8c970ddf03d6bfd7",
@@ -1309,10 +1319,10 @@
  "0xaa8dd560a3d5d1104c42f6b6bd1f96af512b7acf2df64135ecde0da107e9b381": {
   "created_at": "2026-12-01T17:41:53.282699Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron Technology, Inc. (MU) hit (LOW) $660 in December?",
-  "revisions": 1,
-  "sha256": "f911bd04aa9b49f829443a73c3c39c776d51d2a96119dbed1c150bd77c20ce52",
+  "revisions": 2,
+  "sha256": "0da0425274b50f099200641c8ae808bea3b45ffb60b3abaec06d55d7069291d6",
   "slug": "will-mu-dip-to-660-in-december-2026"
  },
  "0xafa66d81b91c572c0ee17d878d8345e1276f29a41781809dd57dc0a22be22b81": {
@@ -1898,6 +1908,7 @@
   "created_at": "2026-08-07T19:13:50.95666Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-03 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "37f0d637b8992c2a3ea63fa00901e4f872642e3bbfb4489ac26d460a081508a4",

@@ -446,6 +446,7 @@
   "created_at": "2026-11-19T19:21:13.907573Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Olivia Rodrigo be the #2 artist in the US for 2026?",
   "revisions": 1,
   "sha256": "a96e5e63c17007600c3d183f4f5ececad298deade1e45d7f878b153b20894ce8",
@@ -732,6 +733,7 @@
   "created_at": "2026-08-11T18:17:42.81141Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-04 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "03530dc4a1f530757407d89c854a33eae10e52688cf99cf40f1c87ac10a7778a",
@@ -751,6 +753,7 @@
   "created_at": "2026-10-10T19:00:25.461548Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec leading at halftime?",
   "revisions": 1,
   "sha256": "5a8a94cbf95af1b8e1cb9528267cec7dc91fdadc1ec70fb581c235a5c1d10879",
@@ -976,10 +979,10 @@
  "0x8b6c294223e450fa3da059b0b56e5d7afe1ae577f35687a17fd8ff3d8c72cbaa": {
   "created_at": "2026-11-25T05:01:54.31683Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $95 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-95-in-december-2026"
  },
  "0x9109e1fad7a86ddf68bd9ff9fcd670f42665a13df863d575108271ce5e405caa": {
@@ -1032,6 +1035,7 @@
   "created_at": "2026-08-04T18:28:18.411873Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 New Jersey Senate election by 3%-6%?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",
@@ -1413,6 +1417,7 @@
   "created_at": "2026-08-24T16:33:12.498646Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Gimpo FC be promoted to K-League?",
   "revisions": 1,
   "sha256": "612577467fcea908a82e9784d02f825bb44ec9bd990c1d2157b88e82054bf052",
@@ -1532,10 +1537,10 @@
  "0xcdff5b0cb4500d6a4dae7a540f8234adc171956d09eda664e88e5db343568daa": {
   "created_at": "2026-11-25T05:00:50.592593Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix, Inc. (NFLX) hit (LOW) $30 in December?",
-  "revisions": 1,
-  "sha256": "39328c60a168d0a570c8c48615ce2f22a8568ae464f72e2a1d996d3da6c72908",
+  "revisions": 2,
+  "sha256": "fa5c668efd8da78f34bd3ffa76eece1338231cf56b397e267f8b5f58d4843463",
   "slug": "will-nflx-dip-to-30-in-december-2026"
  },
  "0xd1375d878771db8beecd19af2a1150708e950cc06593ae0f58e0bd2de5396caa": {

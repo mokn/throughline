@@ -850,10 +850,10 @@
  "0x86623f7b248fa0934cb1119946d5d79cec5f7d38faf32530586b8cc3da263114": {
   "created_at": "2026-11-25T05:00:18.901183Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (LOW) $216 in December?",
-  "revisions": 1,
-  "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
+  "revisions": 2,
+  "sha256": "4cd71c4dfc2e8e6c4d80d896dd14cdba18534757165384865dd9c113846f42ec",
   "slug": "will-amzn-dip-to-216-in-december-2026"
  },
  "0x867aeee9d5985d17677fa166c01b59285c140e6901c25395ee5cf5ff8a351914": {
@@ -1187,6 +1187,7 @@
   "created_at": "2026-10-15T13:20:13.717522Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Salesforce Q3 current RPO growth (CC) be below 13%?",
   "revisions": 1,
   "sha256": "329566eb352165304c170cc53447438271c51e0a07e3a88e8c970ddf03d6bfd7",
@@ -1385,10 +1386,10 @@
  "0xc2e64524c150671cf01154b3950bbb0515cbe066e8744080618e7d408ff78514": {
   "created_at": "2026-11-25T05:00:32.14751Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (LOW) $480 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-dip-to-480-in-december-2026"
  },
  "0xc706bf8c7164ce0fb7850d52e8fe6c20eefb774ec674128bd0a2a492af531e14": {

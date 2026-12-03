@@ -375,6 +375,7 @@
   "created_at": "2026-08-04T18:22:54.916637Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Mississippi Senate election by 20%-25%?",
   "revisions": 1,
   "sha256": "cef535ade829f324af4e22805e93ce3d5bfb5f1c3d5ad9fc584590408751139c",
@@ -1144,10 +1145,10 @@
  "0xa002166f4bca74a48864d7282d23ac7d0b3f28f0d1cfd825f49d45b74e995878": {
   "created_at": "2026-11-25T05:01:20.155395Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $90 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-dip-to-90-in-december-2026"
  },
  "0xa0b41b691900bbec8012a96aea42289c5a6e1848a939a28bbdbd68a3a5c11f78": {

@@ -535,6 +535,7 @@
   "created_at": "2026-11-30T17:43:03.356389Z",
   "first_seen": "2026-11-30T19:12:27Z",
   "last_changed": "2026-11-30T19:12:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will South Korea ETF (EWY) hit (HIGH) $150 in December?",
   "revisions": 1,
   "sha256": "2877f5dead960dea9c47d02143b560899f2d2ba94108c080703b3dee975287bf",
@@ -743,6 +744,7 @@
   "created_at": "2026-08-11T19:00:13.948707Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-03 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "6a8fe4d12b5ef7ba13a07d4b3c599f4ab922435a0c8a7167c4a8f18df6bcfcbf",
@@ -843,10 +845,10 @@
  "0x7a16dbf60f760f4720a26223935f2661e92ef156bb122fc80ff665e739687d53": {
   "created_at": "2026-11-27T23:00:14.79021Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon (AMZN) close above $220 end of December?",
-  "revisions": 1,
-  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "revisions": 2,
+  "sha256": "129580682b5ba0450768ce1e16a1f9f0be168aac4f2742ca485a37d20db2631a",
   "slug": "amzn-above-220-on-december-31-2026"
  },
  "0x7ae2e9cf4678f8d0f473982d41c40b7a220a507d9e2a5ebc3c59d4a17218a653": {
@@ -944,10 +946,10 @@
  "0x85cb738cf8b6cdd3695b73ce06a6c9966610ecacdbc7e971824c80a1d8f7ba53": {
   "created_at": "2026-11-27T23:00:53.86208Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor (OPEN) close above $1.50 end of December?",
-  "revisions": 1,
-  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "revisions": 2,
+  "sha256": "3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2",
   "slug": "open-above-1pt5-on-december-31-2026"
  },
  "0x862c6d9cb806315fe626d37e8b9f21585710a98ada2fb9338061574fb9a5f453": {
@@ -999,10 +1001,10 @@
  "0x8ea9fe92a9f0700376fcbda871c2a81ac74065cb653d338d7373854c0e938953": {
   "created_at": "2026-11-25T05:00:12.521145Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (LOW) $390 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-dip-to-390-in-december-2026"
  },
  "0x8eae814ecebaaa34bf3edd5b8a9c9bdcf1e12027d072479731604cfc1ada2853": {
@@ -1544,6 +1546,7 @@
   "created_at": "2026-10-14T20:18:52.126742Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Spread: FC Ban\u00edk Ostrava (-5.5)",
   "revisions": 1,
   "sha256": "5c21791d2a2bca929c498f04778754c5496e219ac2e1ad76c8ad0e139ac0c6e2",
@@ -1718,10 +1721,10 @@
  "0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053": {
   "created_at": "2026-11-25T05:00:53.547497Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (HIGH) $198 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-reach-198-in-december-2026"
  },
  "0xecc5c9ce2fad6b893364135d4e7e802e0e3ffe80e8bd311acefe654f99b13753": {

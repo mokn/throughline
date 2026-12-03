@@ -199,10 +199,10 @@
  "0x17118e2f0689a6ea8ed23cd0baac129fbc4d4283a42c1ca15200fc01c99f3f13": {
   "created_at": "2026-11-27T23:00:38.820759Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $140 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-140-on-december-31-2026"
  },
  "0x17adb51374e4ca4d1583a1ed16263e3ad59029eaaab67dcd1cf26b1de5023913": {
@@ -649,6 +649,7 @@
   "created_at": "2026-08-07T19:13:49.170406Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-03 House election by 35% or more?",
   "revisions": 1,
   "sha256": "37f0d637b8992c2a3ea63fa00901e4f872642e3bbfb4489ac26d460a081508a4",
@@ -1836,6 +1837,7 @@
   "created_at": "2026-11-25T05:00:43.15058Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) hit (LOW) $152 in December?",
   "revisions": 1,
   "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
@@ -2039,10 +2041,10 @@
  "0xf1cfff2c2800a6432b0cfe83899e7bc380c7d28b5a302979fac9f1a2ed261413": {
   "created_at": "2026-11-27T23:00:20.646181Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Google (GOOGL) close above $260 end of December?",
-  "revisions": 1,
-  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "revisions": 2,
+  "sha256": "da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115",
   "slug": "googl-above-260-on-december-31-2026"
  },
  "0xf30fe4600da5e8798a353c5e67bd95820e8df74b3d3df563f3dd0b54c46ee213": {

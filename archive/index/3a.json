@@ -199,6 +199,7 @@
   "created_at": "2026-08-05T20:16:50.575395Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Nevada gubernatorial election by 3%-6%?",
   "revisions": 1,
   "sha256": "49b9bd7352a8446bebc01cba0fb4cbb7b4a14007d6bce637ec1e1dcba7560bd5",
@@ -927,6 +928,15 @@
   "sha256": "1e1876fc3b022de84795ed234222bd9d75c3915fd70db01fbd0a217fb72a97ea",
   "slug": "es2-gra-cdt-2026-11-07-total-3pt5"
  },
+ "0x89e68bf37af2dade349cbf797e359c7188782bb687ff720cd2ad1a798c3b953a": {
+  "created_at": "2026-07-17T22:47:17.435178Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Michael Caine be the #1 searched passing on Google this year?",
+  "revisions": 1,
+  "sha256": "e5fd6ceba548aad9e1cbd48ca2390ddbfc8ccd90aaef035379c61776d230cdb1",
+  "slug": "will-michael-caine-be-the-1-searched-passing-on-google-this-year-20260717220846827"
+ },
  "0x8c1faa77d8ded9f94ffef7fe6326421a9890efd769ddcfd17808985c4a4ba93a": {
   "created_at": "2025-11-12T20:05:33.470146Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1078,10 +1088,10 @@
  "0xa11b7be053246d19d3b998430d88e153faacd26b92b708e0ca44e1f8dfd7303a": {
   "created_at": "2026-11-27T23:00:02.286745Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $300 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-300-on-december-31-2026"
  },
  "0xa5326c2cc73558d6dbec307d62d75d06430e51bea1739aca6834b80ff003823a": {

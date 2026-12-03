@@ -125,6 +125,7 @@
   "created_at": "2026-08-10T15:50:25.96702Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 MS-04 House election?",
   "revisions": 1,
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
@@ -189,6 +190,7 @@
   "created_at": "2026-08-11T18:18:37.544274Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-12 House election by 5%-15%?",
   "revisions": 1,
   "sha256": "6c6dc94d95eaeb04b91c0a96581ed7a416138e5d4824f9bfbea9b6b6cea82326",
@@ -1054,10 +1056,10 @@
  "0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252": {
   "created_at": "2026-11-27T23:01:04.706951Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $130 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-130-on-december-31-2026"
  },
  "0x9b0a5258a89e7532fd0fc9da8c4feeeb50be4692053b9131d37720f1b6eb6e52": {
@@ -1091,6 +1093,7 @@
   "created_at": "2026-08-04T18:28:17.529724Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 New Jersey Senate election by 3% or more?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",
@@ -1313,6 +1316,7 @@
   "created_at": "2026-08-11T18:16:42.706852Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-01 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "18fe8a865d3c7a4a0c8222ef60d76aaf949aa89269a8cb5b48e699b98f006fcb",
@@ -1405,10 +1409,10 @@
  "0xc6a47e45bc8147c30d4a5c4b00884996c6ffb4a29a0f42af2bd6a432c2202152": {
   "created_at": "2026-11-27T23:00:25.277426Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $500 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-500-on-december-31-2026"
  },
  "0xc7dca7f5e7a0d8cb6e4ec0a5c288a88b876c4478aa842af00fe83a7e17158052": {
@@ -1478,10 +1482,10 @@
  "0xd18996a8cecd08e383785e2ac6f864239023fb9ea12396bb9d9d5304ed1ffd52": {
   "created_at": "2026-11-25T05:01:53.825747Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $105 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-105-in-december-2026"
  },
  "0xd2743d2a1afd792af2aa65319f0b530fabf96a6942e6da496277edc5e7a5b752": {

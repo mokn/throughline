@@ -159,10 +159,10 @@
  "0x0b84c0521685676e464e07ca201c735720c269deeead7c71fc02e323b18fa5df": {
   "created_at": "2026-12-01T17:40:42.682368Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla, Inc. (TSLA) hit (HIGH) $510 in December?",
-  "revisions": 1,
-  "sha256": "6ce1712027598d432cef08acea8ae93a1123d96e6955d7ecd603a17c5e93877a",
+  "revisions": 2,
+  "sha256": "c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53",
   "slug": "will-tsla-reach-510-in-december-2026"
  },
  "0x0bedfcf4b45ccd6e22ee83b353736b803c87e44b4f460831fa09171cbb75eadf": {
@@ -446,6 +446,7 @@
   "created_at": "2026-06-12T17:39:26.48216Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Ed Sheeran be the second most streamed artist for 2026?",
   "revisions": 1,
   "sha256": "a191ef1c8dd8eec275715b9ab835b911a1665ca590291bf2e88f6ce62103c5a7",
@@ -1116,6 +1117,7 @@
   "created_at": "2026-10-22T17:37:54.550089Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Regan Smith win the women's 100m backstroke at the 2026 World Aquatics Swimming Championships (25m)?",
   "revisions": 1,
   "sha256": "3e886635334d0b8c00e1399296081cceeee4b54fa03f38acfce41b0d35b4c82b",
@@ -1376,10 +1378,10 @@
  "0xc16d9c1cc984267b3bca3c5072171e25361fce28999b71fcdeb34b91d074d9df": {
   "created_at": "2026-11-27T23:00:38.354656Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $120 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-120-on-december-31-2026"
  },
  "0xc17dae10d2dd428d36e5a0b0e7e583e7626596dd0d6c716fc1a4d64fc29452df": {
@@ -1404,6 +1406,7 @@
   "created_at": "2026-07-15T00:40:33.51395Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Drop Dead \u2013 Olivia Rodrigo be the top song in the US for 2026?",
   "revisions": 1,
   "sha256": "7a5b3f7b5af5de68e2c9d2c4d911b928fa9be08b0f18d081db61e5ec0b0c5b00",
@@ -1722,6 +1725,7 @@
   "created_at": "2026-08-11T18:26:52.127361Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-04 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",

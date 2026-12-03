@@ -12,6 +12,7 @@
   "created_at": "2026-08-04T18:22:55.582235Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 Mississippi Senate election by 10%-15%?",
   "revisions": 1,
   "sha256": "cef535ade829f324af4e22805e93ce3d5bfb5f1c3d5ad9fc584590408751139c",
@@ -49,10 +50,10 @@
  "0x0afff746b83538e45099f5d671d858c9a10f98d0da8f9906382ac7e5f9917734": {
   "created_at": "2026-11-27T23:00:39.281504Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $160 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-160-on-december-31-2026"
  },
  "0x0b5efeb9932ea1a94bf61e758ac7335481f71699cb6cec5d6f788a624ab2e434": {
@@ -176,10 +177,10 @@
  "0x1b661b1a34c8c4715de56f44e1586b83bfbf49da9d1051c24cbfdc1ee0aa2234": {
   "created_at": "2026-11-25T05:02:10.840379Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (HIGH) 105.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-reach-105-50-in-december-2026"
  },
  "0x1e2cec8f3f470ccfdb76d57e9c7bf5126d82080f473c2b0477c1174344b7b534": {
@@ -395,6 +396,7 @@
   "created_at": "2026-08-18T14:12:49.039731Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the first round of the 2026 midterm election for Senator from Mississippi be between 900,000 and 1,000,000?",
   "revisions": 1,
   "sha256": "4e15abc6af570331b294dff5b3843f612d36196bc85ea59e58803741deab5e19",
@@ -495,10 +497,10 @@
  "0x448809106049e7de96f645c5d11d3c8c62962b2abc1b9f74a1903a31daa16734": {
   "created_at": "2026-11-25T05:00:17.793511Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (LOW) $248 in December?",
-  "revisions": 1,
-  "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
+  "revisions": 2,
+  "sha256": "4cd71c4dfc2e8e6c4d80d896dd14cdba18534757165384865dd9c113846f42ec",
   "slug": "will-amzn-dip-to-248-in-december-2026"
  },
  "0x4696a26776fd7bff6ee3b3d4dc2f63fc5b1768e949367a5391b5d10011a28f34": {
@@ -1079,6 +1081,7 @@
   "created_at": "2026-10-15T13:20:14.208371Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Salesforce Q3 current RPO growth (CC) be between 13% and 14%?",
   "revisions": 1,
   "sha256": "329566eb352165304c170cc53447438271c51e0a07e3a88e8c970ddf03d6bfd7",
@@ -1261,6 +1264,15 @@
   "sha256": "0445449ee9b30cbe4ae5db138a4d8f0942371a6e2e197afbec8c4a57cd03f6f3",
   "slug": "will-pipiolas-win-benidorm-fest-2027"
  },
+ "0xaa7930f5911833f4c3167fba4362e858ccddadbd197c5aeb675d86dc2b104034": {
+  "created_at": "2025-11-12T16:38:07.123595Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will The Devil Wears Prada 2 be the top grossing movie of 2026?",
+  "revisions": 1,
+  "sha256": "f436ce2b7a29c43172c6aff3a2db61f0e55e28296d30ec9730904044c27a5048",
+  "slug": "will-the-devil-wears-prada-2-be-the-top-grossing-movie-of-2026"
+ },
  "0xabcb7ac90f566f8b5ee66febebfae4b887fd28d85a6542c8125f90e530259734": {
   "created_at": "2026-10-26T20:06:22.814729Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1312,10 +1324,10 @@
  "0xafea775afb8ac17d1d20a8fc9b8c697b3f6b3867da569dd022de5b7ffa956234": {
   "created_at": "2026-11-27T23:00:45.270427Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $110 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-110-on-december-31-2026"
  },
  "0xb1491b24fef3f390edbde782e9e6beea2c24284ad85c0e88df1979fac41c8234": {
@@ -1580,10 +1592,10 @@
  "0xd2fc7ff07300f1d4c554a20866f8ab31b114fdade9e0f6d3101cbc6d22ea2634": {
   "created_at": "2026-11-27T23:00:48.093514Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir (PLTR) close above $160 end of December?",
-  "revisions": 1,
-  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "revisions": 2,
+  "sha256": "8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a",
   "slug": "pltr-above-160-on-december-31-2026"
  },
  "0xd33a1bdb0386f1f8af261bdd08667e37503a480613af04c1fd4a3493f42c5234": {
@@ -1783,6 +1795,7 @@
   "created_at": "2026-08-24T16:34:33.640043Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Vasco da Gama be relegated from the 2026 Brazil S\u00e9rie A?",
   "revisions": 1,
   "sha256": "8851925d939ca4e743dfbd3ab360f445307a81257e6f394d59ff4a24f2cef82e",

@@ -3,6 +3,7 @@
   "created_at": "2026-08-11T19:20:38.308156Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-07 House election by 30% or more?",
   "revisions": 1,
   "sha256": "8e928c1a4cf65b952bb879a68a86868daf1525280e65a2a3cbf112791938b4ab",
@@ -526,6 +527,7 @@
   "created_at": "2026-08-10T15:50:25.612545Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-04 House election by 0%-10%?",
   "revisions": 1,
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
@@ -900,10 +902,10 @@
  "0x92f1a7edaf8fc8755f675ad3a7c268bc988aef3f1772867426d66ddafb5e9149": {
   "created_at": "2026-11-25T05:01:17.746689Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (HIGH) $125 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-reach-125-in-december-2026"
  },
  "0x974933da3f2cd73ffa6ce21ee8d2a08b161ff0996f2d5b3d928a0287b6f7fe49": {
@@ -993,10 +995,10 @@
  "0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49": {
   "created_at": "2026-11-25T05:00:27.720379Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (HIGH) $720 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-reach-720-in-december-2026"
  },
  "0x9ecc11f4856bd97db7104a0c1fcd537db865b91f1829220ebad5e1bb9e0a1649": {
@@ -1604,6 +1606,7 @@
   "created_at": "2026-10-15T13:20:27.625014Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Snowflake Q3 Product revenue be above $1.74B?",
   "revisions": 1,
   "sha256": "40fa02ce9fd4c54bf39935954282c18bbce3d0e70234f1a850979a7c577ee4d1",

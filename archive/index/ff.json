@@ -46,6 +46,15 @@
   "sha256": "1ac26b5b09c5c04601971b411e54b34263f9d5c915b3894bc903f891b1e242da",
   "slug": "will-monza-finish-in-the-top-4-of-the-2026-27-serie-a-season"
  },
+ "0x07414b5c367c107a563491fe8b354abd5b07f099fce3b25cd57e80110ce780ff": {
+  "created_at": "2026-08-05T20:47:19.794071Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will another city host the final of the 2030 FIFA World Cup?",
+  "revisions": 1,
+  "sha256": "eccc32fa8c07b1e4b52c10598b223344bfd3f3e06a93794e9c177b40ca5d043b",
+  "slug": "will-another-city-host-the-final-of-the-2030-fifa-world-cup-20260805200159843"
+ },
  "0x07c5e1338dc1931267cbbbba0a5db2b6f9f5703ad03ad1622fd4cd68768098ff": {
   "created_at": "2026-08-11T18:43:43.645605Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -354,10 +363,10 @@
  "0x375b7c65b5d0026cda54be1fbda2da87a720e90f9697fe3ef31cef9a6607c9ff": {
   "created_at": "2026-11-27T23:00:32.74558Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $360 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-360-on-december-31-2026"
  },
  "0x37b33e1b851cd44d32090222dfe760ef8136447c256406bd2ed4b9fa5f0d25ff": {
@@ -705,10 +714,10 @@
  "0x70169f809b66fe154476293ec923fe56de38a35d38c12e5b3e11ac5ac0939fff": {
   "created_at": "2026-12-01T17:40:42.462697Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta Platforms, Inc. (META) hit (LOW) $600 in December?",
-  "revisions": 1,
-  "sha256": "c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf",
+  "revisions": 2,
+  "sha256": "cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0",
   "slug": "will-meta-dip-to-600-in-december-2026"
  },
  "0x70289a9d8baceba31df0940d6183b7c74b41212b70cb3374c1dd13d535ab87ff": {
@@ -934,6 +943,7 @@
   "created_at": "2026-11-19T19:21:20.374321Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"Petal - Ariana Grande\" be the #2 album for 2026?",
   "revisions": 1,
   "sha256": "9ff85ea2805d86c1f1eaf5d31b64b13f5d9e812030ca7456a452c014a7064712",
@@ -1052,6 +1062,7 @@
   "created_at": "2026-10-15T13:20:26.184682Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Snowflake Q3 Product revenue be above $1.62B?",
   "revisions": 1,
   "sha256": "40fa02ce9fd4c54bf39935954282c18bbce3d0e70234f1a850979a7c577ee4d1",
@@ -1251,6 +1262,7 @@
   "created_at": "2026-08-11T19:00:08.813525Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-02 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "dad259cd3db196ea6d4f37604caaf66ceec9e01f151fef7bb593bbe1a52dc8a5",
@@ -1316,6 +1328,7 @@
   "created_at": "2026-08-28T19:43:46.743415Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Philadelphia Union win the 2026 MLS Eastern Conference?",
   "revisions": 1,
   "sha256": "eaf777950e049a2e80daac661f22587985e09b52d79dd38f53644ab7525d799c",

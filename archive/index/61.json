@@ -84,10 +84,10 @@
  "0x1382ac5927cbfd678d7fc48ca45ba4fc46779fff14bdf16c8c213e2b9c535d61": {
   "created_at": "2026-11-25T05:00:23.70439Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Alphabet Inc. (GOOGL) hit (LOW) $270 in December?",
-  "revisions": 1,
-  "sha256": "ea2c5a6dfd7dc460f03eaab54f4978eb7f07f51c9749612a6dbf60a6e2098e14",
+  "revisions": 2,
+  "sha256": "93d5473e79984a0c05897777bd26e402ea51f3ffb681ee2f818f07b85c5f945e",
   "slug": "will-googl-dip-to-270-in-december-2026"
  },
  "0x1b8a928fafd997572dd72ebf61a528a857b6134cdca632634138f23b04939f61": {
@@ -815,6 +815,7 @@
   "created_at": "2026-01-30T23:23:00.608349Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Warren Buffett be 3rd richest person on December 31?",
   "revisions": 1,
   "sha256": "5b7c2c5428d745237e005aeccde87d523c249359bc8a5b58b4c595d1b96af2f6",
@@ -1288,10 +1289,10 @@
  "0xd5f804748f01f4903e97d509e2d591d10583f39ebd7456db9ba5d0dd8f4c5961": {
   "created_at": "2026-11-27T23:00:11.092922Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $540 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-540-on-december-31-2026"
  },
  "0xd905164ea3dfa1da056ae0d785e8f8b30aafdf09836bae2f33e48269eefde961": {
@@ -1458,6 +1459,7 @@
   "created_at": "2026-03-04T15:36:22.487502Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Franco Colapinto win the 2026 Action of the Year?",
   "revisions": 1,
   "sha256": "406e5982512d752d8d29bbbfd79b7e581c2a6460702606c02917c93883c730b1",

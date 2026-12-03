@@ -204,10 +204,10 @@
  "0x15c9217d1e0ffb15abb71438690691fada63acd17a03c9f0b23e6711ee72bd4c": {
   "created_at": "2026-11-25T05:02:17.935045Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Gold (XAUUSD) hit (LOW) $3,400 in December?",
-  "revisions": 1,
-  "sha256": "9f72f971185c7c0531b9682dcbb307c2e231446300037dfe2a704e5bdda6676f",
+  "revisions": 2,
+  "sha256": "137c15b8da7c33ce4a47b0c50a7bdcaceee0a07801d4c790cede9a22822044f2",
   "slug": "will-xauusd-dip-to-3400-in-december-2026"
  },
  "0x16523cc3d97b5ee623a1c434457be5ce37a83db57eae4fe4c7a54e5398ab394c": {
@@ -279,10 +279,10 @@
  "0x1fe888bb261d0d3df94a72412972de787a490029407d9b46d09702d84da1124c": {
   "created_at": "2026-11-27T23:01:05.65549Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $170 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-170-on-december-31-2026"
  },
  "0x215c6b09bc64a5af0faa6e6b628f1330654372f2b6abb592022f07bd4b32814c": {
@@ -756,6 +756,7 @@
   "created_at": "2026-08-11T18:16:55.140774Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-02 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "31e7cf8b2b660206eeb8800bf42d823a8c3647cc7a9f1ee7f614c0f6e268f9db",
@@ -775,6 +776,7 @@
   "created_at": "2026-10-14T20:19:05.01697Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: FC Ban\u00edk Ostrava O/U 2.5",
   "revisions": 1,
   "sha256": "d89eb42fe2339ddd6f9430eb484e7d9eeacc05cf111059cc20c3ebcfe89f2a16",
@@ -811,6 +813,7 @@
   "created_at": "2026-08-07T19:14:54.546899Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-05 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "a45d70f15328d1a4c5f2be6214d6da8a905b9f074083c6b28a93d21b7b4d58ee",
@@ -1089,6 +1092,7 @@
   "created_at": "2026-11-23T22:37:56.262198Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Twistzz record a 1v5 clutch at the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "b58f9d79b2a7caf61d36707be1e55e742b6d89b37eaa8309f62ec3f3b908d1f3",
@@ -1638,6 +1642,7 @@
   "created_at": "2026-08-11T18:18:35.999214Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-12 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "6c6dc94d95eaeb04b91c0a96581ed7a416138e5d4824f9bfbea9b6b6cea82326",
@@ -1748,6 +1753,7 @@
   "created_at": "2026-08-18T14:23:29.903518Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from New Jersey be less than 2,400,000?",
   "revisions": 1,
   "sha256": "f9db8398a98f6bb662e17c532f04814917dfc7e492b147cea3b707a1ec34d2a2",
@@ -1793,10 +1799,10 @@
  "0xf763e996193b3a0ed74b486617a802c9e85641a0000401b001b40d64527abe4c": {
   "created_at": "2026-11-25T05:01:40.846524Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (HIGH) $90 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-reach-90-in-december-2026"
  },
  "0xf956e1d0fd15a07d836638dddc559a8ff0f11bced99103f4be646c1f9777884c": {

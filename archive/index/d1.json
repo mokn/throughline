@@ -372,10 +372,10 @@
  "0x2b6a213d7a21e8f7366ed1455b934d03ffddb8e85cfb9ea4b92cb288d22682d1": {
   "created_at": "2026-11-25T05:01:42.583465Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (LOW) $20 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-dip-to-20-in-december-2026"
  },
  "0x2bab2a211da1c807df54bc602bba6326237144bcad1bb6f347792cff01a860d1": {
@@ -520,10 +520,10 @@
  "0x3e9300000e733aab68bc8350022e3ed6cad07f15668d5f8035c8bc982a0a61d1": {
   "created_at": "2026-12-01T17:41:54.921079Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SK hynix (SKHY) hit (HIGH) $168 in December?",
-  "revisions": 1,
-  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "revisions": 2,
+  "sha256": "5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729",
   "slug": "will-skhy-reach-168-in-december-2026"
  },
  "0x40afcd7432f69c2d31d8ea2a44f790bf917391a066474bfd5fa8b24173fa89d1": {
@@ -593,6 +593,7 @@
   "created_at": "2026-07-29T21:47:14.280001Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Dai Dai \u2013 Shakira & Burna Boy be the #2 song for 2026?",
   "revisions": 1,
   "sha256": "3187f0b97b0837596613849dbb9fa3297a4403741404e021084e06875d7bdc01",
@@ -959,10 +960,10 @@
  "0x755a829cbd06e843dba3f331b0f79342cb3c8d17d8d27d31066c03cdc8f790d1": {
   "created_at": "2026-11-25T05:00:41.59075Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $200 in December?",
-  "revisions": 1,
-  "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
+  "revisions": 2,
+  "sha256": "02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4",
   "slug": "will-nvda-reach-200-in-december-2026"
  },
  "0x7754407565bec06a5756b206116024f349982d712ed251af52dc8d932fcf47d1": {
@@ -1504,10 +1505,10 @@
  "0xbd60485dc337717f66220d50b66f914c8a213c18a6666edc993b962d7ddc34d1": {
   "created_at": "2026-11-27T23:00:34.229096Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla (TSLA) close above $420 end of December?",
-  "revisions": 1,
-  "sha256": "c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4",
+  "revisions": 2,
+  "sha256": "49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1",
   "slug": "tsla-above-420-on-december-31-2026"
  },
  "0xbd9b04562fc77d13b846b0d20a2a716a618d52eb93212ebd316532b7432e20d1": {
@@ -1738,6 +1739,7 @@
   "created_at": "2026-11-30T19:35:46.978086Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will THE ONE (1win) go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
@@ -2007,6 +2009,7 @@
   "created_at": "2026-11-19T19:21:22.923695Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Kendrick Lamar be the #2 artist in the US for 2026?",
   "revisions": 1,
   "sha256": "a96e5e63c17007600c3d183f4f5ececad298deade1e45d7f878b153b20894ce8",

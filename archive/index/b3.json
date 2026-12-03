@@ -541,6 +541,7 @@
   "created_at": "2026-08-11T19:19:55.154051Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-06 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "b2d7e710b9a078beb57a8941b321e1cc60fae149a2c6349427e761cb173df301",
@@ -654,6 +655,7 @@
   "created_at": "2026-08-10T15:50:25.319304Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-04 House election by 10%-20%?",
   "revisions": 1,
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
@@ -873,10 +875,10 @@
  "0x7d4818645789a59b2d6128e38b5400acf5f925bcb6cbffece2e8b19ca10862b3": {
   "created_at": "2026-11-25T05:00:44.460884Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) hit (LOW) $112 in December?",
-  "revisions": 1,
-  "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
+  "revisions": 2,
+  "sha256": "02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4",
   "slug": "will-nvda-dip-to-112-in-december-2026"
  },
  "0x7f98b179f78f2f7febc068344a48e98b608308e6cebe3f887a908b816de0c8b3": {

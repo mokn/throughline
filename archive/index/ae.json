@@ -306,10 +306,10 @@
  "0x1c9f81aa8223952478c1ba3f14f931d989ef0a1d4d88de6bf75b25029a0af1ae": {
   "created_at": "2026-11-27T23:00:39.066761Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $150 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-150-on-december-31-2026"
  },
  "0x1d90593d6147472085aa592738cfb773b91ca1eeb191c0ee176d3f63cb939eae": {
@@ -917,6 +917,7 @@
   "created_at": "2026-08-11T19:19:25.162997Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-05 House election by 6%-9%?",
   "revisions": 1,
   "sha256": "a7deb76b7140349cfdb29b75bbce40b264a09dc1144d795088467b421528a5ba",
@@ -1505,6 +1506,7 @@
   "created_at": "2025-11-11T18:59:56.819295Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Warren Buffett be richest person on December 31?",
   "revisions": 1,
   "sha256": "4f7f1a29bb19f4edb53b114b2471095f666052983b0a4bca32d7b3e3118e2b34",

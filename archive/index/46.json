@@ -469,6 +469,7 @@
   "created_at": "2026-08-18T14:23:30.585713Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from New Jersey be between 3,200,000 and 3,400,000?",
   "revisions": 1,
   "sha256": "f9db8398a98f6bb662e17c532f04814917dfc7e492b147cea3b707a1ec34d2a2",
@@ -1314,10 +1315,10 @@
  "0xc9a9e6ceefc2f93bc0f44af0cebea0348ab545cd08a084e008491ee15dfcc046": {
   "created_at": "2026-11-25T05:02:30.51025Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Natural Gas (NG) hit (LOW) $3.00 in December?",
-  "revisions": 1,
-  "sha256": "ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5",
+  "revisions": 2,
+  "sha256": "7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63",
   "slug": "will-ng-dip-to-3-00-in-december-2026"
  },
  "0xce05b04c7897cb0e8f8c0b2b40eec4bb7c18903ce3a756f9adcf80a80b78ac46": {
@@ -1409,6 +1410,7 @@
   "created_at": "2026-07-29T21:47:12.559454Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Risk It All \u2013 Bruno Mars be the #2 song for 2026?",
   "revisions": 1,
   "sha256": "3187f0b97b0837596613849dbb9fa3297a4403741404e021084e06875d7bdc01",
@@ -1585,10 +1587,10 @@
  "0xf225e6c1361d2c4dec5c0147ba774d1c91847c819875919d3a6cbe411e208346": {
   "created_at": "2026-11-25T05:01:53.138399Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $120 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-120-in-december-2026"
  },
  "0xf26ce2715f414e8858a0998c72d426d4d29b36ab0bd2b5c99ce3ce256c174746": {

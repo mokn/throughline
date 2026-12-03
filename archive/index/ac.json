@@ -283,6 +283,7 @@
   "created_at": "2026-08-11T18:18:07.03311Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-06 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "1ff635705889c4559bf184442b9212b0fd495f71e391030dfecdbf5c5cddf19d",
@@ -451,6 +452,7 @@
   "created_at": "2026-07-15T00:40:33.984836Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Swim \u2013 BTS be the top song in the US for 2026?",
   "revisions": 1,
   "sha256": "7a5b3f7b5af5de68e2c9d2c4d911b928fa9be08b0f18d081db61e5ec0b0c5b00",
@@ -479,6 +481,7 @@
   "created_at": "2026-08-11T19:00:09.6657Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 TN-01 House election?",
   "revisions": 1,
   "sha256": "e9d129f789e69d1ba37fe271223300d8457ae9d61cdd8aac4b4da059d7ca514d",
@@ -496,10 +499,10 @@
  "0x4767cd0d059bc2f1b3efbd47bdb77c78cd10f825d4f65d89ffb11efe2fe124ac": {
   "created_at": "2026-11-25T05:02:22.829506Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (HIGH) $50 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-reach-50-in-december-2026"
  },
  "0x48e3d764baa18417e0c350d3a35251978b33f6ad6d62d2f8b8703d557074d6ac": {
@@ -641,10 +644,10 @@
  "0x5308d50e8682501fb86afed6cc097fdec85e92e1a7d4781c79c59875b02955ac": {
   "created_at": "2026-11-25T05:01:36.056941Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron Technology, Inc. (MU) hit (LOW) $420 in December?",
-  "revisions": 1,
-  "sha256": "f911bd04aa9b49f829443a73c3c39c776d51d2a96119dbed1c150bd77c20ce52",
+  "revisions": 2,
+  "sha256": "0da0425274b50f099200641c8ae808bea3b45ffb60b3abaec06d55d7069291d6",
   "slug": "will-mu-dip-to-420-in-december-2026"
  },
  "0x5447699d333116713de6faa0dabcf443c00cb9176d7503ef34083b34c3ff9dac": {
@@ -1208,6 +1211,7 @@
   "created_at": "2026-05-27T17:43:33.642491Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"Arirang - BTS\" be the top album for 2026?",
   "revisions": 1,
   "sha256": "8537551c9b3119014e67cd3bba0e6b2cd02829422578865cc08d74d6f6b8edd8",
@@ -1654,10 +1658,10 @@
  "0xe2f7fd772be4e87cb3f7537460747ae20835ef02879802589c2d77873df4c5ac": {
   "created_at": "2026-11-27T23:00:57.437553Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $520 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-520-on-december-31-2026"
  },
  "0xe3d80b030cac8f347c45c2bb2e40ba9345b41774fe6536676d667d4bbe9024ac": {

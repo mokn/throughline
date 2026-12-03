@@ -3,6 +3,7 @@
   "created_at": "2026-08-11T18:18:05.080471Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-05 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "51eb4ba54d635c7a11d31a75f960c43c37c63e8efa2df878b20dd6545ef42fd2",
@@ -140,6 +141,7 @@
   "created_at": "2026-08-07T19:13:37.512492Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-02 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "fad96cfec9de836aef914df4f712794ac6448178f6e1ed0737ad230c5ff86052",
@@ -243,6 +245,7 @@
   "created_at": "2026-08-11T19:20:40.098531Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-07 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "8e928c1a4cf65b952bb879a68a86868daf1525280e65a2a3cbf112791938b4ab",
@@ -252,6 +255,7 @@
   "created_at": "2026-08-11T18:16:43.09459Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-01 House election?",
   "revisions": 1,
   "sha256": "18fe8a865d3c7a4a0c8222ef60d76aaf949aa89269a8cb5b48e699b98f006fcb",
@@ -287,10 +291,10 @@
  "0x29044aa981163d7d1780cb3733f2630cc5bb1b0bc5d156dcbaeba2b479df9521": {
   "created_at": "2026-11-27T23:00:10.045094Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $480 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-480-on-december-31-2026"
  },
  "0x2b078002e8903a4ef54f9b91ff0d1035a37b302e70fd82705680ccaeec22c821": {
@@ -573,10 +577,10 @@
  "0x5d3a5af2a9ed29e69b5e6648784ec1efca038a41cf1a890a49e6731680b67421": {
   "created_at": "2026-11-27T23:00:58.45794Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $600 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-600-on-december-31-2026"
  },
  "0x5dab6bb971b925b4750b1fe175b6ae362a7274ed8b7d96a48fbc94907badad21": {
@@ -1707,10 +1711,10 @@
  "0xfc321760e795e545e142c8db3d3391c6aa9060a928a9920b1bb734fb6a8ccc21": {
   "created_at": "2026-11-27T23:01:04.247271Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $110 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-110-on-december-31-2026"
  },
  "0xfd74d515b4ae18997c27ecfce8927d310e54d417e58ed369504f426d2c11d921": {

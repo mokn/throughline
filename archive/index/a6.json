@@ -171,6 +171,7 @@
   "created_at": "2026-08-18T14:23:30.316262Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from New Jersey be between 2,800,000 and 3,000,000?",
   "revisions": 1,
   "sha256": "f9db8398a98f6bb662e17c532f04814917dfc7e492b147cea3b707a1ec34d2a2",
@@ -243,10 +244,10 @@
  "0x1a32fbc083a9b292fb9f113cd5e2033f1651d2f435a9ed434e17f8e41f9edca6": {
   "created_at": "2026-11-27T23:00:54.889702Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor (OPEN) close above $3.50 end of December?",
-  "revisions": 1,
-  "sha256": "f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d",
+  "revisions": 2,
+  "sha256": "3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2",
   "slug": "open-above-3pt5-on-december-31-2026"
  },
  "0x1b5e62b423150b4e331dee2990767114b1c0b4e3fbaa75a3f6477fc74b111ea6": {
@@ -1745,10 +1746,10 @@
  "0xfdfad3d2471d314d013c8ea8eb4c98a9e4079cb583eb76391cf009f7616ca9a6": {
   "created_at": "2026-11-27T23:00:49.133779Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir (PLTR) close above $168 end of December?",
-  "revisions": 1,
-  "sha256": "885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a",
+  "revisions": 2,
+  "sha256": "8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a",
   "slug": "pltr-above-168-on-december-31-2026"
  },
  "0xfedc8e36bbc633787b2f910995e46639862635ff5feeaf601e00b7703aae35a6": {

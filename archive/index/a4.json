@@ -606,19 +606,19 @@
  "0x572466551f402da1dc700191fd9864aa1abe2f702827db17a2d622e00d25dba4": {
   "created_at": "2026-11-25T05:00:38.019341Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $315 in December?",
-  "revisions": 1,
-  "sha256": "6ce1712027598d432cef08acea8ae93a1123d96e6955d7ecd603a17c5e93877a",
+  "revisions": 2,
+  "sha256": "c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53",
   "slug": "will-tsla-dip-to-315-in-december-2026"
  },
  "0x59e56b58cbffa058e580b247555c7f14ea69813d2f7bc3a39b764039dbc8d2a4": {
   "created_at": "2026-11-25T05:02:12.386259Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (LOW) 102.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-dip-to-102-50-in-december-2026"
  },
  "0x5a0e4ff1801ea0d846df1d6e29cb485a9ed48b87f4b57fb7694fad52f7d8c6a4": {
@@ -634,10 +634,10 @@
  "0x5c397e09b17955ed85c1a16256ca1a4fd2892319c147a153f95c83f13f3d35a4": {
   "created_at": "2026-12-01T17:40:40.902892Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon.com, Inc. (AMZN) hit (LOW) $256 in December?",
-  "revisions": 1,
-  "sha256": "d87d0e44a15c1fb55c3211b60cf0051d4fa5979e67823b904e87565328c2eaf0",
+  "revisions": 2,
+  "sha256": "4cd71c4dfc2e8e6c4d80d896dd14cdba18534757165384865dd9c113846f42ec",
   "slug": "will-amzn-dip-to-256-in-december-2026"
  },
  "0x5cfd00788475b2dea78f717e0a73a15621f79abb9b1fbe66b95305c2c1caa5a4": {
@@ -778,6 +778,15 @@
   "revisions": 1,
   "sha256": "690c7721ad5bc86aee4cf9580cfeaeefcd5b0b393b96bf0ef5c94d40b2e2be4f",
   "slug": "will-drake-london-finish-as-a-top-12-wr-in-the-2026-27-nfl-season"
+ },
+ "0x6852204f23fb56218a9e93c5bc7ced16463007056be9d8e77e9e89511939e5a4": {
+  "created_at": "2026-10-30T01:17:47.716207Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Bruno Moretti be the next Brazilian Minister of Finance?",
+  "revisions": 1,
+  "sha256": "a1a5b6e4388a6a05d369310840fa73bb0e3632c852aef2d0a140b2ebf0b36e56",
+  "slug": "will-bruno-moretti-be-the-next-brazilian-minister-of-finance"
  },
  "0x6c70f5e341b199a180dd4f503ac46b12da86152debfcbd3f38cac28c555eb2a4": {
   "created_at": "2026-02-06T22:22:37.543566Z",

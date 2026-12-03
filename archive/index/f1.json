@@ -104,10 +104,10 @@
  "0x15fe94977a03a183cc9898e34495a3c132a4dca5a46da771221345737136f3f1": {
   "created_at": "2026-11-27T23:00:28.050152Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $720 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-720-on-december-31-2026"
  },
  "0x1773d92b4870eed2ccb6a84a1f9cd9a774372ae3c17221d906c4ef1b50e423f1": {
@@ -425,10 +425,10 @@
  "0x3536ec803bc441bd759cb16ea0431a941a58f7cd7582f90f38d8e2e6899af6f1": {
   "created_at": "2026-11-25T05:02:24.42567Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (LOW) $38 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-dip-to-38-in-december-2026"
  },
  "0x353f2c914fbb8a2a67cd4abac50151938cef609e310c51e12bbc202b01539df1": {
@@ -678,10 +678,10 @@
  "0x505fdcf86ce2ff01286d9a13dc92d77cdd7331c451c3f53ddca869f667762bf1": {
   "created_at": "2026-11-27T23:00:59.245942Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $660 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-660-on-december-31-2026"
  },
  "0x50c0db009121ad3d1ea79ca9c0d452b773cf130c5083cec536fdbbabed5835f1": {
@@ -751,10 +751,10 @@
  "0x55b222d8da504e2bec8bbb56f6c32078de3490ddf96f141a5606b79286fbedf1": {
   "created_at": "2026-11-30T17:43:01.913635Z",
   "first_seen": "2026-11-30T19:12:27Z",
-  "last_changed": "2026-11-30T19:12:27Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SK hynix (SKHY) hit (HIGH) $162 in December?",
-  "revisions": 1,
-  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "revisions": 2,
+  "sha256": "5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729",
   "slug": "will-skhy-reach-162-in-december-2026"
  },
  "0x5800fd32a3cb9afcd60531325ab39b83299dcc5b7a60d1407dd2a6c6128f79f1": {
@@ -1574,10 +1574,10 @@
  "0xc53b5a1fb7bb1307b4cc50166b7c2c1e4bfba782a505c6b5c7598fbabcf35af1": {
   "created_at": "2026-11-25T05:00:11.496738Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (LOW) $450 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-dip-to-450-in-december-2026"
  },
  "0xc83b03aeafbea90e8c3111d0feb155833198615cce3940094f5e5c87b4f09ef1": {
@@ -1631,6 +1631,7 @@
   "created_at": "2026-08-11T18:17:12.962236Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-03 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "51510915166ad909abfa8ffc2626939387817604b32e58eb63aebf7702317aed",
@@ -1668,6 +1669,7 @@
   "created_at": "2026-08-11T18:26:50.753805Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-04 House election by 25% or more?",
   "revisions": 1,
   "sha256": "c4608b652d3dbfeb3a90bd5db60c3caa4a255e6424d451fee6410d99aea28ef3",
@@ -1681,6 +1683,15 @@
   "revisions": 1,
   "sha256": "db85758eb4279ad22d92522a384525b048e4bb84090b422ded0c31c05321b0f2",
   "slug": "will-paul-bernardoni-angers-record-the-most-clean-sheets-in-the-2026-27-ligue-1-season"
+ },
+ "0xccd5e0951f88111c82a1827bf4574eaaa186dd12dfa05001733873c1d5a939f1": {
+  "created_at": "2026-08-05T20:47:19.215534Z",
+  "first_seen": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-03T07:20:14Z",
+  "question": "Will Madrid host the final of the 2030 FIFA World Cup?",
+  "revisions": 1,
+  "sha256": "eccc32fa8c07b1e4b52c10598b223344bfd3f3e06a93794e9c177b40ca5d043b",
+  "slug": "will-madrid-host-the-final-of-the-2030-fifa-world-cup-20260805200159831"
  },
  "0xccdb225bb672046562faca11e93750b93cca68f32cd8f0b1cbf0544f33c179f1": {
   "created_at": "2026-08-21T17:34:19.204589Z",

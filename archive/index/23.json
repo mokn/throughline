@@ -162,10 +162,10 @@
  "0x1ee05f153b189eb54119ae5f9b1e5fa9031a68ed7e6334ac791935fdb4989323": {
   "created_at": "2026-11-27T23:00:39.513157Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $170 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-170-on-december-31-2026"
  },
  "0x21081bbdd6f14d303ea289cccec5a66f742681505e836d7db8613bca8799cb23": {
@@ -544,6 +544,7 @@
   "created_at": "2026-10-14T20:19:04.09463Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: FC Ban\u00edk Ostrava O/U 1.5",
   "revisions": 1,
   "sha256": "221dfb205b7b1f399d8c969955ed883cbd732bba7b82ad2b9fba985e5cec84e4",
@@ -1040,6 +1041,7 @@
   "created_at": "2026-08-04T18:28:17.851341Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 New Jersey Senate election by 0%-3%?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",
@@ -1245,10 +1247,10 @@
  "0xb2f411322c4e7a70eb58bc441c021b7520f0dde6390fb0d32087c9f77fba7a23": {
   "created_at": "2026-11-25T05:01:19.447Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $100 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-dip-to-100-in-december-2026"
  },
  "0xb3d7fbd2101c18116db2461a99abfdead64f55cb42b486d74a48d7d47a8cd123": {

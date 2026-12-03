@@ -12,10 +12,10 @@
  "0x01ec452ffbff3d936b9c3e4ec6525e0c657c15f5c02e0886498e9b06f38c034d": {
   "created_at": "2026-11-27T23:00:37.601648Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $90 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-90-on-december-31-2026"
  },
  "0x028f6d0053f328e003eac8769e3481c4850f363d7d4c93ce2232b86e95094e4d": {
@@ -825,6 +825,7 @@
   "created_at": "2026-07-15T00:39:53.809162Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will APT. \u2013 ROS\u00c9 & Bruno Mars be the top song for 2026?",
   "revisions": 1,
   "sha256": "87e4cd3b40a999cbae984eafe021d354a16f59ccd5c8044e2f29ed382a2b2474",
@@ -1122,6 +1123,7 @@
   "created_at": "2026-08-07T19:13:35.666161Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-02 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "fad96cfec9de836aef914df4f712794ac6448178f6e1ed0737ad230c5ff86052",
@@ -1326,6 +1328,7 @@
   "created_at": "2026-08-11T19:20:38.604161Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-07 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "8e928c1a4cf65b952bb879a68a86868daf1525280e65a2a3cbf112791938b4ab",
@@ -1529,6 +1532,7 @@
   "created_at": "2026-08-11T19:00:15.893583Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-03 House election by 5%-15%?",
   "revisions": 1,
   "sha256": "6a8fe4d12b5ef7ba13a07d4b3c599f4ab922435a0c8a7167c4a8f18df6bcfcbf",
@@ -1555,10 +1559,10 @@
  "0xf162d8c801f599c57a916dba9a9d6c9cce706245dc351aa63681d106c4bb014d": {
   "created_at": "2026-11-25T05:00:11.247901Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft Corporation (MSFT) hit (LOW) $465 in December?",
-  "revisions": 1,
-  "sha256": "4684b6ba8c911c980f6560e908c94fd61060bfab94aac976311a2565feef2cc3",
+  "revisions": 2,
+  "sha256": "45b2d66c0652bd9bf4e81b7d2e61cdf152a855d2e4d7f27eac7e8809cebb62ac",
   "slug": "will-msft-dip-to-465-in-december-2026"
  },
  "0xf1806c3ce46fddd04772995303dbaca00af97f100dc1e5616c0f0dbcb5bcf54d": {

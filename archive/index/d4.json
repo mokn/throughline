@@ -295,6 +295,7 @@
   "created_at": "2026-08-10T15:49:58.02892Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-03 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "39c5070d4257549e52ccf92754709dfc1ddd882b0c796793a007062ca27b24b3",
@@ -407,10 +408,10 @@
  "0x3c0c97f66a747ed0ee99c181ad46c527643c6b47fceba5d5dd77563d0b9c9ad4": {
   "created_at": "2026-11-25T05:00:56.169382Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Palantir Technologies Inc. (PLTR) hit (LOW) $132 in December?",
-  "revisions": 1,
-  "sha256": "d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401",
+  "revisions": 2,
+  "sha256": "3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75",
   "slug": "will-pltr-dip-to-132-in-december-2026"
  },
  "0x3cfdfce385e29dfb445c5eee4cd988da5c54047487dcb8e9384f20bf1ebf94d4": {
@@ -1077,10 +1078,10 @@
  "0x9a3b495451878bbd10e98de65d540da9a9fd8c3dc3daf5d52810443f463a67d4": {
   "created_at": "2026-11-27T23:00:43.353982Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $30 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-30-on-december-31-2026"
  },
  "0x9a966e7928359de8062636d17d89ed66a55009e1ea046a8fff644f4996d8ddd4": {
@@ -1497,6 +1498,7 @@
   "created_at": "2026-11-19T19:21:19.585714Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"Iceman - Drake\" be the #2 album for 2026?",
   "revisions": 1,
   "sha256": "9ff85ea2805d86c1f1eaf5d31b64b13f5d9e812030ca7456a452c014a7064712",

@@ -88,6 +88,7 @@
   "created_at": "2026-08-11T19:00:14.880369Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-03 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "6a8fe4d12b5ef7ba13a07d4b3c599f4ab922435a0c8a7167c4a8f18df6bcfcbf",
@@ -253,10 +254,10 @@
  "0x23043feb0a41503429c4abf8556fcd46bbf0e53d27fcdbea21e9db6e9ffc3e71": {
   "created_at": "2026-11-25T05:00:04.345566Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) hit (LOW) $336 in December?",
-  "revisions": 1,
-  "sha256": "14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e",
+  "revisions": 2,
+  "sha256": "7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a",
   "slug": "will-aapl-dip-to-336-in-december-2026"
  },
  "0x230f2b6382356c100340c8f32bce6d8baf01874878dd1e9cbc1ec36f9e713571": {
@@ -281,10 +282,10 @@
  "0x2ecdf2cddc4b641397f361cb8275a06eafe4a00b63c9d1d65eae661923870e71": {
   "created_at": "2026-11-25T05:01:42.11611Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will MicroStrategy (MSTR) hit (LOW) $40 in December?",
-  "revisions": 1,
-  "sha256": "33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c",
+  "revisions": 2,
+  "sha256": "b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790",
   "slug": "will-mstr-dip-to-40-in-december-2026"
  },
  "0x2f56744ca3f160a42ef5ab4992559d583dce76ac34aebd7088d6b5a36e9cc771": {
@@ -775,10 +776,10 @@
  "0x63ce176839e2536b8e57e3f25aa9c80fb8d3f46cabc86cb8877de46035edf971": {
   "created_at": "2026-11-27T23:00:27.818822Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Meta (META) close above $700 end of December?",
-  "revisions": 1,
-  "sha256": "79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8",
+  "revisions": 2,
+  "sha256": "e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b",
   "slug": "meta-above-700-on-december-31-2026"
  },
  "0x64903b27cb41a0483ae4929bbeb4701f7e78ba55a4d9164c1bb211590e5f3b71": {
@@ -1197,6 +1198,7 @@
   "created_at": "2026-10-15T13:20:26.687655Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Snowflake Q3 Product revenue be above $1.66B?",
   "revisions": 1,
   "sha256": "40fa02ce9fd4c54bf39935954282c18bbce3d0e70234f1a850979a7c577ee4d1",
@@ -1513,10 +1515,10 @@
  "0xc3527eac2b77de9ebd8fc8ac1f465ba92e16c4fb6b2a7d6deeb3be3be0455671": {
   "created_at": "2026-11-27T23:00:38.586102Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) close above $130 end of December?",
-  "revisions": 1,
-  "sha256": "f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3",
+  "revisions": 2,
+  "sha256": "510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00",
   "slug": "nvda-above-130-on-december-31-2026"
  },
  "0xc444b78577efbfb55df1b5757487e892c97652a1f4df5d65b7132d8a36361171": {
@@ -1902,10 +1904,10 @@
  "0xfbe49ae75cdbc0ef17c779c441c97038b7c4dc3abd279ce0d0de8a25783d6c71": {
   "created_at": "2026-11-25T05:01:07.776725Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Rocket Lab USA, Inc. (RKLB) hit (LOW) $24 in December?",
-  "revisions": 1,
-  "sha256": "5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74",
+  "revisions": 2,
+  "sha256": "5c19cb2ef507ab6423b1daefe491414de40b7efce8aa4028439bb276513dccdf",
   "slug": "will-rklb-dip-to-24-in-december-2026"
  },
  "0xfc4ee4c09133ee1efffbdbb21a71f906132fb86744c951091b7c1b358fc32771": {
@@ -1929,10 +1931,10 @@
  "0xfdcbb4c82179a2c904e497583999ebf13121e79e965969068237003a9dfcff71": {
   "created_at": "2026-11-27T23:00:14.250209Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Amazon (AMZN) close above $200 end of December?",
-  "revisions": 1,
-  "sha256": "2a38d41435ead4cd8b5fd8a603f88228a3e3450b93df4fa02655cafcbcc87010",
+  "revisions": 2,
+  "sha256": "129580682b5ba0450768ce1e16a1f9f0be168aac4f2742ca485a37d20db2631a",
   "slug": "amzn-above-200-on-december-31-2026"
  },
  "0xfe12cfea49f82293840271459786385921a5907fde26f8c732239c76e7d8d271": {

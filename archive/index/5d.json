@@ -76,10 +76,10 @@
  "0x0a39815fd84dfd6b37c8aaad22bbc666af2a76043a66f37ef00c33e43b01d95d": {
   "created_at": "2026-11-27T23:00:19.677095Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Google (GOOGL) close above $220 end of December?",
-  "revisions": 1,
-  "sha256": "5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db",
+  "revisions": 2,
+  "sha256": "da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115",
   "slug": "googl-above-220-on-december-31-2026"
  },
  "0x0f5868daefc27134fb347d98330a02b606deecd6e7f71123c0f3c991eb11c75d": {
@@ -642,6 +642,7 @@
   "created_at": "2026-11-19T19:21:31.937057Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will \"Kiss All the Time. Disco, Occasionally - Harry Styles\" be the top album in the US for 2026?",
   "revisions": 1,
   "sha256": "e34c6a37d8149fee4042cea4949c38c43d52167bfba42824282b91ca056f10a4",
@@ -1426,10 +1427,10 @@
  "0xd1b40f8106b86aadea7f5d4e4ad616ea8efed50617661d3468ea622b20cbd85d": {
   "created_at": "2026-11-25T05:02:12.854464Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will US Dollar Index (DXY) hit (LOW) 101.50 in December?",
-  "revisions": 1,
-  "sha256": "1a99106a7bd5c5e05cc8693f3405f024764e17d2c7d00a4d79b38ff6ae6d1a4c",
+  "revisions": 2,
+  "sha256": "98aaf327b1eaa3ba3336e39bfb92e1d1b9d56d53651770f0bb42ff45c5e90294",
   "slug": "will-dxy-dip-to-101-50-in-december-2026"
  },
  "0xd61de78c3ba477c9f1039a4fd45a55f1547a261a21b7cd87d0d221caf4e44d5d": {

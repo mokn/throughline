@@ -597,6 +597,7 @@
   "created_at": "2026-08-10T15:50:24.69499Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-04 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "5764d2c0b8502f704580ae0206b4a7807824cb2d491d7156af345a065ca59385",
@@ -606,6 +607,7 @@
   "created_at": "2026-10-01T00:05:00.660212Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn A100 Index be between $1.25 and $1.50 on November 30, 2026?",
   "revisions": 1,
   "sha256": "5fa9ae6d4c24fdff920e2265b57e397fe5bc3dd2d5402d86b20a32e9649b4f62",
@@ -1457,10 +1459,10 @@
  "0xce60d891598becd2f75b9f29d5369f07da89acca7b50226c6f86305de4436345": {
   "created_at": "2026-11-25T05:01:00.47367Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Opendoor Technologies Inc. (OPEN) hit (HIGH) $2.50 in December?",
-  "revisions": 1,
-  "sha256": "8debd5f6e4f25d1f7bd96b6d5ad426da017abb9b14e6325a586ff8565c65e290",
+  "revisions": 2,
+  "sha256": "276e78c0750612f39d1a0dc13bf712e05419598945e9b0b2c11b10f1e3df60da",
   "slug": "will-open-reach-2-50-in-december-2026"
  },
  "0xcf691e843611ea92a629b0ab1b8db577a4a962b66594527741defaacbab7a845": {
@@ -1776,10 +1778,10 @@
  "0xf8042c553707d5368f86a9525efaacd7c9d32c7606c3d661367a5e5ef21a9845": {
   "created_at": "2026-11-27T23:01:05.434086Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $160 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-160-on-december-31-2026"
  },
  "0xf82c44cf02e91a84910cf59e8bb50aa9bdf1f71c9c969a7fc896e4d7f568ea45": {

@@ -535,6 +535,7 @@
   "created_at": "2026-08-18T14:22:33.284431Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Tennessee be between 2,200,000 and 2,400,000?",
   "revisions": 1,
   "sha256": "4139ab388e9d8006d81ed389847252aec077efde587d1c2b565eeafa1aec012e",
@@ -851,10 +852,10 @@
  "0x869abe994dceca1bd15566bd7d2156e65c02f2390e2053580c5908ff27002216": {
   "created_at": "2026-11-25T05:02:23.328184Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Silver (XAGUSD) hit (HIGH) $46 in December?",
-  "revisions": 1,
-  "sha256": "cfe3af1b2a04f9e8771aef4b2a7db0f52babd364d40ccba0d9c1a290191fc11f",
+  "revisions": 2,
+  "sha256": "972c5da4e5f64a6949c0889b713c851d08159aba4fff6142f44f6dab072f27ad",
   "slug": "will-xagusd-reach-46-in-december-2026"
  },
  "0x87ce91447a7a4d841d7c3b85e25e01519fd1e49bea71226239b11e4550b45916": {
@@ -990,6 +991,7 @@
   "created_at": "2026-08-10T15:49:52.567481Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-01 House election by 5%-15%?",
   "revisions": 1,
   "sha256": "e3ee8f643f9d6b2e92b87814e869c25061f5ce137e27dc046954db6d33fb5929",
@@ -1454,10 +1456,10 @@
  "0xcb5ff35f37333ff209e30641f6f551dbebe3ee0e361f016f20dfbaeb1112eb16": {
   "created_at": "2026-11-25T05:01:14.144131Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Airbnb, Inc. (ABNB) hit (LOW) $148 in December?",
-  "revisions": 1,
-  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "revisions": 2,
+  "sha256": "0320d8d15b4c7c17b3681ab9c4b1c64646802c1dd6290d89e7da3fb43e569951",
   "slug": "will-abnb-dip-to-148-in-december-2026"
  },
  "0xcc6c4f3de66da8abd4b35f1130c63fe74be7057e5599fb47178e49774b57c416": {
@@ -1575,10 +1577,10 @@
  "0xe119d4ca291dad1165de9a2cea889f0b22481abd7300833d575df598824cc716": {
   "created_at": "2026-11-27T23:00:05.0154Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Apple (AAPL) close above $410 end of December?",
-  "revisions": 1,
-  "sha256": "5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa",
+  "revisions": 2,
+  "sha256": "6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528",
   "slug": "aapl-above-410-on-december-31-2026"
  },
  "0xe13a5073976055c4cb76ed5e441522f8c3e1b758e0b45da722371c4af75c4e16": {

@@ -66,10 +66,10 @@
  "0x0a0f0204264e8b781fda86b9630a903d3c8fc1ff957ecff4382d96fd715e8ac0": {
   "created_at": "2026-11-25T05:00:50.873085Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix, Inc. (NFLX) hit (LOW) $25 in December?",
-  "revisions": 1,
-  "sha256": "39328c60a168d0a570c8c48615ce2f22a8568ae464f72e2a1d996d3da6c72908",
+  "revisions": 2,
+  "sha256": "fa5c668efd8da78f34bd3ffa76eece1338231cf56b397e267f8b5f58d4843463",
   "slug": "will-nflx-dip-to-25-in-december-2026"
  },
  "0x0a2cfbea4659fc8d8bf095151e292a234f2864fd15e363297f9936b3327b9ac0": {
@@ -493,6 +493,7 @@
   "created_at": "2026-08-11T18:18:16.470079Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NJ-09 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "b49c82b57fec09083c45331ff12ec20ed7fdce5fd3a90e10d81531c72cb6cbe8",
@@ -567,6 +568,7 @@
   "created_at": "2025-12-22T18:49:50.935743Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Beyonc\u00e9 be the top artist for 2026?",
   "revisions": 1,
   "sha256": "096f845843467432645710b0368dfba2d6cb62eeec1d355afc9ec42148b1d1ca",
@@ -611,10 +613,10 @@
  "0x40a5ae4f26f69bff10fbd71f567b8b90ac830f2f1c7db911b840e13a387923c0": {
   "created_at": "2026-11-27T23:00:08.923076Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $435 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-435-on-december-31-2026"
  },
  "0x41d1264dadbb965606966fa941868a7a030cc11118bb1db705cc4bc3dcedb1c0": {
@@ -666,10 +668,10 @@
  "0x4854ba4c92791007cc94be646b215dd4fe547fdd5bb4bc49231a21ce9e1381c0": {
   "created_at": "2026-11-27T23:00:59.681582Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron (MU) close above $700 end of December?",
-  "revisions": 1,
-  "sha256": "af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685",
+  "revisions": 2,
+  "sha256": "7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd",
   "slug": "mu-above-700-on-december-31-2026"
  },
  "0x4883190aaa13aa6ab1d9d836a4bc0b4f0d0b2365dddf0cb5d39a2a52c248dac0": {
@@ -852,6 +854,7 @@
   "created_at": "2026-06-12T17:43:07.428646Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Drake be the third most streamed artist for 2026?",
   "revisions": 1,
   "sha256": "37de356309177cadf18c272c072dde7c43f87a7c5cdc0810244d8d451f3d1c27",
@@ -870,6 +873,7 @@
   "created_at": "2026-07-29T21:43:39.246212Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will Dai Dai \u2013 Shakira & Burna Boy be the #2 song in the US for 2026?",
   "revisions": 1,
   "sha256": "396e9b9a1c1e85cd902d97fe1b2ca73da8a3962fe92ac224ac11405597fce141",
@@ -1182,6 +1186,7 @@
   "created_at": "2026-10-14T20:19:09.532223Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "FC Slovan Liberec vs. FC Ban\u00edk Ostrava: FC Ban\u00edk Ostrava 1st Half O/U 2.5",
   "revisions": 1,
   "sha256": "7e5c2cb8a5787855ee2445a4c45c8ca7e97e62cd5d617c64eb269edb1419720b",
@@ -1506,6 +1511,7 @@
   "created_at": "2026-08-11T18:16:53.97695Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 NJ-02 House election by 12%-15%?",
   "revisions": 1,
   "sha256": "31e7cf8b2b660206eeb8800bf42d823a8c3647cc7a9f1ee7f614c0f6e268f9db",

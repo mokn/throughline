@@ -114,6 +114,7 @@
   "created_at": "2026-08-04T18:28:18.113384Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 New Jersey Senate election by 0%-3%?",
   "revisions": 1,
   "sha256": "fd38a54f0d53ea7805430be2a42f32c864e4cefff4fdf2bd50813ab8fa09d3af",
@@ -132,10 +133,10 @@
  "0x0feec96924d0803f63d466bca754e5e35123b50052ceac18aeb9dce55cc12b82": {
   "created_at": "2026-11-25T05:01:35.298499Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Micron Technology, Inc. (MU) hit (LOW) $540 in December?",
-  "revisions": 1,
-  "sha256": "f911bd04aa9b49f829443a73c3c39c776d51d2a96119dbed1c150bd77c20ce52",
+  "revisions": 2,
+  "sha256": "0da0425274b50f099200641c8ae808bea3b45ffb60b3abaec06d55d7069291d6",
   "slug": "will-mu-dip-to-540-in-december-2026"
  },
  "0x0ff523ad210223ece860c203d670699010d6088b9c844ea2dc082c7e12f97b82": {
@@ -440,6 +441,7 @@
   "created_at": "2026-02-06T22:38:09.112183Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will B.J. Callaghan win 2026 MLS Coach of the Year?",
   "revisions": 1,
   "sha256": "351172ee5b18d02e7a34cf747aa4848f1f99b7722984840ba59ed970bebd1899",
@@ -1098,6 +1100,7 @@
   "created_at": "2026-10-28T21:24:09.457854Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Trump declares a national emergency by November 30, 2026?",
   "revisions": 1,
   "sha256": "6bcad4450230495be8f96f87b56e2c4a4f8a6827a09cb2014ba43dde85bf78de",
@@ -1437,10 +1440,10 @@
  "0xc3bfc31656f0f7680c67ffc3a81eb8a7bb28b057c8e2cb950a0adc1df149fe82": {
   "created_at": "2026-11-25T05:01:53.384372Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) hit (LOW) $115 in December?",
-  "revisions": 1,
-  "sha256": "980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a",
+  "revisions": 2,
+  "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",
   "slug": "will-spcx-dip-to-115-in-december-2026"
  },
  "0xc411ca76644ed61d916cb8557168b949c402b69f821c999889d993c36c4bb882": {
@@ -1494,10 +1497,10 @@
  "0xcc11195968535506056224b9653ab6651a9e2ee7ce67fd76c2238c3fcae53f82": {
   "created_at": "2026-11-27T23:01:05.184487Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SpaceX (SPCX) close above $150 end of December?",
-  "revisions": 1,
-  "sha256": "6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f",
+  "revisions": 2,
+  "sha256": "6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4",
   "slug": "spcx-above-150-on-december-31-2026"
  },
  "0xccdd7811300177774bfe9740b8dca3a45e7594c6a70d5ef506bc20b54d352282": {

@@ -57,6 +57,7 @@
   "created_at": "2026-08-11T18:27:33.878516Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 NV-01 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "f92f712238a28b4fe34ffbd8cd753c6ad27c8730533c7fb008ff3b908c8179ea",
@@ -212,6 +213,7 @@
   "created_at": "2026-08-11T19:00:09.175797Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-02 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "dad259cd3db196ea6d4f37604caaf66ceec9e01f151fef7bb593bbe1a52dc8a5",
@@ -601,6 +603,7 @@
   "created_at": "2026-08-07T19:13:20.680438Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Democratic Party candidate win the 2026 CT-01 House election by 10%-20%?",
   "revisions": 1,
   "sha256": "1f0043d89bf9651806af4510ad5d3b1f2582c5b1d22db8c06805be13d2692302",
@@ -923,10 +926,10 @@
  "0x8f0641384f8b0d5ba8d405bd9f6942e1b16a5b010e41f2fecd9656dce61628f6": {
   "created_at": "2026-11-27T23:00:43.823663Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $50 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-50-on-december-31-2026"
  },
  "0x907a99015e93b9c9b305c0ae178c8fee593df8048d35f9f8958a9aec53c8a3f6": {
@@ -1060,10 +1063,10 @@
  "0x9f893b1cfd96c7c48a65429d34cf8c9c401ca4e9da5894c5dbfb6dc72128eff6": {
   "created_at": "2026-11-25T05:00:42.13397Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will NVIDIA (NVDA) hit (HIGH) $184 in December?",
-  "revisions": 1,
-  "sha256": "4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b",
+  "revisions": 2,
+  "sha256": "02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4",
   "slug": "will-nvda-reach-184-in-december-2026"
  },
  "0xa2803f53115a3da955018e053c51c7138cb2d1fb2a3473102573cdd10a3ffff6": {
@@ -1582,6 +1585,7 @@
   "created_at": "2026-10-01T00:03:49.891082Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Ornn RTX 5090 Index be at least $0.75 on November 30, 2026?",
   "revisions": 1,
   "sha256": "d784690074a47bbf487a57b05a115a8ac22373a63e6982a4b72a24cd204f08e3",

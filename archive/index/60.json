@@ -224,10 +224,10 @@
  "0x1739eeb882e1242ad526bf94b47291187fb9d5f5f9bcc1233e9f538569a81c60": {
   "created_at": "2026-11-27T23:00:10.814997Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Microsoft (MSFT) close above $525 end of December?",
-  "revisions": 1,
-  "sha256": "7e5fbaf4720aaee629cb18265d39d0ad6146110b207b1e79e91c8a2bb18c0e54",
+  "revisions": 2,
+  "sha256": "9b9f623528fa24615dc2748b85032feecdfe9d1f047e38a24ad1719c30ca5b21",
   "slug": "msft-above-525-on-december-31-2026"
  },
  "0x175eb46914d5d44a64d49df7520e44c7c7e5e4a9ff250e0f24b4faa53b1b2c60": {
@@ -566,10 +566,10 @@
  "0x41b4930ad9aa4adaa35d20b77c0bb9c3f5f7bf20943bbe46bb7d49c187ac9f60": {
   "created_at": "2026-11-27T23:00:42.874783Z",
   "first_seen": "2026-11-28T15:31:03Z",
-  "last_changed": "2026-11-28T15:31:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix (NFLX) close above $10 end of December?",
-  "revisions": 1,
-  "sha256": "7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051",
+  "revisions": 2,
+  "sha256": "97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581",
   "slug": "nflx-above-10-on-december-31-2026"
  },
  "0x41c58b71098d9429b59eab60abba76475466d4c1009077bbc550adf2c529b260": {
@@ -885,10 +885,10 @@
  "0x68cb05a182153ca7d9da7b528aa1168950cf432b7f8e51fbb07420e652a0fe60": {
   "created_at": "2026-11-25T05:00:49.531621Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Netflix, Inc. (NFLX) hit (LOW) $50 in December?",
-  "revisions": 1,
-  "sha256": "39328c60a168d0a570c8c48615ce2f22a8568ae464f72e2a1d996d3da6c72908",
+  "revisions": 2,
+  "sha256": "fa5c668efd8da78f34bd3ffa76eece1338231cf56b397e267f8b5f58d4843463",
   "slug": "will-nflx-dip-to-50-in-december-2026"
  },
  "0x6ae26a29476e686cc6f1b880546b4238f4cd8534983edb10a588499ef29e5e60": {
@@ -1025,10 +1025,10 @@
  "0x811ab7ee0334cde1ca7461460212567e00734ce3ec02034cf38d5a02d0435960": {
   "created_at": "2026-11-25T05:01:48.890212Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will SK hynix (SKHY) hit (LOW) $72 in December?",
-  "revisions": 1,
-  "sha256": "47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291",
+  "revisions": 2,
+  "sha256": "5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729",
   "slug": "will-skhy-dip-to-72-in-december-2026"
  },
  "0x815ee64d4d65bbd12c281d7d9a36070c341c94cba6a31134b8ced14c613e2a60": {
@@ -1166,10 +1166,10 @@
  "0x8f61c4eb1e882245caf0e07c8de9d4e8ccaf56d392f00a12b48c2cb8b4b19c60": {
   "created_at": "2026-11-25T05:01:19.805034Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Coinbase Global, Inc. (COIN) hit (LOW) $95 in December?",
-  "revisions": 1,
-  "sha256": "5fc93ca09b2565991a56293de0be618115cdf6615af52d6e4cd2500240cbc63f",
+  "revisions": 2,
+  "sha256": "42472c3f10e7d90411757ca4e9293501a3476d6c06ba60ebb41b3edcd573b596",
   "slug": "will-coin-dip-to-95-in-december-2026"
  },
  "0x908ceb5af95513b2c18969447ec50a0d80328ac593aaee71bea447727383bd60": {
@@ -1446,6 +1446,7 @@
   "created_at": "2026-08-11T19:00:10.786796Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-02 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "dad259cd3db196ea6d4f37604caaf66ceec9e01f151fef7bb593bbe1a52dc8a5",

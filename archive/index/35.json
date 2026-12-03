@@ -58,10 +58,10 @@
  "0x10615904cb7ecb4db12da4d65feb2a14d7e7dfdee6d85bf73238b99a72c7ee35": {
   "created_at": "2026-12-01T17:43:04.710952Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will S&P 500 (SPY) hit (LOW) $720 in December?",
-  "revisions": 1,
-  "sha256": "f17464988fbd3e50380920fab6045f320aa64bcb54ef0504aec89ae94c9abf4e",
+  "revisions": 2,
+  "sha256": "d64b2bd215d06bb27366576e5149ebbcb46b69b88b9ffb0f4989cd61ac1397fb",
   "slug": "will-spy-dip-to-720-in-december-2026"
  },
  "0x12abafb6c669c5767ff0daa3650cf743c4891fff4f9a4733c73d91e636f29e35": {
@@ -439,6 +439,7 @@
   "created_at": "2026-11-30T19:35:42.650079Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will FUT go 0-3 in Stage 3 of the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "d9d4fad0f0c3520fbb60d19f9ecac45a6f1cf8e466f6b14b756585ab59a85a4d",
@@ -447,10 +448,10 @@
  "0x415aa01128cd6bae11ae7bfa5b953a1ae2f005109975ecde0cc7a270c6747f35": {
   "created_at": "2026-11-25T05:01:11.286826Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-03T07:20:14Z",
   "question": "Will Airbnb, Inc. (ABNB) hit (HIGH) $192 in December?",
-  "revisions": 1,
-  "sha256": "beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1",
+  "revisions": 2,
+  "sha256": "0320d8d15b4c7c17b3681ab9c4b1c64646802c1dd6290d89e7da3fb43e569951",
   "slug": "will-abnb-reach-192-in-december-2026"
  },
  "0x438a34b76a03890bfe808ccfc1e4e996c81eb1df85bd9829d1bb53e2e3e60835": {
@@ -940,6 +941,7 @@
   "created_at": "2026-08-11T19:00:07.969985Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 TN-01 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "e9d129f789e69d1ba37fe271223300d8457ae9d61cdd8aac4b4da059d7ca514d",
@@ -1087,6 +1089,7 @@
   "created_at": "2026-08-10T15:49:59.138881Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will the Republican Party candidate win the 2026 MS-03 House election by 0%-10%?",
   "revisions": 1,
   "sha256": "39c5070d4257549e52ccf92754709dfc1ddd882b0c796793a007062ca27b24b3",
@@ -1115,6 +1118,7 @@
   "created_at": "2026-08-18T14:12:48.750521Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-03T07:20:14Z",
   "question": "Will total votes cast in the first round of the 2026 midterm election for Senator from Mississippi be between 700,000 and 800,000?",
   "revisions": 1,
   "sha256": "4e15abc6af570331b294dff5b3843f612d36196bc85ea59e58803741deab5e19",
