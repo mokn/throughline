@@ -231,6 +231,15 @@
   "sha256": "2c83490a840325bd6f83a94a096cf328d58b2fea5d9820164ba58f2bb7e582af",
   "slug": "will-colorado-buffaloes-advance-to-the-2026-big-12-championship-game"
  },
+ "0x1aee3d08f4a1fbc7ae424b5ca50291bf623b929b626f0060d09ceb4311993f82": {
+  "created_at": "2026-12-03T15:23:05.618286Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Bitcoin replace SHA-256 by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "e22e2b22b11b4f6247744a63f812ef5ce85c668a9b8994dc9e3fb324aa744b00",
+  "slug": "will-bitcoin-replace-sha-256-by-december-31-2028"
+ },
  "0x1d4eb61f12ce92031d275c707b914a0d27472e64b02e5f531ec79fba32d28682": {
   "created_at": "2026-08-05T11:20:53.947789Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -320,6 +329,7 @@
   "created_at": "2026-11-14T02:35:27.741172Z",
   "first_seen": "2026-11-14T13:31:33Z",
   "last_changed": "2026-11-14T13:31:33Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "0 ships transit Hormuz on any date by January 31, 2027?",
   "revisions": 1,
   "sha256": "724631511299fa442b8a686ba39cef8409e961ea11faca5833e3bee5b3a7599c",
@@ -1027,6 +1037,7 @@
   "created_at": "2026-09-04T17:20:03.772435Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Travis Kelce have 45.5+ receptions in the 2026-27 NFL regular season?",
   "revisions": 1,
   "sha256": "1b99659dc3b2108164d18b1d8fa8a0bdb0c10b1646e2e7fea118d6b02c3b2196",

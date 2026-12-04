@@ -376,6 +376,7 @@
   "created_at": "2026-08-24T16:33:16.442738Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Deportes Iquique be promoted to Chile Primera?",
   "revisions": 1,
   "sha256": "70d7a88aa2efa3edae573fe8c00e2d47d4527c0ac9c65ba5338eac790b46f785",
@@ -737,6 +738,15 @@
   "revisions": 1,
   "sha256": "8659894cda157dbe70efa40b0afc0402af5f1a8dbef1828da039934be8f74d6b",
   "slug": "will-john-leguizamo-win-best-supporting-actor-at-the-32nd-critics-choice-awards"
+ },
+ "0x78bdca8ef262f548acc12051f9d7c8cbcfee16edbcffa87e06789c136b52b42f": {
+  "created_at": "2026-12-03T15:23:05.68585Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Bitcoin replace SHA-256 by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "cac5d19d60f38fab68a209a2e6544a3b3c01985902893c470b94101a5e6c0827",
+  "slug": "will-bitcoin-replace-sha-256-by-december-31-2027"
  },
  "0x78c7d6324a1d616664cbcbc0adb3d7c45a260cd5187b0fd0376aa2246716df2f": {
   "created_at": "2026-09-04T19:49:21.540299Z",

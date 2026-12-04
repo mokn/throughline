@@ -1708,6 +1708,7 @@
   "created_at": "2026-09-02T20:14:40.367679Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Democratic Party candidate win the 2026 WA-06 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "fa415440cd1ea41a8efb510fc5f0fdd0dbe111bab53a495798dd148264fe6a30",
@@ -1740,6 +1741,15 @@
   "revisions": 1,
   "sha256": "75831c8ce49d78e4943de53c02269293f62f5d30e7bfbb05944b5f66d6743d70",
   "slug": "will-the-republican-party-candidate-win-the-2026-sc-02-house-election-by-20-25"
+ },
+ "0xf36edb44b661bacc57be95ed6a7062809e91a0aec6802f16aac62398dbbce69e": {
+  "created_at": "2026-12-03T13:41:34.666161Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Satoshi move any Bitcoin by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "49ded569bc10b154c24b0b0f017b28ac3993c4e7688b83d9b7d282bfc26877e4",
+  "slug": "will-satoshi-move-any-bitcoin-by-june-30-2027"
  },
  "0xf46058e8eb4f5a98b3a1fa7349dbc49800ddc81d2da0a91f3008c1e24e260a9e": {
   "created_at": "2026-10-20T23:03:17.221842Z",

@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if a quantum-resistant protocol upgrade is activated on the Bitcoin mainnet between the creation of this market and June 30, 2027, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+To qualify, the upgrade must be a consensus-layer change to the Bitcoin protocol that is live and enforced on the Bitcoin mainnet by the deadline. It must enable the use of a post-quantum-secure signature scheme for standard Bitcoin transactions, intended to provide meaningful resistance against quantum attacks on transaction signing, such as attacks against ECDSA or Schnorr signatures. Such quantum-resistant transaction types must be valid under Bitcoin consensus rules and generally available for use on the Bitcoin mainnet, even if their use is optional or not yet widely adopted.
+
+An upgrade that changes output types or spending paths without enabling a post-quantum signature scheme, such as BIP-360 (Pay-to-Merkle-Root) on its own, will not qualify. Purely theoretical proposals, wallet-level changes, off-chain solutions, layer-2 systems, or other non-consensus-layer mitigations will not qualify.
+
+"Activated" means the upgrade's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
+
+The upgrade must be activated on the canonical Bitcoin network, meaning the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+
+The resolution source will be a consensus of credible reporting.

@@ -1,0 +1,17 @@
+A presidential election is scheduled to take place in France on April 18, 2027.
+
+This market will resolve to "Yes" if the specified candidate receives a higher percentage of valid votes in the first round of this election than they received in the first round of the 2022 French presidential election. Otherwise, this market will resolve to "No".
+
+The 2022 first-round vote shares, as proclaimed by the Constitutional Council of France, are: Marine Le Pen 23.15%, Jean-Luc Mélenchon 21.95%, Éric Zemmour 7.07%, Jean Lassalle 3.13%, Fabien Roussel 2.28%, Nicolas Dupont-Aignan 2.06%, and Nathalie Arthaud 0.56%.
+
+The percentage of valid votes received by the specified candidate will be determined by dividing the total number of valid votes the candidate receives in the first round by the sum of all valid votes cast in the first round. This percentage will be rounded to two decimal places and compared to the specified candidate's 2022 vote share listed above. If the two are equal, this market will resolve to "No".
+
+If the specified candidate does not appear on the ballot in the first round, or otherwise receives no valid votes, this market will resolve to "No".
+
+This market will resolve based on the official vote count.
+
+If a recount is initiated before the vote total has been made official, the market will remain open until the recount is completed and the vote is made official.
+
+If the result of this election isn't known definitively by December 31, 2027, 11:59 PM ET, this market will resolve to "No".
+
+This market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).

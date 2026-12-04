@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if, between market creation and December 31, 2027, 11:59 PM ET, it is confirmed that an AI chip designed and developed by OpenAI and Broadcom under their chip-development partnership is being used to run inference for a publicly available OpenAI model in production. Otherwise, this market will resolve to "No".
+
+This includes the inference chip OpenAI announced with Broadcom in June 2026 and any other chip developed for OpenAI under its partnership with Broadcom. Other Broadcom chips will not qualify.
+
+A publicly available OpenAI model is a model OpenAI makes accessible to the public on any free or paid public ChatGPT plan or through its API.
+
+Running inference in production means the chip is used to serve responses to any amount of public use of that model. Testing, evaluation, pilots, internal-only use, and use for model training only will not qualify. Announcements of plans, intentions, or future deployment timelines will not qualify.
+
+Confirmation may come from an official OpenAI announcement or, absent one, from a consensus of credible reporting that conclusively documents that such a chip is being used to run inference for a publicly available OpenAI model in production. Reports that such a chip is being tested, deployed, or used by OpenAI, but that do not clearly document it is running inference in production for a publicly available OpenAI model, will not qualify.
+
+The resolution source for this market will be official information from OpenAI; however, a consensus of credible reporting may also be used.

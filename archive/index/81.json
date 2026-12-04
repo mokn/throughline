@@ -782,6 +782,7 @@
   "created_at": "2026-11-07T12:30:50.285054Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Lance Stroll achieve the fastest lap in Practice 1 at the 2026 F1 Abu Dhabi Grand Prix?",
   "revisions": 1,
   "sha256": "653c0b0baec6251879fafd5ad875ca2123bc843cab0a88def10416ccc7cc8f0f",
@@ -989,6 +990,15 @@
   "revisions": 1,
   "sha256": "64b0530d7f6eeca6feae06d18ecab60ffe75143263392437e0e70a1b64124c8c",
   "slug": "will-travis-konecny-record-50-goals-in-the-2026-27-regular-season"
+ },
+ "0x7fecf3c8ab007121b4b50de155d4a0f4b2430eb52fa52fc0313392b0b7344b81": {
+  "created_at": "2026-12-03T15:17:16.265052Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin quantum-resistant upgrade activated by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "51a0c2a1a6383b807b4a22509f56f12938a549cb96e4232d66ce6b5ea01f50f3",
+  "slug": "bitcoin-quantum-resistant-upgrade-activated-by-december-31-2027"
  },
  "0x8034f79a1497ac4bcd256c919b16ac299a223aa24456300496bb94e94d992d81": {
   "created_at": "2026-08-10T15:02:03.295859Z",
@@ -1862,6 +1872,7 @@
   "created_at": "2026-11-07T12:30:49.072963Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will George Russell achieve the fastest lap in Practice 1 at the 2026 F1 Abu Dhabi Grand Prix?",
   "revisions": 1,
   "sha256": "653c0b0baec6251879fafd5ad875ca2123bc843cab0a88def10416ccc7cc8f0f",

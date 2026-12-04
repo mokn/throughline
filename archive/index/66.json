@@ -513,6 +513,7 @@
   "created_at": "2026-10-06T15:28:44.039478Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Yemeni forces enter Sanaa by November 30?",
   "revisions": 1,
   "sha256": "7fc0f2fadb0e948f2297262ee494fb3a9cee47543155f741785710521dd76867",
@@ -1311,6 +1312,15 @@
   "revisions": 1,
   "sha256": "421153c0756436b90f40d44334b33bbf3bfca082c8daca6e92615a141501c972",
   "slug": "anduril-ipo-before-2027"
+ },
+ "0xb83bbc75987e66d6f7ef90fb7ba78bffc2e5064ae5107e58c769cc20839a6a66": {
+  "created_at": "2026-12-03T15:12:53.015941Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin BIP-360 activated by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "837a47fa9cf3bd75e3396afa8e16f1b7fa09eb12e7c5ef9d5a0fa25c22c5f1d1",
+  "slug": "bitcoin-bip-360-activated-by-june-30-2027"
  },
  "0xba6734d33c8f81a5a9ffd7fef0cefc609b00aa04bc3d7120954a0ed5d17ec266": {
   "created_at": "2026-09-18T08:46:18.219241Z",

@@ -156,6 +156,15 @@
   "sha256": "06163aaa56edf14ca69f811a15b656b6869c4aece9fa5b39eb77eb28bd572d28",
   "slug": "will-primmie-play-for-rex-regum-qeon-in-2027-1788364450495"
  },
+ "0x158b92cb642deba953e3e7e1d8c029e3b01e66d4e11b816f5f2da3f1b0228411": {
+  "created_at": "2026-12-03T15:12:52.998093Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin BIP-360 activated by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "766a812d8bac6edc215cab2dcd985571bbb8f80f4381aad0c38562dfb44e7b3f",
+  "slug": "bitcoin-bip-360-activated-by-march-31-2027"
+ },
  "0x15ada42aa3bcf890549fd39c19053b497c5c522d179d92b9315337574d506411": {
   "created_at": "2026-10-10T11:22:34.472297Z",
   "first_seen": "2026-11-28T15:31:03Z",
@@ -609,6 +618,7 @@
   "created_at": "2026-08-10T15:05:10.447166Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Democratic Party candidate win the 2026 MD-04 House election by 85%-90%?",
   "revisions": 1,
   "sha256": "1d543934235f136bc4bbdd6c705802529a9c0cba101119907a9bad78003c9144",

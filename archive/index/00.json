@@ -1,4 +1,13 @@
 {
+ "0x01011ba4b6ac43314312cb2021be849851000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:14:54.486014Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin puzzle #140 funds moved by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "b7264ed1b1860facd10ea68ead17d55e837a910a04cc4b6af46bca0fc13a2acc",
+  "slug": "bitcoin-puzzle-140-funds-moved-by-december-31-2028"
+ },
  "0x0101232854732fef2d88bf9cfc87714d55000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:02.116905Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -8,10 +17,20 @@
   "sha256": "81c61fda59e9895c86444ef189ac1978ac3fac497fc463daa29e826e51918a3e",
   "slug": "will-hyperliquid-reach-76-in-december-2026"
  },
+ "0x010147a0f34c1ea2fa5859978cdffe7f37000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:25:03.185159Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+  "revisions": 1,
+  "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
+  "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31"
+ },
  "0x0101599993874b3a60af35b62e13e4d845000000000000000000000000000000": {
   "created_at": "2026-12-01T15:00:26.571457Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Ethereum Volatility Index hit 70 by December 31?",
   "revisions": 1,
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
@@ -25,6 +44,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-fut-esports-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x0101b35f77112c572066a75218b6723f32000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:35:53.337409Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fran\u00e7ois Hollande announce a presidential run by February 28, 2027?",
+  "revisions": 1,
+  "sha256": "cbaf4b37f71c92af0d685daa73dfc4faa5525e7bffcd86ea1091c274cc809a60",
+  "slug": "will-francois-hollande-announce-a-presidential-run-by-february-28-2027"
  },
  "0x01033f6dceb219b5b7ff85d5ac2d2d8a25000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:41.261237Z",
@@ -116,6 +144,24 @@
   "sha256": "d41df451eca5e2379dd5f5a4ed4c8e6c9b47150a321d06d1241f94ea76c4559d",
   "slug": "okx-delists-wlfi-by-march-31-2027"
  },
+ "0x0105afc20ac5ef7058c233bacd955248de000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:10.470106Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Meta Platforms, Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-meta-platforms-incpt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x0105e6fcba932ebd4154950369719d4db1000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:28.217545Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BN254 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "b9dc3b19a879582a8efb54538ebd2906a945501c043099a73be51e926e0a3c1b",
+  "slug": "bn254-broken-by-december-31-2027"
+ },
  "0x01064e6efa2a91349eed227aff53596e9f000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:27.51341Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -179,6 +225,24 @@
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1100-in-december-2026"
  },
+ "0x01091d0a50f3011638fe5dac053861717e000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:42.422574Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by April 30, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-april-30-2027"
+ },
+ "0x0109d0d7c817df2d59d29082bedeed2216000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:07.544446Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will secp256k1 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "30837fce94f4d26a3c5cebe49d7a0e3d601128478779dea7d5011269d9af729b",
+  "slug": "secp256k1-broken-by-june-30-2027"
+ },
  "0x0109f3b8f90dff8c90515421cb45cad407000000000000000000000000000000": {
   "created_at": "2026-12-01T19:34:33.803985Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -187,6 +251,15 @@
   "revisions": 1,
   "sha256": "784bbedc03ec294225c425c0b37e36c3e9dc7c0a4fed919e84e3b235cf1b8442",
   "slug": "will-artificial-score-at-least-84-on-the-rotten-tomatoes-tomatometer-20270111"
+ },
+ "0x010a2bae9b0dd1c226f20acc45128928b0000000000000000000000000000000": {
+  "created_at": "2026-12-04T00:56:14.804824Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Virginia enacts data center moratorium before 2028?",
+  "revisions": 1,
+  "sha256": "fee0e7706778a53dd833b0921269e31bce21a788249addaa345c0bdc85e5a8a6",
+  "slug": "virginia-enacts-data-center-moratorium-before-2028"
  },
  "0x010a39656d7b7dbf8aed93267348e1e398000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:01.181011Z",
@@ -205,6 +278,24 @@
   "revisions": 1,
   "sha256": "6a4607db2a8ac3017686f48307ec5a9f975103fe888cdd6518cfa451ad8c081e",
   "slug": "israel-military-action-against-lebanon-on-december-30"
+ },
+ "0x010b053fb5cef5590311b3d444ab3a36ca000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:08.395475Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Alphabet Inc. (Google) deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-alphabet-incpt-google-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x010b1b83cef71090343306475972edcc5c000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:46.066679Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by July 31, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-july-31-2027"
  },
  "0x010b1f49b146183f38399eba5e18d9ca19000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:54.575816Z",
@@ -251,6 +342,15 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-health-ministry-in-the-next-spanish-government"
  },
+ "0x010c4f74883b71ab026a1cda1574719e1a000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:16:50.859925Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "BIP-360 merged into Bitcoin Core by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "276c6bde1dd223c4d747a97310cb80d0997fafdf4b598b3dd29199075838799c",
+  "slug": "bip-360-merged-into-bitcoin-core-by-june-30-2027"
+ },
  "0x010c97b1c27d588e94b48c4854bdd0d20b000000000000000000000000000000": {
   "created_at": "2026-12-01T19:34:32.948057Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -259,6 +359,15 @@
   "revisions": 1,
   "sha256": "784bbedc03ec294225c425c0b37e36c3e9dc7c0a4fed919e84e3b235cf1b8442",
   "slug": "will-artificial-score-at-least-82-on-the-rotten-tomatoes-tomatometer-20270111"
+ },
+ "0x010d096a18f22f08478fd91f799feff52c000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:32:48.405015Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "SHA-256 collision released by December 31, 2030?",
+  "revisions": 1,
+  "sha256": "c4e147d3f55defe77b25dfe9a9031ae2eea403c49e82844c077f2488762be66c",
+  "slug": "sha-256-collision-released-by-december-31-2030"
  },
  "0x010e8ba873af78fdb35295c2ff94649536000000000000000000000000000000": {
   "created_at": "2026-12-01T19:34:36.327076Z",
@@ -314,6 +423,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-nemiga-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x01122b1848d27e5c5931a76e70d8f0878b000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:51.435177Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-384 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "557b17ebc4ec977dd4960cca00f33c580f9eb8ad33c62b38ae3027e2757f8a87",
+  "slug": "p-384-broken-by-december-31-2027"
+ },
  "0x011255e0c77e6de62a47f39c39e0d9e70a000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:33.063207Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -322,6 +440,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-betboom-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01125e2cf87f89f1a1cef18b52e85306c1000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:00.898251Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve25519 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
+  "slug": "curve25519-broken-by-december-31-2027"
  },
  "0x0113061b4b1925416a97de43c92b0ff978000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:08.641377Z",
@@ -395,6 +522,15 @@
   "revisions": 1,
   "sha256": "7b358ca976d9928b9810fe333283460e55dee6be2c583c03666d1c398117f6cf",
   "slug": "will-the-amendment-of-19-june-2026-to-the-nuclear-energy-act-nea-be-approved-in-switzerlands-february-28-2027-popular-vote"
+ },
+ "0x011688ff8e01f1b684f09632311a40a765000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:54.152633Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as Microsoft's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-microsofts-by-march-31"
  },
  "0x0118c306ef6c123ea5eaa413af7a7e22b3000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:32.523346Z",
@@ -495,6 +631,24 @@
   "sha256": "f6f709191a6bbc258054d25ed2816ad6891bbbb7b991e1f29360dfa8713dbd66",
   "slug": "will-bitcoin-reach-82pt5k-in-december-2026"
  },
+ "0x011d1529dbfc583ad58edf1cca7a189bd1000000000000000000000000000000": {
+  "created_at": "2026-12-04T00:56:09.086543Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will MiniMax be added to the Entity List before 2028?",
+  "revisions": 1,
+  "sha256": "f854f30257cdcda70c3d72ae3305b3acd2a6f9375a9fc71fb35691185e43cbbd",
+  "slug": "will-minimax-be-added-to-the-entity-list-before-2028"
+ },
+ "0x011d83e2393a0cdd955066ddd913deec8d000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:06.726538Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Apple Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-apple-incpt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
  "0x011d89ab5a1a5abb864c615e3e66ab64d6000000000000000000000000000000": {
   "created_at": "2026-12-02T03:29:12.408883Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -504,6 +658,15 @@
   "sha256": "f5541ccf32d7263fb480cb42bb0f485c2b53f0b51c55d93c88d709e52c3908b2",
   "slug": "us-x-cuba-diplomatic-meeting-by-december-31-2026"
  },
+ "0x011dee654024f612ba7756f9abed6bb3e2000000000000000000000000000000": {
+  "created_at": "2026-12-04T00:56:07.801458Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Moonshot AI be added to the Entity List before 2028?",
+  "revisions": 1,
+  "sha256": "f854f30257cdcda70c3d72ae3305b3acd2a6f9375a9fc71fb35691185e43cbbd",
+  "slug": "will-moonshot-ai-be-added-to-the-entity-list-before-2028"
+ },
  "0x011efe549eeb9debb3d5809a11a7e16c51000000000000000000000000000000": {
   "created_at": "2026-12-01T22:54:45.672362Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -512,6 +675,15 @@
   "revisions": 1,
   "sha256": "e384be2d1ef0c525d391b8fe881e070797a1449ec1546884629c920d8830e76a",
   "slug": "will-zelenskyy-speak-to-putin-by-january-31-2027"
+ },
+ "0x011f2aa6b607358d7b81d7d19add7cc516000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:21.681997Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-256 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "ad03a9b2c530a1a63bcf419461519c951e3eed787ed68812cc634a425117c769",
+  "slug": "p-256-broken-by-june-30-2027"
  },
  "0x011fe8f059f6be36ef13e427b23f9ffa4d000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:33.282082Z",
@@ -558,6 +730,24 @@
   "sha256": "81c61fda59e9895c86444ef189ac1978ac3fac497fc463daa29e826e51918a3e",
   "slug": "will-hyperliquid-reach-80-in-december-2026"
  },
+ "0x01224b26c8367e59d9141ed2df333d3806000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:35.987296Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fabien Roussel receive more than 2.28% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-fabien-roussel-beats-2022-vote-share"
+ },
+ "0x0122fec45fd3c0d2bd4153761aef11f2cc000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:05.790635Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve448 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "348d3be4ea997d580965af52f31c5164cfc0cb685ab3126b75606b6e63805649",
+  "slug": "curve448-broken-by-december-31-2027"
+ },
  "0x01230c6985b732df3b2a05c6249d4cf571000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:22.65312Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -566,6 +756,15 @@
   "revisions": 1,
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-18-in-december-2026"
+ },
+ "0x0123e20026d476934a283ab29134adda04000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:16:51.495307Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "BIP-360 merged into Bitcoin Core by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "276c6bde1dd223c4d747a97310cb80d0997fafdf4b598b3dd29199075838799c",
+  "slug": "bip-360-merged-into-bitcoin-core-by-december-31-2027"
  },
  "0x01248108c6a7dfbff691f2031bf2615ba1000000000000000000000000000000": {
   "created_at": "2026-12-02T17:16:33.274958Z",
@@ -589,6 +788,7 @@
   "created_at": "2026-12-01T15:00:24.30487Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Ethereum Volatility Index hit 90 by December 31?",
   "revisions": 1,
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
@@ -612,6 +812,15 @@
   "sha256": "d05adb8979d099b3067000ab8e3d64a00b15d8a0a7d320f4789102a991286a61",
   "slug": "will-donald-trump-publicly-insult-someone-on-december-31-2026"
  },
+ "0x01274c5b86ea4d9fb240260b83b3540681000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:04.854192Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve448 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "348d3be4ea997d580965af52f31c5164cfc0cb685ab3126b75606b6e63805649",
+  "slug": "curve448-broken-by-june-30-2027"
+ },
  "0x0127841fcaa08463971e687ef6dec194ef000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:41.818566Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -634,6 +843,7 @@
   "created_at": "2026-12-01T07:23:03.696488Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Hyperliquid dip to $60 in December?",
   "revisions": 1,
   "sha256": "8bd6c9257bd953f800bcdf56c9ae54cceb5f63764dba34003ef148374174c528",
@@ -647,6 +857,15 @@
   "revisions": 1,
   "sha256": "8ce6e4a9adad3d8fe0b31f289d32cf8b81956a0a903f29241e23d6a8a4d98e06",
   "slug": "will-xrp-reach-1pt8-in-december-2026"
+ },
+ "0x0127f1aea6a7fbdddbd2baf1aa6713aadf000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:13.855644Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Visa Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-visa-incpt-deploy-post-quantum-signatures-by-december-31-2027"
  },
  "0x0128bab789476a5399066e954edbbbb54a000000000000000000000000000000": {
   "created_at": "2026-12-01T21:40:35.58486Z",
@@ -724,6 +943,7 @@
   "created_at": "2026-12-01T14:59:46.034223Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Bitcoin Volatility Index hit 55 by December 31?",
   "revisions": 1,
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
@@ -764,6 +984,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-mouz-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:51.999837Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as OpenAI's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-openais-by-march-31"
  },
  "0x01304d2c770a094a7d3b238ec0a222302b000000000000000000000000000000": {
   "created_at": "2026-12-02T03:28:52.104812Z",
@@ -811,6 +1040,15 @@
   "sha256": "0bc1aed3bee1a5894068674ae2333c5a5ae55b18e5836d8ce02f0a4b1291f08e",
   "slug": "will-ethena-reach-0pt2-in-december-2026"
  },
+ "0x0133a26d659ce70c74b217268bde33bd70000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:51:00.87258Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning details published by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "e3194eb31251bab2eb748075d312498fe7fd61404e2334426b6c3fab5b104e1a",
+  "slug": "cloudflare-warning-details-published-by-march-31-2027"
+ },
  "0x0133a6ad7a45f8aba9ad59aa3af21b598e000000000000000000000000000000": {
   "created_at": "2026-12-02T13:23:12.814536Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -837,6 +1075,15 @@
   "revisions": 1,
   "sha256": "9473dfc535811b1b411edb701b8db3676a4e7f557fbe54b8b350d3c44a2c7421",
   "slug": "next-new-zealand-government-formed-by-march-31-2027"
+ },
+ "0x013506abac98ad5bd58f3d74ed619a9282000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:25:05.966536Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning revealed as an implementation flaw by March 31?",
+  "revisions": 1,
+  "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
+  "slug": "cloudflare-warning-revealed-as-an-implementation-flaw-by-march-31"
  },
  "0x013541fdf1dd8aaa8743792590586d23cf000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:59.773236Z",
@@ -874,6 +1121,15 @@
   "sha256": "e6e09beda37c4d3cc7b34469ebebd566b5b38027485b8d108f7fe067da463c5a",
   "slug": "will-world-liberty-financial-dip-to-0pt010-by-december-31-2026"
  },
+ "0x01385dde06f89330d5beea828cdef58125000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:12.091679Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will OpenAI Group PBC deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-openai-group-pbc-deploy-post-quantum-signatures-by-december-31-2027"
+ },
  "0x01392b7937653d8675896aa3e21c063981000000000000000000000000000000": {
   "created_at": "2026-12-01T21:40:28.940658Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -892,6 +1148,24 @@
   "sha256": "28a2cdb1a22d2f4fae0f75cb98bf801b9d86a88917b9d6501e0c1a44c545e36e",
   "slug": "will-hyperliquid-reach-72-in-december-2026-from-december-1"
  },
+ "0x0139eb0d60ef9bcdcc580db21d834fd2b5000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:56:24.294789Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Congress holds AI or quantum encryption hearing by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "b333176a88685b4d29b0417536088620e69a4443142a45970bb0e6b9e3845719",
+  "slug": "congress-holds-ai-or-quantum-encryption-hearing-by-january-31-2027"
+ },
+ "0x013a1bfa2ae58f0b30bf80f1653fabc4d5000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:45.387149Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by July 12, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-july-12-2027"
+ },
  "0x013a7ab74fc294b3d67fcf318e2d1f1b6d000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:43.682369Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -900,6 +1174,15 @@
   "revisions": 1,
   "sha256": "300b2405c7806973bf76c67bfa3c251997a2236a3cd4ec02937a8db852c6af73",
   "slug": "will-blackpink-release-a-song-before-2028"
+ },
+ "0x013b48897abdf6bac4e9458c26a130afb7000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:10.810926Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will a Brainpool curve be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "b92805ddca8ee975e77bdde1120cacce702180dd9329b6a95121ddc5f2294f36",
+  "slug": "brainpool-curve-broken-by-december-31-2028"
  },
  "0x013b5a466186f04d655c9e712cde41c01c000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:08.715169Z",
@@ -964,6 +1247,15 @@
   "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
   "slug": "will-donald-trump-publicly-praise-xi-jinping-by-december-31-2026"
  },
+ "0x013e5159d59c61b0fdbbc92034f0d74d1d000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:50.791377Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-384 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "557b17ebc4ec977dd4960cca00f33c580f9eb8ad33c62b38ae3027e2757f8a87",
+  "slug": "p-384-broken-by-june-30-2027"
+ },
  "0x013ed41dc53c45087b6f6bb7a4f0dad9b5000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:30.0908Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -1000,6 +1292,15 @@
   "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
   "slug": "will-donald-trump-publicly-insult-vladimir-putin-by-december-31-2026"
  },
+ "0x0141461170d6ccdf1693f87ce864a2fa68000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:40.280667Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by March 24, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-march-24-2027"
+ },
  "0x01415f177a786fa820888086f521da8d39000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:03.389402Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1018,6 +1319,15 @@
   "sha256": "f6f709191a6bbc258054d25ed2816ad6891bbbb7b991e1f29360dfa8713dbd66",
   "slug": "will-bitcoin-reach-67pt5k-in-december-2026"
  },
+ "0x014245884584263564cfab15753f08b705000000000000000000000000000000": {
+  "created_at": "2026-12-04T13:25:42.961538Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will December 2026 be the highest-grossing December ever at the domestic box office?",
+  "revisions": 1,
+  "sha256": "aed3a0e72448b303d5623ba6886fe76aee76a534599ae5856e301f863d44e3a7",
+  "slug": "will-december-2026-be-the-highest-grossing-december-ever-at-the-domestic-box-office"
+ },
  "0x01430a09bd308d95a23a7407e203538477000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:30.994388Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1026,6 +1336,15 @@
   "revisions": 1,
   "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
   "slug": "will-donald-trump-publicly-praise-elon-musk-by-december-31-2026"
+ },
+ "0x0143d60cd9e6ce6c8e8b68b37318fee903000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:25:05.273779Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning revealed as a quantum computing advance by March 31?",
+  "revisions": 1,
+  "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
+  "slug": "cloudflare-warning-revealed-as-a-quantum-computing-advance-by-march-31"
  },
  "0x0145be1fef50fbc2708a367f788684c2f3000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:02.70092Z",
@@ -1040,10 +1359,20 @@
   "created_at": "2026-12-01T14:59:43.501583Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Bitcoin Volatility Index hit 80 by December 31?",
   "revisions": 1,
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
   "slug": "will-the-bitcoin-volatility-index-hit-80-by-december-31-2026"
+ },
+ "0x014831ef756f16816595d68fb40c63fcde000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:58:59.204509Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will AES be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "2ace6c48893d81b7cd8c54208289394fce20476d357b1f6e94912393be6a2ca7",
+  "slug": "aes-broken-by-december-31-2027"
  },
  "0x014854393e96f43710103bdfaad0a7f5f1000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:56.642371Z",
@@ -1053,6 +1382,15 @@
   "revisions": 1,
   "sha256": "5f7eb11a382748524eadcecaefa24b65d502cbd79360b01a5a4bfe5fba057627",
   "slug": "will-erc-be-in-the-next-spanish-government"
+ },
+ "0x01485c2ae3e60cf07d85032090bc1c25d8000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:43.490885Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by May 31, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-may-31-2027"
  },
  "0x0148a54070ad6e08136f39cf0301d21093000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:07.993972Z",
@@ -1127,6 +1465,15 @@
   "sha256": "6ac086d23f94589ff5f7a20217a913e28721e5bb8a4e6bbafe3cdda67936d721",
   "slug": "polynomial-time-classical-factoring-algorithm-found-by-march-31-2027"
  },
+ "0x014a1d5ce3d5ec6e0d16baf8e898b51730000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:15.206223Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will JPMorgan Chase & Co. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-jpmorgan-chase-copt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
  "0x014ab340c2ab7f3fb469147ca424a11f49000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:08.247084Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1135,6 +1482,15 @@
   "revisions": 1,
   "sha256": "0bc1aed3bee1a5894068674ae2333c5a5ae55b18e5836d8ce02f0a4b1291f08e",
   "slug": "will-ethena-reach-0pt32-in-december-2026"
+ },
+ "0x014afe9e6b4ed3e65bd105f8b3db569132000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:15.787837Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Telegram Messenger Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-telegram-messenger-incpt-deploy-post-quantum-signatures-by-december-31-2027"
  },
  "0x014b2ef284e7b66978d8026a57f0f33ee6000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:23.317893Z",
@@ -1162,6 +1518,15 @@
   "revisions": 1,
   "sha256": "12176e9b830fc14b68ba85e4106c607fae9b39c62681a6a41ae195fcdcaaea76",
   "slug": "tanker-or-bulk-carrier-struck-in-the-black-sea-by-december-31-2026"
+ },
+ "0x014ca9be54b0e91a9057ef95ef2dc05918000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:01.835375Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve25519 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
+  "slug": "curve25519-broken-by-december-31-2028"
  },
  "0x014cdadd2448e079723efe2e45659502e6000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:10.423589Z",
@@ -1253,6 +1618,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-rihanna-release-an-album-before-2028"
  },
+ "0x015222bd7e7788d77387a77cfe8ec2a207000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:50:54.138731Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "GitHub supports post-quantum SSH keys by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "115d5203e8dd17a4ba81f06ac2aa82127e97e50f67668cd38f2948e6de855c1f",
+  "slug": "github-supports-post-quantum-ssh-keys-by-march-31-2027"
+ },
  "0x01522eebad85344f188b861a1ff8631e3b000000000000000000000000000000": {
   "created_at": "2026-12-01T23:51:10.400284Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1284,6 +1658,7 @@
   "created_at": "2026-12-02T01:43:07.857968Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Donald Trump publicly insult Elizabeth Warren by December 31, 2026?",
   "revisions": 1,
   "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
@@ -1325,6 +1700,15 @@
   "sha256": "0c34b884ba0ed1732bde254d208b8d88fee39b35783c32e28a78c2554445aa16",
   "slug": "will-coreweave-default-before-2028-1"
  },
+ "0x01545d408cfe1270b885208346a0897671000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:51.164478Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BLS12-381 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "8124569ca41733dbfc7477722221a207235ec8e482146bf470107a8abfcbcf19",
+  "slug": "bls12-381-broken-by-june-30-2027"
+ },
  "0x0155b8ec8a53493cd25b49fa01304e668a000000000000000000000000000000": {
   "created_at": "2026-12-01T21:12:36.768371Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1333,6 +1717,24 @@
   "revisions": 1,
   "sha256": "9660a38817cb48cc6852b4353d23273a4913cadfceb1d9b5afb7e066b633aed8",
   "slug": "will-vox-leave-the-spanish-government-by-december-31-2027"
+ },
+ "0x015610a02da59b1a61ede32e156eed5492000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:52.199374Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BLS12-381 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "8124569ca41733dbfc7477722221a207235ec8e482146bf470107a8abfcbcf19",
+  "slug": "bls12-381-broken-by-december-31-2027"
+ },
+ "0x01564b8ad5b0e16d817fb317f8321af28d000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:58:59.699689Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will AES be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "2ace6c48893d81b7cd8c54208289394fce20476d357b1f6e94912393be6a2ca7",
+  "slug": "aes-broken-by-december-31-2028"
  },
  "0x0156b36fa56fd2559f66286b70b0b10a73000000000000000000000000000000": {
   "created_at": "2026-12-02T00:14:23.420046Z",
@@ -1397,6 +1799,15 @@
   "sha256": "7bb22eadb4f5562fad2912b2069a79bb373d58b4e8d1f108ac641c7cbfde2f51",
   "slug": "will-iran-target-jordan-by-january-31-2027-20261201"
  },
+ "0x0158e97e365bd89f8262fe394cdb1f734f000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:09.197271Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will secp256k1 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "30837fce94f4d26a3c5cebe49d7a0e3d601128478779dea7d5011269d9af729b",
+  "slug": "secp256k1-broken-by-december-31-2028"
+ },
  "0x01593738a194b3cf43da709abe556738b9000000000000000000000000000000": {
   "created_at": "2026-12-02T03:43:26.770503Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -1405,6 +1816,24 @@
   "revisions": 1,
   "sha256": "0484528d481fc48436d424fcc4e0f2ad83ab7c2700c82ec50dabcc8cd83977fd",
   "slug": "us-iran-nuclear-deal-by-december-31-2027"
+ },
+ "0x0159cb0796ac26165de23604034e0f0604000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:44:47.217499Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as classical by March 31?",
+  "revisions": 1,
+  "sha256": "7e35ed5ff51a0286ed02a33b5f40269e8f8972ad1b09a8702bed3cd1ca0c3876",
+  "slug": "cloudflare-warning-finding-revealed-as-classical-by-march-31"
+ },
+ "0x0159cd724d4ba3fa394f9460445afc22e1000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:27.466947Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BN254 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "b9dc3b19a879582a8efb54538ebd2906a945501c043099a73be51e926e0a3c1b",
+  "slug": "bn254-broken-by-june-30-2027"
  },
  "0x015a2a611b3acb79b1f7ea3e5c52330dbd000000000000000000000000000000": {
   "created_at": "2026-12-03T01:37:20.765775Z",
@@ -1451,6 +1880,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-justin-timberlake-release-an-album-before-2028"
  },
+ "0x015d237ecd195747696e5be64fbf72316f000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:50:55.461472Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "GitHub supports post-quantum SSH keys by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "115d5203e8dd17a4ba81f06ac2aa82127e97e50f67668cd38f2948e6de855c1f",
+  "slug": "github-supports-post-quantum-ssh-keys-by-december-31-2027"
+ },
  "0x015dcb3ff322700899de7da6520ff414c3000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:30.626779Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -1459,6 +1897,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-zach-bryan-release-an-album-before-2028"
+ },
+ "0x015e19dfd57bed0b3b6bfedcd1dd3bcde6000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:35:51.895965Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fran\u00e7ois Hollande announce a presidential run by January 15, 2027?",
+  "revisions": 1,
+  "sha256": "cbaf4b37f71c92af0d685daa73dfc4faa5525e7bffcd86ea1091c274cc809a60",
+  "slug": "will-francois-hollande-announce-a-presidential-run-by-january-15-2027"
  },
  "0x015e33e6a24c9574464bb00db66f738a46000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:54.046749Z",
@@ -1513,6 +1960,15 @@
   "revisions": 1,
   "sha256": "5f7eb11a382748524eadcecaefa24b65d502cbd79360b01a5a4bfe5fba057627",
   "slug": "will-adelante-andalucia-be-in-the-next-spanish-government"
+ },
+ "0x0161158f720ace6acc62eb5a1389457a51000000000000000000000000000000": {
+  "created_at": "2026-12-04T13:26:37.349886Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Trump meets with Putin by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "6fc01c4a7dde94a3996f729e240ca98c45277f44cbe087ac9590516f2a49655b",
+  "slug": "trump-meets-with-putin-by-june-30-2027"
  },
  "0x0161b3d119dabf711fae79df5ae4f7e381000000000000000000000000000000": {
   "created_at": "2026-12-01T19:34:35.335325Z",
@@ -1585,6 +2041,15 @@
   "revisions": 1,
   "sha256": "2bb73a62bb96cb450ac3ba6206ffef16752065d7334535e0499482dfb8727e3e",
   "slug": "chatgpt-outage-by-december-31-2026-20261201"
+ },
+ "0x0166e3b47b9ab771efd5255f8218ead465000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:55:44.792535Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will more than 600 games be played in the 2027 MLB regular season?",
+  "revisions": 1,
+  "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
+  "slug": "will-more-than-600-games-be-played-in-the-2027-mlb-regular-season"
  },
  "0x016847a20d8378b809d6de803d480c58b2000000000000000000000000000000": {
   "created_at": "2026-12-02T17:00:31.515075Z",
@@ -1685,6 +2150,15 @@
   "sha256": "589015f2ee66d17741f3cb97e501a93369c6b3822ddeb4097c9b2a5a08c42306",
   "slug": "will-applied-digital-default-before-2028-1"
  },
+ "0x016d45bc5539ea7e5edfccff671434c70e000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:10.972951Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Cloudflare, Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-cloudflare-incpt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
  "0x016d7b2915d2a92ba8ddacf07dbc390ef6000000000000000000000000000000": {
   "created_at": "2026-12-02T00:07:30.003895Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1693,6 +2167,24 @@
   "revisions": 1,
   "sha256": "f6119a48d27588090738b7696c642afff6f63963c29d12a25b9fe3df9645ce68",
   "slug": "will-the-houthis-successfully-target-shipping-by-january-31-2027"
+ },
+ "0x016e61a87f6ebed83f6b41ce3f2b4f5a40000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:12.608049Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Anthropic PBC deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-anthropic-pbc-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x016e68fb7f8b8a5b05782150fa8a31738a000000000000000000000000000000": {
+  "created_at": "2026-12-04T00:56:05.64991Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will DeepSeek be added to the Entity List before 2028?",
+  "revisions": 1,
+  "sha256": "f854f30257cdcda70c3d72ae3305b3acd2a6f9375a9fc71fb35691185e43cbbd",
+  "slug": "will-deepseek-be-added-to-the-entity-list-before-2028"
  },
  "0x016ec8213a0b152fceb96e3f4324c39ee6000000000000000000000000000000": {
   "created_at": "2026-12-02T13:24:30.647401Z",
@@ -1757,6 +2249,15 @@
   "sha256": "f5541ccf32d7263fb480cb42bb0f485c2b53f0b51c55d93c88d709e52c3908b2",
   "slug": "us-x-cuba-diplomatic-meeting-by-january-31-2027"
  },
+ "0x0172b2b362e8ac7f4a4dc68ab7fb52d0e9000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:09.113376Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Microsoft Corporation deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-microsoft-corporation-deploy-post-quantum-signatures-by-december-31-2027"
+ },
  "0x017390e791544f4c80952bd0a977267c0e000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:35.996298Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1774,6 +2275,15 @@
   "revisions": 1,
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-defence-ministry-in-the-next-spanish-government"
+ },
+ "0x01750327bc846fad7504d19f4a23b7e761000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:51:01.515432Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning details published by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "e3194eb31251bab2eb748075d312498fe7fd61404e2334426b6c3fab5b104e1a",
+  "slug": "cloudflare-warning-details-published-by-june-30-2027"
  },
  "0x0175363450873f7eae3fa6edd5fe44058a000000000000000000000000000000": {
   "created_at": "2026-12-01T22:37:34.43911Z",
@@ -1820,6 +2330,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-coldplay-release-an-album-before-2028"
  },
+ "0x01784f071ee1d89c90ef4c7d20b56aad6f000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:14:53.904844Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin puzzle #140 funds moved by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "b7264ed1b1860facd10ea68ead17d55e837a910a04cc4b6af46bca0fc13a2acc",
+  "slug": "bitcoin-puzzle-140-funds-moved-by-december-31-2027"
+ },
  "0x01789356eeefdbaf9a5b70201338652747000000000000000000000000000000": {
   "created_at": "2026-12-01T22:49:06.099964Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1864,6 +2383,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-ariana-grande-release-an-album-before-2028"
+ },
+ "0x0179f78304955b1441e1634f4cd9ccad9a000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:44:47.84987Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as quantum by March 31?",
+  "revisions": 1,
+  "sha256": "7e35ed5ff51a0286ed02a33b5f40269e8f8972ad1b09a8702bed3cd1ca0c3876",
+  "slug": "cloudflare-warning-finding-revealed-as-quantum-by-march-31"
  },
  "0x017b5bb6db4ca40ea7b76cb75f0d8a9cc5000000000000000000000000000000": {
   "created_at": "2026-12-01T21:03:15.329159Z",
@@ -1910,6 +2438,15 @@
   "sha256": "e6e09beda37c4d3cc7b34469ebebd566b5b38027485b8d108f7fe067da463c5a",
   "slug": "will-world-liberty-financial-dip-to-0pt008-by-december-31-2026"
  },
+ "0x017d898f3553a5a073feaa1d005d24ac64000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:53.570757Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as Meta's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-metas-by-march-31"
+ },
  "0x017e5a03324e84a40c9fcc025d6f482a2a000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:17.385452Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1918,6 +2455,15 @@
   "revisions": 1,
   "sha256": "15106aec3169977ddc1b290789b80a2ec140af48a4c23c622b90bda373e811c3",
   "slug": "will-bnb-reach-800-in-december-2026"
+ },
+ "0x017e9b8df6b7f765cb593d7b8ef1dde246000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:15.567516Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ChaCha20 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "f563d41f39dde057c8e636dc39bdd5533dad4cafa0d87af10aadc0545b3cc1c2",
+  "slug": "chacha20-broken-by-december-31-2027"
  },
  "0x017ebcd63d1e3ed62d8a61805e89af0fc9000000000000000000000000000000": {
   "created_at": "2026-12-02T13:29:20.105517Z",
@@ -1928,6 +2474,15 @@
   "sha256": "bdb311095d4ed6d62a104e610b63f58aa8dbc24328314bb2b6783302504e0117",
   "slug": "sydney-sweeney-confirmed-converted-to-judaism-before-2028"
  },
+ "0x017f1626f9c4bc5c1be3eae55e5e688d12000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:12:47.441053Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the SM2 curve be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "0bf00e494b50ac472d186651600f3297e08831e25a810b972c56464ea6044106",
+  "slug": "sm2-curve-broken-by-december-31-2027"
+ },
  "0x017f936c416dddfaab246e3f62f0ce582e000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:09.609474Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1936,6 +2491,24 @@
   "revisions": 1,
   "sha256": "0bc1aed3bee1a5894068674ae2333c5a5ae55b18e5836d8ce02f0a4b1291f08e",
   "slug": "will-ethena-reach-0pt16-in-december-2026"
+ },
+ "0x0180202bf1f92cfa9dc88c6e4300dfe199000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:25.48561Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will HQC be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "50b456ed16c40c8b9fee7fec6acf1e83ac3d8117c49b6be03636cae13bb009d8",
+  "slug": "hqc-broken-by-june-30-2027"
+ },
+ "0x01803a3bd7b1bb2ece48c4b8bf1b667310000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:25:04.580876Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning revealed as a post-quantum cryptography weakness by March 31?",
+  "revisions": 1,
+  "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
+  "slug": "cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31"
  },
  "0x0180507c283a0ed03eb3631c2f10e866c9000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:54.69922Z",
@@ -2009,6 +2582,15 @@
   "sha256": "729069f57a2dd0e9dad69cbf8794c9359f945859bce26a21aea062b51cbb1f6c",
   "slug": "kim-jong-un-visits-china-by-december-31-2026"
  },
+ "0x018392a15fa4d7e5475ce8b5e76ea41a73000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:23.194755Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ML-KEM be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "932522083ae50917b70581f0499105ad1b7ac6a9ee396361ecd10cabfb2711f3",
+  "slug": "ml-kem-broken-by-december-31-2028"
+ },
  "0x018438b96aa5360f42dc912a6f7754ecc7000000000000000000000000000000": {
   "created_at": "2026-12-01T21:29:47.421537Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2026,6 +2608,24 @@
   "revisions": 1,
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-freeport-mcmoran-incpt-by-december-31-2027"
+ },
+ "0x018488d8d5cef0b343127513c1cabeb34a000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:09.805679Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Amazon.com, Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-amazonptcom-incpt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x0184917ea2a9fbbf8bb751686efe718308000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:04.813625Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Pallas or Vesta be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "fe3d565c5e0c2a4977b58bbc2a2780ddfca2cea6d53f100f10065a97c586e14d",
+  "slug": "pallas-or-vesta-broken-by-december-31-2028"
  },
  "0x01851904d639922344050f8464a360a376000000000000000000000000000000": {
   "created_at": "2026-12-02T00:05:08.272291Z",
@@ -2063,6 +2663,15 @@
   "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
   "slug": "will-donald-trump-publicly-praise-zohran-mamdani-by-december-31-2026"
  },
+ "0x0185f5fc2c8bd913505d7eb96a120f46f9000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:25:03.930731Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning revealed as an RSA weakness by March 31?",
+  "revisions": 1,
+  "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
+  "slug": "cloudflare-warning-revealed-as-an-rsa-weakness-by-march-31"
+ },
  "0x0186b2ddedf32b5a31c70b7c29b7d9f1cf000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:45.662274Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2076,6 +2685,7 @@
   "created_at": "2026-12-01T15:00:25.954912Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Ethereum Volatility Index hit 75 by December 31?",
   "revisions": 1,
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
@@ -2099,6 +2709,24 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-future-release-an-album-before-2028"
  },
+ "0x0188872b293b3bce648c008aa30a352ae3000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:22:49.770358Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "New Serbian government sworn in by January 15, 2027?",
+  "revisions": 1,
+  "sha256": "c1ccb8d28df2c8a2f15715eb7772217180bb3b11b00a08f9330308cdb6b9f8ab",
+  "slug": "new-serbian-government-sworn-in-by-january-15-2027"
+ },
+ "0x0188f63ee33bdac3c115f5ab4e9b6c7a9f000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:53:23.197019Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the NSA move up post-quantum deadlines by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "c72c1cdc6d073cbc503124763fe443a57e78946efd5e7bc4caecfecea831c22b",
+  "slug": "will-the-nsa-move-up-post-quantum-deadlines-by-june-30-2027"
+ },
  "0x01890eeb61d5ba3921041cc1fc7d9fbe8d000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:00.517051Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2116,6 +2744,15 @@
   "revisions": 1,
   "sha256": "300b2405c7806973bf76c67bfa3c251997a2236a3cd4ec02937a8db852c6af73",
   "slug": "will-newjeans-release-a-song-before-2028"
+ },
+ "0x018a6b2deb82b8e5344d4bc77180980f90000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:53:24.208876Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the White House move up post-quantum deadlines by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "c72c1cdc6d073cbc503124763fe443a57e78946efd5e7bc4caecfecea831c22b",
+  "slug": "will-the-white-house-move-up-post-quantum-deadlines-by-june-30-2027"
  },
  "0x018a98c0e2535dabe8a48e4d7ef4ab2b78000000000000000000000000000000": {
   "created_at": "2026-12-02T14:43:32.018793Z",
@@ -2175,6 +2812,7 @@
   "created_at": "2026-12-01T14:59:45.38699Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Bitcoin Volatility Index hit 60 by December 31?",
   "revisions": 1,
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
@@ -2220,6 +2858,7 @@
   "created_at": "2026-12-01T14:59:44.766166Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Bitcoin Volatility Index hit 65 by December 31?",
   "revisions": 1,
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
@@ -2233,6 +2872,15 @@
   "revisions": 1,
   "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
   "slug": "will-donald-trump-publicly-insult-tucker-carlson-by-december-31-2026"
+ },
+ "0x01903efdc16e1247ac7ea8021b658d4c8e000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:16:52.088277Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "BIP-360 merged into Bitcoin Core by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "276c6bde1dd223c4d747a97310cb80d0997fafdf4b598b3dd29199075838799c",
+  "slug": "bip-360-merged-into-bitcoin-core-by-december-31-2028"
  },
  "0x0191d040db75b4fe511f2ccddbd8e6723e000000000000000000000000000000": {
   "created_at": "2026-12-01T21:12:22.304052Z",
@@ -2256,6 +2904,7 @@
   "created_at": "2026-12-01T14:59:44.07576Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Bitcoin Volatility Index hit 70 by December 31?",
   "revisions": 1,
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
@@ -2279,6 +2928,24 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-j-cole-release-an-album-before-2028"
  },
+ "0x0192e347f1af6d283382d0e8c20f6c0c7d000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:14.471777Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mastercard Incorporated deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-mastercard-incorporated-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x0192fe16490c60fbc29b594c362dbf65b3000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:12:48.570832Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the SM2 curve be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "0bf00e494b50ac472d186651600f3297e08831e25a810b972c56464ea6044106",
+  "slug": "sm2-curve-broken-by-december-31-2028"
+ },
  "0x0193041ce2f37d83afe88cf1d876b2ba23000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:26.098023Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2287,6 +2954,15 @@
   "revisions": 1,
   "sha256": "88380302fbaac2b9778692162934ed438fc2bcd328985544b39ce2c3cab1cf14",
   "slug": "will-solana-dip-to-10-in-december-2026"
+ },
+ "0x0193719f71b3b3a0440b7be2d634c51c39000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:13.22981Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Coinbase Global, Inc. deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-coinbase-global-incpt-deploy-post-quantum-signatures-by-december-31-2027"
  },
  "0x01939710ac79c2e1319e8f371ec283b5dd000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:36.460225Z",
@@ -2323,6 +2999,15 @@
   "revisions": 1,
   "sha256": "3ad93ba726a0eae2346f72230b1c3067a2851605e8747519a1bcdf6468702a5b",
   "slug": "will-ukraine-re-enter-the-royal-cafe-alex-in-kostyantynivka-by-march-31-2027"
+ },
+ "0x019512bca7fbac30559fed6de000b1ca57000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:26.094501Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will HQC be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "50b456ed16c40c8b9fee7fec6acf1e83ac3d8117c49b6be03636cae13bb009d8",
+  "slug": "hqc-broken-by-december-31-2027"
  },
  "0x0195bc623819d73e64f63370c6dda7fadd000000000000000000000000000000": {
   "created_at": "2026-12-01T15:24:38.446528Z",
@@ -2369,6 +3054,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-sza-release-an-album-before-2028"
  },
+ "0x01977cc1fb4314ebca291a45fc09293388000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:21.835265Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ML-KEM be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "932522083ae50917b70581f0499105ad1b7ac6a9ee396361ecd10cabfb2711f3",
+  "slug": "ml-kem-broken-by-june-30-2027"
+ },
  "0x01978cd4c535241e9ccb4c60274c7a22a5000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:14.526357Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2395,6 +3089,33 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-doja-cat-release-an-album-before-2028"
+ },
+ "0x01989e2ae562fb23fb90a88f0831c5d7ed000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:54:11.545794Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Signal Messenger LLC deploy post-quantum signatures by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
+  "slug": "will-signal-messenger-llc-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x01990cb3d6b2811403071478a410d3f9e1000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:55:46.48802Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will more than 1,930 games be played in the 2027 MLB regular season?",
+  "revisions": 1,
+  "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
+  "slug": "will-more-than-1930-games-be-played-in-the-2027-mlb-regular-season"
+ },
+ "0x019a3e4363a6e914b761644afd41b7de7d000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:34.171955Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jean-Luc M\u00e9lenchon receive more than 21.95% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-jean-luc-melenchon-beats-2022-vote-share"
  },
  "0x019a749fd90e2b5e3426375f82ab63928f000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:45.52314Z",
@@ -2450,6 +3171,15 @@
   "sha256": "54f206dce0ef9770a445e7296d382e2a9ee03116b435872075d57c613d7f9f5c",
   "slug": "fabien-roussel-drops-out-of-french-presidential-election-by-february-28"
  },
+ "0x019cf0b7901bc707df43766172b2ff0973000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:50.724455Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as Anthropic's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-anthropics-by-march-31"
+ },
  "0x019d300c7664c46d47379be2c76add2c27000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:55.770162Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2459,10 +3189,20 @@
   "sha256": "5f7eb11a382748524eadcecaefa24b65d502cbd79360b01a5a4bfe5fba057627",
   "slug": "will-broad-front-fa-be-in-the-next-spanish-government"
  },
+ "0x019d6935e7176266c51b14ac4e1a6772a3000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:09.662002Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will a Brainpool curve be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "b92805ddca8ee975e77bdde1120cacce702180dd9329b6a95121ddc5f2294f36",
+  "slug": "brainpool-curve-broken-by-december-31-2027"
+ },
  "0x019d83d54ad3dffd8d64ae96e29c2226c5000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:05.9057Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Bitcoin dip to $55,000 in December?",
   "revisions": 1,
   "sha256": "cfe2e3a46d1ee67cd31eb13f15bf0a86309f62c0205e120946989fc5681054b7",
@@ -2476,6 +3216,15 @@
   "revisions": 1,
   "sha256": "0484528d481fc48436d424fcc4e0f2ad83ab7c2700c82ec50dabcc8cd83977fd",
   "slug": "us-iran-nuclear-deal-by-june-30-2027"
+ },
+ "0x019fc34bfd2bea503addb68da849586601000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:02.403165Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Pallas or Vesta be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "fe3d565c5e0c2a4977b58bbc2a2780ddfca2cea6d53f100f10065a97c586e14d",
+  "slug": "pallas-or-vesta-broken-by-june-30-2027"
  },
  "0x01a013941ee2573b43a0725d3e419f140c000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:02.839299Z",
@@ -2504,6 +3253,15 @@
   "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
   "slug": "will-donald-trump-publicly-praise-nicki-minaj-by-december-31-2026"
  },
+ "0x01a1d9e29938b90b1ddb719a816803ff5b000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:50:54.805751Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "GitHub supports post-quantum SSH keys by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "115d5203e8dd17a4ba81f06ac2aa82127e97e50f67668cd38f2948e6de855c1f",
+  "slug": "github-supports-post-quantum-ssh-keys-by-june-30-2027"
+ },
  "0x01a1db79368bbe9caa5c437dff8e192594000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:57.90118Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2521,6 +3279,15 @@
   "revisions": 1,
   "sha256": "4a097a45b02596231ab03f52601c836360839b174aee8009f6cc60bae9c8b479",
   "slug": "nicolas-dupont-aignan-drops-out-of-french-presidential-election-by-february-28"
+ },
+ "0x01a3d92b692855b3ab22bce4f68d88c263000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:00.215931Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve25519 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
+  "slug": "curve25519-broken-by-june-30-2027"
  },
  "0x01a3fe23379fb88c62ce9374ab5eb390d0000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:25.125399Z",
@@ -2549,6 +3316,15 @@
   "sha256": "15106aec3169977ddc1b290789b80a2ec140af48a4c23c622b90bda373e811c3",
   "slug": "will-bnb-reach-700-in-december-2026"
  },
+ "0x01a5fcb90cba3fb99f3bc12977b2ebf7ec000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:46.724709Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by August 31, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-august-31-2027"
+ },
  "0x01a6b99336920b8b0e6a7fe3ef5fa887c8000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:33.825716Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2558,14 +3334,33 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-harry-styles-release-an-album-before-2028"
  },
+ "0x01a6e8c4c9bc7f2d385dbd87704e0053c7000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:55:43.593522Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will at least one game be played in the 2027 MLB regular season?",
+  "revisions": 1,
+  "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
+  "slug": "will-at-least-one-game-be-played-in-the-2027-mlb-regular-season"
+ },
  "0x01a70d7aa213e0f7bbb97072c51841738f000000000000000000000000000000": {
   "created_at": "2026-12-01T15:00:25.173031Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Ethereum Volatility Index hit 80 by December 31?",
   "revisions": 1,
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
   "slug": "will-the-ethereum-volatility-index-hit-80-by-december-31-2026"
+ },
+ "0x01a7ba8c640fcfe0e7b798beb01a1eb22e000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:41.088707Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-march-31-2027"
  },
  "0x01a7f9c0a632e6a4076a7b6a9b12fc57e8000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:25.620206Z",
@@ -2589,6 +3384,7 @@
   "created_at": "2026-12-01T05:07:06.240447Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Bitcoin dip to $52,500 in December?",
   "revisions": 1,
   "sha256": "cfe2e3a46d1ee67cd31eb13f15bf0a86309f62c0205e120946989fc5681054b7",
@@ -2630,14 +3426,33 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-eli-lilly-and-company-by-december-31-2027"
  },
+ "0x01ab094ce740838c55d0b3bf7ebcb40d31000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:29.122045Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BN254 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "b9dc3b19a879582a8efb54538ebd2906a945501c043099a73be51e926e0a3c1b",
+  "slug": "bn254-broken-by-december-31-2028"
+ },
  "0x01ab1a6912c6d9a2f65ddfac53c8a247fd000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:18.156497Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will BNB dip to $500 in December?",
   "revisions": 1,
   "sha256": "2cec240ca53625ebee9222e008c3e6e45c40697d4caa62154ee8846de35241bc",
   "slug": "will-bnb-dip-to-500-in-december-2026"
+ },
+ "0x01abc43b43bff3cad9241e9c6c36b7b97d000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:12:46.522111Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the SM2 curve be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "0bf00e494b50ac472d186651600f3297e08831e25a810b972c56464ea6044106",
+  "slug": "sm2-curve-broken-by-june-30-2027"
  },
  "0x01ac0fafa7362201872698103ed79a01fb000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:58.74691Z",
@@ -2675,6 +3490,15 @@
   "sha256": "6c024019199cf331bd3e9745b8715fdc0d408596cdc5a35a0cb7232ef8a67944",
   "slug": "will-dogecoin-reach-0pt1-in-december-2026"
  },
+ "0x01ad633668bb56c687f305fe129ead6936000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:36.518806Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Nicolas Dupont-Aignan receive more than 2.06% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-nicolas-dupont-aignan-beats-2022-vote-share"
+ },
  "0x01ae4c4cf361c0ec88a6facb7e993c91b8000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:03.517428Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2684,6 +3508,15 @@
   "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
   "slug": "will-donald-trump-publicly-insult-elon-musk-by-december-31-2026"
  },
+ "0x01af149b237d9d669f365ad87cddefd4e2000000000000000000000000000000": {
+  "created_at": "2026-12-04T00:56:08.467905Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Alibaba be added to the Entity List before 2028?",
+  "revisions": 1,
+  "sha256": "f854f30257cdcda70c3d72ae3305b3acd2a6f9375a9fc71fb35691185e43cbbd",
+  "slug": "will-alibaba-be-added-to-the-entity-list-before-2028"
+ },
  "0x01af63c143cc0d6c3905309ba03f191cac000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:34.883533Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2692,6 +3525,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-taylor-swift-release-an-album-before-2028"
+ },
+ "0x01afab6ee6edf206a8bd17009b2f887c47000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:34.914041Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \u00c9ric Zemmour receive more than 7.07% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-eric-zemmour-beats-2022-vote-share"
  },
  "0x01b0629e0e38d303b3f3e298cee22bf192000000000000000000000000000000": {
   "created_at": "2026-12-02T13:14:30.611994Z",
@@ -2765,6 +3607,24 @@
   "sha256": "fad8b404e502f8135f5446e40122b3b29c446dcc8516eca5dd884dd48ebdbaa7",
   "slug": "eric-zemmour-drops-out-of-french-presidential-election-by-february-28"
  },
+ "0x01b5a1fc526ce4b5033ff9a72be68f19d6000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:54.791557Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as the US government's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-the-us-governments-by-march-31"
+ },
+ "0x01b5ee77c31517b8615a6bf83f404b9a73000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:52.62804Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as Google's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-googles-by-march-31"
+ },
  "0x01b6d7316273dc8d1b6bdd7fa005f2bc7e000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:08.304422Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2773,6 +3633,15 @@
   "revisions": 1,
   "sha256": "cfe2e3a46d1ee67cd31eb13f15bf0a86309f62c0205e120946989fc5681054b7",
   "slug": "will-bitcoin-dip-to-40k-in-december-2026"
+ },
+ "0x01b74d906fc0716bedb5bf107ea7bed8bc000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:33.215775Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Marine Le Pen receive more than 23.15% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-marine-le-pen-beats-2022-vote-share"
  },
  "0x01b84e7be16931c5f7660a98e91e8969dd000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:19.226733Z",
@@ -2783,6 +3652,15 @@
   "sha256": "2cec240ca53625ebee9222e008c3e6e45c40697d4caa62154ee8846de35241bc",
   "slug": "will-bnb-dip-to-100-in-december-2026"
  },
+ "0x01b8d44eede8448bcf0330424a5581534c000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:03.898028Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Pallas or Vesta be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "fe3d565c5e0c2a4977b58bbc2a2780ddfca2cea6d53f100f10065a97c586e14d",
+  "slug": "pallas-or-vesta-broken-by-december-31-2027"
+ },
  "0x01b974f0850015363e328664090bfce075000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:35.865014Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2791,6 +3669,33 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-g2-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01b9a2d19cebdb09fbca2e11503bc5cafa000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:22:50.527097Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "New Serbian government sworn in by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "c1ccb8d28df2c8a2f15715eb7772217180bb3b11b00a08f9330308cdb6b9f8ab",
+  "slug": "new-serbian-government-sworn-in-by-january-31-2027"
+ },
+ "0x01b9a32911410d89bc3562198b9c9abc01000000000000000000000000000000": {
+  "created_at": "2026-12-03T14:53:19.438104Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Pedro S\u00e1nchez in jail by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1be8730b0fe1f9f33f5e601883a31f3f7c3030f031aad98086739a73a523b974",
+  "slug": "pedro-sanchez-in-jail-by-december-31-2027"
+ },
+ "0x01b9fe5f05a9d51441d3d83e6685c62d27000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:51:00.253249Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning details published by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "e3194eb31251bab2eb748075d312498fe7fd61404e2334426b6c3fab5b104e1a",
+  "slug": "cloudflare-warning-details-published-by-january-31-2027"
  },
  "0x01ba18f7c5eaa8e08804d13f03da7275fd000000000000000000000000000000": {
   "created_at": "2026-12-01T21:29:46.567265Z",
@@ -2809,6 +3714,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-nicki-minaj-release-an-album-before-2028"
+ },
+ "0x01bb55c62f0abeaa41cb816e937811649e000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:14:53.201882Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Bitcoin puzzle #140 funds moved by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "b7264ed1b1860facd10ea68ead17d55e837a910a04cc4b6af46bca0fc13a2acc",
+  "slug": "bitcoin-puzzle-140-funds-moved-by-june-30-2027"
  },
  "0x01bb6acd178044e68d28d0babfbb85a9cf000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:46.243999Z",
@@ -2864,6 +3778,15 @@
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1300-in-december-2026"
  },
+ "0x01beac4eef970535724507d7446392ef13000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:08:33.535912Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Etched deal with a major AI lab announced before 2028?",
+  "revisions": 1,
+  "sha256": "de769895a79b99a8112c3f45f962b29bb66b4e19d9b791b7a671a503fad8ffb3",
+  "slug": "etched-deal-with-a-major-ai-lab-announced-before-2028"
+ },
  "0x01beaf87411972a319d2e8729c555a75b5000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:39.216478Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2873,6 +3796,15 @@
   "sha256": "8004dd0a56f024dbec3b9fe4063565d959acecc18255bcd3f862acf2d1522b89",
   "slug": "will-lambda-default-before-2028-1"
  },
+ "0x01bf258e5efc3ed868881eca5a32471501000000000000000000000000000000": {
+  "created_at": "2026-12-04T13:26:36.75572Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Trump meets with Putin by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "6fc01c4a7dde94a3996f729e240ca98c45277f44cbe087ac9590516f2a49655b",
+  "slug": "trump-meets-with-putin-by-march-31-2027"
+ },
  "0x01bf95f492d3930c6a45ba88045c27b1a5000000000000000000000000000000": {
   "created_at": "2026-11-30T23:09:11.183398Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2881,6 +3813,15 @@
   "revisions": 1,
   "sha256": "f2e9fe19fa3e05c2de379acf23caf2d69be25e9fd6515a5ed8a08de99f84f09e",
   "slug": "cheng-li-wun-announced-resignation-or-removal-by-december-31-2026"
+ },
+ "0x01bfcba029a6c921ae53f4def6071f5704000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:01:44.598416Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the 2027 MLB regular season begin by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
+  "slug": "will-the-2027-mlb-regular-season-begin-by-june-30-2027"
  },
  "0x01c006783c0a5d44fe07b4ea06d1e38cff000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:48.445508Z",
@@ -2922,10 +3863,20 @@
   "created_at": "2026-12-01T05:07:16.560785Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Ethereum dip to $1,500 in December?",
   "revisions": 1,
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1500-in-december-2026"
+ },
+ "0x01c44b3824fcbb79008cffe9a619f4351e000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:23.109413Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-256 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "ad03a9b2c530a1a63bcf419461519c951e3eed787ed68812cc634a425117c769",
+  "slug": "p-256-broken-by-december-31-2028"
  },
  "0x01c45811971f9533ba06100d27801985f1000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:31.402148Z",
@@ -3036,6 +3987,15 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-interior-ministry-in-the-next-spanish-government"
  },
+ "0x01c9e64f772e6fe97c29ca3670d1334736000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:56:24.989233Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Congress holds AI or quantum encryption hearing by February 28, 2027?",
+  "revisions": 1,
+  "sha256": "b333176a88685b4d29b0417536088620e69a4443142a45970bb0e6b9e3845719",
+  "slug": "congress-holds-ai-or-quantum-encryption-hearing-by-february-28-2027"
+ },
  "0x01ca04e13d728779714f108572b784a5cd000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:23.083654Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3053,6 +4013,15 @@
   "revisions": 1,
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-anduril-industries-incpt-by-december-31-2027"
+ },
+ "0x01ca831c7e3612f4754dfc05a1d752ee68000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:10:00.254055Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "OpenAI's Broadcom chip serves a public model before 2028?",
+  "revisions": 1,
+  "sha256": "fd25a3a38dc963721681d6f01732c9717daaf5651922a4c7e26f27174cf7187a",
+  "slug": "openais-broadcom-chip-serves-a-public-model-before-2028"
  },
  "0x01ca8924554c64875e37d7ea6364a3dce7000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:07.09916Z",
@@ -3090,6 +4059,15 @@
   "sha256": "81c61fda59e9895c86444ef189ac1978ac3fac497fc463daa29e826e51918a3e",
   "slug": "will-hyperliquid-reach-88-in-december-2026"
  },
+ "0x01cbf10fb33c89b2e9d674b8db37d74e2b000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:22.407491Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-256 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "ad03a9b2c530a1a63bcf419461519c951e3eed787ed68812cc634a425117c769",
+  "slug": "p-256-broken-by-december-31-2027"
+ },
  "0x01cc312dc6d83192bf6df718d9c948537d000000000000000000000000000000": {
   "created_at": "2026-11-30T23:09:12.80219Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3117,6 +4095,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-samsung-electronics-copt-ltdpt-by-december-31-2027"
  },
+ "0x01ccd8d7920f3fcc73bbe4a80068c035c4000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:35.503792Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jean Lassalle receive more than 3.13% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-jean-lassalle-beats-2022-vote-share"
+ },
  "0x01cce27452430684cad07c931b62af3de3000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:56.521912Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3134,6 +4121,15 @@
   "revisions": 1,
   "sha256": "a90552c6f9c6b9c7a16ef08af474ae3e99d998cf1e8d754960d6089571a49572",
   "slug": "dominique-de-villepin-drops-out-of-french-presidential-election-by-february-28"
+ },
+ "0x01cdd3cdf7ddd68b3cc589a385c512d4ea000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:08.378404Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will secp256k1 be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "30837fce94f4d26a3c5cebe49d7a0e3d601128478779dea7d5011269d9af729b",
+  "slug": "secp256k1-broken-by-december-31-2027"
  },
  "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000": {
   "created_at": "2026-12-01T17:06:56.720849Z",
@@ -3161,6 +4157,24 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-the-mongolz-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01cf925a2c1416e341a03c5a8ec7b440e0000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:26.643385Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will HQC be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "50b456ed16c40c8b9fee7fec6acf1e83ac3d8117c49b6be03636cae13bb009d8",
+  "slug": "hqc-broken-by-december-31-2028"
+ },
+ "0x01cfb7b2a8a8e8b513903a18922c7d72a4000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:53:23.734227Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will NIST move up post-quantum deadlines by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "c72c1cdc6d073cbc503124763fe443a57e78946efd5e7bc4caecfecea831c22b",
+  "slug": "will-nist-move-up-post-quantum-deadlines-by-june-30-2027"
  },
  "0x01d14d1a5a4c84ab7192e8f36ec635b27b000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:18.545126Z",
@@ -3261,6 +4275,15 @@
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
   "slug": "will-the-ethereum-volatility-index-dip-to-55-by-december-31-2026"
  },
+ "0x01d67fca395a7f32055b974c1900469523000000000000000000000000000000": {
+  "created_at": "2026-12-03T15:24:53.103684Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cloudflare warning finding revealed as SpaceXAI's by March 31?",
+  "revisions": 1,
+  "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
+  "slug": "cloudflare-warning-finding-revealed-as-spacexais-by-march-31"
+ },
  "0x01d740459e706c4795c40d8f73dc910bb8000000000000000000000000000000": {
   "created_at": "2026-12-01T01:03:12.235897Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3270,14 +4293,33 @@
   "sha256": "8845a8225aeb9382f47a59881bd70f1170608d9be9ed0e05ff13f56588090e28",
   "slug": "will-the-total-us-effective-tariff-rate-for-q4-be-at-least-9"
  },
+ "0x01d755d267220f4cae6340ae9781640dff000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:22:51.111355Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "New Serbian government sworn in by February 15, 2027?",
+  "revisions": 1,
+  "sha256": "c1ccb8d28df2c8a2f15715eb7772217180bb3b11b00a08f9330308cdb6b9f8ab",
+  "slug": "new-serbian-government-sworn-in-by-february-15-2027"
+ },
  "0x01d75d049ce9ebf48ef04005e37df5a9c5000000000000000000000000000000": {
   "created_at": "2026-12-01T21:16:16.653167Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Jensen Huang pleads the Fifth at Senate hearing?",
   "revisions": 1,
   "sha256": "0ab357b522fe054c6750a233421a7b70fa6a9e4e9d840eb547f43fd82ffe2dc9",
   "slug": "jensen-huang-pleads-the-fifth-at-senate-hearing"
+ },
+ "0x01d7d732604386c46dbcda42577911d2b4000000000000000000000000000000": {
+  "created_at": "2026-12-03T14:43:08.399669Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "CIRG publishes a second statement by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "a1dcfc8d3ca143ccd5096639fbc923bcde5e686fc19e0a8eb222fe207307eaea",
+  "slug": "cirg-publishes-a-second-statement-by-january-31-2027"
  },
  "0x01d7d95e3b188b0601831929fd098fbeb0000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:23.564415Z",
@@ -3305,6 +4347,15 @@
   "revisions": 1,
   "sha256": "17b730ff22b1c5c33dcaa0eca51a0758d5dc3a10bac39d0e20aabdebe4828a13",
   "slug": "will-solana-reach-90-in-december-2026"
+ },
+ "0x01dba82e2e583b7ed33c61fd0996f49af0000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:14.729942Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ChaCha20 be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "f563d41f39dde057c8e636dc39bdd5533dad4cafa0d87af10aadc0545b3cc1c2",
+  "slug": "chacha20-broken-by-june-30-2027"
  },
  "0x01dbf81c4d2ba142446845cbbed7b56649000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:38.581506Z",
@@ -3337,6 +4388,7 @@
   "created_at": "2026-12-02T13:23:49.331076Z",
   "first_seen": "2026-12-03T07:20:14Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Karim Bouamrane drops out of French presidential election by February 28?",
   "revisions": 1,
   "sha256": "75be25b146e397ce54a79c5b2c02355abc33ca4ec2f9b45775d2bf413aa5e05e",
@@ -3369,6 +4421,15 @@
   "sha256": "e15c56550f4688e06f0076f2eb69b79e45a9df307cd81b45eb0d9bf570119822",
   "slug": "will-xrp-dip-to-0pt2-in-december-2026"
  },
+ "0x01deccc5ebe2df4edac3f77c11bdbb0a73000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:52.020066Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will P-384 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "557b17ebc4ec977dd4960cca00f33c580f9eb8ad33c62b38ae3027e2757f8a87",
+  "slug": "p-384-broken-by-december-31-2028"
+ },
  "0x01df19ccf630db02ac6a5a1e754d5286e6000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:35.530951Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3396,6 +4457,15 @@
   "sha256": "28f8bc6aabb4b0660f4bd3bd43fe0896553ea735835b0dc7525f95141bf78009",
   "slug": "will-rybakina-or-sabalenka-go-further-at-the-2027-australian-open"
  },
+ "0x01e084f07091ee0338218322f1b01d0424000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:00:53.29261Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will BLS12-381 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "8124569ca41733dbfc7477722221a207235ec8e482146bf470107a8abfcbcf19",
+  "slug": "bls12-381-broken-by-december-31-2028"
+ },
  "0x01e1b247227f00c44a6b4991259eda65a5000000000000000000000000000000": {
   "created_at": "2026-12-01T01:03:10.3793Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3413,6 +4483,15 @@
   "revisions": 1,
   "sha256": "e15c56550f4688e06f0076f2eb69b79e45a9df307cd81b45eb0d9bf570119822",
   "slug": "will-xrp-dip-to-0pt8-in-december-2026"
+ },
+ "0x01e2c54348174e000268248bd0b7d490d8000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:55:47.190753Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will more than 2,425 games be played in the 2027 MLB regular season?",
+  "revisions": 1,
+  "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
+  "slug": "will-more-than-2425-games-be-played-in-the-2027-mlb-regular-season"
  },
  "0x01e32252bd5268fe704632c06f2acf4296000000000000000000000000000000": {
   "created_at": "2026-12-02T13:23:01.032234Z",
@@ -3432,6 +4511,15 @@
   "sha256": "8845a8225aeb9382f47a59881bd70f1170608d9be9ed0e05ff13f56588090e28",
   "slug": "will-the-total-us-effective-tariff-rate-for-q4-be-at-least-8"
  },
+ "0x01e3e349dee0dcfcbf514fbc97429f2f92000000000000000000000000000000": {
+  "created_at": "2026-12-04T02:26:55.489183Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Howard Lutnick pleads the Fifth in public Senate Banking hearing?",
+  "revisions": 1,
+  "sha256": "d5ce1796c44e9d297b311c4e2a02b22ed929a22c75d5cfd16131a92ec1e9a80c",
+  "slug": "howard-lutnick-pleads-the-fifth-in-public-senate-banking-hearing"
+ },
  "0x01e4591efcfa55608c06e9405d2274b048000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:47.295826Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3449,6 +4537,24 @@
   "revisions": 1,
   "sha256": "8845a8225aeb9382f47a59881bd70f1170608d9be9ed0e05ff13f56588090e28",
   "slug": "will-the-total-us-effective-tariff-rate-for-q4-be-at-least-5"
+ },
+ "0x01e4cef38a3e4c9328d561666ead691cb1000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:32:47.287166Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "SHA-256 collision released by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "c4e147d3f55defe77b25dfe9a9031ae2eea403c49e82844c077f2488762be66c",
+  "slug": "sha-256-collision-released-by-december-31-2027"
+ },
+ "0x01e4e51b1611bde05f85f89ed69fc330ed000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:58:58.548432Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will AES be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "2ace6c48893d81b7cd8c54208289394fce20476d357b1f6e94912393be6a2ca7",
+  "slug": "aes-broken-by-june-30-2027"
  },
  "0x01e578ca24fa5dc7a71dea8630e58a10bb000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:13.319172Z",
@@ -3477,6 +4583,15 @@
   "sha256": "f2e9fe19fa3e05c2de379acf23caf2d69be25e9fd6515a5ed8a08de99f84f09e",
   "slug": "cheng-li-wun-announced-resignation-or-removal-by-december-31-2027"
  },
+ "0x01e839c0c9629e7709ce1a4cf0bec9820e000000000000000000000000000000": {
+  "created_at": "2026-12-03T17:56:25.665205Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Congress holds AI or quantum encryption hearing by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "b333176a88685b4d29b0417536088620e69a4443142a45970bb0e6b9e3845719",
+  "slug": "congress-holds-ai-or-quantum-encryption-hearing-by-march-31-2027"
+ },
  "0x01e84f01b17d8aca4ff42d1a8fba30ba69000000000000000000000000000000": {
   "created_at": "2026-12-02T14:46:22.151134Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3504,6 +4619,24 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-mibr-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x01e97314aa95d67be3c2b59a40aa94ea58000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:48:29.380148Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Cyprus becomes a full Schengen member before 2028?",
+  "revisions": 1,
+  "sha256": "2f08db9ed35e710ef6ab1f5de87652fc7760f024093c8934fb14a19a757ccd7b",
+  "slug": "cyprus-becomes-a-full-schengen-member-before-2028"
+ },
+ "0x01e9ec707da3ddac92a5fc9d795955acdf000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:55:45.820132Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will more than 1,215 games be played in the 2027 MLB regular season?",
+  "revisions": 1,
+  "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
+  "slug": "will-more-than-1215-games-be-played-in-the-2027-mlb-regular-season"
+ },
  "0x01ea61582b7a78be60f6162eb718c40259000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:10.031505Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3512,6 +4645,15 @@
   "revisions": 1,
   "sha256": "0bc1aed3bee1a5894068674ae2333c5a5ae55b18e5836d8ce02f0a4b1291f08e",
   "slug": "will-ethena-reach-0pt12-in-december-2026"
+ },
+ "0x01ea72be89f9e71038bed3a30303ab311e000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:35:52.507697Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fran\u00e7ois Hollande announce a presidential run by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "cbaf4b37f71c92af0d685daa73dfc4faa5525e7bffcd86ea1091c274cc809a60",
+  "slug": "will-francois-hollande-announce-a-presidential-run-by-january-31-2027"
  },
  "0x01ea82d3cd92763c2ddb2c84273ff01cea000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:32.561572Z",
@@ -3567,6 +4709,15 @@
   "sha256": "17b730ff22b1c5c33dcaa0eca51a0758d5dc3a10bac39d0e20aabdebe4828a13",
   "slug": "will-solana-reach-110-in-december-2026"
  },
+ "0x01ef2c3cc8c46b3c87ce5d9be3f4fd67ba000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:22.496464Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ML-KEM be broken by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "932522083ae50917b70581f0499105ad1b7ac6a9ee396361ecd10cabfb2711f3",
+  "slug": "ml-kem-broken-by-december-31-2027"
+ },
  "0x01efe06c66dcc3332ae9926b8c05496b14000000000000000000000000000000": {
   "created_at": "2026-12-01T00:20:05.079854Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3603,6 +4754,15 @@
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-20-in-december-2026"
  },
+ "0x01f1faab1721d5a8229cb0f7326ac2e1bf000000000000000000000000000000": {
+  "created_at": "2026-12-03T14:53:22.007372Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Pedro S\u00e1nchez in jail by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "1be8730b0fe1f9f33f5e601883a31f3f7c3030f031aad98086739a73a523b974",
+  "slug": "pedro-sanchez-in-jail-by-december-31-2028"
+ },
  "0x01f2081d14c05b98924bdc436ab82c10d8000000000000000000000000000000": {
   "created_at": "2026-12-02T13:22:12.851815Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3611,6 +4771,15 @@
   "revisions": 1,
   "sha256": "357c2f1fec23645ae4858ee7f3f0b89fdac3cb9afdb4a5de653dea165dc37b8a",
   "slug": "david-lisnard-drops-out-of-french-presidential-election-by-february-28"
+ },
+ "0x01f277313c0418aa2a0d3f836c7bd2fc2a000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:06.688391Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Curve448 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "348d3be4ea997d580965af52f31c5164cfc0cb685ab3126b75606b6e63805649",
+  "slug": "curve448-broken-by-december-31-2028"
  },
  "0x01f2f58d22c9507621d7cf3c8357f1ceb1000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:44.27675Z",
@@ -3629,6 +4798,15 @@
   "revisions": 1,
   "sha256": "16af516b44acf428b0de24acfae9ea74f6b82e16ba69139af5c9ec112ffa4943",
   "slug": "will-the-uss-george-hw-bush-depart-centcom-by-february-28-2027"
+ },
+ "0x01f4232fcd167f3ca73269d2a9ff6a52f3000000000000000000000000000000": {
+  "created_at": "2026-12-03T20:02:16.387666Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will ChaCha20 be broken by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "f563d41f39dde057c8e636dc39bdd5533dad4cafa0d87af10aadc0545b3cc1c2",
+  "slug": "chacha20-broken-by-december-31-2028"
  },
  "0x01f50693cf1e0c278311d5628dcb93168f000000000000000000000000000000": {
   "created_at": "2026-12-02T13:21:59.240652Z",
@@ -3720,6 +4898,24 @@
   "sha256": "be0ad5bcfe0d735942258b6d74db05f974ea8ed4287986f256efea225e4cb4fc",
   "slug": "saudi-coalition-strike-in-yemen-on-december-31"
  },
+ "0x01fa06bd57c182006d8ddeb93bbba54bfc000000000000000000000000000000": {
+  "created_at": "2026-12-03T16:32:47.90912Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "SHA-256 collision released by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "c4e147d3f55defe77b25dfe9a9031ae2eea403c49e82844c077f2488762be66c",
+  "slug": "sha-256-collision-released-by-december-31-2028"
+ },
+ "0x01fa10ab7db79fce47a1d4538b9bda3309000000000000000000000000000000": {
+  "created_at": "2026-12-04T01:09:25.150375Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Anthropic announces its own chip before 2028?",
+  "revisions": 1,
+  "sha256": "6952b4b76575686f05efb0e24be7c7c9705637c7b58d9e263b21c90845af19af",
+  "slug": "anthropic-announces-its-own-chip-before-2028"
+ },
  "0x01fb2e079e19fcd94423d8b6aea1578092000000000000000000000000000000": {
   "created_at": "2026-11-30T23:58:51.14224Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3738,6 +4934,15 @@
   "revisions": 1,
   "sha256": "88380302fbaac2b9778692162934ed438fc2bcd328985544b39ce2c3cab1cf14",
   "slug": "will-solana-dip-to-70-in-december-2026"
+ },
+ "0x01fb6c0dad7756de4526d8527b32cd16b3000000000000000000000000000000": {
+  "created_at": "2026-12-03T18:01:08.418584Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will a Brainpool curve be broken by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "b92805ddca8ee975e77bdde1120cacce702180dd9329b6a95121ddc5f2294f36",
+  "slug": "brainpool-curve-broken-by-june-30-2027"
  },
  "0x01fb76dab2c8800cce40cfa07aa131c1a8000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:37.073404Z",
@@ -3783,6 +4988,15 @@
   "revisions": 1,
   "sha256": "e384be2d1ef0c525d391b8fe881e070797a1449ec1546884629c920d8830e76a",
   "slug": "will-zelenskyy-speak-to-putin-by-december-31-2027"
+ },
+ "0x01ff412e9cd7ae49387a6f1b413585fba4000000000000000000000000000000": {
+  "created_at": "2026-12-03T10:32:37.112227Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Nathalie Arthaud receive more than 0.56% of the vote in the first round of the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
+  "slug": "france-first-round-nathalie-arthaud-beats-2022-vote-share"
  },
  "0x01fffe0bb8b74dd270529511e38155b613000000000000000000000000000000": {
   "created_at": "2026-12-01T21:04:00.471163Z",
@@ -4008,6 +5222,69 @@
   "revisions": 1,
   "sha256": "784a8b9919090b212da219a2fa29629da1f9b8577ee5971714902963444cf849",
   "slug": "will-the-next-spanish-government-have-20-or-more-ministries"
+ },
+ "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000000": {
+  "created_at": "2026-12-03T10:38:08.533073Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Emir Zild\u017eovi\u0107 be the next Serbian Minister of Finance?",
+  "revisions": 1,
+  "sha256": "0081900d08967a3bcf4100b90bd1accb3169879b40d1c24119064f424671e8c3",
+  "slug": "will-emir-zildzovic-be-the-next-serbian-minister-of-finance"
+ },
+ "0x020b91cc93206024af56aab6670fa3e14a008000000000000000000000000100": {
+  "created_at": "2026-12-03T10:38:09.186052Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Serbian Minister of Finance?",
+  "revisions": 1,
+  "sha256": "0081900d08967a3bcf4100b90bd1accb3169879b40d1c24119064f424671e8c3",
+  "slug": "will-dejan-soskic-be-the-next-serbian-minister-of-finance"
+ },
+ "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000000": {
+  "created_at": "2026-12-03T13:15:16.300757Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the ECB decrease the deposit facility rate by 50+ bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "da0d7e0630f2fea9408faf6502201d5b70c28000a931bbb70892a0df1a9d2812",
+  "slug": "will-the-ecb-decrease-the-deposit-facility-rate-by-50-bps-at-the-april-2027-meeting"
+ },
+ "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000100": {
+  "created_at": "2026-12-03T13:15:18.005011Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the ECB decrease the deposit facility rate by 25 bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "da0d7e0630f2fea9408faf6502201d5b70c28000a931bbb70892a0df1a9d2812",
+  "slug": "will-the-ecb-decrease-the-deposit-facility-rate-by-25-bps-at-the-april-2027-meeting"
+ },
+ "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000200": {
+  "created_at": "2026-12-03T13:15:19.4978Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the ECB make no change to the deposit facility rate at the April meeting?",
+  "revisions": 1,
+  "sha256": "da0d7e0630f2fea9408faf6502201d5b70c28000a931bbb70892a0df1a9d2812",
+  "slug": "will-the-ecb-make-no-change-to-the-deposit-facility-rate-at-the-april-2027-meeting"
+ },
+ "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000300": {
+  "created_at": "2026-12-03T13:15:33.177668Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the ECB increase the deposit facility rate by 25 bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "da0d7e0630f2fea9408faf6502201d5b70c28000a931bbb70892a0df1a9d2812",
+  "slug": "will-the-ecb-increase-the-deposit-facility-rate-by-25-bps-at-the-april-2027-meeting"
+ },
+ "0x020d05256c8a7118c1389f82cbc76e4d35008000000000000000000000000400": {
+  "created_at": "2026-12-03T13:15:34.44142Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the ECB increase the deposit facility rate by 50+ bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "da0d7e0630f2fea9408faf6502201d5b70c28000a931bbb70892a0df1a9d2812",
+  "slug": "will-the-ecb-increase-the-deposit-facility-rate-by-50-bps-at-the-april-2027-meeting"
  },
  "0x0212b74fa2eac3796aa080eff17976c271008000000000000000000000000000": {
   "created_at": "2026-12-02T17:19:08.766848Z",
@@ -4594,6 +5871,69 @@
   "sha256": "d3d4557f2411063838d08e9aa4fd1c2ae727ea488655e86fb87478426884c052",
   "slug": "will-bsw-win-the-most-seats-in-the-2027-schleswig-holstein-parliamentary-elections"
  },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000000": {
+  "created_at": "2026-12-04T13:25:36.078754Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be less than 50m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-less-than-50m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000100": {
+  "created_at": "2026-12-04T13:25:36.776987Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 50m and 60m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-50m-and-60m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000200": {
+  "created_at": "2026-12-04T13:25:37.392415Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 60m and 70m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-60m-and-70m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000300": {
+  "created_at": "2026-12-04T13:25:38.031633Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 70m and 80m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-70m-and-80m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000400": {
+  "created_at": "2026-12-04T13:25:38.658573Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 80m and 90m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-80m-and-90m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000500": {
+  "created_at": "2026-12-04T13:25:39.333589Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be between 90m and 100m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-between-90m-and-100m"
+ },
+ "0x023bf3ac6343c9d238eacb2394fe8eca2d008000000000000000000000000600": {
+  "created_at": "2026-12-04T13:25:39.992601Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be at least 100m?",
+  "revisions": 1,
+  "sha256": "155874a0276df90bdae448a8dbe34ed9b75168a12607e7becca09b0b042662b7",
+  "slug": "will-godzilla-x-kong-supernova-opening-weekend-box-office-be-at-least-100m"
+ },
  "0x023ded0e5bd3083c7594a6c943e871d369008000000000000000000000000000": {
   "created_at": "2026-12-02T17:19:21.755827Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -5106,6 +6446,15 @@
   "revisions": 1,
   "sha256": "60a3e7eaf5d419400571cc865897e6786bebf50a843d1c831148ec3c9bec9204",
   "slug": "will-vox-vox-win-the-melilla-assembly-election"
+ },
+ "0x0254bb6b4274e4fec9a1292baaf55b9aa1008000000000000000000000000400": {
+  "created_at": "2026-12-03T19:36:17.532932Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Partido Socialista Obrero Espa\u00f1ol (PSOE) win the Melilla assembly election?",
+  "revisions": 1,
+  "sha256": "60a3e7eaf5d419400571cc865897e6786bebf50a843d1c831148ec3c9bec9204",
+  "slug": "will-partido-socialista-obrero-espanol-psoe-win-the-melilla-assembly-election"
  },
  "0x02558bcdbeeb203a57d844cc8f86861d4a008000000000000000000000000000": {
   "created_at": "2026-12-02T14:39:58.570907Z",
@@ -5953,6 +7302,1122 @@
   "sha256": "77b797325ec7a45ac4bf829b63b5a53d08062b1b99c0a74712c27668bff07ac8",
   "slug": "will-carlos-eguia-win-the-2027-neuquen-gubernatorial-election"
  },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000000": {
+  "created_at": "2026-12-03T20:25:54.432241Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Luke Littler win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-luke-littler-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000100": {
+  "created_at": "2026-12-03T20:25:55.203556Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gian van Veen win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gian-van-veen-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000200": {
+  "created_at": "2026-12-03T20:25:55.803667Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gerwyn Price win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gerwyn-price-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000300": {
+  "created_at": "2026-12-03T20:25:56.514097Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Luke Humphries win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-luke-humphries-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000400": {
+  "created_at": "2026-12-03T20:25:57.198205Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jonny Clayton win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jonny-clayton-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000500": {
+  "created_at": "2026-12-03T20:25:57.783371Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Michael van Gerwen win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-michael-van-gerwen-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000600": {
+  "created_at": "2026-12-03T20:25:58.458594Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ross Smith win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ross-smith-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000700": {
+  "created_at": "2026-12-03T20:25:59.061554Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will James Wade win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-james-wade-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000800": {
+  "created_at": "2026-12-03T20:25:59.612978Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Nathan Aspinall win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-nathan-aspinall-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000900": {
+  "created_at": "2026-12-03T20:26:00.226773Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Stephen Bunting win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-stephen-bunting-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000a00": {
+  "created_at": "2026-12-03T20:26:00.897433Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Wessel Nijman win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-wessel-nijman-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000b00": {
+  "created_at": "2026-12-03T20:26:01.517972Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Martin Schindler win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-martin-schindler-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000c00": {
+  "created_at": "2026-12-03T20:26:02.089234Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Josh Rock win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-josh-rock-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000d00": {
+  "created_at": "2026-12-03T20:26:02.643012Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ryan Searle win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ryan-searle-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000e00": {
+  "created_at": "2026-12-03T20:26:03.284955Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Danny Noppert win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-danny-noppert-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000000f00": {
+  "created_at": "2026-12-03T20:26:04.338477Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Chris Dobey win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-chris-dobey-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001000": {
+  "created_at": "2026-12-03T20:26:05.005111Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Kevin Doets win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-kevin-doets-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001100": {
+  "created_at": "2026-12-03T20:26:05.653139Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gary Anderson win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gary-anderson-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001200": {
+  "created_at": "2026-12-03T20:26:06.170025Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Luke Woodhouse win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-luke-woodhouse-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001300": {
+  "created_at": "2026-12-03T20:26:06.980966Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jermaine Wattimena win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jermaine-wattimena-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001400": {
+  "created_at": "2026-12-03T20:26:07.710118Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Krzysztof Ratajski win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-krzysztof-ratajski-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001500": {
+  "created_at": "2026-12-03T20:26:08.315655Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Damon Heta win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-damon-heta-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001600": {
+  "created_at": "2026-12-03T20:26:09.150961Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Dirk van Duijvenbode win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-dirk-van-duijvenbode-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001700": {
+  "created_at": "2026-12-03T20:26:09.735099Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Rob Cross win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-rob-cross-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001800": {
+  "created_at": "2026-12-03T20:26:10.420489Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Cameron Menzies win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-cameron-menzies-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001900": {
+  "created_at": "2026-12-03T20:26:11.452416Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Niels Zonneveld win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-niels-zonneveld-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001a00": {
+  "created_at": "2026-12-03T20:26:12.223283Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ryan Joyce win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ryan-joyce-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001b00": {
+  "created_at": "2026-12-03T20:26:12.828092Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Andrew Gilding win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-andrew-gilding-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001c00": {
+  "created_at": "2026-12-03T20:26:13.736156Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will William O\u2019Connor win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-william-oconnor-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001d00": {
+  "created_at": "2026-12-03T20:26:14.391572Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Niko Springer win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-niko-springer-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001e00": {
+  "created_at": "2026-12-03T20:26:14.955908Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Daryl Gurney win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-daryl-gurney-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000001f00": {
+  "created_at": "2026-12-03T20:26:15.603235Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Joe Cullen win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-joe-cullen-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002000": {
+  "created_at": "2026-12-03T20:26:16.49857Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Dave Chisnall win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-dave-chisnall-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002100": {
+  "created_at": "2026-12-03T20:26:17.188637Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ricardo Pietreczko win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ricardo-pietreczko-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002200": {
+  "created_at": "2026-12-03T20:26:17.75011Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mike De Decker win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-mike-de-decker-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002300": {
+  "created_at": "2026-12-03T20:26:18.359639Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Peter Wright win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-peter-wright-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002400": {
+  "created_at": "2026-12-03T20:26:19.534833Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Michael Smith win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-michael-smith-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002500": {
+  "created_at": "2026-12-03T20:26:20.598827Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Karel Sedlacek win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-karel-sedlacek-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002600": {
+  "created_at": "2026-12-03T20:26:25.369101Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Justin Hood win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-justin-hood-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002700": {
+  "created_at": "2026-12-03T20:26:26.039908Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jeffrey de Graaf win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jeffrey-de-graaf-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002800": {
+  "created_at": "2026-12-03T20:26:26.544184Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Cristo Reyes win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-cristo-reyes-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002900": {
+  "created_at": "2026-12-03T20:26:27.038493Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Sebastian Bialecki win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-sebastian-bialecki-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002a00": {
+  "created_at": "2026-12-03T20:26:27.546689Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Kim Huybrechts win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-kim-huybrechts-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002b00": {
+  "created_at": "2026-12-03T20:26:28.048224Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Beau Greaves win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-beau-greaves-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002c00": {
+  "created_at": "2026-12-03T20:26:28.576955Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Maik Kuivenhoven win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-maik-kuivenhoven-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002d00": {
+  "created_at": "2026-12-03T20:26:29.067967Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Charlie Manby win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-charlie-manby-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002e00": {
+  "created_at": "2026-12-03T20:26:29.572111Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Richard Veenstra win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-richard-veenstra-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000002f00": {
+  "created_at": "2026-12-03T20:26:30.091574Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Tom Bissell win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-tom-bissell-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003000": {
+  "created_at": "2026-12-03T20:26:30.733171Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mickey Mansell win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-mickey-mansell-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003100": {
+  "created_at": "2026-12-03T20:26:31.706487Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Brendan Dolan win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-brendan-dolan-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003200": {
+  "created_at": "2026-12-03T20:26:32.387823Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Tom Sykes win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-tom-sykes-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003300": {
+  "created_at": "2026-12-03T20:26:33.023622Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mensur Suljovic win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-mensur-suljovic-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003400": {
+  "created_at": "2026-12-03T20:26:33.519322Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Tommy Morris win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-tommy-morris-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003500": {
+  "created_at": "2026-12-03T20:26:33.999504Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Rob Owen win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-rob-owen-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003600": {
+  "created_at": "2026-12-03T20:26:34.491715Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gabriel Clemens win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gabriel-clemens-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003700": {
+  "created_at": "2026-12-03T20:26:34.996542Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Max Hopp win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-max-hopp-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003800": {
+  "created_at": "2026-12-03T20:26:35.48777Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Keane Barry win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-keane-barry-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003900": {
+  "created_at": "2026-12-03T20:26:36.034441Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Bradley Brooks win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-bradley-brooks-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003a00": {
+  "created_at": "2026-12-03T20:26:36.591906Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Callan Rydz win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-callan-rydz-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003b00": {
+  "created_at": "2026-12-03T20:26:37.169764Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will James Hurrell win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-james-hurrell-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003c00": {
+  "created_at": "2026-12-03T20:26:37.738325Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Connor Scutt win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-connor-scutt-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003d00": {
+  "created_at": "2026-12-03T20:26:38.246593Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Joe Hunt win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-joe-hunt-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003e00": {
+  "created_at": "2026-12-03T20:26:38.780386Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Madars Razma win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-madars-razma-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000003f00": {
+  "created_at": "2026-12-03T20:26:39.330326Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Alan Soutar win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-alan-soutar-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004000": {
+  "created_at": "2026-12-03T20:26:39.894475Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Darius Labanauskas win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-darius-labanauskas-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004100": {
+  "created_at": "2026-12-03T20:26:40.496136Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Scott Williams win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-scott-williams-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004200": {
+  "created_at": "2026-12-03T20:26:41.132355Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ritchie Edhouse win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ritchie-edhouse-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004300": {
+  "created_at": "2026-12-03T20:26:41.754221Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Christian Kist win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-christian-kist-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004400": {
+  "created_at": "2026-12-03T20:26:42.355453Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mario Vandenbogaerde win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-mario-vandenbogaerde-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004500": {
+  "created_at": "2026-12-03T20:26:42.840196Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Darryl Pilgrim win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-darryl-pilgrim-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004600": {
+  "created_at": "2026-12-03T20:26:43.365337Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jimmy van Schie win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jimmy-van-schie-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004700": {
+  "created_at": "2026-12-03T20:26:43.924998Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ian White win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ian-white-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004800": {
+  "created_at": "2026-12-03T20:26:44.439352Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Raymond van Barneveld win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-raymond-van-barneveld-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004900": {
+  "created_at": "2026-12-03T20:26:44.933289Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Lukas Wenig win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-lukas-wenig-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004a00": {
+  "created_at": "2026-12-03T20:26:45.445309Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jim Long win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jim-long-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004b00": {
+  "created_at": "2026-12-03T20:26:45.999746Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Adam Gawlas win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-adam-gawlas-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004c00": {
+  "created_at": "2026-12-03T20:26:46.759835Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Alexander Merkx win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-alexander-merkx-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004d00": {
+  "created_at": "2026-12-03T20:26:47.248211Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Owen Bates win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-owen-bates-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004e00": {
+  "created_at": "2026-12-03T20:26:47.737495Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jurjen van der Velde win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jurjen-van-der-velde-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000004f00": {
+  "created_at": "2026-12-03T20:26:48.213067Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Henry Coates win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-henry-coates-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005000": {
+  "created_at": "2026-12-03T20:26:48.700619Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ryuta Arihara win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ryuta-arihara-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005100": {
+  "created_at": "2026-12-03T20:26:49.196635Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Lisa Ashton win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-lisa-ashton-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005200": {
+  "created_at": "2026-12-03T20:26:49.791311Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Andras Borbely win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-andras-borbely-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005300": {
+  "created_at": "2026-12-03T20:26:50.304678Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will David Cameron win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-david-cameron-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005400": {
+  "created_at": "2026-12-03T20:26:50.803366Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Derek Coulson win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-derek-coulson-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005500": {
+  "created_at": "2026-12-03T20:26:51.304956Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Cam Crabtree win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-cam-crabtree-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005600": {
+  "created_at": "2026-12-03T20:26:51.803653Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Mal Cuming win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-mal-cuming-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005700": {
+  "created_at": "2026-12-03T20:26:52.49136Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Cor Dekker win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-cor-dekker-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005800": {
+  "created_at": "2026-12-03T20:26:53.082842Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jack Drayton win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jack-drayton-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005900": {
+  "created_at": "2026-12-03T20:26:53.602197Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ricky Evans win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ricky-evans-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005a00": {
+  "created_at": "2026-12-03T20:26:54.089128Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will David Fidler win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-david-fidler-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005b00": {
+  "created_at": "2026-12-03T20:26:54.583497Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gemma Hayter win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gemma-hayter-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005c00": {
+  "created_at": "2026-12-03T20:26:55.053523Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Dawid Herberg win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-dawid-herberg-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005d00": {
+  "created_at": "2026-12-03T20:26:55.563709Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jamai van den Herik win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jamai-van-den-herik-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005e00": {
+  "created_at": "2026-12-03T20:26:56.083054Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Brody Klinge win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-brody-klinge-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000005f00": {
+  "created_at": "2026-12-03T20:26:56.715909Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Daniel Klose win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-daniel-klose-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006000": {
+  "created_at": "2026-12-03T20:26:57.222316Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Stef Kosters win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-stef-kosters-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006100": {
+  "created_at": "2026-12-03T20:26:57.712915Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Paul Krohne win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-paul-krohne-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006200": {
+  "created_at": "2026-12-03T20:26:58.219941Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fred Krueger win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-fred-krueger-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006300": {
+  "created_at": "2026-12-03T20:26:58.865267Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Nitin Kumar win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-nitin-kumar-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006400": {
+  "created_at": "2026-12-03T20:26:59.405647Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Daniel Larsson win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-daniel-larsson-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006500": {
+  "created_at": "2026-12-03T20:27:00.008978Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Man Lok Leung win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-man-lok-leung-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006600": {
+  "created_at": "2026-12-03T20:27:00.61585Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jose Marques win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jose-marques-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006700": {
+  "created_at": "2026-12-03T20:27:01.315702Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gary Mawson win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-gary-mawson-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006800": {
+  "created_at": "2026-12-03T20:27:01.834997Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will David Munyua win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-david-munyua-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006900": {
+  "created_at": "2026-12-03T20:27:02.327138Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Haruki Muramatsu win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-haruki-muramatsu-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006a00": {
+  "created_at": "2026-12-03T20:27:02.844965Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Paolo Nebrida win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-paolo-nebrida-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006b00": {
+  "created_at": "2026-12-03T20:27:03.342642Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Anton Ostlund win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-anton-ostlund-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006c00": {
+  "created_at": "2026-12-03T20:27:03.845434Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Christian Perez win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-christian-perez-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006d00": {
+  "created_at": "2026-12-03T20:27:04.361058Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Vicky Pruim win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-vicky-pruim-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006e00": {
+  "created_at": "2026-12-03T20:27:04.861558Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Greg Ritchie win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-greg-ritchie-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000006f00": {
+  "created_at": "2026-12-03T20:27:05.420299Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ben Robb win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-ben-robb-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007000": {
+  "created_at": "2026-12-03T20:27:05.93244Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Rusty-Jake Rodriguez win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-rusty-jake-rodriguez-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007100": {
+  "created_at": "2026-12-03T20:27:06.426665Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Motomu Sakai win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-motomu-sakai-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007200": {
+  "created_at": "2026-12-03T20:27:06.919479Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jesus Salate win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jesus-salate-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007300": {
+  "created_at": "2026-12-03T20:27:07.43752Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Archie Self win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-archie-self-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007400": {
+  "created_at": "2026-12-03T20:27:07.914032Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Adam Sevada win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-adam-sevada-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007500": {
+  "created_at": "2026-12-03T20:27:08.468872Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Fallon Sherrock win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-fallon-sherrock-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007600": {
+  "created_at": "2026-12-03T20:27:08.979922Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Raymond Smith win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-raymond-smith-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007700": {
+  "created_at": "2026-12-03T20:27:09.622407Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Leon Weber win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-leon-weber-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007800": {
+  "created_at": "2026-12-03T20:27:10.149822Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Carl Wilson win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-carl-wilson-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007900": {
+  "created_at": "2026-12-03T20:27:10.654634Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jeffrey de Zwaan win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-jeffrey-de-zwaan-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007a00": {
+  "created_at": "2026-12-03T20:27:11.16841Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Lihao Wen win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-lihao-wen-win-the-2027-pdc-world-darts-championship"
+ },
+ "0x027a000199f4d05e386864a5c147813995008000000000000000000000007b00": {
+  "created_at": "2026-12-03T20:27:11.732501Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Brayden Hall win the 2027 PDC World Darts Championship?",
+  "revisions": 1,
+  "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
+  "slug": "will-brayden-hall-win-the-2027-pdc-world-darts-championship"
+ },
  "0x027bdd7d923dba4c4616bfc9732f414ae6000800000000000000000000000000": {
   "created_at": "2026-12-01T21:40:09.07019Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -6411,6 +8876,141 @@
   "revisions": 1,
   "sha256": "4421a9721908526d1cc7a3c1d1f0586c864898ef634e5892a83eacacc51fd2e9",
   "slug": "will-jorge-buxade-be-the-next-spanish-minister-of-foreign-affairs"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000000": {
+  "created_at": "2026-12-03T10:28:06.325414Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Bad Bunny be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-bad-bunny-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000200": {
+  "created_at": "2026-12-03T10:28:07.619476Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Connor Storrie be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-connor-storrie-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000300": {
+  "created_at": "2026-12-03T10:28:08.225025Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Hudson Williams be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-hudson-williams-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000400": {
+  "created_at": "2026-12-03T10:28:09.056457Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Michael B. Jordan be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-michael-b-jordan-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000500": {
+  "created_at": "2026-12-03T10:28:09.726959Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Timoth\u00e9e Chalamet be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-timothee-chalamet-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000600": {
+  "created_at": "2026-12-03T10:28:10.240796Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Travis Kelce be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-travis-kelce-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000700": {
+  "created_at": "2026-12-03T10:28:10.986977Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ryan Gosling be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-ryan-gosling-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x028fd6599b798af7a35ed58af795c1cc4f008000000000000000000000000800": {
+  "created_at": "2026-12-03T10:28:11.483271Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Noah Wyle be named People's Sexiest Man Alive in 2027?",
+  "revisions": 1,
+  "sha256": "7c336e1af21d7ef568413bb201f98b494eb3ff40dfe8bf60c2c3c8d6a0fa5e04",
+  "slug": "will-noah-wyle-be-named-peoples-sexiest-man-alive-in-2027"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000000": {
+  "created_at": "2026-12-04T13:25:30.030464Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be less than 40m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-less-than-40m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000100": {
+  "created_at": "2026-12-04T13:25:30.674832Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 40m and 50m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-40m-and-50m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000200": {
+  "created_at": "2026-12-04T13:25:32.983982Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 50m and 60m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-50m-and-60m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000300": {
+  "created_at": "2026-12-04T13:25:34.352626Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 60m and 70m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-60m-and-70m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000400": {
+  "created_at": "2026-12-04T13:25:34.864583Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 70m and 80m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-70m-and-80m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000500": {
+  "created_at": "2026-12-04T13:25:35.631633Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be between 80m and 90m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-between-80m-and-90m"
+ },
+ "0x0290432874991ae8797d5437c246888a76008000000000000000000000000600": {
+  "created_at": "2026-12-04T13:25:36.211011Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will \"Sonic the Hedgehog 4\" Opening Weekend Box Office be at least 90m?",
+  "revisions": 1,
+  "sha256": "5145f1a6c128ad092c4342d28536224b427f2f5dfdac156c58d8018a40a9f0cb",
+  "slug": "will-sonic-the-hedgehog-4-opening-weekend-box-office-be-at-least-90m"
  },
  "0x0290696f7cbd733db55600cc8609b19eea008000000000000000000000000000": {
   "created_at": "2026-12-02T17:19:59.83546Z",
@@ -7375,6 +9975,24 @@
   "sha256": "1baaafd6ff0a44f6025da78e54e6124830b9771a1bca0009a35cadefae8c0492",
   "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-hauts-de-france"
  },
+ "0x02c19c2a3f222cc0d74fa6ac3ed5697151008000000000000000000000000000": {
+  "created_at": "2026-12-03T10:38:34.241868Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Ognjen Pribi\u0107evi\u0107 be the next Serbian Minister of Foreign Affairs?",
+  "revisions": 1,
+  "sha256": "426b13729ad8db548989f691b0d010172cd5b05fb0f901aeb80d5eb747946db5",
+  "slug": "will-ognjen-pribicevic-be-the-next-serbian-minister-of-foreign-affairs"
+ },
+ "0x02c19c2a3f222cc0d74fa6ac3ed5697151008000000000000000000000000100": {
+  "created_at": "2026-12-03T10:38:34.878846Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Aleksandar Baucal be the next Serbian Minister of Foreign Affairs?",
+  "revisions": 1,
+  "sha256": "426b13729ad8db548989f691b0d010172cd5b05fb0f901aeb80d5eb747946db5",
+  "slug": "will-aleksandar-baucal-be-the-next-serbian-minister-of-foreign-affairs"
+ },
  "0x02c491044f9b2a4d751bbd7707126efc05008000000000000000000000000000": {
   "created_at": "2026-12-02T14:36:53.118156Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -7626,6 +10244,123 @@
   "revisions": 1,
   "sha256": "d1879237db08b52aa4f790579711cd048bf6de05c94f64058f0adaefbea828fa",
   "slug": "will-vox-vox-win-the-valencian-community-regional-election"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000000": {
+  "created_at": "2026-12-03T10:28:37.440969Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jaume Collboni be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-jaume-collboni-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000100": {
+  "created_at": "2026-12-03T10:28:38.070558Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Elisenda Alamany be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-elisenda-alamany-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000200": {
+  "created_at": "2026-12-03T10:28:38.676595Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gerardo Pisarello be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-gerardo-pisarello-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000300": {
+  "created_at": "2026-12-03T10:28:39.164288Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jordi Mart\u00ed Galb\u00eds be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-jordi-marti-galbis-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000400": {
+  "created_at": "2026-12-03T10:28:39.798668Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Daniel Sirera be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-daniel-sirera-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000500": {
+  "created_at": "2026-12-03T10:28:40.350009Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Jordi Aragon\u00e8s be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-jordi-aragones-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000600": {
+  "created_at": "2026-12-03T10:28:40.843352Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Laure Vega be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-laure-vega-be-the-next-mayor-of-barcelona"
+ },
+ "0x02cdbdcd61b91c262d0dbabc12ec9e33cc008000000000000000000000000700": {
+  "created_at": "2026-12-03T10:28:41.326151Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gonzalo de Oro be the next Mayor of Barcelona?",
+  "revisions": 1,
+  "sha256": "cbf6ef899cfe2443c29b7f965ca98570aee294383129a11d7f527eb1e1ecd49e",
+  "slug": "will-gonzalo-de-oro-be-the-next-mayor-of-barcelona"
+ },
+ "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000000": {
+  "created_at": "2026-12-03T12:00:14.37869Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the Bank of England decrease the Bank Rate by 50+ bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "7d075a6c56bb387f06d89ae7168b7acb8afd3dd2f981733c381aa54473a2d90e",
+  "slug": "will-the-bank-of-england-decrease-the-bank-rate-by-50-bps-at-the-april-2027-meeting"
+ },
+ "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000100": {
+  "created_at": "2026-12-03T12:00:15.051566Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the Bank of England decrease the Bank Rate by 25 bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "7d075a6c56bb387f06d89ae7168b7acb8afd3dd2f981733c381aa54473a2d90e",
+  "slug": "will-the-bank-of-england-decrease-the-bank-rate-by-25-bps-at-the-april-2027-meeting"
+ },
+ "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000200": {
+  "created_at": "2026-12-03T12:00:15.741978Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the Bank of England make no change to the Bank Rate at the April meeting?",
+  "revisions": 1,
+  "sha256": "7d075a6c56bb387f06d89ae7168b7acb8afd3dd2f981733c381aa54473a2d90e",
+  "slug": "will-the-bank-of-england-make-no-change-to-the-bank-rate-at-the-april-2027-meeting"
+ },
+ "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000300": {
+  "created_at": "2026-12-03T12:00:16.508868Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the Bank of England increase the Bank Rate by 25 bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "7d075a6c56bb387f06d89ae7168b7acb8afd3dd2f981733c381aa54473a2d90e",
+  "slug": "will-the-bank-of-england-increase-the-bank-rate-by-25-bps-at-the-april-2027-meeting"
+ },
+ "0x02ceb49e1490209a10891326c38e95aafb008000000000000000000000000400": {
+  "created_at": "2026-12-03T12:00:17.122291Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the Bank of England increase the Bank Rate by 50+ bps at the April meeting?",
+  "revisions": 1,
+  "sha256": "7d075a6c56bb387f06d89ae7168b7acb8afd3dd2f981733c381aa54473a2d90e",
+  "slug": "will-the-bank-of-england-increase-the-bank-rate-by-50-bps-at-the-april-2027-meeting"
  },
  "0x02d8f886333a647b1d7e30a9d794710cdd000500000000000000000000000000": {
   "created_at": "2026-12-02T18:49:52.061172Z",

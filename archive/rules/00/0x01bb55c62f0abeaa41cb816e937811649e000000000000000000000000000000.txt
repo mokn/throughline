@@ -1,0 +1,5 @@
+This market will resolve to "Yes" if any bitcoin is sent from the Bitcoin address 1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo, known as Bitcoin puzzle #140, in a transaction confirmed on the Bitcoin mainnet between the creation of this market and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+Any confirmed transaction that spends from this address will qualify, regardless of who initiates it, the amount sent, or how the private key was obtained. Transactions that only send bitcoin to this address will not qualify. Transactions that are broadcast but not confirmed by the deadline will not qualify. A transaction's timing will be determined by the timestamp of the block that confirms it.
+
+The resolution source for this market will be the Bitcoin blockchain, specifically the address page at https://mempool.space/address/1QKBaU6WAeycb3DbKbLBkX7vJiaS8r42Xo. If mempool.space becomes unavailable, other Bitcoin block explorers may be used.

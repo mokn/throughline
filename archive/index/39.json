@@ -641,6 +641,7 @@
   "created_at": "2026-09-02T20:15:15.991161Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Republican Party candidate win the 2026 WA-02 House election?",
   "revisions": 1,
   "sha256": "0a68dfbeb8d16bbd511e8c094c8eb2ad2f247de7dbe1fbec1949665724cad35f",
@@ -842,6 +843,7 @@
   "created_at": "2026-09-02T20:15:14.02369Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Democratic Party candidate win the 2026 WA-02 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "0a68dfbeb8d16bbd511e8c094c8eb2ad2f247de7dbe1fbec1949665724cad35f",
@@ -1373,10 +1375,10 @@
  "0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39": {
   "created_at": "2026-01-04T18:28:53.316464Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-04T14:51:40Z",
   "question": "Bitcoin BIP-360 implemented in 2026?",
-  "revisions": 1,
-  "sha256": "7c9770fffba619793d709a0a1e2dcf642b21c2af2a45ee93b07b682b01487688",
+  "revisions": 2,
+  "sha256": "4d38104760dc781b7e48d5703232323c0882a0b11300f27c977683de944f6240",
   "slug": "bitcoin-bip-360-implemented-in-2026"
  },
  "0xc24b3b60e9c285b5126efcfa47862559e0ee0bd475780104a121b2cbc111d639": {

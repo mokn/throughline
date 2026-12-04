@@ -870,6 +870,7 @@
   "created_at": "2026-09-14T14:50:22.295281Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the next governing coalition of Sweden include M + KD + L?",
   "revisions": 1,
   "sha256": "27abafc7b456613501b64f01ab8bfc13de4feb71933a98b6f2d714223a6a26db",
@@ -1297,6 +1298,7 @@
   "created_at": "2026-10-30T15:08:27.013893Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a 6.5+ earthquake occur worldwide by November 30?",
   "revisions": 1,
   "sha256": "7b9786876981655c6442e843915728e9dff8fe9dc1496a46254fefa29d10d43d",
@@ -1627,6 +1629,15 @@
   "sha256": "4eb1a7daef9601585378471e13203735ed248aa199a50964b680484b18e41d80",
   "slug": "will-real-madrid-qualify-for-the-2027-28-uefa-champions-league"
  },
+ "0xd00866b6910f005e3f24a3ef93ba1095134b9fa0630029b200514c1590fd0877": {
+  "created_at": "2026-12-03T15:16:10.301583Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the RSA-2048 challenge number be factored by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "1c88cc0bf8cf04099bf7a8b02294268eddfcbf492e283264ae7a31cb3b9f08f3",
+  "slug": "will-rsa-2048-be-factored-by-june-30-2027"
+ },
  "0xd21938569dc876bd97a6b11410b88615fa189f6e40949b2ecee545b1e57f9077": {
   "created_at": "2026-09-20T08:45:59.335028Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1926,6 +1937,7 @@
   "created_at": "2026-10-15T13:20:54.251099Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Kroger Q3 identical sales without fuel growth be between 0% and 0.5%?",
   "revisions": 1,
   "sha256": "b355c714b3b4da797a700abe6b77baafc353cfe267ee946a1dc9c687e68f4f84",

@@ -5,9 +5,131 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-03T07:20:14Z</updated>
+  <updated>2026-12-04T14:51:40Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Will Bitcoin replace SHA-256 before 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94/2</id>
+    <updated>2026-12-04T14:51:40Z</updated>
+    <published>2026-12-04T14:51:40Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-bitcoin-replace-sha-256-before-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/94/0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-04T14:51:40Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-bitcoin-replace-sha-256-before-2027
+conditionId: 0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94
+revision: 2
+seen: 2026-12-04T14:51:40Z
+sha256 before: 6d0ee29cd80a727def2914a5d28a8d134468d87e146fc6e23e6ec89cf8db3b20
+sha256 after:  5dec784740e692956f9d3248b04d2f8b2f86cba62e77c1448e09899eff3ebeaa
+
+--- 0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94 (before)
++++ 0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94 (after)
+@@ -1,5 +1,9 @@
+-On December 9, Google introduced Willow, a breakthrough state-of-the-art quantum chip. This achievement fueled speculation that Bitcoin's encryption may be vulnerable to quantum computers in the not-so-distant future (see https://www.cryptoglobe.com/latest/2024/12/does-googles-new-quantum-chip-willow-threaten-bitcoin-the-crypto-community-responds/).
++This market will resolve to "Yes" if a protocol upgrade that replaces SHA-256 as Bitcoin's proof-of-work hash function is activated on the Bitcoin mainnet between the creation of this market and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to "No".
+ 
+-This market will resolve to "Yes" if Bitcoin stops using SHA-256 by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to "No."
++To qualify, the upgrade must change Bitcoin's consensus rules so that a different hash function or proof-of-work algorithm is used in place of SHA-256 for block validation. An upgrade under which blocks mined with SHA-256 proof of work remain valid, on their own or alongside another algorithm, will not qualify. Changes to how SHA-256 is used elsewhere in the protocol, such as in transaction IDs, addresses, Merkle trees, or signatures, will not qualify on their own.
++
++"Activated" means the upgrade's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
++
++If the upgrade results in a chain split, it will qualify only if the upgraded chain is the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+ 
+ The resolution source will be the Bitcoin blockchain, in addition to a consensus of credible reporting.
+</content>
+  </entry>
+  <entry>
+    <title>U.S. enacts AI safety bill before 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xcdbf64cb434d132ae3eba2c6d4aa8123dde9f90bd8641a5cd31ceddee6d935b8/2</id>
+    <updated>2026-12-04T14:51:40Z</updated>
+    <published>2026-12-04T14:51:40Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/us-enacts-ai-safety-bill-before-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b8/0xcdbf64cb434d132ae3eba2c6d4aa8123dde9f90bd8641a5cd31ceddee6d935b8.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-04T14:51:40Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/us-enacts-ai-safety-bill-before-2027
+conditionId: 0xcdbf64cb434d132ae3eba2c6d4aa8123dde9f90bd8641a5cd31ceddee6d935b8
+revision: 2
+seen: 2026-12-04T14:51:40Z
+sha256 before: 0ddcbc24b13eb823033a4ad1a76cc6bf3fff1bc682a61441944eacac74da439c
+sha256 after:  135e3d6c631163485cadd38d56f0ea0d40f1bc88281abc5c350d1ce0216cf454
+
+--- 0xcdbf64cb434d132ae3eba2c6d4aa8123dde9f90bd8641a5cd31ceddee6d935b8 (before)
++++ 0xcdbf64cb434d132ae3eba2c6d4aa8123dde9f90bd8641a5cd31ceddee6d935b8 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States  by December 31, 2026, 11:59 PM ET. 
++This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States by the specified date, 11:59 PM ET. 
+ 
+ - Prohibition on Creation or Release: Forbids the creation or release of specific AI systems or models.
+</content>
+  </entry>
+  <entry>
+    <title>Bitcoin BIP-360 implemented in 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39/2</id>
+    <updated>2026-12-04T14:51:40Z</updated>
+    <published>2026-12-04T14:51:40Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/bitcoin-bip-360-implemented-in-2026"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/39/0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-04T14:51:40Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/bitcoin-bip-360-implemented-in-2026
+conditionId: 0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39
+revision: 2
+seen: 2026-12-04T14:51:40Z
+sha256 before: 7c9770fffba619793d709a0a1e2dcf642b21c2af2a45ee93b07b682b01487688
+sha256 after:  4d38104760dc781b7e48d5703232323c0882a0b11300f27c977683de944f6240
+
+--- 0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39 (before)
++++ 0xc0d856d9b4743bbb53ec5ef34489866cce2dc2e2edd160d3722d16fced331f39 (after)
+@@ -1,3 +1,9 @@
+-This market will resolve to “Yes” if BIP-360 is implemented on the Bitcoin network by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No.”
++This market will resolve to "Yes" if BIP-360 is activated on the Bitcoin mainnet between the creation of this market and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to "No".
++
++BIP-360 refers to the proposal assigned that number in the Bitcoin Improvement Proposals repository (https://github.com/bitcoin/bips), currently titled "Pay-to-Merkle-Root (P2MR)", including any revised or renamed version of that proposal.
++
++"Activated" means BIP-360's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
++
++BIP-360 must be activated on the canonical Bitcoin network, meaning the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+ 
+ The resolution source will be the Bitcoin blockchain, in addition to a consensus of credible reporting.
+</content>
+  </entry>
+  <entry>
+    <title>Bitcoin quantum-resistant upgrade implemented in 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f/2</id>
+    <updated>2026-12-04T14:51:40Z</updated>
+    <published>2026-12-04T14:51:40Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/bitcoin-quantum-resistant-upgrade-implemented-in-2026"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/7f/0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-04T14:51:40Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/bitcoin-quantum-resistant-upgrade-implemented-in-2026
+conditionId: 0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f
+revision: 2
+seen: 2026-12-04T14:51:40Z
+sha256 before: 6f2f30bab5d01eb5a300cf22efb5cbc3660bbfae248bf540660baac5efc3c96c
+sha256 after:  cfc1db274d4a78b3705c03ae8523e803d3095a65111f8aa4bdf84d6b688af385
+
+--- 0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f (before)
++++ 0x3f3945f8430c75817f53458d129a766248560277db65fae0925e063f14c8347f (after)
+@@ -1,10 +1,11 @@
+-This market will resolve to “Yes” if, by December 31, 2026, 11:59 PM ET, a quantum-resistant protocol upgrade is activated on the Bitcoin mainnet. Otherwise, this market will resolve to “No.”
++This market will resolve to "Yes" if a quantum-resistant protocol upgrade is activated on the Bitcoin mainnet between the creation of this market and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to "No".
+ 
+-To qualify, the upgrade must satisfy all of the following:
+-- The upgrade must constitute a consensus-layer change to the Bitcoin protocol that is live and enforced on the Bitcoin mainnet by the deadline. Proposals, drafts, code releases, miner signaling, node adoption, or activation on testnets or alternative networks do not qualify on their own.
+-- The upgrade must enable the use of a post-quantum-secure signature scheme for standard Bitcoin transactions on the Bitcoin mainnet. The scheme must be intended to provide meaningful resistance against quantum attacks on transaction signing (e.g., attacks against ECDSA or successor schemes). Purely theoretical proposals, wallet-level changes, off-chain solutions, layer-2 systems, or other non-consensus-layer mitigations do not qualify.
+-- The upgrade must make such quantum-resistant transaction types valid under Bitcoin consensus rules and generally available for use on the Bitcoin mainnet, even if their use is optional or not yet widely adopted.
++To qualify, the upgrade must be a consensus-layer change to the Bitcoin protocol that is live and enforced on the Bitcoin mainnet by the deadline. It must enable the use of a post-quantum-secure signature scheme for standard Bitcoin transactions, intended to provide meaningful resistance against quantum attacks on transaction signing, such as attacks against ECDSA or Schnorr signatures. Such quantum-resistant transaction types must be valid under Bitcoin consensus rules and generally available for use on the Bitcoin mainnet, even if their use is optional or not yet widely adopted.
+ 
+-“Activated” means the upgrade has reached the point at which its rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required activation thresholds or lock-in periods.
++An upgrade that changes output types or spending paths without enabling a post-quantum signature scheme, such as BIP-360 (Pay-to-Merkle-Root) on its own, will not qualify. Purely theoretical proposals, wallet-level changes, off-chain solutions, layer-2 systems, or other non-consensus-layer mitigations will not qualify.
++
++"Activated" means the upgrade's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
++
++The upgrade must be activated on the canonical Bitcoin network, meaning the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+ 
+ The resolution source will be a consensus of credible reporting.
+</content>
+  </entry>
   <entry>
     <title>Will Palantir (PLTR) close above $168 end of December?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xfdfad3d2471d314d013c8ea8eb4c98a9e4079cb583eb76391cf009f7616ca9a6/2</id>
@@ -5494,118 +5616,6 @@ sha256 after:  5c19cb2ef507ab6423b1daefe491414de40b7efce8aa4028439bb276513dccdf
 +Pyth's prices for Rocket Lab USA, Inc. (RKLB), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Rocket Lab USA, Inc. (RKLB) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
  
  In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Meta Platforms, Inc. (META) hit (LOW) $500 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-meta-dip-to-500-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/93/0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-meta-dip-to-500-in-december-2026
-conditionId: 0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf
-sha256 after:  cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0
-
---- 0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793 (before)
-+++ 0x9c00c483df03a376d4b5fba3d1470b356d4731c2083022d239eb8e09e19a6793 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Meta Platforms, Inc. (META), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Meta Platforms, Inc. (META) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will SpaceX (SPCX) hit (HIGH) $160 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9b706c53b66dc68e71d36a2bea51567922800402f36bde7803a1e9ad73ef5a31/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-spcx-reach-160-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/31/0x9b706c53b66dc68e71d36a2bea51567922800402f36bde7803a1e9ad73ef5a31.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-spcx-reach-160-in-december-2026
-conditionId: 0x9b706c53b66dc68e71d36a2bea51567922800402f36bde7803a1e9ad73ef5a31
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 980971399bdb4ff3e8996bfac1dd7c04cba7f6b22deb08cd4a5aa4523dcba66a
-sha256 after:  05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699
-
---- 0x9b706c53b66dc68e71d36a2bea51567922800402f36bde7803a1e9ad73ef5a31 (before)
-+++ 0x9b706c53b66dc68e71d36a2bea51567922800402f36bde7803a1e9ad73ef5a31 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for SpaceX (SPCX), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for SpaceX (SPCX) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Airbnb, Inc. (ABNB) hit (LOW) $172 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9b5fa22ab900f26edfb265dbe4a4a90940619b732a9f7dea4fe499d50248bb74/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-abnb-dip-to-172-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/74/0x9b5fa22ab900f26edfb265dbe4a4a90940619b732a9f7dea4fe499d50248bb74.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-abnb-dip-to-172-in-december-2026
-conditionId: 0x9b5fa22ab900f26edfb265dbe4a4a90940619b732a9f7dea4fe499d50248bb74
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: beb79b276d372d0ce53ebcea77350b752d5226cf44c32cb1db47923de4dc9bb1
-sha256 after:  0320d8d15b4c7c17b3681ab9c4b1c64646802c1dd6290d89e7da3fb43e569951
-
---- 0x9b5fa22ab900f26edfb265dbe4a4a90940619b732a9f7dea4fe499d50248bb74 (before)
-+++ 0x9b5fa22ab900f26edfb265dbe4a4a90940619b732a9f7dea4fe499d50248bb74 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Airbnb, Inc. (ABNB), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Airbnb, Inc. (ABNB) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will SpaceX (SPCX) close above $130 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/spcx-above-130-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/52/0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/spcx-above-130-on-december-31-2026
-conditionId: 0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f
-sha256 after:  6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4
-
---- 0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252 (before)
-+++ 0x9b01f90d5b49659b14d495874d0aa71060724ba1b13c349b8b434b0bfba52252 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for SpaceX (SPCX), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for SpaceX (SPCX) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If SpaceX (SPCX) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
 </content>
   </entry>
 </feed>

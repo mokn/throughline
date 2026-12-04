@@ -1738,6 +1738,7 @@
   "created_at": "2026-09-02T20:14:25.320554Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Republican Party candidate win the 2026 WA-04 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "32ed12669082c1de0d70a27b5ed4e9800004919a6ff472477b66afe60a58bd5f",
@@ -1809,10 +1810,10 @@
  "0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94": {
   "created_at": "2025-11-26T00:17:20.576163Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-04T14:51:40Z",
   "question": "Will Bitcoin replace SHA-256 before 2027?",
-  "revisions": 1,
-  "sha256": "6d0ee29cd80a727def2914a5d28a8d134468d87e146fc6e23e6ec89cf8db3b20",
+  "revisions": 2,
+  "sha256": "5dec784740e692956f9d3248b04d2f8b2f86cba62e77c1448e09899eff3ebeaa",
   "slug": "will-bitcoin-replace-sha-256-before-2027"
  },
  "0xf400561318360b5c37a688e8edcbcb9260ce39c6fc75199d123b2f81d99ca794": {

@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if a protocol upgrade that replaces SHA-256 as Bitcoin's proof-of-work hash function is activated on the Bitcoin mainnet between the creation of this market and December 31, 2030, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+To qualify, the upgrade must change Bitcoin's consensus rules so that a different hash function or proof-of-work algorithm is used in place of SHA-256 for block validation. An upgrade under which blocks mined with SHA-256 proof of work remain valid, on their own or alongside another algorithm, will not qualify. Changes to how SHA-256 is used elsewhere in the protocol, such as in transaction IDs, addresses, Merkle trees, or signatures, will not qualify on their own.
+
+"Activated" means the upgrade's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
+
+If the upgrade results in a chain split, it will qualify only if the upgraded chain is the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+
+The resolution source will be the Bitcoin blockchain, in addition to a consensus of credible reporting.

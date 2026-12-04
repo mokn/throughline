@@ -1,0 +1,7 @@
+This market will resolve to "Yes" if a collision for the full SHA-256 hash function is publicly released between the creation of this market and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+A collision is a pair of different inputs that produce the same SHA-256 output. The full SHA-256 hash function means SHA-256 as specified in NIST FIPS 180-4, with its standard initial values and all 64 rounds. Collisions for reduced-round, modified, or truncated versions of SHA-256, or collisions that rely on a chosen or modified initial value (such as semi-free-start or free-start collisions), will not qualify.
+
+The two colliding inputs must be publicly released so that anyone can verify the collision by computing their SHA-256 hashes. Papers, announcements, or estimates that describe a collision attack without releasing a colliding pair will not qualify. A collision will qualify regardless of who finds it or the method used. A release's timing will be determined by when the colliding inputs first become publicly accessible.
+
+The resolution source for this market will be the released colliding inputs, verified by computing their SHA-256 hashes, in addition to a consensus of credible reporting.

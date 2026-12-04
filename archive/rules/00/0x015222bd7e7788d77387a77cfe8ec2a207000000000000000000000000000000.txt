@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if GitHub.com allows users to add an SSH key that uses a post-quantum signature algorithm and use it to authenticate Git operations over SSH between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+A post-quantum signature algorithm is ML-DSA, SLH-DSA, FN-DSA (Falcon), or another signature algorithm standardized by NIST or chosen by NIST for standardization, used alone or in a hybrid with a classical algorithm (e.g. ML-DSA-44 combined with Ed25519). Algorithms that have only advanced to a further round of a NIST evaluation will not qualify.
+
+Support must be available to all GitHub.com personal accounts, either generally or in a public preview. Private or limited previews, waitlists, availability only to specific organizations, plans, or enterprises, and support only in GitHub Enterprise Server will not qualify. Support only for post-quantum key exchange (e.g. sntrup761x25519 or mlkem768x25519), only for GitHub’s own SSH host keys, or only for signing commits or tags, will not qualify.
+
+An official GitHub announcement that support is available, or is rolling out, to all GitHub.com personal accounts will qualify as of the date of the announcement, even if the rollout is completed later. Support that becomes available within the timeframe will qualify even if GitHub confirms it after the specified date.
+
+The resolution source for this market will be official information from GitHub, including the GitHub Changelog, GitHub Blog, and GitHub Docs; however, a consensus of credible reporting may also be used.

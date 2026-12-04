@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if, between market creation and December 31, 2027, 11:59 PM ET, Anthropic officially announces that it is developing its own AI chip. Otherwise, this market will resolve to "No".
+
+A qualifying announcement must either identify a specific chip that Anthropic describes as its own product, for example by name, specifications, or stating that it has been designed, taped out, manufactured, or deployed; or announce a partnership with another company to design or manufacture an AI chip that Anthropic describes as its own product.
+
+General statements that Anthropic is exploring, researching, or planning to develop chips without identifying a specific chip or partnership, and announcements about chip teams or hiring, will not qualify, including Anthropic's August 2026 confirmation of its in-house chip design team.
+
+Chips not identified by Anthropic as its own product, such as Google TPUs, Amazon Trainium chips, or NVIDIA GPUs, will not qualify, even if Anthropic provided input on their design or is described as a design partner. Agreements to use or purchase other companies' chips will not qualify.
+
+Once a qualifying announcement is made, this market will resolve to "Yes" regardless of whether the plans are later changed or cancelled.
+
+The resolution source for this market will be official information from Anthropic.

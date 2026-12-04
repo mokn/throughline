@@ -596,6 +596,15 @@
   "sha256": "190178864566e40349dbf6b4597f4e4ee56e8413bd4fa25fd28ce017b2a0f91d",
   "slug": "will-the-democratic-party-candidate-win-the-2026-wi-01-house-election-by-0-3"
  },
+ "0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e": {
+  "created_at": "2026-12-03T17:26:07.873048Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "U.S. enacts AI safety bill before December 31, 2027?",
+  "revisions": 1,
+  "sha256": "0ddcbc24b13eb823033a4ad1a76cc6bf3fff1bc682a61441944eacac74da439c",
+  "slug": "uptspt-enacts-ai-safety-bill-before-december-31-2027"
+ },
  "0x4c5f1df4f474de4915b3bea4b75d73faa644d6f36d6a796687e23ae64871ea7e": {
   "created_at": "2026-09-02T18:48:51.727838Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1456,6 +1465,7 @@
   "created_at": "2026-01-28T15:34:41.76008Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Democratic Party win the MN-01 House seat?",
   "revisions": 1,
   "sha256": "ce1c35ac83b09e56fbe16f7d8373b798497caffaae072df2ba3a2c5b0a966773",
@@ -1788,6 +1798,7 @@
   "created_at": "2026-08-10T15:05:24.034652Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Democratic Party candidate win the 2026 MD-05 House election by 45%-50%?",
   "revisions": 1,
   "sha256": "85849a9577f78a00b106dae15533e5d3a5fdb0a7301e8b8c749e5648ef14b915",

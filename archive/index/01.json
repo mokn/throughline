@@ -842,6 +842,15 @@
   "sha256": "fa7d3f4383c76234aaeb4ae77efb330b517fe463ef69306b48697e5d50d3de8d",
   "slug": "el1-wim-ste-2026-10-03-corners-team-home-3pt5"
  },
+ "0x74f355a42d331c083198dd36fbb409976082205608440dffd7328911f5752101": {
+  "created_at": "2026-12-03T15:16:09.956058Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will the RSA-2048 challenge number be factored by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "1c88cc0bf8cf04099bf7a8b02294268eddfcbf492e283264ae7a31cb3b9f08f3",
+  "slug": "will-rsa-2048-be-factored-by-january-31-2027"
+ },
  "0x7b248c29c72dd5714f1006e011e20a227e72889b30ef5e5cbda6f617bb115501": {
   "created_at": "2026-02-19T00:14:51.909364Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1497,6 +1506,7 @@
   "created_at": "2026-11-07T12:30:50.938471Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will Ryo Hirakawa achieve the fastest lap in Practice 1 at the 2026 F1 Abu Dhabi Grand Prix?",
   "revisions": 1,
   "sha256": "653c0b0baec6251879fafd5ad875ca2123bc843cab0a88def10416ccc7cc8f0f",

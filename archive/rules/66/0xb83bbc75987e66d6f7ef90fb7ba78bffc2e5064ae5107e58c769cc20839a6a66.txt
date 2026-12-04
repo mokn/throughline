@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if BIP-360 is activated on the Bitcoin mainnet between the creation of this market and June 30, 2027, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+BIP-360 refers to the proposal assigned that number in the Bitcoin Improvement Proposals repository (https://github.com/bitcoin/bips), currently titled "Pay-to-Merkle-Root (P2MR)", including any revised or renamed version of that proposal.
+
+"Activated" means BIP-360's rules are enforced on Bitcoin mainnet blocks under consensus rules, following any required signaling thresholds or lock-in periods. Proposals, merged code, software releases, miner signaling, lock-in without enforcement, node adoption, or activation on testnets or other networks will not qualify on their own.
+
+BIP-360 must be activated on the canonical Bitcoin network, meaning the chain recognized as Bitcoin (BTC) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+
+The resolution source will be the Bitcoin blockchain, in addition to a consensus of credible reporting.

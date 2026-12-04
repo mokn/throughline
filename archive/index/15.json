@@ -309,6 +309,7 @@
   "created_at": "2026-09-02T20:13:09.783271Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Democratic Party candidate win the 2026 WA-01 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "ac48111a9fb39e14458a58ff7cfe1c1ee4f696fe4170178f70ab64247ce8fdc5",
@@ -1508,6 +1509,15 @@
   "sha256": "16c7fa8a884df8473158ef51a052b822e23294578028fef558d7c2fd7bc03c00",
   "slug": "lal-ray-bil-2026-10-10-shots-adria-pedrosa-90069726-gte4"
  },
+ "0xd98363a45b90fa855bb23355885be5ef0f525d72ce035ed85d20675f900d4215": {
+  "created_at": "2026-12-03T14:57:31.86047Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "188cd4e8bd2961885265e410fdefd1fdd3579cf738cf936a2da272e9db7b93b6",
+  "slug": "pete-hegseth-out-as-secretary-of-defense-by-june-30-2027"
+ },
  "0xdb065e812bb55fc942e08bf125f5827485bd55b9d571e301cd46e82a19609415": {
   "created_at": "2026-08-07T20:16:38.205139Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1813,6 +1823,15 @@
   "revisions": 1,
   "sha256": "58a9e34122f272beaa29ed6868faa72b485135546128c07766a0e64f6d5faf94",
   "slug": "will-the-jacksonville-jaguars-be-the-afc-1-seed-for-the-2027-nfl-playoffs"
+ },
+ "0xfe935b9bfda2340446a53d14f444e1bec8c160f32ec8835223b2a97726d5cf15": {
+  "created_at": "2026-12-04T13:37:12.44358Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gemini Krypton debut with an HLE-Diamond score of 75% or higher?",
+  "revisions": 1,
+  "sha256": "541291542ab41c4ee7a37dd7403c7b48c0816e74c63170ed14aa2254751ace3a",
+  "slug": "will-gemini-krypton-debut-with-an-hle-diamond-score-of-75-or-higher"
  },
  "0xfecf36b77fb2e3d13d765e6619cba5b2c6d788f641df927193f2b31606a4a315": {
   "created_at": "2026-10-30T22:00:53.832425Z",

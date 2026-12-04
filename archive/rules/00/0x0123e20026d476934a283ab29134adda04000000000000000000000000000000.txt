@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if code implementing the consensus rules of BIP-360 is merged into the master branch of the Bitcoin Core repository (https://github.com/bitcoin/bitcoin) between the creation of this market and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+BIP-360 refers to the proposal assigned that number in the Bitcoin Improvement Proposals repository (https://github.com/bitcoin/bips), currently titled "Pay-to-Merkle-Root (P2MR)", including any revised or renamed version of that proposal.
+
+A merge will qualify whether or not it includes activation parameters for the Bitcoin mainnet. Merges that only add wallet, descriptor, policy, or test support without the consensus rules of BIP-360 will not qualify. Pull requests that are opened, approved, or merged into forks or other branches will not qualify. A merge will qualify even if it is later reverted.
+
+The timing of a merge will be determined by the merge time shown on GitHub.
+
+The resolution source will be the Bitcoin Core repository on GitHub, in addition to a consensus of credible reporting.

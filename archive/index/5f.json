@@ -188,6 +188,15 @@
   "sha256": "878ca5a4041f7bf9f93a9a8fe893b5157614bc6f87d8077398bb90b0311510b0",
   "slug": "will-omphile-maotwe-be-the-next-mayor-of-tshwane"
  },
+ "0x1e04fb4f0df819b1fc0a2fc115057c0b5a46f8b48f887f13b22cf466a293275f": {
+  "created_at": "2026-12-03T15:07:11.018352Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Quantum breaks Bitcoin by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "2f40bf27970ec53d85fb984b1fe9ef49c133480f0ae8c9f9fb296ae45c7c719f",
+  "slug": "quantum-breaks-bitcoin-by-march-31-2027"
+ },
  "0x1e2e77066433feb950243bf0d649ae54ef2daca6a130fbfffc89d73ee2e4835f": {
   "created_at": "2026-09-08T16:56:21.913073Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1163,6 +1172,7 @@
   "created_at": "2026-09-02T20:13:09.505776Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Democratic Party candidate win the 2026 WA-01 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "ac48111a9fb39e14458a58ff7cfe1c1ee4f696fe4170178f70ab64247ce8fdc5",

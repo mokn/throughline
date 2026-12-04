@@ -9,6 +9,15 @@
   "sha256": "1df1678ccd4a12afff2cdd00f88e6b8eb49b3c5ffab86e32b9dec07850840131",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ga-05-house-election-by-70-75"
  },
+ "0x01b3e92847397e97e7af5d3ad31dd5f2fd476dd320f2f3043d6ce72ba0033b09": {
+  "created_at": "2026-12-04T13:37:12.437974Z",
+  "first_seen": "2026-12-04T14:51:40Z",
+  "last_changed": "2026-12-04T14:51:40Z",
+  "question": "Will Gemini Krypton debut with an HLE-Diamond score of 80% or higher?",
+  "revisions": 1,
+  "sha256": "541291542ab41c4ee7a37dd7403c7b48c0816e74c63170ed14aa2254751ace3a",
+  "slug": "will-gemini-krypton-debut-with-an-hle-diamond-score-of-80-or-higher"
+ },
  "0x02c3cd1157c317eb2877e03f6056f57dff88c98c777d0c016b799a73a0929e09": {
   "created_at": "2026-08-11T14:12:06.07039Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -70,6 +79,7 @@
   "created_at": "2026-09-02T20:13:11.743782Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will a Republican Party candidate win the 2026 WA-01 House election?",
   "revisions": 1,
   "sha256": "ac48111a9fb39e14458a58ff7cfe1c1ee4f696fe4170178f70ab64247ce8fdc5",
@@ -638,6 +648,7 @@
   "created_at": "2026-08-10T15:05:01.227951Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-04T14:51:40Z",
   "question": "Will the Democratic Party candidate win the 2026 MD-03 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "0b90793838b009e36545ae48fd06362b594e8600f48bb802803c86644736a51d",
