@@ -1,0 +1,19 @@
+This market will resolve to "Yes" if Amazon's guidance for its full-year 2027 capital expenditures, as given in its official company earnings materials for the fourth fiscal quarter of 2026, is above the listed amount. Otherwise, this market will resolve to "No".
+
+Amazon typically gives this guidance in its fourth-quarter earnings release, for example: "we expect to invest about $200 billion in capital expenditures across Amazon in 2026" (fourth-quarter 2025 release), and has since stated it in the release's Guidance section as "cash capital expenditures".
+
+Only a dollar figure for Amazon's total full-year 2027 capital expenditures will be used. A range will be read at its midpoint. A figure given as "about", "approximately", "around", "roughly" or "nearly" $X will be read as $X.
+
+If Amazon gives only a floor or a ceiling, it resolves only the markets it decides. "More than", "over", "upwards of", "north of" or "in excess of" $X resolves every market at or below $X to "Yes", and "at least $X" resolves every market below $X to "Yes". "Up to", "no more than", "at most" or "less than" $X resolves every market at or above $X to "No".
+
+All other markets resolve as if no qualifying guidance was given. So does guidance given only as a growth rate, a comparison, or without a dollar figure.
+
+Actual capital expenditures for any period, guidance for a single quarter, guidance covering more than one year, and guidance for a segment will not be considered. A figure stated in a quote from an executive in the earnings release will be considered. If Amazon gives more than one full-year 2027 figure, the cash capital expenditures figure will be used; a figure that Amazon states includes finance leases will not be considered. Guidance for Amazon Web Services (AWS) alone will not be considered. The figure on the required basis will be chosen first.
+
+Only guidance given in Amazon's official earnings materials for the fourth fiscal quarter of 2026 or on the accompanying earnings conference call will be considered, including a figure given earlier that Amazon repeats there. Guidance given only before or after these, including later revisions, will not be considered.
+
+If Amazon releases its earnings materials for the fourth fiscal quarter of 2026 and does not give full-year 2027 capital expenditures guidance that qualifies under these rules, this market will resolve to "No".
+
+If Amazon does not release earnings materials for the fourth fiscal quarter of 2026 by March 31, 2027, 11:59 PM ET, this market will resolve to "No".
+
+The resolution source for this market is Amazon's official company earnings materials for the fourth fiscal quarter of 2026, including press releases, investor presentations, and regulatory filings (including the Annual Report on Form 10-K). If the guidance is not given in these materials, recordings or transcripts of the company's earnings webcast may also be used. If these sources give different figures, the earnings press release governs.

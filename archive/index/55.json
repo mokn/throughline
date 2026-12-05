@@ -374,6 +374,15 @@
   "sha256": "aa63b0a5cb91fa34ef9b44b6d6d64557ba95a07bfd5812b2c31446876651d7d0",
   "slug": "will-teruaki-satos-next-team-be-detroit-tigers"
  },
+ "0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355": {
+  "created_at": "2026-12-04T15:37:55.210682Z",
+  "first_seen": "2026-12-05T15:37:57Z",
+  "last_changed": "2026-12-05T15:37:57Z",
+  "question": "Next Claude Opus (5.6+) released by January 8, 2027?",
+  "revisions": 1,
+  "sha256": "8042e2bf0f1e10c7fe02b083e2b4e2d9a9eb9ddcb28a9222457f53fdc0ffb2ef",
+  "slug": "next-claude-opus-released-by-january-8-2027"
+ },
  "0x2d2fe9b7a65834fe75045158c31462bff948741a72a1eee17b695581d3dbe355": {
   "created_at": "2026-09-02T21:57:53.646309Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -739,6 +748,7 @@
   "created_at": "2026-10-16T18:05:33.22226Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will Natalie Harp be the next White House Press Secretary?",
   "revisions": 1,
   "sha256": "1c3fafca01e3939b741bb2455b4b741dc33c89930ab31665c1a7716c8e25b7bb",

@@ -1,0 +1,17 @@
+This market will resolve to "Yes" if NVIDIA's guidance for its revenue for the first quarter of fiscal 2028, as given in its official company earnings materials for the fourth quarter of fiscal 2027, is above the listed value. Otherwise, this market will resolve to "No". A figure exactly equal to the listed value will resolve to "No".
+
+NVIDIA typically gives this guidance in the Outlook section of its earnings release as a single figure with a tolerance, for example: "Revenue is expected to be $65.0 billion, plus or minus 2%." (third-quarter fiscal 2026 release).
+
+Only a dollar figure for NVIDIA's total revenue for the first quarter of fiscal 2028 will be used. Guidance given only as a growth rate, as a comparison, or without a dollar figure will not be considered for resolution. A figure given with a tolerance, such as "plus or minus 2%", will be read as the stated figure. If the materials used to resolve this market give more than one total revenue figure for the quarter, the figure that excludes no items will be used, for example a figure that includes sales that another figure leaves out, such as sales that depend on export licenses. If they give only one figure, that figure will be used even if NVIDIA says it excludes an item. A range will be read at its midpoint. A figure given as "about", "approximately", "around", "roughly" or "nearly" $X will be read as $X.
+
+If NVIDIA gives only a floor or a ceiling, it resolves only the markets it decides, and every other market will resolve to "No". "More than", "over", "upwards of", "north of" or "in excess of" $X resolves every market at or below $X to "Yes", and "at least $X" resolves every market below $X to "Yes". "Up to", "no more than", "at most" or "less than" $X resolves every market at or above $X to "No".
+
+Actual revenue for any period, guidance for any other quarter or for a full year, and guidance for a market platform or segment (such as Data Center) will not be considered. If the figure is given in more than one currency, the U.S. dollar figure will be used.
+
+Only guidance given in NVIDIA's official earnings materials for the fourth quarter of fiscal 2027 or on the accompanying earnings conference call will be considered. Guidance given only before or after these, including later revisions, will not be considered.
+
+If NVIDIA releases its earnings materials for the fourth quarter of fiscal 2027 and does not give first-quarter fiscal 2028 revenue guidance that qualifies under these rules, this market will resolve to "No".
+
+If NVIDIA does not release earnings materials for the fourth quarter of fiscal 2027 by April 30, 2027, 11:59 PM ET, this market will resolve to "No".
+
+The resolution source for this market is NVIDIA's official company earnings materials for the fourth quarter of fiscal 2027, including press releases, its CFO commentary, investor presentations, and regulatory filings. If the guidance is not given in these materials, recordings or transcripts of the company's earnings webcast may also be used; otherwise, a figure given only on the webcast will not be considered. If these materials give different figures that the rules above do not choose between, the earnings press release governs.

@@ -335,6 +335,15 @@
   "sha256": "90ebd3028ee49d7684a88ccff99947385c98a8bd1dc8d0fe4d1a3c02cc8b1e16",
   "slug": "will-jessica-faircloth-win-the-2026-alaska-governor-election"
  },
+ "0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201": {
+  "created_at": "2026-12-04T15:38:07.612055Z",
+  "first_seen": "2026-12-05T15:37:57Z",
+  "last_changed": "2026-12-05T15:37:57Z",
+  "question": "Next Grok Model (4.8+) released by January 15, 2027?",
+  "revisions": 1,
+  "sha256": "1b7785c5cc4c324c26909f629b898780ec7483f45488fb3046da73b4bbf700aa",
+  "slug": "next-grok-model-4pt8-released-by-january-15-2027"
+ },
  "0x39fe896d4310b51383ddb4a2bab7eba537edddaf1fdf9234a7e99b2d60c6e001": {
   "created_at": "2026-09-04T04:08:18.99059Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1040,6 +1049,7 @@
   "created_at": "2026-08-10T14:52:50.09508Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will the Republican Party candidate win the 2026 IL-16 House election by 30% or more?",
   "revisions": 1,
   "sha256": "8fcc8aeba337e3bed2a50a106abdc38a072c8234b4a4c8c9b73f1d17355c1190",
@@ -1105,6 +1115,7 @@
   "created_at": "2026-11-24T02:21:34.123192Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will Fjord win Best Picture at the 32nd Critics Choice Awards?",
   "revisions": 1,
   "sha256": "e3c0525e6a596b67781c3d65d909b4b347d909e71d07080d0563ffcfaf3581f3",
@@ -1298,6 +1309,7 @@
   "created_at": "2026-08-10T14:53:57.74389Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will the Republican Party candidate win the 2026 IN-09 House election by 40% or more?",
   "revisions": 1,
   "sha256": "53cfe7e3de33a9211813f9b147efdcf515f7a3a8b9e3e7dc0728e2b0682e8b7e",

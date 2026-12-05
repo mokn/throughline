@@ -126,6 +126,7 @@
   "created_at": "2026-11-18T19:51:33.340636Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will Marion Bailey win Best Actress at the 32nd Critics Choice Awards?",
   "revisions": 1,
   "sha256": "d269d74abc616648db513001af5dd5bfefe368f9672601a2149ba2b5b555cfa9",
@@ -903,6 +904,7 @@
   "created_at": "2026-11-18T19:51:33.976282Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will Jordan Firstman win Best Actor at the 32nd Critics Choice Awards?",
   "revisions": 1,
   "sha256": "c34b9a42dc9cb281fff9cfeb10429cceda5b23b5bfdb43b9b1516c70009780fe",
@@ -1361,6 +1363,7 @@
   "created_at": "2026-10-20T23:04:26.426831Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-05T15:37:57Z",
   "question": "Will kiNgg play for Sentinels in 2027?",
   "revisions": 1,
   "sha256": "af1ad4423a165a9a325165a12456144cabd3ba2694c0044e8ed22bbdbb418c19",
@@ -1699,6 +1702,15 @@
   "revisions": 1,
   "sha256": "a707af50727de921c2cbe24d4e4642c1d4ab684307e41c422bca562e54dc1b29",
   "slug": "will-federico-dimarco-inter-record-the-most-assists-in-the-2026-27-serie-a-season"
+ },
+ "0xefdc5db7fdc932664aba45caeb099167583d1d1834c791f89bbbff8ae990dc23": {
+  "created_at": "2026-12-04T22:14:35.50334Z",
+  "first_seen": "2026-12-05T15:37:57Z",
+  "last_changed": "2026-12-05T15:37:57Z",
+  "question": "Iran invades Kuwait by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "42765825e85079b80203727ca8d92cf55c7e660ee8398c3e5480fa8e4068f8eb",
+  "slug": "iran-invades-kuwait-by-december-31-2027"
  },
  "0xf3c45168753dfa2eed00c6a3ab38c5db7b4e9b5c90f7a2a208e8c673b9489723": {
   "created_at": "2026-09-09T16:01:10.034298Z",
