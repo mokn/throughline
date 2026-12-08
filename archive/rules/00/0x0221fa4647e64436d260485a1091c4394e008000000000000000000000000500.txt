@@ -1,0 +1,11 @@
+This market will resolve according to the company that owns the highest-ranked model among primarily Chinese companies in the "Models" view of the arena.ai Text Arena leaderboard (category "Overall") with style control off, when the leaderboard is checked on February 28, 2027, 12:00 PM ET.
+
+Chinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. Companies not headquartered in China or not primarily owned or operating within the Chinese technology ecosystem are not considered primarily Chinese.
+
+Results from the "Model Ranking" column at https://arena.ai/leaderboard/chat/text?scoring=raw, with the category set to "Overall", the "Models" view selected, the "Adjustments" filter set to "None" (style control off), the "License" filter set to "All", and all other filters at their default settings, will be used to resolve this market.
+
+Note: Models marked “AutoEval” at the applicable check time will not be considered, regardless of whether they display a rank or score.
+
+Qualifying Chinese models will be ordered by their position in the "Model Ranking" column at the market’s check time. If a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker (e.g., “Meituan” would be ranked ahead of “Xiaomi”). This market will resolve based on the company that occupies first place under this ranking.
+
+The resolution source for this market is the arena.ai Text Arena leaderboard (https://arena.ai/leaderboard/chat/text). If this resolution source is unavailable at check time, this market will remain open until the leaderboard comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to "Other".

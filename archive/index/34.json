@@ -455,6 +455,7 @@
   "created_at": "2026-09-08T19:04:39.973659Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Mama Kandeh win the 2026 Gambian presidential election?",
   "revisions": 1,
   "sha256": "1ea268eab1c17a8ed4b4f285d3a0b256b7239d53baaeec9f504c5ec14732a9cc",
@@ -1726,6 +1727,7 @@
   "created_at": "2026-11-07T12:31:15.188849Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Who will finish higher: Perez or Bottas?",
   "revisions": 1,
   "sha256": "85e190a27b9144aab42dd322b85ea41ef93f8110fa2b6ccdc67609a4939e7be6",
@@ -1944,6 +1946,15 @@
   "revisions": 1,
   "sha256": "28b88adad8b70824b4c9a515423ca263d2aff6d11dbc3fb417ff1df952b33427",
   "slug": "tyler-warren-5pt5-receiving-touchdowns-2026-27"
+ },
+ "0xfe00d9efd2fb4395439d938faa94c890107f4828749c8de8923d6804f006b834": {
+  "created_at": "2026-12-08T15:35:43.068423Z",
+  "first_seen": "2026-12-08T18:26:07Z",
+  "last_changed": "2026-12-08T18:26:07Z",
+  "question": "Will \"Addicted To It\" be nominated for Best Animated Short Film at the 99th Academy Awards?",
+  "revisions": 1,
+  "sha256": "d15d66aa6b9eeb0f3c27deba66141c0b5a66da3c9e41ecf3ee0fbb75478fc81b",
+  "slug": "will-addicted-to-it-be-nominated-for-best-animated-short-film-at-the-99th-academy-awards"
  },
  "0xfe377a7b67337cafa484e74d3808b7264967ca1ef2c808fd5dbf05d5fdda9434": {
   "created_at": "2026-11-03T22:35:27.052648Z",

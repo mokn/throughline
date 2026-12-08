@@ -27,6 +27,15 @@
   "sha256": "64826c4a7e4c3c6da03c640c61e32575c6805b47030ca79d85b59f1de12201cb",
   "slug": "next-mythos-model-5pt3-released-by-january-31-2027"
  },
+ "0x080de1f12b7e4bf4713959b126c19982df3ceaea98637d6103381e952392c4a3": {
+  "created_at": "2026-12-06T22:48:20.114003Z",
+  "first_seen": "2026-12-08T18:26:07Z",
+  "last_changed": "2026-12-08T18:26:07Z",
+  "question": "Will Manchester City be relegated from the Premier League by June 30, 2028?",
+  "revisions": 1,
+  "sha256": "a44bffcd1de2a57ae57e60ed726826db8df7f719bc275d9937916b46395a234f",
+  "slug": "will-manchester-city-be-relegated-from-the-premier-league-by-the-end-of-the-2027-28-season"
+ },
  "0x08f285816658a8da78924449e16f0b4cbcfcfee4dfc9ac77daa4477f04ec6ca3": {
   "created_at": "2026-10-01T14:00:59.429942Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -435,6 +444,7 @@
   "created_at": "2026-08-24T16:34:00.894389Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Llaneros FC be relegated from the 2026 Colombia Primera A?",
   "revisions": 1,
   "sha256": "1e14e5a98c4b07ff77afb753044a96d7adcf413da05e592429a2d42b96194283",
@@ -1114,6 +1124,7 @@
   "created_at": "2026-08-05T16:09:53.365723Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Notre Dame be a top 4 seed in the 2027 College Football Playoffs?",
   "revisions": 1,
   "sha256": "39f0d90befbb8d54066ba4c15880ab5c81c43157aca645b51ee3243b5a58b940",

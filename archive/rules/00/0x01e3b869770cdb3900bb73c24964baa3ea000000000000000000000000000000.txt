@@ -1,0 +1,17 @@
+This market will resolve to “Yes” if the number of Anthropic customers with $100,000 or more of revenue on a trailing twelve-month (TTM) basis as of December 31, 2026 (the last day of Anthropic's fourth quarter and fiscal year 2026; Anthropic's fiscal year ends on December 31), as reported in its official company earnings materials, is above the listed amount. Otherwise, this market will resolve to “No”.
+
+The company trades under the ticker listed in the market title as of the creation of this market.
+
+Anthropic has not yet announced when it will report its fourth-quarter results; it is expected to report around late February or March 2027.
+
+The specified metric is Anthropic's own count of customers contributing revenue equal to or greater than $100,000 during the trailing twelve months ending December 31, 2026. A count of customers with $100,000 or more of revenue reported in those materials will be treated as the specified metric unless the materials state that it is measured on a different basis (for example, annualized run-rate revenue or contract value), in which case it will not be considered. If the count is stated as “more than” or “approximately” a number, that number will be used; for example, “more than 16,000” counts as 16,000.
+
+The specified metric will be considered as first reported in the company’s official earnings materials. If it is first stated as “more than” or “approximately” a number and later official earnings materials released by April 30, 2027, 11:59 PM ET (such as the Annual Report on Form 10-K) give a more precise count as of the same date, the more precise count will be used. Other subsequent revisions will not be considered.
+
+If none of the company’s official earnings materials released by April 30, 2027, 11:59 PM ET, include the specified metric, this market will resolve to “No”.
+
+If the specified metric is reported as a range rather than a specific number, the midpoint of the range will be used for resolution of this market.
+
+The resolution source for this market is Anthropic's official company earnings materials for the specified quarter: its earnings press release, shareholder letter and investor presentation, and its filings with the SEC (including its Annual Report on Form 10-K for fiscal year 2026). Other statements, such as blog posts, interviews or funding announcements, will not be considered.
+
+Note: This market will resolve based on the most numerically precise version of the specified metric reported in the company’s official earnings materials. Only the specified metric will be considered; alternate versions that differ in definition or scope from the specified metric will not be considered.

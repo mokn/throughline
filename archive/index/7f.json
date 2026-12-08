@@ -115,6 +115,7 @@
   "created_at": "2026-11-25T05:00:36.931319Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Tesla, Inc. (TSLA) hit (LOW) $375 in December?",
   "revisions": 2,
   "sha256": "c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53",
@@ -457,6 +458,7 @@
   "created_at": "2026-08-12T00:16:59.510139Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will San Pedro win the 2026 Liga Nacional (Guatemala)?",
   "revisions": 1,
   "sha256": "6d7902b96fbb13ed50ea99b5e13323815fcfb4c5f85ed1f3115c41483ca28de0",
@@ -627,6 +629,7 @@
   "created_at": "2026-08-11T19:04:22.626981Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will the Democratic Party candidate win the 2026 VA-02 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "c2f2080e241dc797568141ceca7d0d9a6933c2ba9c878efdac48d2a231f1ad15",
@@ -1047,6 +1050,7 @@
   "created_at": "2026-04-08T16:17:59.602611Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Michigan Wolverines win the 2027 CFP National Championship?",
   "revisions": 1,
   "sha256": "aa8e3ee6e70792c4feaaffe926bb067b04ce8a6e604388817ed8da39e5e22b40",
@@ -1595,6 +1599,15 @@
   "revisions": 1,
   "sha256": "9fdd944b3cdf386a21d6b6ffde3ca50b450fd7a3545818e04d13f94bf6686f11",
   "slug": "will-tetairoa-mcmillan-finish-as-a-top-12-flex-in-the-2026-27-nfl-season"
+ },
+ "0xf577c1bf8be9c58520cd096a1fe630fd58eabc5c3fc4a2a42f48f6c463e5477f": {
+  "created_at": "2026-12-07T20:38:46.471418Z",
+  "first_seen": "2026-12-08T18:26:07Z",
+  "last_changed": "2026-12-08T18:26:07Z",
+  "question": "Will the next UK parliament by-election be called by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "6bc3509829e4c5e9a3e6d83f6504327076fdadb62c649c8aa8ff9c194272db0b",
+  "slug": "will-the-next-uk-parliament-by-election-be-called-by-march-31-2027"
  },
  "0xf5b244c10df7f737b16d9b8c2a7c7e142546b3c24fff715a4c70e0feee32277f": {
   "created_at": "2026-08-25T21:36:27.651074Z",

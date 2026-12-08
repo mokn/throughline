@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if a quantum-resistant signature upgrade is activated on the Solana mainnet between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+To qualify, the upgrade must let users authorize transfers from standard accounts or addresses, including new account or address types it adds, with a post-quantum signature scheme, without deploying their own verification code. Verification provided by a precompile, native program, or other built-in program added or enabled by the upgrade counts. The upgrade will also qualify if users access that verification through a smart account, a delegated or program-controlled account, or other standard wallet code, regardless of who deploys that code. The upgrade will qualify even if its use is optional, existing keys remain valid, or it is not yet widely adopted.
+
+The following will not qualify: post-quantum signature verification available only through contracts or programs deployed independently of a network upgrade; upgrades that only add components that cannot verify a post-quantum signature on their own, such as account abstraction or arithmetic or hash functions; upgrades that only change address or output types to conceal public keys without enabling a post-quantum signature scheme; upgrades that apply only to validator, consensus, or data availability cryptography; and purely theoretical proposals, wallet-level changes, off-chain solutions, layer-2 systems, or other mitigations that do not change the protocol rules.
+
+"Activated" means the upgrade's rules are enforced on Solana mainnet blocks following a Solana network upgrade, including a feature activation. Proposals, merged code, scheduled upgrades, software releases, node or validator adoption, or activation on testnets or other networks will not qualify on their own.
+
+The upgrade must be activated on the canonical Solana network, meaning the chain recognized as Solana (SOL) by a consensus of major cryptocurrency exchanges. Activation on minority forks or alternative chains will not qualify.
+
+The resolution source will be a consensus of credible reporting.

@@ -1,0 +1,7 @@
+This market tracks whether Freddie Mac prices an initial public offering (IPO) as defined in the full rules, such as a traditional underwritten IPO on the New York Stock Exchange, Nasdaq or one of the non-US exchanges named in the full rules; direct listings and mergers with special purpose acquisition companies (SPACs) do not count.
+
+This market will resolve to "Yes" if Freddie Mac prices a qualifying IPO by December 31, 2027, 11:59 PM ET. Otherwise, it will resolve to "No".
+
+For full rules, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/IPOs+Before+2028+-+Rules.pdf
+
+For Fannie Mae and Freddie Mac, whose shares already trade over the counter, a firm-commitment underwritten public offering of common stock for cash by the company, the US government or both counts as an IPO if a US national securities exchange, such as the New York Stock Exchange or Nasdaq, approves the company's common stock for listing, whether before, at the same time as or after the offering; their earlier over-the-counter trading does not disqualify it. The IPO is priced on the later of the date of the final offering circular or prospectus and the date of the listing approval, so both dates must fall by December 31, 2027, 11:59 PM ET. A relisting without such an offering, or over-the-counter trading alone, does not count. If Fannie Mae and Freddie Mac are combined, this applies to the combined company, and its IPO counts as an IPO by each of them.

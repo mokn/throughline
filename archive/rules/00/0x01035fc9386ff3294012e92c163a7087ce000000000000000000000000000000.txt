@@ -1,0 +1,17 @@
+This market will resolve to “Yes” if CoreWeave's remaining performance obligations (RPO) as of the end of the upcoming fourth fiscal quarter (December 31, 2026, the end of CoreWeave's fiscal year 2026), as reported in CoreWeave's Annual Report on Form 10-K for fiscal year 2026, is above the listed amount. Otherwise, this market will resolve to “No”.
+
+Only the RPO figure in the Form 10-K counts. The “revenue backlog” figure in CoreWeave's earnings release, and any RPO or backlog figure given in the earnings release, investor presentation or earnings webcast before the Form 10-K is filed, will not be considered.
+
+The company trades under the ticker listed in the market title as of the creation of this market.
+
+The specified metric will be considered as first reported in the Form 10-K. Subsequent revisions will not be considered.
+
+If the Form 10-K is filed and the specified metric is not included, this market will resolve to “No”.
+
+If CoreWeave does not file its Annual Report on Form 10-K for fiscal year 2026 by April 30, 2027, 11:59 PM ET, this market will resolve to “No”.
+
+If the specified metric is reported as a range rather than a specific number, the midpoint of the range will be used for resolution of this market.
+
+The resolution source for this market is CoreWeave's Annual Report on Form 10-K for fiscal year 2026, as filed with the SEC.
+
+Note: This market will resolve based on the most numerically precise version of the specified metric reported in the Form 10-K. Only the specified metric will be considered; alternate versions that differ in definition or scope from the specified metric will not be considered.

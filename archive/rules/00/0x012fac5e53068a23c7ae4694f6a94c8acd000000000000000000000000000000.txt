@@ -1,0 +1,34 @@
+In September 2026, the FDA approved lirafugratinib (Lyrfigtu), a cancer drug designed with computer simulations of protein motion. A generative AI-designed cancer drug has yet to be approved. Several generative AI-designed cancer drugs, including candidates from Insilico Medicine, are in clinical trials.
+
+This market will resolve to "Yes" if the U.S. Food and Drug Administration (FDA) grants approval of a generative AI-designed drug for the treatment of cancer between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+A generative AI-designed drug is a drug whose active ingredient is a novel molecule or biologic that was itself generated or designed by a generative AI model or platform, meaning one that generates novel molecular structures or sequences, as demonstrated by official statements from the drug's designers or developers, or by a consensus of credible reporting. Later optimization by chemists will not disqualify a molecule which was designed or generated using generative AI. A combination product qualifies if at least one of its active ingredients meets this definition.
+
+Drugs whose active ingredient was designed or generated using only other computational methods, such as physics-based simulation, molecular dynamics, docking, virtual screening of existing compound libraries, or machine learning used to select targets, predict properties, or rank existing compounds will not qualify. Existing drugs identified for a new use, including with the help of AI, will not qualify unless the drug itself meets the definition above. Individualized therapies whose sequences are selected from a patient's own tumor mutations, such as individualized neoantigen therapies including intismeran autogene (mRNA-4157/V940), will not qualify. Lirafugratinib (Lyrfigtu) and zovegalisib (RLY-2608), both discovered with Relay Therapeutics' Dynamo platform, which combines molecular dynamics simulations with machine learning, will not qualify regardless of any statement about how they were designed.
+
+Approval for the treatment of any type of cancer, including solid tumors and blood cancers, will qualify. Approval of a supplemental NDA or BLA adding a cancer indication to a qualifying drug will also qualify, even if the drug was first approved for a non-cancer use. Approval for cancer prevention, diagnosis, or imaging, or for supportive care such as treating side effects of cancer therapy, will not qualify.
+
+An approval is defined as:
+For new drugs: FDA issuance of an approval letter for a New Drug Application (NDA) or Biologics License Application (BLA)
+For already-marketed drugs seeking new indications: FDA approval of a supplemental NDA (sNDA) or supplemental BLA (sBLA) for the specific indication referenced
+
+The following constitute qualifying approvals:
+Standard approval (traditional approval based on clinical benefit), Accelerated approval (based on surrogate endpoints), Approval with Risk Evaluation and Mitigation Strategy (REMS), Approval with restricted distribution or indication limitations, except compassionate use/expanded access programs
+
+The following do not constitute qualifying approvals:
+Approvable letters that require additional actions before approval
+Tentative approvals pending patent or exclusivity expiration
+FDA requests for additional information or studies
+Extension of Prescription Drug User Fee Act (PDUFA) dates
+Approval for compassionate use or expanded access programs only
+Approval only for export or for use outside the United States
+Emergency Use Authorization (EUA) without full approval
+Complete Response Letters (CRLs) indicating the application cannot be approved in its current form
+
+If a qualifying drug is approved by the specified date, the market will resolve to "Yes," regardless of potential Advisory Committee votes against approval or later withdrawal of approval.
+
+Conditional approvals may include post-marketing requirements or commitments and still qualify.
+
+The date of approval is the date of the FDA's approval letter. An approval dated by the specified date will count if it is confirmed by official information or a consensus of credible reporting by 11:59 PM ET on the seventh calendar day after the specified date.
+
+The primary resolution source for this market will be official information from the FDA, the drug's designers and developers, and a consensus of credible reporting.

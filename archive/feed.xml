@@ -5,9 +5,56 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-06T15:39:44Z</updated>
+  <updated>2026-12-08T18:26:07Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Nothing Ever Happens: Satoshi Nakamoto</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7/2</id>
+    <updated>2026-12-08T18:26:07Z</updated>
+    <published>2026-12-08T18:26:07Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/nothing-ever-happens-satoshi-nakamoto"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f7/0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-08T18:26:07Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/nothing-ever-happens-satoshi-nakamoto
+conditionId: 0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7
+revision: 2
+seen: 2026-12-08T18:26:07Z
+sha256 before: 21277dd55276b302920d6c4c0f9dab1703926eb8ec13f7c674017459db01b34d
+sha256 after:  a0dc31a343538aa9a47cef899db45b7f44b5c8b3db52177cc819c55f4b4fe71b
+
+--- 0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7 (before)
++++ 0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7 (after)
+@@ -8,19 +8,19 @@
+ 1. Satoshi moves any Bitcoin
+ 
+-This market will resolve to “Something” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer shows an “Outflow” or “Swaps” transaction at any time during this market's above-specified time frame.
++- This market will resolve to “Something” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer shows an “Outflow” or “Swaps” transaction at any time during this market's above-specified time frame.
+ 
+-The resolution source for this market is Arkham’s Intel Explorer, specifically the entity page for Satoshi Nakamoto available at https://intel.arkm.com/explorer/entity/satoshi-nakamoto
++- The resolution source for this market is [Arkham’s Intel Explorer](https://intel.arkm.com/explorer/entity/satoshi-nakamoto), specifically the entity page for Satoshi Nakamoto.
+ 
+-If Arkham becomes permanently unavailable, this market will resolve based on a consensus of credible sources.
++- If Arkham becomes permanently unavailable, this market will resolve based on a consensus of credible sources.
+ 
+ 2. Epstein confirmed to be Satoshi
+ 
+-This market will resolve to "Something" if definitive evidence confirming that Jeffrey Epstein is Satoshi Nakamoto, the pseudonymous creator of Bitcoin, is made public during this market's above-specified time frame.
++- This market will resolve to "Something" if definitive evidence confirming that Jeffrey Epstein is Satoshi Nakamoto, the pseudonymous creator of Bitcoin, is made public during this market's above-specified time frame.
+ 
+-Qualifying evidence includes, but is not limited to, verified documentation, blockchain evidence, or other definitive evidence.
++- Qualifying evidence includes, but is not limited to, verified documentation, blockchain evidence, or other definitive evidence.
+ 
+-If Satoshi Nakamoto is conclusively identified as a group or collective rather than a single individual, definitive evidence that Jeffrey Epstein was a member of that group will qualify.
++- If Satoshi Nakamoto is conclusively identified as a group or collective rather than a single individual, definitive evidence that Jeffrey Epstein was a member of that group will qualify.
+ 
+-Unverified or anonymous claims, speculation, memes, jokes, sarcasm, or unsubstantiated reports will not qualify.
++- Unverified or anonymous claims, speculation, memes, jokes, sarcasm, or unsubstantiated reports will not qualify.
+ 
+-The primary resolution source will be a consensus of credible reporting.
++- The primary resolution source will be a consensus of credible reporting.
+</content>
+  </entry>
   <entry>
     <title>Will Bitcoin replace SHA-256 before 2027?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xf3233a75da0de4e80c3de26ca3ff74c3c69a7d77f137bf5ff425224574c1db94/2</id>
@@ -5586,34 +5633,6 @@ sha256 after:  8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df
 +Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
 +
 +Pyth's prices for Robinhood Markets, Inc. (HOOD), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Robinhood Markets, Inc. (HOOD) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Rocket Lab USA, Inc. (RKLB) hit (HIGH) $60 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9c2cc320af3a1d080af9c2022eeb336e25b466c4c3f40fcd2ac7d5cbadae5cab/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-rklb-reach-60-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ab/0x9c2cc320af3a1d080af9c2022eeb336e25b466c4c3f40fcd2ac7d5cbadae5cab.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-rklb-reach-60-in-december-2026
-conditionId: 0x9c2cc320af3a1d080af9c2022eeb336e25b466c4c3f40fcd2ac7d5cbadae5cab
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 5c73255eb990f04b00ee2dd19fcb0591bb08cf0c80352e85effddbf286bdeb74
-sha256 after:  5c19cb2ef507ab6423b1daefe491414de40b7efce8aa4028439bb276513dccdf
-
---- 0x9c2cc320af3a1d080af9c2022eeb336e25b466c4c3f40fcd2ac7d5cbadae5cab (before)
-+++ 0x9c2cc320af3a1d080af9c2022eeb336e25b466c4c3f40fcd2ac7d5cbadae5cab (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Rocket Lab USA, Inc. (RKLB), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Rocket Lab USA, Inc. (RKLB) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
  
  In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
 </content>

@@ -704,6 +704,15 @@
   "sha256": "2b55b3d3fd45b3a68924a77309ace09666339f10ec817b2a19f27f8eb9d352e8",
   "slug": "harriss-democratic-nomination-odds-hit-8-by-december-31"
  },
+ "0x6c2361953b78731efbac8ef2ed247bae2dc3e6b80c740e82ae927f207e690938": {
+  "created_at": "2026-10-27T23:16:26.1031Z",
+  "first_seen": "2026-12-08T18:26:07Z",
+  "last_changed": "2026-12-08T18:26:07Z",
+  "question": "Will Rory McIlroy win the 2026 BBC Sports Personality of the Year award?",
+  "revisions": 1,
+  "sha256": "a8d95f131cdd883ebd6d7897fa5d7a8c4a50cb04ac81ff17ae675d302a63b8b7",
+  "slug": "will-rory-mcilroy-win-the-2026-bbc-sports-personality-of-the-year-award"
+ },
  "0x6d4bf93852cf3d6d5c38780ace75ae35e6dd8dd3617bf05d76f054c89164df38": {
   "created_at": "2026-08-05T10:29:57.92476Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -865,6 +874,7 @@
   "created_at": "2026-08-05T16:09:54.693506Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will TCU be a top 4 seed in the 2027 College Football Playoffs?",
   "revisions": 1,
   "sha256": "39f0d90befbb8d54066ba4c15880ab5c81c43157aca645b51ee3243b5a58b940",
@@ -874,6 +884,7 @@
   "created_at": "2026-11-07T12:31:15.616254Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Who will finish higher: Norris or Piastri?",
   "revisions": 1,
   "sha256": "90cd7f077e5cbb7c42e7338f4ab882dafbe017022820f7e4c532c9067c424be4",
@@ -1012,6 +1023,7 @@
   "created_at": "2026-09-08T19:04:40.973774Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will Mohamed Al Amin Bah win the 2026 Gambian presidential election?",
   "revisions": 1,
   "sha256": "1ea268eab1c17a8ed4b4f285d3a0b256b7239d53baaeec9f504c5ec14732a9cc",

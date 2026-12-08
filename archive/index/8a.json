@@ -106,6 +106,7 @@
   "created_at": "2026-08-25T21:36:27.413382Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will the Houston Texans have more than 10.5 wins during the 2026 NFL season?",
   "revisions": 1,
   "sha256": "9bbf921365de254bf58b698698edda98ea277253f24f719b87c5fcdcc0bdf86e",
@@ -1101,6 +1102,15 @@
   "sha256": "d2105790ab105a7c2014fcaa15720384a8e5e28e95ea7001abed5549b5081672",
   "slug": "will-vox-win-the-most-seats-in-lleida-in-the-2026-spanish-general-election"
  },
+ "0x7f7c9d4d8ce104718e831bb5f583839dd4c2237f42a2d8199cdabdd596c5d48a": {
+  "created_at": "2026-07-24T01:47:17.598572Z",
+  "first_seen": "2026-12-08T18:26:07Z",
+  "last_changed": "2026-12-08T18:26:07Z",
+  "question": "Will KC Concepcion win the 2026 NFL Offensive Rookie of the Year award for the 2026-27 NFL season?",
+  "revisions": 1,
+  "sha256": "8d2ef4a46fb38bbdc3bf3f008166617a7b461aaa24b1dca3f19d91c87c53d7f3",
+  "slug": "will-kc-concepcion-win-the-2026-nfl-offensive-rookie-of-the-year-award-for-the-2026-27-nfl-season-20260716005217968"
+ },
  "0x81c8a6d1bbe02d477b8f349f85182f72d47619c85f38d2a76bb23702f03a418a": {
   "created_at": "2026-08-05T18:16:58.445438Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1208,6 +1218,7 @@
   "created_at": "2026-07-22T05:41:17.15811Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-08T18:26:07Z",
   "question": "Will the Bengals win the season series against the Browns during the 2026-27 NFL regular season?",
   "revisions": 1,
   "sha256": "900d5ed6584b37681e14b703b23a1da6e812a9cc0dc1fa897eae5d87ff66743d",
