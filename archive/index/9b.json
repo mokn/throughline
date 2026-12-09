@@ -68,6 +68,7 @@
   "created_at": "2026-09-27T09:00:17.488065Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Obolon Kyiv 5 - 0 FK Kryvbas Kryvyi Rih?",
   "revisions": 1,
   "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
@@ -352,6 +353,15 @@
   "sha256": "0493c1c4dd7a46d3ecfa0b37493b797d1a56c75276349dac7ffcd032d24d8957",
   "slug": "will-sarah-knafo-win-the-fourth-most-votes-in-the-first-round-of-the-2027-french-presidential-election"
  },
+ "0x30f02730a9beafd691b8a4b0910c48ec2b78d8f2dd897c8298e160251622339b": {
+  "created_at": "2026-09-18T08:45:37.180055Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 3.5",
+  "revisions": 1,
+  "sha256": "9ab3813ea6d6ce1a7c05f0f7f99f47552aa128cd6de883621e55124eb92ba53f",
+  "slug": "el1-man-ley-2026-09-26-team-total-away-3pt5"
+ },
  "0x31954ca0d6cd4259f5c614b7ca2fda98f277b3d5a3cc2c792b34a8c4e9dd429b": {
   "created_at": "2026-09-27T20:08:50.649156Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -410,6 +420,7 @@
   "created_at": "2026-10-13T15:56:03.48824Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Atlanta Hawks reach the 2026 NBA Cup Championship game?",
   "revisions": 1,
   "sha256": "7f99b9f6038149901297dca7493a9ad108000db364d4c9c98433feff38c31e02",

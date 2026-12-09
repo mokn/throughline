@@ -214,6 +214,15 @@
   "sha256": "0eae79869c34000e97a1ef5ba8840d30d9c17df5ba0cba36d0c49db173097ff0",
   "slug": "will-the-5-year-treasury-yield-hit-5pt00-before-2027-readd"
  },
+ "0x258f4f71d2fece7712255d7e2a6536c72385e6c0fda38d2f2eb2afa8ac181e27": {
+  "created_at": "2026-09-13T08:45:44.461149Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Spread: Leyton Orient FC (-1.5)",
+  "revisions": 1,
+  "sha256": "b295a47a18fc98f43bbc6c49155179137a40bddfedb47b693ec888c144633c24",
+  "slug": "el1-man-ley-2026-09-26-spread-away-1pt5"
+ },
  "0x2726b130bd742efc3f1d4587f332c3b6ee23ab68daa962e4da1692bf0ad2b427": {
   "created_at": "2026-08-04T21:40:47.353783Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -545,6 +554,7 @@
   "created_at": "2026-08-10T15:02:34.398027Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-03 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",
@@ -677,6 +687,7 @@
   "created_at": "2026-08-11T18:43:32.779463Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-15 House election?",
   "revisions": 1,
   "sha256": "62b7eb7c2fa0994ea2ec65df6aacd48eac709f8b2df07126d280680cbfc0c365",
@@ -1374,6 +1385,7 @@
   "created_at": "2026-08-11T18:43:17.967839Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-02 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "217e07a2116957372b16a623cec2ab01c641eb5db02b781d5cfc4816e9cb1faa",

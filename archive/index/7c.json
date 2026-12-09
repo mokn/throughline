@@ -21,6 +21,7 @@
   "created_at": "2026-10-02T12:59:06.341394Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "1st Half Spread: Rayo Vallecano de Madrid (-1.5)",
   "revisions": 1,
   "sha256": "563d78744ab719f72c79a67a34c25b32e92a3b37d9c5da0a7f67a5b7cbf945e4",
@@ -639,6 +640,7 @@
   "created_at": "2026-08-10T15:02:35.089095Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-03 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",
@@ -656,16 +658,17 @@
  "0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c": {
   "created_at": "2026-10-26T22:45:08.406853Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-09T20:58:15Z",
   "question": "Next GPT Terra (6.2+) released by February 28, 2027?",
-  "revisions": 1,
-  "sha256": "86eeea871c51c3c3958e22a2bd7664a19040a170d12724b84cffa84c1b1efb85",
+  "revisions": 2,
+  "sha256": "6bae2f2dd9460d221038bb8e514535f44c57490401b8c20654ef068eaed80081",
   "slug": "next-gpt-terra-6pt2-released-by-february-28-2027"
  },
  "0x550a26ec923c869c02637143b084d2652bad7c92f2d74999b11019fc9595b07c": {
   "created_at": "2026-09-09T22:10:21.962862Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Eric Dane rank in Google\u2019s Top 5 Most Searched Passings in the US of 2026?",
   "revisions": 1,
   "sha256": "1afdba8555a5ccec2c9823f215e4ba9378223be642d453cd8f9159ab91e39500",
@@ -798,6 +801,7 @@
   "created_at": "2026-08-04T18:37:36.277672Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 Texas Senate election by 9%-12%?",
   "revisions": 1,
   "sha256": "ca9e380ace940610b7b9538f7db88b58c91d182aac322a767de06043b1b71fa2",
@@ -1163,6 +1167,15 @@
   "sha256": "c2afcb486b3a07c36b1a2c4502fb902a2d707648acbdfe24dda85ac4d18e9f99",
   "slug": "will-manchester-united-finish-in-the-top-4-of-the-2026-27-english-premier-league-season"
  },
+ "0xa2328b3e4145f5bcac77ba173166afd8e5986ebfb602fc525e4d5e25759bfa7c": {
+  "created_at": "2026-09-13T08:44:36.051018Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: 1st Half O/U 4.5 Total Corners",
+  "revisions": 1,
+  "sha256": "9cd4955771cae8ec63e6979aa243fe84a072676c07ab2adedc8a3ddbbcab17b6",
+  "slug": "el1-man-ley-2026-09-26-corners-first-half-total-4pt5"
+ },
  "0xa2e6212df99b4c892a32d05a3f1d87724b3781ba51084c0277f3d3efc4f1c37c": {
   "created_at": "2026-08-24T16:35:01.348036Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1511,6 +1524,7 @@
   "created_at": "2026-08-11T18:43:35.968521Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 PA-14 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "804f35d6e4f5e89334d902592d7c81f80fc42f01ad99e65f77fa7ef3fa2dd09c",

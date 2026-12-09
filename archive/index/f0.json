@@ -235,6 +235,7 @@
   "created_at": "2026-08-11T18:44:21.434936Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-06 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "247760e872ba71e6cd4466effe77c08fb9113dc875ad614751183e655ff25043",
@@ -635,6 +636,7 @@
   "created_at": "2026-08-10T15:02:36.029514Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 KY-03 House election?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",
@@ -1226,6 +1228,7 @@
   "created_at": "2026-09-09T22:07:15.12222Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Robert Downey Jr. rank in Google\u2019s Top 5 Most Searched People of 2026?",
   "revisions": 1,
   "sha256": "381fa4ba2ace428623c0b27d1b46d6dacece3de834031139fd52519aa461f571",
@@ -1319,6 +1322,7 @@
   "created_at": "2026-08-11T19:10:35.095426Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-19 House election by 30%-35%?",
   "revisions": 1,
   "sha256": "2dd11f789561b02015a596a188d2387098dde93f807e186312ca8e847e56da8c",
@@ -1711,6 +1715,15 @@
   "sha256": "f232fb3a64fa2e3c3219120ee9592162580dbfa8766a0555773ebb9a10495103",
   "slug": "enl-scu-fgr-2026-10-03-exact-score-0-1"
  },
+ "0xdb6beedc6c725431fc6dbd3e449790c6d18a16bcead6304f5bbd7159558faaf0": {
+  "created_at": "2026-09-13T08:16:02.124793Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Second half draw?",
+  "revisions": 1,
+  "sha256": "30e2974f38e4c31b5dbd1ebf10f9dd062caceaf47e999ce5db87d430e675f032",
+  "slug": "el1-man-ley-2026-09-26-second-half-result-draw"
+ },
  "0xdca781b8448fa14b5bd68156c812030c67a5f65dd847f01736442eb78bff6cf0": {
   "created_at": "2026-10-24T11:31:02.893275Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1794,6 +1807,15 @@
   "revisions": 1,
   "sha256": "7f86005e698dd2fe58c794046e339225fde33b187028f2d136c879da6c836409",
   "slug": "will-iran-recognize-israel-by-december-31"
+ },
+ "0xeb54ea6731bbc6961fe1843dcdb919370e18d9712aec1e20c398b2af3361dcf0": {
+  "created_at": "2026-09-13T08:45:47.660883Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 2.5",
+  "revisions": 1,
+  "sha256": "4bca033dfe61f7c2f59b5862386c403f3240f9911f72279f998e3fdc5ef53905",
+  "slug": "el1-man-ley-2026-09-26-team-total-away-2pt5"
  },
  "0xebc862ca542120c052139f4ca78d1bd951beff582fe918690fcc1793ef5752f0": {
   "created_at": "2026-11-18T21:29:58.432419Z",
@@ -1938,6 +1960,7 @@
   "created_at": "2026-08-11T19:09:26.104878Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-05 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "c8ed4a07fb042505928de0208b9d3f16602604f110a17680e7a41532c4e85b74",

@@ -143,6 +143,7 @@
   "created_at": "2026-08-11T19:08:31.495633Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-37 House election by 45%-50%?",
   "revisions": 1,
   "sha256": "d5fb206550dcf6ba726ff5d3522fb46bcf21b72f1f860ca6b02445f59dd404d7",
@@ -184,6 +185,15 @@
   "revisions": 1,
   "sha256": "fcc4ecb1506b5c6741f1c57f43b34dfef1d282fade176c427f817b037ba21e11",
   "slug": "will-aoc-announce-a-presidential-run-by-june-30-2027"
+ },
+ "0x10e4ce12efb5be503ca95987fe9c446e3f899f9d77cf113efc9eb08cac345e73": {
+  "created_at": "2026-09-13T08:44:35.075372Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: O/U 9.5 Total Corners",
+  "revisions": 1,
+  "sha256": "98a630e2015a096630db0fc6139968ff7cdc861f0595cf44d955450a67fe7d8c",
+  "slug": "el1-man-ley-2026-09-26-corners-total-9pt5"
  },
  "0x13d4451b07760ef9bcb7ecf53c7999df7797b0d45f543368ffa66a2e61c57f73": {
   "created_at": "2026-08-18T18:59:19.389475Z",
@@ -603,6 +613,15 @@
   "revisions": 1,
   "sha256": "f69ad0f9833bb69d5ecd56169f223a651d14a2baade96199237ee25b22cda4e8",
   "slug": "will-texas-enact-a-data-center-moratorium-by-december-31-2028"
+ },
+ "0x4f0c460259bddc9ff8fa571d7d7fe0f824c9738c5ac881b2086488afd5157473": {
+  "created_at": "2026-09-13T08:16:03.119309Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Exact Score: Mansfield Town FC 1 - 3 Leyton Orient FC?",
+  "revisions": 1,
+  "sha256": "891aa9ebf90c4d9ed7b01c8ecc302a9588890b9b280ae1e5dea41405f5a507cc",
+  "slug": "el1-man-ley-2026-09-26-exact-score-1-3"
  },
  "0x5090f85c57f8a31150a5aeae9bc124491fd57344cbf037714a8235320b654673": {
   "created_at": "2026-01-28T15:33:07.987881Z",
@@ -1649,6 +1668,7 @@
   "created_at": "2026-07-31T23:03:29.402535Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Man on Fire be the #1 searched TV show on Google this year?",
   "revisions": 1,
   "sha256": "6fc1dc7b05f1a91a06e4735acbe4a2bf1f7f04f594e432e056409600f274f1e8",
@@ -1824,6 +1844,7 @@
   "created_at": "2026-08-11T19:09:31.690202Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-06 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "e65af4712b679add45dd49d9ebca0eb986614b2eb47c68e8996f8a71ade4487c",

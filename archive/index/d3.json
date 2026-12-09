@@ -828,6 +828,7 @@
   "created_at": "2026-09-28T06:00:07.06846Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv O/U 0.5",
   "revisions": 1,
   "sha256": "b90ff169d7d7e65aab6f50f50680538982e9e1699f8d9e3baa85b6cb500e4325",
@@ -869,6 +870,15 @@
   "revisions": 1,
   "sha256": "2a1ebccf16b022fcafd1ccc2e9d1eafb4a2f42e97b22d2506b55dfb7c23330fd",
   "slug": "will-khalil-rountree-jr-be-the-ufc-light-heavyweight-champion-on-december-31-2026"
+ },
+ "0x6bbfb21841eb8a1c8734d1a17a165d45394bfd2011584a0b4a8b9d1b5e97bfd3": {
+  "created_at": "2026-09-13T08:44:35.535987Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: O/U 12.5 Total Corners",
+  "revisions": 1,
+  "sha256": "ccbeebabad2dbffcc2602136683b4d7ebe77f152f73b1196de68412e73d1f392",
+  "slug": "el1-man-ley-2026-09-26-corners-total-12pt5"
  },
  "0x7011bf1efd147041ad9fb69b00d55a17bfd85f86e9f945050c511846ec6c0bd3": {
   "created_at": "2026-09-13T08:46:07.430697Z",
@@ -1033,6 +1043,7 @@
   "created_at": "2026-07-31T23:02:22.700007Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Wicked: For Good be the #1 searched movie on Google this year?",
   "revisions": 1,
   "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
@@ -1191,6 +1202,7 @@
   "created_at": "2026-09-28T06:00:02.713764Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Spread: FK Obolon Kyiv (-2.5)",
   "revisions": 1,
   "sha256": "2bbb8faf5dd8f63b37c7175592809128f1bd6dc3ac2c990dac399aac23f9c781",
@@ -1210,6 +1222,7 @@
   "created_at": "2026-09-27T09:00:17.413055Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Obolon Kyiv 4 - 1 FK Kryvbas Kryvyi Rih?",
   "revisions": 1,
   "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
@@ -1398,6 +1411,7 @@
   "created_at": "2026-09-28T06:00:08.270526Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Kryvbas Kryvyi Rih O/U 1.5",
   "revisions": 1,
   "sha256": "96a02903d72126f9b6152e37c7097c2fb23542fc7b8f58fdbe47852ea5e02144",
@@ -1979,6 +1993,15 @@
   "revisions": 1,
   "sha256": "f8ff51d19bb91cdd5543fa400d90f80148dbe17c4803e327ec4e7b72e6cd5fb4",
   "slug": "baker-mayfield-22pt5-passing-touchdowns-2026-27"
+ },
+ "0xf928e8ce92af33e155e1c29a70445639fb5097e8b7754e082db06819c41395d3": {
+  "created_at": "2026-04-08T16:18:01.399528Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Will Tennessee Volunteers win the 2027 CFP National Championship?",
+  "revisions": 1,
+  "sha256": "aa8e3ee6e70792c4feaaffe926bb067b04ce8a6e604388817ed8da39e5e22b40",
+  "slug": "will-tennessee-volunteers-win-the-2027-cfp-national-championship"
  },
  "0xfd8b406922711a524951eff0c2f11c6e992c785ee37e1fd68d0b07daa50ae3d3": {
   "created_at": "2026-11-03T17:42:12.288864Z",

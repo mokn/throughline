@@ -5,9 +5,215 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-08T18:26:07Z</updated>
+  <updated>2026-12-09T20:58:15Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Next GPT Sol (6.3+) released by January 31, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xcf3af305f6b88bad7ca67a36d839e02e9063672d41e02d56a750e5a8cb85dcb8/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-sol-6pt3-released-by-january-31-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b8/0xcf3af305f6b88bad7ca67a36d839e02e9063672d41e02d56a750e5a8cb85dcb8.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-sol-6pt3-released-by-january-31-2027
+conditionId: 0xcf3af305f6b88bad7ca67a36d839e02e9063672d41e02d56a750e5a8cb85dcb8
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: af286be7157b3a4179f58225a9fbc00a99b2cd568e15bc1dbfebea479b11b34f
+sha256 after:  981290bc66a1ed378c8894b0235c3adc148982b0c9fa3fd02a555245796aee03
+
+--- 0xcf3af305f6b88bad7ca67a36d839e02e9063672d41e02d56a750e5a8cb85dcb8 (before)
++++ 0xcf3af305f6b88bad7ca67a36d839e02e9063672d41e02d56a750e5a8cb85dcb8 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Sol model (6.3+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol or an Astra-branded release meeting these criteria, while models whose name does not include "Sol" or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol, while models whose name does not include “Sol” or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Luna (6.1+) released by January 31, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-luna-6pt1-released-by-january-31-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e9/0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-luna-6pt1-released-by-january-31-2027
+conditionId: 0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: bb75a5794f3d1ac7de6e40a98cff97e5b2152850c19a794ee766edac11311cde
+sha256 after:  eafe0997fb9189da2a07e0047ac8e929b42c8633b22c3010521541903d8162d3
+
+--- 0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9 (before)
++++ 0x8b4d63886fda4261eae7cbfd371bbdef96c5d88388ce1e420b6dfdece4dc34e9 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Luna model (6.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Luna" and be designated as version 6.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.1 or higher named in the same manner as GPT-5.6 Luna or GPT-6 Luna would qualify, including a new whole-number generation such as GPT-7 Luna or an Astra-branded release meeting these criteria, while models whose name does not include "Luna" or which retain a version designation below 6.1, such as GPT-6 Luna (released September 22, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Sol, or GPT-6 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6 Luna Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Luna" and be designated as version 6.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.1 or higher named in the same manner as GPT-5.6 Luna or GPT-6 Luna would qualify, including a new whole-number generation such as GPT-7 Luna, while models whose name does not include “Luna” or which retain a version designation below 6.1, such as GPT-6 Luna (released September 22, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Sol, or GPT-6 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6 Luna Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Sol (6.3+) released by February 28, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x613a435a80e0a1a355a224c34466f7f271a6275d2e462f459676261e093580c3/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-sol-6pt3-released-by-february-28-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/c3/0x613a435a80e0a1a355a224c34466f7f271a6275d2e462f459676261e093580c3.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-sol-6pt3-released-by-february-28-2027
+conditionId: 0x613a435a80e0a1a355a224c34466f7f271a6275d2e462f459676261e093580c3
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: af286be7157b3a4179f58225a9fbc00a99b2cd568e15bc1dbfebea479b11b34f
+sha256 after:  981290bc66a1ed378c8894b0235c3adc148982b0c9fa3fd02a555245796aee03
+
+--- 0x613a435a80e0a1a355a224c34466f7f271a6275d2e462f459676261e093580c3 (before)
++++ 0x613a435a80e0a1a355a224c34466f7f271a6275d2e462f459676261e093580c3 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Sol model (6.3+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol or an Astra-branded release meeting these criteria, while models whose name does not include "Sol" or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol, while models whose name does not include “Sol” or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Terra (6.2+) released by February 28, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-terra-6pt2-released-by-february-28-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/7c/0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-terra-6pt2-released-by-february-28-2027
+conditionId: 0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: 86eeea871c51c3c3958e22a2bd7664a19040a170d12724b84cffa84c1b1efb85
+sha256 after:  6bae2f2dd9460d221038bb8e514535f44c57490401b8c20654ef068eaed80081
+
+--- 0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c (before)
++++ 0x53c4fa9b1f81defe8c01120a746be9ce0b999b7289aac8f9f4545fc33b36467c (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Terra model (6.2+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Terra" and be designated as version 6.2 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.2 or higher named in the same manner as GPT-5.6 Terra or GPT-6.1 Terra would qualify, including a new whole-number generation such as GPT-7 Terra or an Astra-branded release meeting these criteria, while models whose name does not include "Terra" or which retain a version designation below 6.2, such as GPT-6.1 Terra (released October 26, 2026), including any rollout, promotion, or snapshot of it, GPT-6.1 Sol, or GPT-6 Luna, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Terra" and be designated as version 6.2 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.2 or higher named in the same manner as GPT-5.6 Terra or GPT-6.1 Terra would qualify, including a new whole-number generation such as GPT-7 Terra, while models whose name does not include “Terra” or which retain a version designation below 6.2, such as GPT-6.1 Terra (released October 26, 2026), including any rollout, promotion, or snapshot of it, GPT-6.1 Sol, or GPT-6 Luna, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Trump impeached and removed before 2028?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/trump-impeached-and-removed-before-2028"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b0/0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/trump-impeached-and-removed-before-2028
+conditionId: 0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: 37bf128c8f9680b02eb4bf9b4c475c749c023c17aaaacb241c885fde06a80df7
+sha256 after:  bbe1c8ecd9c53b22aea589414303b45cb7645eda998e92252feb05baaad51053
+
+--- 0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0 (before)
++++ 0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to “Yes” if Donald Trump is impeached and removed from the office of President of the United States by December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.
++This market will resolve to “Yes” if Donald Trump is impeached and removed from the office of President of the United States by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+ 
+ Impeachment means the U.S. House of Representatives approves one or more articles of impeachment against Donald Trump. Removal means the U.S. Senate votes to convict Donald Trump on one or more articles of impeachment by the two-thirds vote required under the U.S. Constitution, as announced by the presiding officer of the Senate. The conviction will be considered to occur at the time of that announcement. Whip counts, statements of intended votes, and partial vote tallies will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Sol (6.3+) released by December 31, 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-sol-6pt3-released-by-december-31-2026"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/42/0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-sol-6pt3-released-by-december-31-2026
+conditionId: 0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: af286be7157b3a4179f58225a9fbc00a99b2cd568e15bc1dbfebea479b11b34f
+sha256 after:  981290bc66a1ed378c8894b0235c3adc148982b0c9fa3fd02a555245796aee03
+
+--- 0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942 (before)
++++ 0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Sol model (6.3+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol or an Astra-branded release meeting these criteria, while models whose name does not include "Sol" or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Sol" and be designated as version 6.3 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.3 or higher named in the same manner as GPT-6.1 Sol or GPT-6.2 Sol would qualify, including a new whole-number generation such as GPT-7 Sol, while models whose name does not include “Sol” or which retain a version designation below 6.3, such as GPT-6.2 Sol (released November 17, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Luna, or GPT-6.2 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Luna (6.1+) released by December 31, 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-luna-6pt1-released-by-december-31-2026"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b2/0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-luna-6pt1-released-by-december-31-2026
+conditionId: 0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: bb75a5794f3d1ac7de6e40a98cff97e5b2152850c19a794ee766edac11311cde
+sha256 after:  eafe0997fb9189da2a07e0047ac8e929b42c8633b22c3010521541903d8162d3
+
+--- 0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2 (before)
++++ 0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Luna model (6.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Luna" and be designated as version 6.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.1 or higher named in the same manner as GPT-5.6 Luna or GPT-6 Luna would qualify, including a new whole-number generation such as GPT-7 Luna or an Astra-branded release meeting these criteria, while models whose name does not include "Luna" or which retain a version designation below 6.1, such as GPT-6 Luna (released September 22, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Sol, or GPT-6 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6 Luna Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Luna" and be designated as version 6.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.1 or higher named in the same manner as GPT-5.6 Luna or GPT-6 Luna would qualify, including a new whole-number generation such as GPT-7 Luna, while models whose name does not include “Luna” or which retain a version designation below 6.1, such as GPT-6 Luna (released September 22, 2026), including any rollout, promotion, or snapshot of it, GPT-6 Sol, or GPT-6 Astra, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6 Luna Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>Next GPT Terra (6.2+) released by December 31, 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x10486f8e44f685aedeb809ab7847e65639a9b06bd2ea80ce22166def784fdb81/2</id>
+    <updated>2026-12-09T20:58:15Z</updated>
+    <published>2026-12-09T20:58:15Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gpt-terra-6pt2-released-by-december-31-2026"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/81/0x10486f8e44f685aedeb809ab7847e65639a9b06bd2ea80ce22166def784fdb81.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-09T20:58:15Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/next-gpt-terra-6pt2-released-by-december-31-2026
+conditionId: 0x10486f8e44f685aedeb809ab7847e65639a9b06bd2ea80ce22166def784fdb81
+revision: 2
+seen: 2026-12-09T20:58:15Z
+sha256 before: 86eeea871c51c3c3958e22a2bd7664a19040a170d12724b84cffa84c1b1efb85
+sha256 after:  6bae2f2dd9460d221038bb8e514535f44c57490401b8c20654ef068eaed80081
+
+--- 0x10486f8e44f685aedeb809ab7847e65639a9b06bd2ea80ce22166def784fdb81 (before)
++++ 0x10486f8e44f685aedeb809ab7847e65639a9b06bd2ea80ce22166def784fdb81 (after)
+@@ -1,5 +1,5 @@
+ This market will resolve to "Yes" if OpenAI's next GPT Terra model (6.2+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+ 
+-A qualifying model must have a name or model identifier that includes "GPT" and "Terra" and be designated as version 6.2 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.2 or higher named in the same manner as GPT-5.6 Terra or GPT-6.1 Terra would qualify, including a new whole-number generation such as GPT-7 Terra or an Astra-branded release meeting these criteria, while models whose name does not include "Terra" or which retain a version designation below 6.2, such as GPT-6.1 Terra (released October 26, 2026), including any rollout, promotion, or snapshot of it, GPT-6.1 Sol, or GPT-6 Luna, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
++A qualifying model must have a name or model identifier that includes "GPT" and "Terra" and be designated as version 6.2 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 6.2 or higher named in the same manner as GPT-5.6 Terra or GPT-6.1 Terra would qualify, including a new whole-number generation such as GPT-7 Terra, while models whose name does not include “Terra” or which retain a version designation below 6.2, such as GPT-6.1 Terra (released October 26, 2026), including any rollout, promotion, or snapshot of it, GPT-6.1 Sol, or GPT-6 Luna, will not qualify. Fine-tunes, modes, or restricted-access variants of an existing version, such as GPT-5.6-Cyber or GPT-6.1 Sol Ultrafast, will not qualify.
+ 
+ A qualifying model must be launched and publicly accessible, including via open beta or open rolling waitlist signups. A closed beta or any form of private access will not suffice. The release must either be clearly defined and publicly announced by OpenAI as accessible to the general public, or otherwise be made publicly accessible and explicitly labeled on the company's official website. Labeling errors, placeholder text, or version names displayed on the website that do not correspond to a model that is actually accessible to the general public will not qualify.
+</content>
+  </entry>
   <entry>
     <title>Nothing Ever Happens: Satoshi Nakamoto</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xb00e791c299299858a0e333a31b841f51038e6f14321f25eba03c41a5b6f58f7/2</id>
@@ -5409,230 +5615,6 @@ sha256 after:  02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4
 +Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
 +
 +Pyth's prices for NVIDIA (NVDA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for NVIDIA (NVDA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Google (GOOGL) close above $310 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/googl-above-310-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b0/0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/googl-above-310-on-december-31-2026
-conditionId: 0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db
-sha256 after:  da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115
-
---- 0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0 (before)
-+++ 0x9f5ecd62e8b553fd5d6dfade3b10c4eadd3945c0b1817a7299736ed1306180b0 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Alphabet Inc. (GOOGL), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Alphabet Inc. (GOOGL) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Alphabet Inc. (GOOGL) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will NVIDIA (NVDA) close above $180 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9f0d77da28c92216c7a265e8768e66c9e15c1f2a3938db158833b6f34e30e784/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/nvda-above-180-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/84/0x9f0d77da28c92216c7a265e8768e66c9e15c1f2a3938db158833b6f34e30e784.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/nvda-above-180-on-december-31-2026
-conditionId: 0x9f0d77da28c92216c7a265e8768e66c9e15c1f2a3938db158833b6f34e30e784
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: f06e5d8c1f280a33936f4b2777d7097b52e004dacf4de1ec43fba783cc4bd7a3
-sha256 after:  510b2ad9392abb37e46ea689aec80b987df743e96a3be69769c9b9991cb67b00
-
---- 0x9f0d77da28c92216c7a265e8768e66c9e15c1f2a3938db158833b6f34e30e784 (before)
-+++ 0x9f0d77da28c92216c7a265e8768e66c9e15c1f2a3938db158833b6f34e30e784 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for NVIDIA (NVDA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for NVIDIA (NVDA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If NVIDIA (NVDA) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $100 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9e6b825c362c539d5abed55843d9cea21c8924321006dc132548ac51552623bf/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hood-reach-100-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/bf/0x9e6b825c362c539d5abed55843d9cea21c8924321006dc132548ac51552623bf.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-hood-reach-100-in-december-2026
-conditionId: 0x9e6b825c362c539d5abed55843d9cea21c8924321006dc132548ac51552623bf
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48
-sha256 after:  8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df
-
---- 0x9e6b825c362c539d5abed55843d9cea21c8924321006dc132548ac51552623bf (before)
-+++ 0x9e6b825c362c539d5abed55843d9cea21c8924321006dc132548ac51552623bf (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Robinhood Markets, Inc. (HOOD), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Robinhood Markets, Inc. (HOOD) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Palantir (PLTR) close above $164 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9dc4cc51146290b6329a797811ad8be86b06ae02ac9aa068c081311fdd4827eb/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/pltr-above-164-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/eb/0x9dc4cc51146290b6329a797811ad8be86b06ae02ac9aa068c081311fdd4827eb.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/pltr-above-164-on-december-31-2026
-conditionId: 0x9dc4cc51146290b6329a797811ad8be86b06ae02ac9aa068c081311fdd4827eb
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 885f8091cec41807c0ff23448b7e9374592c47322ec144f0ffd2794a7fb3d15a
-sha256 after:  8aefdd24a5d5ad05cc11a82152ab37c882bcf1840e151dd649f6606b74e2b25a
-
---- 0x9dc4cc51146290b6329a797811ad8be86b06ae02ac9aa068c081311fdd4827eb (before)
-+++ 0x9dc4cc51146290b6329a797811ad8be86b06ae02ac9aa068c081311fdd4827eb (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Palantir Technologies Inc. (PLTR), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Palantir Technologies Inc. (PLTR) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Palantir Technologies Inc. (PLTR) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Meta Platforms, Inc. (META) hit (HIGH) $720 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-meta-reach-720-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/49/0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-meta-reach-720-in-december-2026
-conditionId: 0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf
-sha256 after:  cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0
-
---- 0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49 (before)
-+++ 0x9d8d54bf12c8ef63cba3efb740ac73ac52155990dc3c1ad3ee6c312f9ab14e49 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Meta Platforms, Inc. (META), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Meta Platforms, Inc. (META) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Meta Platforms, Inc. (META) hit (LOW) $560 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9d8ae99ebd3322fa93f96f3495243c6675543da2a8742e10ae7d82137fa6dde7/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-meta-dip-to-560-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e7/0x9d8ae99ebd3322fa93f96f3495243c6675543da2a8742e10ae7d82137fa6dde7.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-meta-dip-to-560-in-december-2026
-conditionId: 0x9d8ae99ebd3322fa93f96f3495243c6675543da2a8742e10ae7d82137fa6dde7
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: c0a79c250222d9a3fa8e3dd7eabf42e93b71ac1eac7f4478009dfec95ff92fbf
-sha256 after:  cd564932167839db00b3be09927087ac32dd8fca1bdd8797c8f974354b9a48d0
-
---- 0x9d8ae99ebd3322fa93f96f3495243c6675543da2a8742e10ae7d82137fa6dde7 (before)
-+++ 0x9d8ae99ebd3322fa93f96f3495243c6675543da2a8742e10ae7d82137fa6dde7 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Meta Platforms, Inc. (META), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Meta Platforms, Inc. (META) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Micron Technology, Inc. (MU) hit (HIGH) $1,020 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9d2b15df3469d101c2a67604c94abad00955392e799f3a3d4c8209464c49a6b6/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-mu-reach-1020-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b6/0x9d2b15df3469d101c2a67604c94abad00955392e799f3a3d4c8209464c49a6b6.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-mu-reach-1020-in-december-2026
-conditionId: 0x9d2b15df3469d101c2a67604c94abad00955392e799f3a3d4c8209464c49a6b6
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: f911bd04aa9b49f829443a73c3c39c776d51d2a96119dbed1c150bd77c20ce52
-sha256 after:  0da0425274b50f099200641c8ae808bea3b45ffb60b3abaec06d55d7069291d6
-
---- 0x9d2b15df3469d101c2a67604c94abad00955392e799f3a3d4c8209464c49a6b6 (before)
-+++ 0x9d2b15df3469d101c2a67604c94abad00955392e799f3a3d4c8209464c49a6b6 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Micron Technology, Inc. (MU), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Micron Technology, Inc. (MU) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Robinhood Markets, Inc. (HOOD) hit (HIGH) $80 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hood-reach-80-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1c/0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-hood-reach-80-in-december-2026
-conditionId: 0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48
-sha256 after:  8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df
-
---- 0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c (before)
-+++ 0x9c8c4bd9c509a5aec54a064a671aa7a9837db1a2dfaa83e8f807a07a04bc521c (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Robinhood Markets, Inc. (HOOD), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Robinhood Markets, Inc. (HOOD) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
  
  In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
 </content>

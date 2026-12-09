@@ -107,6 +107,7 @@
   "created_at": "2026-09-14T20:21:20.735145Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Slavia Prague finish top 8 in UCL league phase?",
   "revisions": 1,
   "sha256": "74424c6b0e353137788b70945945d2b0c36dc82d9a92f972e1b47f2c5463ad45",
@@ -190,6 +191,7 @@
   "created_at": "2026-10-26T06:00:15.119352Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kharkiv vs. FK Karpaty Lviv: O/U 4.5",
   "revisions": 1,
   "sha256": "0c1b5531fb8bcc9047d160b2cc12a4092f0f1cd519bb4de28c7ef76ff4486b79",
@@ -251,6 +253,15 @@
   "revisions": 1,
   "sha256": "cca76ff43a6c0983c651d7c6205507053933e96fc9b1a3c7ab82510d6fc980f7",
   "slug": "ukr1-dyn-liv-2026-08-02-exact-score-2-3"
+ },
+ "0x1faf71f91ac4cb52684a1f10f494a513aa6bbd748df2dc767b6ca1578b44cab9": {
+  "created_at": "2026-09-18T08:45:38.582529Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: 2nd Half O/U 4.5",
+  "revisions": 1,
+  "sha256": "a58cb797581bc542d7429c0ea68edec58af36e8d1d7d70543bfec108f27bddf3",
+  "slug": "el1-man-ley-2026-09-26-second-half-total-4pt5"
  },
  "0x21f199eae534dfdac0121afff1588431f88b8265dc6414b8fd821f19974be9b9": {
   "created_at": "2026-11-23T03:05:00.469413Z",
@@ -383,6 +394,7 @@
   "created_at": "2026-10-19T09:00:13.927217Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Kolos Kovalivka 5 - 4 FK Polissia?",
   "revisions": 1,
   "sha256": "0ce72e5128d5d137faa62ae76304597945aa2ff1f1173a87256a8bd4c680c297",
@@ -588,6 +600,7 @@
   "created_at": "2026-08-11T18:43:23.786323Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-17 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "777ff3403515611171f23faad420f7d16e5df3aa9f5daf3a369925bfd61a77bc",
@@ -1476,6 +1489,7 @@
   "created_at": "2026-09-27T06:00:11.506178Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: Rayo Vallecano de Madrid 5 - 4 Athletic Club?",
   "revisions": 1,
   "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
@@ -1667,6 +1681,15 @@
   "sha256": "776c1aa0285d9c2bb3e712ad503e3e2525bca01052b260af2c2d62329f6536b0",
   "slug": "el1-not-bla-2026-09-26-second-half-result-home"
  },
+ "0xe24200f75a4fe9c7a519ee6da82215d6201679da74a0ee59d3e1ffd63c90d6b9": {
+  "created_at": "2026-09-13T08:16:01.381387Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Leyton Orient FC leading at halftime?",
+  "revisions": 1,
+  "sha256": "3767c890808a2eed941fb444c9c6685bf33e0c9f02911cf381b76d4be6a93ddb",
+  "slug": "el1-man-ley-2026-09-26-halftime-result-away"
+ },
  "0xe47f6ad10a98e10abcae1e21884e695ca01a4fa2c7ccc7b1c8f1a833b653a2b9": {
   "created_at": "2026-10-13T19:55:52.390606Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1784,6 +1807,7 @@
   "created_at": "2026-09-09T22:11:11.445342Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Toy Story 5 rank in Google\u2019s Top 5 Most Searched Movies of 2026?",
   "revisions": 1,
   "sha256": "7969dad8038916aaf433b1803782f70f85a2fc6985124d9dff30aab1b667caf4",

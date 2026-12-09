@@ -135,6 +135,7 @@
   "created_at": "2026-08-11T19:10:52.423263Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-15 House election by 0%-3%?",
   "revisions": 1,
   "sha256": "2b7e899e89547f4fd2ffde19de508e768f64bffb967fd6e3600d83618e4bf093",
@@ -479,6 +480,7 @@
   "created_at": "2026-08-10T15:02:33.50368Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-03 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",
@@ -525,6 +527,7 @@
   "created_at": "2026-10-30T14:35:13.527634Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will November 2026 be the 4th or lower on record?",
   "revisions": 1,
   "sha256": "1f0b7eaf8664f85c34252404c389651aded8adb4772e167f92b953d406fe75dd",
@@ -766,6 +769,7 @@
   "created_at": "2026-09-28T06:00:03.625951Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Spread: FK Kryvbas Kryvyi Rih (-4.5)",
   "revisions": 1,
   "sha256": "f18e683e1c49b48bf91b8353b7f9a698992909d2f911dafe39deb6b8b1db153e",
@@ -871,6 +875,15 @@
   "revisions": 1,
   "sha256": "0bd94a27daa8e548254d7b93dc58c71cc0c8ff96764d8e78307f6bf884e50b6f",
   "slug": "will-kim-kardashian-win-the-2028-us-presidential-election"
+ },
+ "0x8365759950788bedf85c372ff47dcf7310a5ee3127fe27698d3532db257da9a6": {
+  "created_at": "2026-09-18T08:45:38.246119Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "a2e9c2a6a0b1a21978dc64b647295566ea96bc614e45f994e467cb834ba01975",
+  "slug": "el1-man-ley-2026-09-26-first-half-team-total-away-3pt5"
  },
  "0x846b76aad3cf49243de96f0bd21e3737eb4c6cf4ef815b911a96970de88f35a6": {
   "created_at": "2026-08-11T18:23:51.39707Z",
@@ -1055,6 +1068,7 @@
   "created_at": "2026-08-11T19:09:31.024976Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-06 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "e65af4712b679add45dd49d9ebca0eb986614b2eb47c68e8996f8a71ade4487c",
@@ -1068,6 +1082,15 @@
   "revisions": 1,
   "sha256": "b3ffeeba09f89a4d2acd201984e0d3da3267b68e16e5ca4bb8c13dee022cf686",
   "slug": "will-a-democratic-party-candidate-win-the-2026-ca-19-house-election-by-0-10"
+ },
+ "0x9cd803730bc33d4502d6b6c7cdf005c230c871c4c0bac8b4291ae906e759b0a6": {
+  "created_at": "2026-09-13T08:16:03.244031Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Exact Score: Mansfield Town FC 2 - 3 Leyton Orient FC?",
+  "revisions": 1,
+  "sha256": "891aa9ebf90c4d9ed7b01c8ecc302a9588890b9b280ae1e5dea41405f5a507cc",
+  "slug": "el1-man-ley-2026-09-26-exact-score-2-3"
  },
  "0x9d41ddba8b7c5395eab594bd37027b6dde58cbf87be2b4484006f1763e3c0aa6": {
   "created_at": "2026-08-24T16:34:25.527013Z",

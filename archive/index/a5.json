@@ -98,6 +98,7 @@
   "created_at": "2026-08-04T18:27:23.737518Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 New Hampshire Senate election by 9%-12%?",
   "revisions": 1,
   "sha256": "a86cccf4f4dc383cd76bcc9f183b0cc0d13c8aa15e22c44c7e0ac5a33bf1d7b5",
@@ -149,6 +150,15 @@
   "revisions": 1,
   "sha256": "6c76e9d3e9497e489f690cfda78887a1a79f55ac3cdff4a751ab938469554b21",
   "slug": "will-obolon-kyiv-finish-12th-in-ukrainian-premier-league-2026-27"
+ },
+ "0x19f5e2eb051e3270f6ebad483e8f76483a0784bf4e4d9f9a653a4c79a4a887a5": {
+  "created_at": "2026-09-18T08:45:36.491458Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: 1st Half O/U 4.5",
+  "revisions": 1,
+  "sha256": "d1f74abd494cae768b54db7910f88b64cbb961e1f9e8141f18e73ac5251db564",
+  "slug": "el1-man-ley-2026-09-26-first-half-total-4pt5"
  },
  "0x1adad084557cf5ab0fc502e9ea0a44964a8c88e90d72953bd22417f49a5341a5": {
   "created_at": "2026-02-03T00:28:16.2051Z",
@@ -920,6 +930,7 @@
   "created_at": "2026-08-11T19:09:22.679693Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-04 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "0a9abbcc7d2463687564ed0498960812db9f268e066417d9b1d494f1f640d01e",
@@ -995,6 +1006,7 @@
   "created_at": "2026-11-03T22:14:20.679152Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Buttigieg's Democratic nomination odds hit 8% by December 31?",
   "revisions": 1,
   "sha256": "81c597e0bc85b2718f555ce83940d0f11bbdd054ce8b7bda9691ef9592a625b7",
@@ -1106,6 +1118,7 @@
   "created_at": "2026-09-27T06:00:11.34488Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: Rayo Vallecano de Madrid 4 - 4 Athletic Club?",
   "revisions": 1,
   "sha256": "194d93ac887d0a3184c63f260ba9f7077f50772ff2f3be2215544693a5d932f4",
@@ -1180,6 +1193,7 @@
   "created_at": "2026-09-28T06:00:06.904114Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: 1st Half O/U 4.5",
   "revisions": 1,
   "sha256": "83a35ef400956912f69fdd58f078cac0c0ea5cba88de8531a2d68a450295f48e",
@@ -1297,6 +1311,15 @@
   "revisions": 1,
   "sha256": "46271ab93d239f7db3c3793d0e046ac0ba5aa0507599ed6324812c7fdf791c19",
   "slug": "will-dell-q3-infrastructure-solutions-group-revenue-be-above-35pt0b"
+ },
+ "0x9f36ecd5efc12c1be2b522f944d70bd4f2216fdadec994f06f4b17b51b762ba5": {
+  "created_at": "2026-09-13T08:45:47.341696Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 0.5",
+  "revisions": 1,
+  "sha256": "b841f5c1c46d917d582bc9937e4a483a1a6237b942ced4e9defc9e859693ae8e",
+  "slug": "el1-man-ley-2026-09-26-team-total-away-0pt5"
  },
  "0xa10ae9936367f15bc24b745c32ef2562f7bb22ca08da83a31cc3a40d5779e8a5": {
   "created_at": "2026-08-26T21:46:12.259398Z",

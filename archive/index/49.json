@@ -199,6 +199,7 @@
   "created_at": "2026-08-11T19:09:14.406835Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-01 House election by 50%-55%?",
   "revisions": 1,
   "sha256": "f6513f24a08545174630795062179e59c7e800da95ccf257e6ae8b0a3d562a56",
@@ -455,6 +456,7 @@
   "created_at": "2026-09-27T09:00:18.522411Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: Any Other Score?",
   "revisions": 1,
   "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
@@ -468,6 +470,15 @@
   "revisions": 1,
   "sha256": "ca776e7414a0caeab43020e6477f6876579d139e3c6498915bbc2aab41d2b904",
   "slug": "will-both-attal-and-philippe-be-on-the-ballot-for-the-2027-french-presidential-election"
+ },
+ "0x3ff364230d823910162c910244a62e924ab473f5a756d073f10bca4f40140949": {
+  "created_at": "2026-09-18T08:45:35.389309Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Spread: Mansfield Town FC (-5.5)",
+  "revisions": 1,
+  "sha256": "03077789e5bbeb5600ce044d2eb53408bebe0983d5939989954010e0cee4e6c6",
+  "slug": "el1-man-ley-2026-09-26-spread-home-5pt5"
  },
  "0x410bfe1ac68898d4ef8a770e50525be737fbb18e365fd47ce21c112be27a6f49": {
   "created_at": "2026-09-30T20:03:53.503791Z",
@@ -1458,6 +1469,7 @@
   "created_at": "2026-09-09T22:11:58.622848Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Lamine Yamal rank in Google\u2019s Top 5 Most Searched Athletes of 2026?",
   "revisions": 1,
   "sha256": "458acef81579b7bd9164fe68e09ab66533450a57e9a72ce363cc9175a3f7ff40",
@@ -1610,6 +1622,7 @@
   "created_at": "2026-08-11T19:09:21.627273Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-04 House election by 35% or more?",
   "revisions": 1,
   "sha256": "0a9abbcc7d2463687564ed0498960812db9f268e066417d9b1d494f1f640d01e",

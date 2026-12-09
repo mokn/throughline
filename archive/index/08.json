@@ -190,6 +190,7 @@
   "created_at": "2026-08-11T19:09:58.241747Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-27 House election?",
   "revisions": 1,
   "sha256": "e4e12167cfe506e38dbc678494225768386911279a5d7a433dc0c165854dda5f",
@@ -655,6 +656,7 @@
   "created_at": "2026-07-31T23:04:44.440375Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Conor McGregor be the #1 searched athlete on Google this year?",
   "revisions": 1,
   "sha256": "fee7988798b44685316793c1c45665b6683eb56f1c5dc1e0b618d6799134d791",
@@ -796,6 +798,7 @@
   "created_at": "2026-10-26T06:00:14.58606Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kharkiv vs. FK Karpaty Lviv: O/U 1.5",
   "revisions": 1,
   "sha256": "a06f4b415d71750736ac256b41d616af76d803789f2fdff202d183b7ecba1a6a",
@@ -992,6 +995,7 @@
   "created_at": "2026-08-11T19:11:00.758338Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-13 House election by 50%-55%?",
   "revisions": 1,
   "sha256": "e4f597551f76aaea75b91a12eb5cb4b0e1b535aa9ccba31a46cd57750c88cd1a",
@@ -1141,6 +1145,7 @@
   "created_at": "2026-09-14T21:42:05.446169Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Lindsay Clancy be the #2 searched person on Google this year?",
   "revisions": 1,
   "sha256": "b3706285f794baf06998414eb00dcfaf2c6b26854812a12db97d56d655353248",
@@ -1224,6 +1229,7 @@
   "created_at": "2026-08-11T19:11:11.789548Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-11 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "4d484351e1dedcfb14666a643ff758d63185940246bd1039c6799a627409815c",
@@ -1561,6 +1567,7 @@
   "created_at": "2026-09-28T06:00:09.210006Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Obolon Kyiv vs. FK Kryvbas Kryvyi Rih: FK Obolon Kyiv 1st Half O/U 0.5",
   "revisions": 1,
   "sha256": "8908ea1cca3de351f648796b0d6b224fb002ec3950b3bbd500c174f2d2a25821",
@@ -1651,6 +1658,15 @@
   "sha256": "b29720be4df7666bebd4aca5fe3b843c3d980b6e734b06b8f634a0917f891405",
   "slug": "will-the-republican-party-win-the-ga-09-house-seat"
  },
+ "0xcdf7f4bf46900b124e50d2b3ae77091fb6744b8848d924ff4fad60d0c5870008": {
+  "created_at": "2026-09-13T08:45:46.874117Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 0.5",
+  "revisions": 1,
+  "sha256": "076d2d462a089ff430f1d3731a765f77c318fb4f83ce7aadc63fe7b11260af4e",
+  "slug": "el1-man-ley-2026-09-26-team-total-home-0pt5"
+ },
  "0xcee85d98e894da1f1252d2414e52075fc99b6c50b1a8560933c142d7e0799008": {
   "created_at": "2026-11-19T23:05:29.75651Z",
   "first_seen": "2026-11-20T15:27:46Z",
@@ -1659,6 +1675,15 @@
   "revisions": 1,
   "sha256": "59d62b4a4c13b840c6abec81f887c6d6215a3da4f291a056d57bc339f96cafa2",
   "slug": "eu-country-blames-russia-for-new-sabotage-attack-by-december-31-2026-20261119"
+ },
+ "0xd29160a959f6ba07f2bbef2260a76a78bb8cd6be2c011abe7df8a5a030493b08": {
+  "created_at": "2026-09-18T08:45:35.577237Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Spread: Leyton Orient FC (-5.5)",
+  "revisions": 1,
+  "sha256": "05352e5786d751685b7f0fc5de4e15c8bb45b9afeb2fda006673e10f2eae3c17",
+  "slug": "el1-man-ley-2026-09-26-spread-away-5pt5"
  },
  "0xd2c635e1ae17b1eed6bbecfd58764daafe67e223df7725fd90ea314768253708": {
   "created_at": "2026-07-10T14:03:58.18981Z",

@@ -60,6 +60,7 @@
   "created_at": "2026-08-18T14:27:36.035759Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Texas be between 8,000,000 and 8,400,000?",
   "revisions": 1,
   "sha256": "209b880420bbc167aba4c3e822f94395d1dc1c9da913896038fb5bdf76977c91",
@@ -79,6 +80,7 @@
   "created_at": "2026-08-11T18:43:17.386854Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-02 House election by 50%-55%?",
   "revisions": 1,
   "sha256": "217e07a2116957372b16a623cec2ab01c641eb5db02b781d5cfc4816e9cb1faa",
@@ -393,6 +395,7 @@
   "created_at": "2026-07-17T22:45:04.196664Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Lindsay Clancy be the #1 searched person on Google this year?",
   "revisions": 1,
   "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
@@ -958,6 +961,15 @@
   "sha256": "922111e66be490f7f4d41cefba8b0a49f50dc02f76d1367f378b847d95d48504",
   "slug": "nba-team-to-reach-2026-nba-cup-knockout-rounds-toronto-raptors"
  },
+ "0x917b05b4c80199bd2daa6b265b330675b9f7077dc739c38fd618f95f1a784803": {
+  "created_at": "2026-09-13T08:44:37.446393Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 2.5 Corners",
+  "revisions": 1,
+  "sha256": "fd2add9172ec8245cd4cb202f6e6f85cf57c66765e292e245536ab5e59bf8492",
+  "slug": "el1-man-ley-2026-09-26-corners-team-away-2pt5"
+ },
  "0x91f622f380779dffaf2d2db2bc8c1683216bdf0b65906c387f338862745b1c03": {
   "created_at": "2026-10-22T15:34:33.46142Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1123,6 +1135,7 @@
   "created_at": "2026-08-11T19:08:37.960138Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-36 House election?",
   "revisions": 1,
   "sha256": "9f4015b580390564e88426dc4301b60492271d70eccda5b5d7f73ff77098242b",
@@ -1419,6 +1432,15 @@
   "sha256": "d4ac95b1f078cb3d6e19fe546cc515751615b73ea118465349bc95fb060dba87",
   "slug": "b300-average-rental-price-in-december-2028-above-20pt00"
  },
+ "0xd0c40c386fad4774270c1cc3125e2193839136066fe2bf2cb60c078d7d2fc903": {
+  "created_at": "2026-09-13T08:16:02.02877Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC to win the second half?",
+  "revisions": 1,
+  "sha256": "30e2974f38e4c31b5dbd1ebf10f9dd062caceaf47e999ce5db87d430e675f032",
+  "slug": "el1-man-ley-2026-09-26-second-half-result-home"
+ },
  "0xd141f6b76d009314b88e3e213db78c629ab882004022a38b028eebe62f716403": {
   "created_at": "2026-10-06T16:06:39.307983Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1450,6 +1472,7 @@
   "created_at": "2026-10-19T09:00:13.516412Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Kolos Kovalivka 2 - 5 FK Polissia?",
   "revisions": 1,
   "sha256": "0ce72e5128d5d137faa62ae76304597945aa2ff1f1173a87256a8bd4c680c297",
@@ -1668,6 +1691,7 @@
   "created_at": "2026-09-27T06:34:06.802885Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Rayo Vallecano de Madrid vs. Athletic Club: O/U 7.5 Total Corners",
   "revisions": 1,
   "sha256": "97a85812396f39cb16193393e2cf823b4a3e17efaec9b2484f30bef2f2d63644",

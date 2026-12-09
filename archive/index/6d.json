@@ -304,6 +304,7 @@
   "created_at": "2026-08-11T19:10:36.13353Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-19 House election by 0%-15%?",
   "revisions": 1,
   "sha256": "2dd11f789561b02015a596a188d2387098dde93f807e186312ca8e847e56da8c",
@@ -1018,6 +1019,15 @@
   "sha256": "11aa2bbad1d6baacc7d55d6a36dbe9d7e566a492934f74af26e3fc60b7efb4ea",
   "slug": "jakobi-meyers-899pt5-receiving-yards-2026-27"
  },
+ "0x809e62ab15410fee969cc5f1c6c5f83c8722a620f6b88d0f7329cd03eb9b4d6d": {
+  "created_at": "2026-09-13T08:44:36.658189Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: 2nd Half O/U 5.5 Total Corners",
+  "revisions": 1,
+  "sha256": "a700e1832569543506691f2a1435046a579ef7ecefdd1c1aaed70dc6cf3e4de6",
+  "slug": "el1-man-ley-2026-09-26-corners-second-half-total-5pt5"
+ },
  "0x82e887ef97fad6ddbfec198ed7288c745679601e1c790618fa96f49c5d59c86d": {
   "created_at": "2026-02-09T20:45:33.585455Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1534,6 +1544,7 @@
   "created_at": "2026-07-31T23:02:26.599368Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Disclosure Day be the #1 searched movie on Google this year?",
   "revisions": 1,
   "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
@@ -1666,6 +1677,15 @@
   "revisions": 1,
   "sha256": "d606587a2b65dc800216c059e0eb40f99dc8f8cf82a3138819e8682f2006792f",
   "slug": "will-jacob-degrom-win-the-2026-al-cy-young-award"
+ },
+ "0xec47d6440b57da6faade3a28b1056bfbef61b451bc215b260a5c04c8eec27d6d": {
+  "created_at": "2026-09-13T08:16:03.160004Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Exact Score: Mansfield Town FC 2 - 2 Leyton Orient FC?",
+  "revisions": 1,
+  "sha256": "891aa9ebf90c4d9ed7b01c8ecc302a9588890b9b280ae1e5dea41405f5a507cc",
+  "slug": "el1-man-ley-2026-09-26-exact-score-2-2"
  },
  "0xeec461cd419d809ed3334f48fc57f92a1755b373a107e695a904856e8dfe826d": {
   "created_at": "2026-08-05T15:35:14.478108Z",

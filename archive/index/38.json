@@ -437,6 +437,7 @@
   "created_at": "2026-08-11T19:09:44.179224Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-29 House election by 55%-60%?",
   "revisions": 1,
   "sha256": "d6c7e045765bc06dbe21b27299606aa3d7ab3548f65d41db4fbf75fc68253ae4",
@@ -755,6 +756,7 @@
   "created_at": "2026-08-18T14:19:23.616617Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from Kentucky be between 1,300,000 and 1,400,000?",
   "revisions": 1,
   "sha256": "2ae416157200f4bc5b0b7aeb390eb653876828e085b14d92ca0b589e65bd9e08",
@@ -1010,6 +1012,15 @@
   "sha256": "cb2ad3e9a875323a96dc17972c44f4bef31f73c62e9d0223a5dfe49e1248d7f1",
   "slug": "el1-wim-ste-2026-10-03-team-total-home-0pt5"
  },
+ "0x9193ae996b8e84270eb85d01b359a285bc6df5752dccb2dff51e96e3e0cdb338": {
+  "created_at": "2026-09-13T08:45:45.59983Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: O/U 4.5",
+  "revisions": 1,
+  "sha256": "758469280d324f53e76356b5310fdb3966806a41dfe97e991a3ae4f7d6003c4a",
+  "slug": "el1-man-ley-2026-09-26-total-4pt5"
+ },
  "0x9259131f5d973e6b7444e771630a69d4ab3e55ee112a87cac97699528691ea38": {
   "created_at": "2026-11-18T19:52:03.967342Z",
   "first_seen": "2026-11-19T15:44:54Z",
@@ -1157,6 +1168,15 @@
   "revisions": 1,
   "sha256": "d48a322a7a4508bee757582c47b57b228c390f343a9febf9c2511cd8ebe35ae1",
   "slug": "will-hyperliquid-hit-100-by-september-30-2027"
+ },
+ "0xabc6c9785b4e2223c2c4ee668fc35632e1576778c09e7027ab2ae9b254e96e38": {
+  "created_at": "2026-09-13T08:44:34.771575Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: O/U 7.5 Total Corners",
+  "revisions": 1,
+  "sha256": "d55a1b115b3c85c2d2e719965600423d70f0f487ee0b9d71c90a31bde5bdbf67",
+  "slug": "el1-man-ley-2026-09-26-corners-total-7pt5"
  },
  "0xae71b14218f5bb7a7a25d86a571e649e8d4c15fb08321ff127c92233b83c1738": {
   "created_at": "2026-10-13T19:55:54.373398Z",
@@ -1469,6 +1489,7 @@
   "created_at": "2026-07-31T23:02:23.549241Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Toy Story 5 be the #1 searched movie on Google this year?",
   "revisions": 1,
   "sha256": "fc4a8e2e185cf0638db9e5457961dd23d0f718c0690fa2a4eea7f6d50e676db9",
@@ -1561,6 +1582,7 @@
   "created_at": "2026-08-11T18:43:31.438548Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 PA-15 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "62b7eb7c2fa0994ea2ec65df6aacd48eac709f8b2df07126d280680cbfc0c365",
@@ -1580,6 +1602,7 @@
   "created_at": "2026-08-11T19:10:57.099816Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-14 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "ffb9dcda5e85a2e312661433e664331585e43e05f6dcd7a71cf4a5bb3ddc46c5",
@@ -1731,6 +1754,7 @@
   "created_at": "2026-08-04T18:37:37.79725Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 Texas Senate election by 9%-12%?",
   "revisions": 1,
   "sha256": "ca9e380ace940610b7b9538f7db88b58c91d182aac322a767de06043b1b71fa2",

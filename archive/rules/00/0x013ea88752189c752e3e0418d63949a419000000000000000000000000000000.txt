@@ -1,0 +1,19 @@
+This market will resolve to "Yes" if NVIDIA Corporation (CIK 0001045810) files a financial restatement with the U.S. Securities and Exchange Commission (SEC) with a Filing Date between December 8, 2026 and March 31, 2027, inclusive. Otherwise, this market will resolve to "No".
+
+NVIDIA files a financial restatement if it files either of the following on SEC EDGAR:
+(a) a non-reliance conclusion: a filing stating that NVIDIA's board of directors, a committee of the board (such as the Audit Committee) or its authorized officers have concluded that any of NVIDIA's previously issued consolidated financial statements should no longer be relied upon (typically reported on Form 8-K under Item 4.02); or
+(b) restated financial statements: a filing that presents NVIDIA's consolidated financial statements for any previously reported period labeled "restated" or "as restated" to correct an error (typically a Form 10-K, 10-K/A, 10-Q or 10-Q/A).
+
+Either one is enough. A non-reliance conclusion counts when it is filed, even if NVIDIA has not yet filed the corrected figures. Filings of any form type count, including amendments such as Form 8-K/A, 10-K/A and 10-Q/A.
+
+A filing that only reports a notice from NVIDIA's independent auditor that previously issued financial statements should no longer be relied upon does not count, unless NVIDIA's board, a board committee or its authorized officers state in a filing that they have reached the same conclusion.
+
+Differences between the results for the fiscal quarter ended October 25, 2026 that NVIDIA announced in its Form 8-K filed November 17, 2026 and the figures in its Form 10-Q for that quarter do not by themselves count, because those results had not been issued as financial statements.
+
+"Filing Date" means the filing date shown on SEC EDGAR; a submission accepted after 5:30 PM ET is assigned the next business day's Filing Date.
+
+If no such filing is shown on SEC EDGAR by April 1, 2027, 11:59 PM ET, this market will resolve to "No".
+
+The following do not count: a correction of prior-period amounts labeled with any term other than "restated" or "as restated" (for example "revised", "as revised", "as corrected" or "as adjusted"), unless accompanied by a non-reliance conclusion; a reclassification, a change in accounting principle or other retrospective adjustment not presented as the correction of an error; restated financial statements of an acquired business or an employee benefit plan; a Form 12b-25 (NT 10-Q or NT 10-K); a disclosure of a material weakness in internal control, including NVIDIA's December 4, 2026 disclosure; a conclusion that anything other than NVIDIA's previously issued consolidated financial statements should no longer be relied upon (for example, management's assessment of internal control or disclosure controls, or an auditor's report on internal control), including the conclusions NVIDIA disclosed on December 4, 2026; and press releases, earnings calls, media reports or other statements that are not made in an SEC filing as described above.
+
+The resolution source for this market will be NVIDIA's filings on SEC EDGAR, available here: https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810

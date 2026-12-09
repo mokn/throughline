@@ -59,6 +59,7 @@
   "created_at": "2026-08-11T18:43:43.645605Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-12 House election by 15%-20%?",
   "revisions": 1,
   "sha256": "b146ec8649e568836a8b5e18417c9eafc8372b2c7aa67988e99a6da654497e87",
@@ -881,6 +882,7 @@
   "created_at": "2026-10-15T13:22:04.01571Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Synopsys Q4 Design Automation revenue be above $2.4B?",
   "revisions": 1,
   "sha256": "e6424dc840f78631f33862009113540080a4508cecb0ea4c3e8894305f5f89af",
@@ -1077,6 +1079,7 @@
   "created_at": "2026-09-27T09:00:17.711255Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Obolon Kyiv 4 - 2 FK Kryvbas Kryvyi Rih?",
   "revisions": 1,
   "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
@@ -1229,6 +1232,7 @@
   "created_at": "2026-09-10T14:57:06.581644Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Lindsey Graham rank in Google\u2019s Top 5 Most Searched Passings in the US of 2026?",
   "revisions": 1,
   "sha256": "1afdba8555a5ccec2c9823f215e4ba9378223be642d453cd8f9159ab91e39500",
@@ -1291,6 +1295,15 @@
   "revisions": 1,
   "sha256": "e8cb04ba2e7e99435ccbd4ea94fcdb9cb206050fbfa8a481446d38bb2e577213",
   "slug": "will-the-republican-party-candidate-win-the-2026-wyoming-gubernatorial-election-by-35-40"
+ },
+ "0xa7de03dffe4c829cbb8bdf482f98b9b3bb0c975d6b33631657e0da4a445f81ff": {
+  "created_at": "2026-09-13T08:45:47.028446Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 1.5",
+  "revisions": 1,
+  "sha256": "0e36b0e8ae21fcf8e43775ed18fafe126502c2ca5c181f8f640295238242c39d",
+  "slug": "el1-man-ley-2026-09-26-team-total-home-1pt5"
  },
  "0xa80c3dcadc5d3005b54b8359b37672e9ade949bc0b2ada6370c292ea2014e2ff": {
   "created_at": "2026-09-18T09:45:19.438674Z",
@@ -1441,10 +1454,20 @@
   "sha256": "f3d1ef290f9a56e5a3b507157041da24e80a0c11d5fa0ce68027e4fe81c72fa8",
   "slug": "will-the-republican-party-candidate-win-the-2026-fl-09-house-election-by-5-10"
  },
+ "0xb6410b784eadc75cee0a40b825d505d2ff2e999731a64319ef910fc3cbb535ff": {
+  "created_at": "2026-09-13T08:45:47.974519Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC 1st Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "dac558b14686be15494f99c21050fd370091134e722f81f9e50c0d6da0b59e91",
+  "slug": "el1-man-ley-2026-09-26-first-half-team-total-home-1pt5"
+ },
  "0xb9bc2c4e136b55401dca03c7d5d5295e6bf84afa06a12e163aab21f99b5460ff": {
   "created_at": "2026-09-27T09:00:18.286525Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Obolon Kyiv 5 - 3 FK Kryvbas Kryvyi Rih?",
   "revisions": 1,
   "sha256": "6676c30593f47bac9037c94da534a23f32ecac5d23e0f8614196f1601ed897d4",
@@ -1454,6 +1477,7 @@
   "created_at": "2026-10-26T06:00:18.104381Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kharkiv vs. FK Karpaty Lviv: FK Karpaty Lviv O/U 1.5",
   "revisions": 1,
   "sha256": "256adec0d61702eac70f3066dc591f70f658aa5a29611d2af6f1c4ff2a0a68f7",

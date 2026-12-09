@@ -41,6 +41,7 @@
   "created_at": "2026-07-17T22:44:57.507361Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Sydney Sweeney be the #1 searched person on Google this year?",
   "revisions": 1,
   "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",
@@ -566,6 +567,7 @@
   "created_at": "2026-10-02T12:59:06.833087Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "1st Half Spread: Athletic Club (-2.5)",
   "revisions": 1,
   "sha256": "a4a572a9034d583d2fc8402d0acc8416a00f5646edb4d76fb9f4aa629c1d0ef9",
@@ -819,6 +821,15 @@
   "revisions": 1,
   "sha256": "ae3466218bdbc9f5b292bed0b8ad82e7a5f85cf8f432758fbf027f6aa69003df",
   "slug": "will-hamburger-sv-qualify-for-the-2027-28-uefa-conference-league"
+ },
+ "0x680b3a437b4c5dd9f97aa3960a2427958c5ec241fab9da6f300483b49d713566": {
+  "created_at": "2026-09-13T08:44:36.35286Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: 2nd Half O/U 3.5 Total Corners",
+  "revisions": 1,
+  "sha256": "75660f564fd0d2feee561bc5192c8d9eb589534a98ec88bd5bb45a357c7db99b",
+  "slug": "el1-man-ley-2026-09-26-corners-second-half-total-3pt5"
  },
  "0x6b0cf67250b808cf92dd74c096a97d15fbce030f0ab2449ac72d8a94f3431b66": {
   "created_at": "2026-09-30T14:00:52.190043Z",
@@ -1075,6 +1086,7 @@
   "created_at": "2026-08-11T19:09:48.942474Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 TX-28 House election by 15%-18%?",
   "revisions": 1,
   "sha256": "23a9f2d08b6d2158858e4c368b67ac02991cd7a6f7966aa362eb0efbb093772d",
@@ -1175,6 +1187,7 @@
   "created_at": "2026-10-20T06:00:11.454003Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kolos Kovalivka vs. FK Polissia: FK Polissia O/U 1.5",
   "revisions": 1,
   "sha256": "5317a7b7bdb3157e0ecc64d80c96b6756064d2f50e4da1c4630b89e8fe66cbab",

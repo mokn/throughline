@@ -78,6 +78,7 @@
   "created_at": "2026-10-19T09:00:12.792181Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Exact Score: FK Kolos Kovalivka 3 - 1 FK Polissia?",
   "revisions": 1,
   "sha256": "0ce72e5128d5d137faa62ae76304597945aa2ff1f1173a87256a8bd4c680c297",
@@ -124,10 +125,10 @@
  "0x15d989602d5b30c5a08645a23bd898b78c3874f1ddd49ddaea2fec9650f2adb2": {
   "created_at": "2026-09-23T20:44:55.044954Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-09T20:58:15Z",
   "question": "Next GPT Luna (6.1+) released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "bb75a5794f3d1ac7de6e40a98cff97e5b2152850c19a794ee766edac11311cde",
+  "revisions": 2,
+  "sha256": "eafe0997fb9189da2a07e0047ac8e929b42c8633b22c3010521541903d8162d3",
   "slug": "next-gpt-luna-6pt1-released-by-december-31-2026"
  },
  "0x166a41df6e84684eb95687fa012efe069f33d718077cce37319dbacea5ae9db2": {
@@ -163,6 +164,7 @@
   "created_at": "2026-08-11T19:11:12.649732Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-11 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "4d484351e1dedcfb14666a643ff758d63185940246bd1039c6799a627409815c",
@@ -320,6 +322,7 @@
   "created_at": "2026-07-31T23:05:54.76221Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Benjamin Netanyahu be the #1 searched person on Google in the US this year?",
   "revisions": 1,
   "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
@@ -488,6 +491,7 @@
   "created_at": "2026-07-31T23:03:31.992944Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Bridgerton be the #1 searched TV show on Google this year?",
   "revisions": 1,
   "sha256": "6fc1dc7b05f1a91a06e4735acbe4a2bf1f7f04f594e432e056409600f274f1e8",
@@ -835,6 +839,7 @@
   "created_at": "2026-07-31T23:08:44.122753Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Dolly Parton be the #1 searched passing on Google in the US this year?",
   "revisions": 1,
   "sha256": "a48751a955ca71c2a215a9401f60be0f644439b6a3a882c4628971f0dc754bd1",
@@ -1486,6 +1491,15 @@
   "revisions": 1,
   "sha256": "0ab5cdbb11451c9b59493acb05bec3489ad6e575e97f390e3fbb71a9b708ce7b",
   "slug": "will-the-democratic-party-candidate-win-the-2026-iowa-senate-election-by-6-9"
+ },
+ "0xb68d9b65a882da65a98de21e3374b726fb4c67b12cee5042940610459f28e3b2": {
+  "created_at": "2026-09-18T08:45:38.914404Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC 2nd Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "600c46d7c6b1d142b58435911152c12b73caab62a0360c5b2d98634b2405f7e8",
+  "slug": "el1-man-ley-2026-09-26-second-half-team-total-home-3pt5"
  },
  "0xb7947422ad6cc34d5e5ff7a795550c13f44b760ce3ccf3a8d1c8b046d30a20b2": {
   "created_at": "2026-10-30T17:51:07.511128Z",

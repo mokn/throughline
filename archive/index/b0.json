@@ -386,6 +386,7 @@
   "created_at": "2026-11-27T19:01:02.027466Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Dario Amodei rank in Google\u2019s Top 5 Most Searched People in the US of 2026?",
   "revisions": 1,
   "sha256": "5a79542448a85a7790b055b8f9be8661e15668b167003a441f9c6362a06cf3d4",
@@ -568,10 +569,10 @@
  "0x4a774182569bb244a045d080ad798d8cb04b895e0ea5758d03f11add20dd5eb0": {
   "created_at": "2026-11-03T20:48:03.037869Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-09T20:58:15Z",
   "question": "Trump impeached and removed before 2028?",
-  "revisions": 1,
-  "sha256": "37bf128c8f9680b02eb4bf9b4c475c749c023c17aaaacb241c885fde06a80df7",
+  "revisions": 2,
+  "sha256": "bbe1c8ecd9c53b22aea589414303b45cb7645eda998e92252feb05baaad51053",
   "slug": "trump-impeached-and-removed-before-2028"
  },
  "0x4b84631059035a3de570dd579088741c993bd452806cdccc06692bfc150a4ab0": {
@@ -939,6 +940,7 @@
   "created_at": "2026-08-10T15:02:33.793814Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 KY-03 House election by 35%-40%?",
   "revisions": 1,
   "sha256": "ce85f32efe6150a1b686ef7dbca49c2a745d49b0b8c704ae5472f0718b6ded5f",
@@ -1508,6 +1510,7 @@
   "created_at": "2026-10-20T06:00:07.956973Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kolos Kovalivka vs. FK Polissia: O/U 1.5",
   "revisions": 1,
   "sha256": "2abb2ed14a49e26bc91ef32fbacac526b3f227ccef4d15e98d1aa932506650b1",
@@ -1696,6 +1699,15 @@
   "revisions": 1,
   "sha256": "3ea47fd725aa8be0d611d2ef335641c4b65e9e2f3aaf321a323f82bc13085165",
   "slug": "p-vs-np-solved-by-december-31-2027"
+ },
+ "0xe7ed16a3204273b2954d8eeeec7db76d9454ac00ef6dc383efcefda3154db9b0": {
+  "created_at": "2026-09-13T08:44:38.056975Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Total Corners Odd or Even?",
+  "revisions": 1,
+  "sha256": "247e723f20e11428fe50f8f0e231d016a86ea080e579e4a52e7887162dd07f0c",
+  "slug": "el1-man-ley-2026-09-26-corners-odd-even"
  },
  "0xe7fc68a9e81c54320d43ebb789717ed2620b2d376e899c98480ad69044aac9b0": {
   "created_at": "2026-10-13T15:43:32.116231Z",

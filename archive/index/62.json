@@ -235,6 +235,7 @@
   "created_at": "2026-08-11T18:43:32.338257Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 PA-15 House election by 10%-20%?",
   "revisions": 1,
   "sha256": "62b7eb7c2fa0994ea2ec65df6aacd48eac709f8b2df07126d280680cbfc0c365",
@@ -415,6 +416,15 @@
   "revisions": 1,
   "sha256": "277b519408e386c7f85bdc96d0a641cbfb3cfc437e9fbb3541c18981bf8547ab",
   "slug": "mark-andrews-924pt5-receiving-yards-2026-27"
+ },
+ "0x2e5ac16de1c70ddaf8c1a73cc9e66953718b68351aed75668e7cd771f79db462": {
+  "created_at": "2026-09-18T08:45:37.720111Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC 1st Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "57e2f4519980f1f20c0d6c36e18f10cfe98da009dea72163e0ea27a27c4176f4",
+  "slug": "el1-man-ley-2026-09-26-first-half-team-total-home-2pt5"
  },
  "0x2ed494a6314126498516983a61ffd3ffc3d29594baf52fc64e2c489e85da9e62": {
   "created_at": "2026-11-26T10:59:44.900165Z",
@@ -1264,6 +1274,7 @@
   "created_at": "2026-08-11T18:43:58.731736Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-10 House election by 3%-6%?",
   "revisions": 1,
   "sha256": "7b511b541354fc3d20ef5f1b4466933ea3aea2c27afde33de86d94ad4de6c234",
@@ -1768,6 +1779,7 @@
   "created_at": "2026-07-17T22:44:58.73136Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Pedro Pascal be the #1 searched person on Google this year?",
   "revisions": 1,
   "sha256": "0fba60e03908266ebca3e0912823008f81e7c17727c2f01637efc1e4a2c23df0",

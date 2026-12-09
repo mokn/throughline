@@ -508,6 +508,7 @@
   "created_at": "2026-08-11T18:43:22.887004Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-17 House election by 30% or more?",
   "revisions": 1,
   "sha256": "777ff3403515611171f23faad420f7d16e5df3aa9f5daf3a369925bfd61a77bc",
@@ -554,6 +555,7 @@
   "created_at": "2026-07-31T23:06:00.427204Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Lindsey Vonn be the #1 searched person on Google in the US this year?",
   "revisions": 1,
   "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
@@ -835,6 +837,7 @@
   "created_at": "2026-10-25T09:00:11.659985Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kharkiv leading at halftime?",
   "revisions": 1,
   "sha256": "ac1eba018325794f08617f64e2bda611ebc9a9205fedecdf90eee28e84d79ebf",
@@ -1623,6 +1626,15 @@
   "revisions": 1,
   "sha256": "202967c756a66a22927cc0bef833b32dfe168d8f653fc51eff89f0a0a4bd85f8",
   "slug": "will-jack-hughes-win-the-2026-27-maurice-rocket-richard-trophy"
+ },
+ "0xf02a111d11070b7c618ec5c7f8b6153edbc673eb90e65446d6e994fc5d5f8755": {
+  "created_at": "2026-12-08T22:12:16.321959Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Will Abdul El-Sayed announce a presidential run before 2028?",
+  "revisions": 1,
+  "sha256": "93aeb190355546595a6ed0151006550d4d451a807839362667c8f61c0c4bffbd",
+  "slug": "will-abdul-el-sayed-announce-a-presidential-run-before-2028"
  },
  "0xf4d4505ebfcd3bfa3ee02bbb34775a096445ccef4c3a3c4b16e1fa01f4e2e755": {
   "created_at": "2026-11-10T21:10:24.65199Z",

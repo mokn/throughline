@@ -741,6 +741,15 @@
   "sha256": "71ed7b1b31672b6cd27bdc64c605f71c10bfca70ad530e33c37498e1ad4e9956",
   "slug": "will-byron-buxton-win-the-2026-american-league-mvp-award"
  },
+ "0x6cf3b800270ac29b785b50f3cb8bd06dfbfe3510c8744caacc33d61fdde45b9a": {
+  "created_at": "2026-09-18T08:45:38.067032Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC 1st Half O/U 2.5",
+  "revisions": 1,
+  "sha256": "d018bf8ddd4e4aae61b66a7b894681b6d649c553b41b7ddc56d246450e069f43",
+  "slug": "el1-man-ley-2026-09-26-first-half-team-total-away-2pt5"
+ },
  "0x704ee442bb91f0dc7ef9bcdd3a930e7833bba4106d02e01d47c27943bb95e99a": {
   "created_at": "2026-03-25T20:08:36.656008Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -821,6 +830,7 @@
   "created_at": "2026-07-31T23:05:52.562989Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Luka Don\u010di\u0107 be the #1 searched person on Google in the US this year?",
   "revisions": 1,
   "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
@@ -903,6 +913,7 @@
   "created_at": "2026-09-27T07:00:34.587012Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Spread: Rayo Vallecano de Madrid (-1.5)",
   "revisions": 1,
   "sha256": "3b65282d0926dbae564edcf2a69828c190440aa1f5dc53ae99b544a27d5ced35",
@@ -953,6 +964,15 @@
   "revisions": 1,
   "sha256": "92079fc79204afdf07e7db0e0c60cbe4a4abf70f0a3faaad7b53efcef30badb3",
   "slug": "will-bolaji-odusina-win-the-2027-ogun-state-gubernatorial-election"
+ },
+ "0x8fc911e032ee0ca6597f94630be5be323512299aa109da35e749983f74a31f9a": {
+  "created_at": "2026-09-13T08:45:49.566435Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC 2nd Half O/U 1.5",
+  "revisions": 1,
+  "sha256": "192c463b1f77def34e2477b2425339f664562a6661859b314033ce8017f8c402",
+  "slug": "el1-man-ley-2026-09-26-second-half-team-total-away-1pt5"
  },
  "0x9102fa1d0b39c00f6e692e7cb5e0a31222ce976811c3b3f9867f54197596cf9a": {
   "created_at": "2026-08-12T00:08:49.060809Z",
@@ -1051,6 +1071,7 @@
   "created_at": "2026-08-11T19:10:56.817439Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-14 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "ffb9dcda5e85a2e312661433e664331585e43e05f6dcd7a71cf4a5bb3ddc46c5",
@@ -1937,6 +1958,7 @@
   "created_at": "2026-08-11T19:11:17.602492Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-10 House election by 5%-10%?",
   "revisions": 1,
   "sha256": "7731dabeae4415221a50ecd7f40b08ac87faf603211c4ed9326820445f28d021",

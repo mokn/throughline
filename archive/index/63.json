@@ -31,6 +31,7 @@
   "created_at": "2026-08-11T18:43:49.877879Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 PA-11 House election?",
   "revisions": 1,
   "sha256": "cd2f36cfa346ec6ed0d721c10b136d305a4e8c30bca69c6b7c81202470f063ae",
@@ -258,6 +259,15 @@
   "sha256": "2966256705f6613f7d32d98b5a29368b23bcc2d97304bffa4c118c1f5c3883aa",
   "slug": "will-slavia-prague-finish-the-ucl-league-phase-with-the-best-goal-differential"
  },
+ "0x204c6052ec4abffcae5729e928533eaa6c1db2fc319eb9020d2d7ada7724f263": {
+  "created_at": "2026-09-13T08:45:45.089342Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: O/U 1.5",
+  "revisions": 1,
+  "sha256": "27ca54f130836e60f6b8eda055a24a68a2818f38dde8bfa71792f79c0981280e",
+  "slug": "el1-man-ley-2026-09-26-total-1pt5"
+ },
  "0x21050b6d35fcd15949a24bbb7479ff5bcb42193dbd0f7d2221e708188f44ba63": {
   "created_at": "2026-09-09T15:42:32.951406Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -275,6 +285,15 @@
   "revisions": 1,
   "sha256": "81a32627e17ef0581f3eb3c65da6361692ef494ced143bd13ae2120ec6422d02",
   "slug": "el2-col-pvl-2026-10-03-first-to-score-neither"
+ },
+ "0x22b71e18ee7a98d98abf0005689ed6e985890d25e4aff609915a8e1214c47f63": {
+  "created_at": "2026-09-13T08:44:36.841022Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 2.5 Corners",
+  "revisions": 1,
+  "sha256": "6d11aa8ab07ae00288b880a2d409ce53923e656bc9421c3e23abfa5ce8a89898",
+  "slug": "el1-man-ley-2026-09-26-corners-team-home-2pt5"
  },
  "0x22f9d941af76205055d46dac793fc50135c95e55aa3189854cf3855a58404463": {
   "created_at": "2026-06-24T16:38:13.569163Z",
@@ -465,6 +484,7 @@
   "created_at": "2026-08-11T19:09:31.239553Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-06 House election by 10%-15%?",
   "revisions": 1,
   "sha256": "e65af4712b679add45dd49d9ebca0eb986614b2eb47c68e8996f8a71ade4487c",
@@ -972,6 +992,7 @@
   "created_at": "2026-08-11T19:10:08.119248Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Republican Party candidate win the 2026 TX-23 House election by 12% or more?",
   "revisions": 1,
   "sha256": "6935ec789826b2cfe075dfe849af73d0e9a338b53865ae978ec064d9c766a61f",
@@ -1148,6 +1169,7 @@
   "created_at": "2026-09-09T22:07:14.766581Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Neymar rank in Google\u2019s Top 5 Most Searched People of 2026?",
   "revisions": 1,
   "sha256": "381fa4ba2ace428623c0b27d1b46d6dacece3de834031139fd52519aa461f571",
@@ -1157,6 +1179,7 @@
   "created_at": "2026-08-05T20:56:22.784644Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will the Democratic Party candidate win the 2026 Pennsylvania gubernatorial election by 15%-20%?",
   "revisions": 1,
   "sha256": "24960fbc4000833792fe73b0ee2afab253bfdcddf67df853e30c7a14075f2a26",
@@ -1360,6 +1383,7 @@
   "created_at": "2026-09-27T09:00:15.028361Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Obolon Kyiv leading at halftime?",
   "revisions": 1,
   "sha256": "4f13bd83acafbf122ce1aeaf273ea287b884fbf221ee0b20c51a8acb095a4c84",
@@ -1606,6 +1630,15 @@
   "revisions": 1,
   "sha256": "60aed66b16e47381a62ec05aa5fa3581b9a586899838cb32cf44de5e0afbf74d",
   "slug": "will-thinky-be-the-second-best-ai-lab-at-the-end-of-december-2026"
+ },
+ "0xc26d6ad6af887677b1668f7491db3b04f0feb496e41a03a56efb3d20c5135263": {
+  "created_at": "2026-09-13T08:44:37.764496Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Mansfield Town FC vs. Leyton Orient FC: Leyton Orient FC O/U 4.5 Corners",
+  "revisions": 1,
+  "sha256": "744c023c5a805c529f47884dec42670c4ddd46a6ac6a9e44f2a8a72b36abed92",
+  "slug": "el1-man-ley-2026-09-26-corners-team-away-4pt5"
  },
  "0xc307a276bb1f5f3c1ee32d3c1ed1dc3a3820b01dc7ae8debb4cfb296990d6e63": {
   "created_at": "2026-11-18T21:07:38.017448Z",
@@ -1881,6 +1914,7 @@
   "created_at": "2026-09-09T22:09:35.990904Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Alex Pretti rank in Google\u2019s Top 5 Most Searched Passings of 2026?",
   "revisions": 1,
   "sha256": "b3205b5badb15d09868806514a8e1813fdaa64b3a4738077c42c0fb055cc505d",
@@ -1929,6 +1963,7 @@
   "created_at": "2026-10-26T06:00:17.17555Z",
   "first_seen": "2026-11-11T14:22:59Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "FK Kharkiv vs. FK Karpaty Lviv: FK Kharkiv O/U 1.5",
   "revisions": 1,
   "sha256": "837ceac80b21c2815cff07b78072dccc2072a06a7e79acd3e576b748d7b37657",

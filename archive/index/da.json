@@ -223,6 +223,7 @@
   "created_at": "2026-07-31T23:05:45.803119Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-09T20:58:15Z",
   "question": "Will Jude Bellingham be the #1 searched person on Google in the US this year?",
   "revisions": 1,
   "sha256": "1dd93a2ed328338be39b74de88bb4683cc446dc8136c26236d8cc7bb3c21c129",
@@ -1339,6 +1340,15 @@
   "revisions": 1,
   "sha256": "7671b77b18526906449992808201e44a210e3c1205aa899370b877dd069f7045",
   "slug": "will-the-democratic-party-candidate-win-the-2026-ga-10-house-election"
+ },
+ "0xc1c6f350494fbaf8421e503f2b2c68667729c203f6f93d7e2681a03e892cfbda": {
+  "created_at": "2026-09-13T08:16:02.759995Z",
+  "first_seen": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-09T20:58:15Z",
+  "question": "Exact Score: Mansfield Town FC 1 - 0 Leyton Orient FC?",
+  "revisions": 1,
+  "sha256": "891aa9ebf90c4d9ed7b01c8ecc302a9588890b9b280ae1e5dea41405f5a507cc",
+  "slug": "el1-man-ley-2026-09-26-exact-score-1-0"
  },
  "0xc23679ec450a38f7a7c8e22b758d8d6b853a452753233b3bb435502baa2911da": {
   "created_at": "2026-09-27T20:09:23.343326Z",
