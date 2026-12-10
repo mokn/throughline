@@ -181,6 +181,7 @@
   "created_at": "2026-10-10T11:22:57.104266Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Iv\u00e1n Balliu: 2+ shots on target",
   "revisions": 1,
   "sha256": "00a51259696c1ac0adcd9cc373ab6c228723cb4ad9f48da6e6ec2e7ae4e31d8a",
@@ -382,6 +383,7 @@
   "created_at": "2026-10-26T06:00:12.296273Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "RCD Mallorca to score first vs. FC Andorra?",
   "revisions": 1,
   "sha256": "0cdbdabf0fb4f1e6f89ccfd03ce627003931804c32ded5564136f635b821df48",
@@ -486,6 +488,7 @@
   "created_at": "2026-08-11T18:23:50.656935Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will the Democratic Party candidate win the 2026 NY-25 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "469e0fb77d15bebd247d29ac5367c5bdf6db4f6f1b0d97468545e81286ac0f65",
@@ -629,6 +632,15 @@
   "revisions": 1,
   "sha256": "753a1fe4c0ada4460191187b737716f3f1f1ac479a1e437ba02ce3b3a1e3914a",
   "slug": "will-the-democratic-party-candidate-win-the-2026-fl-14-house-election-by-12-or-more"
+ },
+ "0x5d19a14da4c26571f7c8b6738c9f21a19a01ac474bd5d10a16a7faa5d56c23d8": {
+  "created_at": "2026-07-20T20:01:15.233007Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will Greg Rousseau finish the 2026-27 NFL regular season with the most sacks?",
+  "revisions": 1,
+  "sha256": "169ca9f5dbe33b526794de0c27677b3736895c4c3a25bd86a0961418830cb947",
+  "slug": "will-greg-rousseau-finish-the-2026-27-nfl-regular-season-with-the-most-sacks"
  },
  "0x605dcc70f122724a39fbe232e5b0a81f87f53500271ea6cc669b7e96f478fad8": {
   "created_at": "2026-11-08T19:52:51.175139Z",
@@ -938,6 +950,7 @@
   "created_at": "2026-07-30T00:36:57.524595Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
   "revisions": 1,
   "sha256": "fdb210318474078daa855d747ed941b2113f64d186318fe4a0e4776c7737e4e6",

@@ -1,0 +1,19 @@
+This market will resolve to “Yes” if Anthropic's guidance for its revenue (total Revenue; not “Run-Rate Revenue” or any other annualized figure) for fiscal year 2027, as given in its official company earnings materials for the fourth quarter of fiscal year 2026, is above the listed amount. Otherwise, this market will resolve to “No”.
+
+Only a dollar figure for Anthropic's total revenue guidance for fiscal year 2027 or a numeric percentage growth rate compared with Anthropic's actual fiscal year 2026 revenue will be used. If the guidance is given as a range rather than a specific number, the midpoint of the range will be used. A figure given as “about”, “approximately”, “around”, “roughly” or “nearly” $X will be read as $X.
+
+If Anthropic gives only a floor or a ceiling, it resolves only the markets it decides. “More than”, “over”, “upwards of”, “north of” or “in excess of” $X resolves every market at or below $X to “Yes”, and “at least $X” resolves every market below $X to “Yes”. “Up to”, “no more than”, “at most” or “less than” $X resolves every market at or above $X to “No”. All other markets resolve as if no qualifying guidance was given.
+
+If Anthropic gives its fiscal year 2027 revenue guidance only as a numeric percentage growth rate compared to its actual fiscal year 2026 revenue, it will be converted to a dollar figure by applying the growth rate to Anthropic's total revenue for fiscal year 2026 as reported in the same earnings materials. A range of numeric percentage growth rates will use the midpoint. A growth rate given as "about", "approximately", "around", "roughly" or "nearly" X% will be read as X%. A growth rate given only as a floor or a ceiling is converted the same way and resolves markets as described above for floors and ceilings. If both a dollar figure and a growth rate are given, the dollar figure will be used.
+
+Actual revenue for any period (other than as the base for converting a growth rate), guidance for a single quarter, guidance covering more than one year, and guidance for a segment or product will not be considered. A figure stated in a quote from an executive in the earnings release will be considered.
+
+Only guidance given in Anthropic's official earnings materials for the fourth quarter of fiscal year 2026 or on the accompanying earnings conference call will be considered, including a figure given earlier that Anthropic repeats there. Guidance given only before or after these, including later revisions, will not be considered.
+
+If Anthropic releases its earnings materials for the fourth quarter of fiscal year 2026 and does not give fiscal year 2027 revenue guidance that qualifies under these rules, this market will resolve to “No”.
+
+If Anthropic does not release earnings materials for the fourth quarter of fiscal year 2026 by April 30, 2027, 11:59 PM ET, this market will resolve to “No”.
+
+The resolution source for this market is Anthropic's official company earnings materials for the fourth quarter of fiscal year 2026, including press releases, investor presentations, and regulatory filings (including the Annual Report on Form 10-K). If the guidance is not given in these materials, recordings or transcripts of the company's earnings webcast may also be used.
+
+Note: This market will resolve based on the most numerically precise version of the specified guidance given in the company’s official earnings materials. Only guidance for the specified metric will be considered; guidance for alternate versions that differ in definition or scope from the specified metric will not be considered.

@@ -3,6 +3,7 @@
   "created_at": "2026-10-10T11:22:36.790791Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Mujaid Sadick: 1+ shots",
   "revisions": 1,
   "sha256": "76e363e2a4b325eea2b9a6a5071ac3b31981fae8c9dd827b14e8ce62bc5937f3",
@@ -182,6 +183,7 @@
   "created_at": "2026-10-10T11:22:51.851301Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Ruiz de Galarreta: 3+ shots",
   "revisions": 1,
   "sha256": "abeafc1eb3c27c793786d7d10cf7f642b77f2b5bdef1f178fab69322681a902a",
@@ -1180,6 +1182,15 @@
   "sha256": "597e6b1a4a840fd67135d012315fdb97b8bb219142431476341fae4e5afe5beb",
   "slug": "will-the-democratic-party-win-the-fl-04-house-seat"
  },
+ "0xa588b6c361ea86f8ad279f570f4fb9b863e589585b3febf7ffb10f1606788f8e": {
+  "created_at": "2026-07-24T01:47:46.839177Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will David Bailey win the 2026 NFL Defensive Player of the Year award for the 2026-27 NFL season?",
+  "revisions": 1,
+  "sha256": "fbf35ca928089c9192477c621f704c97aab1dc6d359787203785d2f6fd788d0b",
+  "slug": "will-david-bailey-win-the-2026-nfl-defensive-player-of-the-year-award-for-the-2026-27-nfl-season"
+ },
  "0xa6d4b8eb368ed99d2bfcc57bf7abccfa070eac4e06ecc0f0b2a82b3c0b31ca8e": {
   "created_at": "2026-08-05T15:35:10.655531Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1319,6 +1330,15 @@
   "revisions": 1,
   "sha256": "7f1509ce44c144a996324ea86547739864a4b0793975f87866147721217fca85",
   "slug": "cdr-cd17-car-2026-10-28-btts-first-half"
+ },
+ "0xbe60132eea84d3e2a6c8aaafb3000b4444f501c192891e8d158c35eef89bc68e": {
+  "created_at": "2026-12-10T19:00:30.141537Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Robert Downey Jr. as Iron Man?",
+  "revisions": 1,
+  "sha256": "c708fd741d2a9316d6809c611c09c9f22696d170b513093102b7a13d77a99df7",
+  "slug": "robert-downey-jrpt-as-iron-man"
  },
  "0xc1784968ce4793213c35075e67b9e49e88aced5f45f1171fa8ae447472964f8e": {
   "created_at": "2026-09-04T19:52:35.419296Z",
@@ -1473,6 +1493,7 @@
   "created_at": "2026-10-25T06:00:40.263594Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Exact Score: Granada CF 5 - 1 CD Tenerife?",
   "revisions": 1,
   "sha256": "0846fddd40ac668ae91d562401731d8d10c1cec0a024b1afebd704166a1249b5",
@@ -1695,6 +1716,15 @@
   "revisions": 1,
   "sha256": "f8e4330749a5c49fcb01c8c56e75926143bfb44922ff1f237645462268fd71a8",
   "slug": "cleveland-cavaliers-2026-27-regular-season-wins-ou-47pt5"
+ },
+ "0xf3b5da3368a08636385e726ab21ac33f9970760c113322caa3cdd886afde9d8e": {
+  "created_at": "2026-10-29T20:58:09.797699Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will Andrej Stojakovic win the 2026-2027 Naismith Men's College Player of the Year Award?",
+  "revisions": 1,
+  "sha256": "f9128259402948e9b1535ff3f441e1d4df9ce2063113a6e9e60b62e4bb90ef9f",
+  "slug": "will-andrej-stojakovic-win-the-2026-2027-naismith-mens-college-player-of-the-year-award"
  },
  "0xf56b507cb7dd9b839101f7a2f2f9455a5d90ba7b2b60f75c6636a8be109b6b8e": {
   "created_at": "2026-10-21T00:11:13.671311Z",

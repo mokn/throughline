@@ -749,6 +749,7 @@
   "created_at": "2026-08-11T18:24:34.772903Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will the Democratic Party candidate win the 2026 NY-18 House election by 0%-5%?",
   "revisions": 1,
   "sha256": "ca63b7b9230ae37537fd9b607d44d870c4ee018a581900ee35a3a43a4da15604",
@@ -943,6 +944,7 @@
   "created_at": "2026-10-24T06:00:12.169726Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Exact Score: CD Castell\u00f3n 2 - 3 SD Eibar?",
   "revisions": 1,
   "sha256": "dcf3225e5006f1a7404353975309ddfdf60cc9ca6ab54432e819fc8ce3ec826c",
@@ -1269,6 +1271,7 @@
   "created_at": "2026-11-30T19:06:58.055215Z",
   "first_seen": "2026-11-30T19:12:27Z",
   "last_changed": "2026-11-30T19:12:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will TIME\u2019s 2026 Person of the Year fall under Iran / Middle East?",
   "revisions": 1,
   "sha256": "bf393ddd95267f1b41f1f2c251fe6b725211c6f6818ce9556ab5bc2d211be1de",
@@ -1503,6 +1506,15 @@
   "revisions": 1,
   "sha256": "e903fab6d705f0c0df099e751e19395106def2485c4d88d4a08204d5ceee079a",
   "slug": "will-the-democratic-party-win-the-il-04-house-seat"
+ },
+ "0xcf1b43ea03d459e1e253ce8c8b5c9daa2a08f20567dcf2878d0d3b0d9ac45bf4": {
+  "created_at": "2026-10-13T15:48:54.910349Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will Ty Jerome win the 2026-27 NBA Clutch Player of the Year?",
+  "revisions": 1,
+  "sha256": "6de0a29a7e63e211f06af742af3410fccedd55aff27d3e689e7a0d34235fa0cc",
+  "slug": "will-ty-jerome-win-the-2026-27-nba-clutch-player-of-the-year"
  },
  "0xcfe0f04b5e2287f23cf9ba5b0685862801b78e4c61e70349a44cc23d5fb00ff4": {
   "created_at": "2026-10-01T13:32:08.134051Z",
@@ -1791,6 +1803,7 @@
   "created_at": "2026-10-10T11:22:52.449894Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Yuri Berchiche: 2+ shots",
   "revisions": 1,
   "sha256": "219ae9b6521b0eab521490e12999aa0b6dd3560c87c37a51cd6e29290a115eea",

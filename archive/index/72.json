@@ -544,6 +544,7 @@
   "created_at": "2026-10-10T11:22:08.437236Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Path\u00e9 Ciss: 3+ goals",
   "revisions": 1,
   "sha256": "765a7d9dcfefb1756d858a8e992d62871d0e2b2df37ccacb18a3d4a77c3f354b",
@@ -1288,6 +1289,7 @@
   "created_at": "2026-08-11T18:25:23.146614Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will the Democratic Party candidate win the 2026 NY-09 House election by 65% or more?",
   "revisions": 1,
   "sha256": "2aedc025adf9d3811c0860155ddf1438c558b4b34d58bd59382e5bbef57b4177",
@@ -1595,6 +1597,7 @@
   "created_at": "2026-08-11T18:42:40.089089Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Will the Democratic Party candidate win the 2026 OR-03 House election by 40%-45%?",
   "revisions": 1,
   "sha256": "0c2aadc6d2b21f24b2682cfa9f21f1a5691423174ffb471309cc4232c83124be",
@@ -1738,6 +1741,15 @@
   "revisions": 1,
   "sha256": "dc5d8115e92aecd20532ad03e8dbfba7b621ca16cb0f75da84a18b05781f94e6",
   "slug": "will-alexander-lind-score-the-most-goals-in-the-2026-27-uefa-conference-league"
+ },
+ "0xdefabbab738f02bc5f4befcf69dfe63657b0029b76a63704fa17ad823f43af72": {
+  "created_at": "2025-11-12T20:05:46.575933Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will Manuel Valls win the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "dee7db4ccb37acb3221169f92c04d65bf0e57aeef252370c8028be32049b0565",
+  "slug": "will-manuel-valls-win-the-2027-french-presidential-election"
  },
  "0xe2103eea3f4e9faafed1d3d64a710bf3654b6dd703790195bc1b7b5737f6ed72": {
   "created_at": "2026-11-23T16:12:46.858316Z",

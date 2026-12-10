@@ -662,6 +662,7 @@
   "created_at": "2026-10-26T19:00:38.160278Z",
   "first_seen": "2026-11-17T15:59:42Z",
   "last_changed": "2026-11-17T15:59:42Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "FC Andorra vs. RCD Mallorca: O/U 5.5",
   "revisions": 1,
   "sha256": "a9276e205a0fbbbc8930b6f05a7685482f1cabfe87d346db1c50b8499425d6ed",
@@ -899,6 +900,7 @@
   "created_at": "2026-10-10T11:22:42.871695Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Jorge de Frutos: 2+ shots",
   "revisions": 1,
   "sha256": "aafd340accafcabf1ea691665f36943ffe275b04c5d5bb8a8466f28f7ce398f9",
@@ -1200,6 +1202,7 @@
   "created_at": "2026-10-10T11:23:14.017527Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-10T22:43:20Z",
   "question": "Unai Sim\u00f3n: 5+ saves",
   "revisions": 1,
   "sha256": "58bd1031825381d8704ae22ccdbe2288e427e2101c271e9e315f6addca5620cd",
@@ -1362,6 +1365,15 @@
   "revisions": 1,
   "sha256": "85aaf9874e159a0d7fd7004dc7821373350eadbb4e05f87b2f5b2000801cc519",
   "slug": "f1-las-vegas-grand-prix-practice-1-fastest-lap-kimi-antonelli-2026-11-19"
+ },
+ "0xcc877fccdf86a6ff62724ae790766604200c6296620287c1815ac4ca5d63cd40": {
+  "created_at": "2026-10-13T15:48:49.153405Z",
+  "first_seen": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-10T22:43:20Z",
+  "question": "Will Kyshawn George win the 2026-27 NBA Most Improved Player?",
+  "revisions": 1,
+  "sha256": "07fa6c93886e79a7dcc75aea4cd065793327718a75d9aa6d119a60769be0a057",
+  "slug": "will-kyshawn-george-win-the-2026-27-nba-most-improved-player"
  },
  "0xcccaddcb87ea4977a9d226b0401f3c43bee22576d3c5af5f969075366b511840": {
   "created_at": "2026-09-02T19:31:33.190007Z",

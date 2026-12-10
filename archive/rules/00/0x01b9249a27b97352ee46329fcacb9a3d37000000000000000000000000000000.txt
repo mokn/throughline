@@ -1,0 +1,15 @@
+This market will resolve to "Yes" if Anthropic reports guidance for its revenue (total Revenue; not "Run-Rate Revenue" or any other annualized figure) for fiscal year 2027 in its official company earnings materials for the fourth quarter of fiscal year 2026. Otherwise, this market will resolve to "No".
+
+Guidance is reported if Anthropic states either a projected dollar figure for its total revenue for fiscal year 2027, or a numeric percentage growth rate for its fiscal year 2027 total revenue compared with its actual fiscal year 2026 revenue. This includes a specific projected dollar figure or percentage; a range of projected dollar figures or numeric percentages; a figure given as "about", "approximately", "around", "roughly" or "nearly" a dollar figure or percentage; or only a floor or a ceiling, such as "more than", "over", "upwards of", "north of", "in excess of", "at least", "up to", "no more than", "at most" or "less than" a dollar figure or percentage. Guidance given without a dollar figure or a numeric percentage growth rate will not be considered.
+
+Actual revenue for any period, guidance for a single quarter, guidance covering more than one year, and guidance for a segment or product will not be considered. A figure stated in a quote from an executive in the earnings release will be considered.
+
+Only guidance given in Anthropic's official earnings materials for the fourth quarter of fiscal year 2026 or on the accompanying earnings conference call will be considered. Guidance given only before or after these, including later revisions, will not be considered.
+
+Official earnings materials reporting Anthropic's results for the full year of fiscal year 2026 will qualify as earnings materials for the fourth quarter of fiscal year 2026, whether or not they report fourth-quarter results separately.
+
+If Anthropic does not release earnings materials for the fourth quarter of fiscal year 2026 by April 30, 2027, 11:59 PM ET, this market will resolve to "No".
+
+The resolution source for this market is Anthropic's official company earnings materials for the fourth quarter of fiscal year 2026, including press releases, investor presentations, and regulatory filings (including the Annual Report on Form 10-K). If the guidance is not given in these materials, recordings or transcripts of the company's earnings webcast may also be used.
+
+Note: Only guidance for the specified metric will be considered; guidance for alternate versions that differ in definition or scope from the specified metric will not be considered.

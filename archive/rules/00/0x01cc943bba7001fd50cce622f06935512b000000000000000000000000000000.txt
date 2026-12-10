@@ -1,0 +1,9 @@
+This market will resolve to “Yes” if a model owned by the listed company ranks first on the arena.ai Text Arena (Overall) leaderboard at any point between market creation and June 30, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+
+Results from the “Model Ranking” column at https://arena.ai/leaderboard/chat/text?scoring=raw, with the category set to “Overall”, the “Models” view selected, the “Adjustments” filter set to “None” (style control off), the “License” filter set to “All”, and all other filters at their default settings, will be used to resolve this market.
+
+Note: Models marked “AutoEval” will not be considered, regardless of whether they display a rank or score.
+
+Models will be ordered by their position in the “Model Ranking” column. If the listed company’s model shares first place in this column, this market will resolve to “Yes”.
+
+The resolution source for this market is the arena.ai Text Arena (Overall) leaderboard. If this resolution source becomes permanently unavailable, this market will resolve based on another credible resolution source.
