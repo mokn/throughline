@@ -430,6 +430,15 @@
   "sha256": "b40da9a0d747a4d7a9e8dd997bf5914eca3197b7c829f7c7f6d58109fa24d2d6",
   "slug": "will-the-bank-of-brazil-decrease-the-target-for-the-selic-rate-by-25-bps-at-the-january-2027-meeting"
  },
+ "0x530509315296c555edd99d5735fa45d502d327d180927fedf5745ed27ee6c175": {
+  "created_at": "2026-12-11T15:56:05.662794Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Marco Rubio out as Secretary of State by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "fca80f82fe6848a20b949a5d7df7518038bee690af71db47e9445ef11b3c825d",
+  "slug": "marco-rubio-out-as-secretary-of-state-by-june-30-2027"
+ },
  "0x53618a5ea38257860baec90112a869eca72ae8ac2ca9cc9340533768ca125675": {
   "created_at": "2026-09-15T00:03:41.630172Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -612,6 +621,7 @@
   "created_at": "2026-10-30T00:52:32.284641Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will the next governing coalition of Israel consist of Yashar + Together + Democrats + Shas + UTJ + Ra'am?",
   "revisions": 1,
   "sha256": "d011b15cae473145592c0b4a4e14f35fca0482732a8e3c5a8d5334ca44b90fd5",
@@ -787,6 +797,7 @@
   "created_at": "2026-09-02T19:40:58.411409Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Democratic Party candidate win the 2026 CA-42 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "52066c77464cf03edefc063c4b48116823a76fd6d8e4d6b2c64e0f54d7f2f27f",
@@ -891,6 +902,7 @@
   "created_at": "2026-09-02T19:39:03.854171Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Democratic Party candidate win the 2026 CA-32 House election by 20%-25%?",
   "revisions": 1,
   "sha256": "1aa4e26a1a066446a2dd3c2d13724575056b2e884574ed224a2c0e156fdc2476",
@@ -1286,6 +1298,7 @@
   "created_at": "2026-11-07T00:05:06.147674Z",
   "first_seen": "2026-11-07T13:00:35Z",
   "last_changed": "2026-11-07T13:00:35Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Zehut support the new Israeli government in the vote of confidence?",
   "revisions": 1,
   "sha256": "b1aedaceaadae708ca1b1d5cb864bc06eaa5801f311cf1fe614a83d8f217b602",

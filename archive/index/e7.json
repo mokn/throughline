@@ -1065,6 +1065,15 @@
   "sha256": "dde58fd83f9ee9293134e0cfd2e7a5f556e976a909dab0ee4de450ad09e1162c",
   "slug": "spl-abh-kho-2026-10-19-first-half-team-total-home-0pt5"
  },
+ "0xa709ff879073bf4aaf3e1eda23cb02a8f94eb6906648125871e61b530e625be7": {
+  "created_at": "2025-11-12T20:05:50.000541Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Francis Lalanne win the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "dee7db4ccb37acb3221169f92c04d65bf0e57aeef252370c8028be32049b0565",
+  "slug": "will-francis-lalanne-win-the-2027-french-presidential-election"
+ },
  "0xa8db0a9619fbfb078309de1247c5ba3afa6e0152f8a38ff515d2c4b57ad13de7": {
   "created_at": "2026-10-13T15:55:36.111498Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1354,6 +1363,7 @@
   "created_at": "2026-09-02T19:30:37.156162Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Republican Party candidate win the 2026 CA-05 House election by 25%-30%?",
   "revisions": 1,
   "sha256": "1011047dcc90df37f98b65a3991df83f1f98f4c9bf0e362ece5e8f70c3142cad",
@@ -1497,6 +1507,7 @@
   "created_at": "2026-09-30T09:16:48.668259Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Naftali Bennett be the next Israeli Minister of Finance?",
   "revisions": 1,
   "sha256": "53213cd92f94bb50fc075d02837fb3b0030568fc65611b124d277187e8205d41",

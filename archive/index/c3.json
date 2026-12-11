@@ -726,6 +726,7 @@
   "created_at": "2026-11-04T17:37:39.632432Z",
   "first_seen": "2026-11-05T14:39:41Z",
   "last_changed": "2026-11-05T14:39:41Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Spirit Win the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "da29d96ccccd91685879115e10bb340f67df70af1a3db1bd1c0529bda3121c4c",
@@ -783,6 +784,7 @@
   "created_at": "2026-09-02T19:31:03.717739Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Democratic Party candidate win the 2026 CA-10 House election by 0%-15%?",
   "revisions": 1,
   "sha256": "9131fea407c9430c52ab2eb7b86dcf0442831c1cb3793813b55a7e84cec1ccfc",
@@ -1077,6 +1079,15 @@
   "revisions": 1,
   "sha256": "17e1e0a711b5461ec06d27d4e04ae25714d94f7d49a4af73db1d7de5c6745e65",
   "slug": "nico-collins-105pt5-receptions-2026-27"
+ },
+ "0x93670b5b1643e8f02b93923539c0c3784a9cd9e8211bf230ceca8b95a61e41c3": {
+  "created_at": "2025-11-12T20:05:49.436183Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Florian Philippot win the 2027 French presidential election?",
+  "revisions": 1,
+  "sha256": "dee7db4ccb37acb3221169f92c04d65bf0e57aeef252370c8028be32049b0565",
+  "slug": "will-florian-philippot-win-the-2027-french-presidential-election"
  },
  "0x94918c9d3b142c7538f3f1b77d57a1e93c64e116f75f3f67b3b6b59456c131c3": {
   "created_at": "2026-09-13T09:45:31.310048Z",

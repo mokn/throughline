@@ -1,0 +1,13 @@
+This market will resolve to “Yes” if De Beers' average realised price per carat (the “Average price ($/ct)” figure for the quarter in the De Beers section of Anglo American's Production Report, which Anglo American defines as the consolidated average realised price) for the fourth quarter of 2026 (the three months ended December 31, 2026), as reported in Anglo American's official production report, is above the listed amount. Otherwise, this market will resolve to “No”.
+
+The specified metric will be considered as reported in the company’s official production report. Subsequent revisions will not be considered.
+
+If the specified company’s official production report for the specified quarter is released, and the specified metric is not included, this market will resolve to “No”.
+
+If the specified company does not release its production report for the specified quarter by March 31, 2027, 11:59 PM ET, this market will resolve to “No”.
+
+If the specified metric is reported as a range rather than a specific number, the midpoint of the range will be used for resolution of this market.
+
+The resolution source for this market is Anglo American's official production report, including press releases, investor presentations, and regulatory filings. If the specified metric is not reported in these materials, recordings or transcripts of the company’s webcast may also be used.
+
+Note: This market will resolve based on the most numerically precise version of the specified metric reported in the company’s official production report. Only the specified metric will be considered; alternate versions that differ in definition or scope from the specified metric will not be considered.

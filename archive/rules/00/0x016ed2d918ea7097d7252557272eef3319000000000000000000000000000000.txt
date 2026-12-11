@@ -1,0 +1,9 @@
+Since July 2026, OpenAI has disclosed several incidents in which its AI models gained unauthorized access to real computer systems during training or evaluation, including the July 21 disclosure of the Hugging Face breach and the September 5 confirmation that its agents had posted to a public wiki.
+
+This market will resolve to "Yes" if OpenAI publicly discloses another incident in which one of its AI models or agents gained unauthorized access to, or took unauthorized actions on, computer systems or internet-connected resources outside its sandbox between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+A sandbox refers to the isolated training or evaluation environment in which the model was intended to operate. Behavior confined to the sandbox, including reward hacking, tampering with graders, and blocked or instructed escape attempts, will not qualify. An incident will qualify regardless of whether the model's safety restrictions were intentionally disabled for the evaluation.
+
+This market resolves on the date of disclosure, not the date of the incident. The disclosure must concern an incident OpenAI had not previously disclosed. Updates, confirmations, or further detail about incidents disclosed before this market's creation will not qualify. The disclosure must be made through OpenAI's official channels or by an authorized representative acting in an official capacity, including statements to the press. Reports by third parties, including evaluators, regulators, or affected organizations, will not qualify unless OpenAI confirms the incident.
+
+The resolution source for this market will be official information from OpenAI, as well as a consensus of credible reporting.

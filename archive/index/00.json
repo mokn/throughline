@@ -76,6 +76,7 @@
   "created_at": "2026-12-08T23:26:58.697321Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,405M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
@@ -93,10 +94,10 @@
  "0x01033f6dceb219b5b7ff85d5ac2d2d8a25000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:41.261237Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will IREN default before 2028?",
-  "revisions": 1,
-  "sha256": "e841a58b65ca73e5c780a4f14603cb5457bc4c911466e78f0bfa3f7f49f92ebb",
+  "revisions": 2,
+  "sha256": "5f6bfc0f29633e9174c52c906502f443c01b19983dff364e3ba30e9fb6134389",
   "slug": "will-iren-default-before-2028-1"
  },
  "0x01035fc9386ff3294012e92c163a7087ce000000000000000000000000000000": {
@@ -125,6 +126,15 @@
   "revisions": 1,
   "sha256": "3924b7675808bb45fe45f7b2475e68fb5cba6ed7e2934fb28981dc3c877c5964",
   "slug": "will-anthropic-ant-2027-revenue-be-above-160b"
+ },
+ "0x010436a87053755c36631f4a76588fff6a000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:26.815741Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Artificial Intelligence be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-artificial-intelligence-be-time-person-of-the-year-2027"
  },
  "0x01043dd7528805dac2b90e9b65d6b08771000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:11.691194Z",
@@ -161,6 +171,15 @@
   "revisions": 1,
   "sha256": "17b730ff22b1c5c33dcaa0eca51a0758d5dc3a10bac39d0e20aabdebe4828a13",
   "slug": "will-solana-reach-130-in-december-2026"
+ },
+ "0x01050a78a1500ed36a0760742d5e376ebf000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:48.043872Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American guide 2027 De Beers production above 24M carats?",
+  "revisions": 1,
+  "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
+  "slug": "de-beers-2027-production-guidance-above-24m-carats"
  },
  "0x010566ac5685f06cfa3149eb98fb75b5aa000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:25.860098Z",
@@ -351,6 +370,15 @@
   "sha256": "30837fce94f4d26a3c5cebe49d7a0e3d601128478779dea7d5011269d9af729b",
   "slug": "secp256k1-broken-by-june-30-2027"
  },
+ "0x0109d99ae53784cd6b3e73febda8ad7df3000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:46.948498Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American guide 2027 De Beers production above 20M carats?",
+  "revisions": 1,
+  "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
+  "slug": "de-beers-2027-production-guidance-above-20m-carats"
+ },
  "0x0109df27ae59b0edcb3d7f13cce6804768000000000000000000000000000000": {
   "created_at": "2026-12-04T23:31:56.703551Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -477,6 +505,15 @@
   "sha256": "e0a1b64240e78fa5223b6bcbd4f6a718fa6eda97e8d56abb0f6a1df7a7879034",
   "slug": "will-gustavo-petro-be-charged-in-the-us-by-december-31-2027"
  },
+ "0x010ba93214ea18a2adbfe5e585f8e0cb43000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.82984Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Poolside default before 2028?",
+  "revisions": 1,
+  "sha256": "933016865f30f6cb475dac4a3da4c063d2c71a5be1ccfd7f8c85b44964d6e686",
+  "slug": "will-poolside-default-before-2028"
+ },
  "0x010ba9f0f4dd8ed136556becf3b46f2b51000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:53.202778Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -539,6 +576,15 @@
   "revisions": 1,
   "sha256": "8165a047f357a1bbf028ae33360d95070b4055b18493d37090fa49e123cb267f",
   "slug": "will-a-chinese-ai-model-reach-1530-overall-arena-score-by-december-31-2027"
+ },
+ "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:43.181366Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $85?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-85"
  },
  "0x010d096a18f22f08478fd91f799feff52c000000000000000000000000000000": {
   "created_at": "2026-12-03T16:32:48.405015Z",
@@ -721,6 +767,15 @@
   "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
   "slug": "curve25519-broken-by-december-31-2027"
  },
+ "0x01127c26dc6b8541eedfbb92ebf04510e0000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.407048Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Midjourney default before 2028?",
+  "revisions": 1,
+  "sha256": "a3d2a814c0e5e19b6356c07ca7f3a71e77cda982a59c14eeaf7c9e80aeb0f0e5",
+  "slug": "will-midjourney-default-before-2028"
+ },
  "0x0112acbcaec76b0894583c61fcd3589e96000000000000000000000000000000": {
   "created_at": "2026-12-04T22:13:22.702017Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -884,6 +939,15 @@
   "sha256": "2ed1be02150e5610fc51164d5be211112b001f27b483f7c6be4a3508fa7ed5ff",
   "slug": "unsc-resolution-endorsing-us-iran-nuclear-deal-by-december-31-2027"
  },
+ "0x011647712ffa48889363eccdfc5e783418000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:44.621919Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $100?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-100"
+ },
  "0x01164c2373ff95a8e2876ece19f83f1df0000000000000000000000000000000": {
   "created_at": "2026-12-02T14:43:34.109531Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -1028,6 +1092,15 @@
   "sha256": "c3e674a9407f8e6263070816a9fc2330752d04db7377747ecbaba624442ff783",
   "slug": "tsmc-2027-capex-guidance-above-93b"
  },
+ "0x01193ef370dd398b271578219b4fddef43000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:05:30.90105Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic's \"Model 7\" released by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "ea34bd5c69b9d605d122f71e998bf2d77bcf4520a14f16a130a917b7d29c836b",
+  "slug": "anthropics-model-7-released-by-june-30-2027"
+ },
  "0x01197abbe4b654fbb61ae104002a74e9a2000000000000000000000000000000": {
   "created_at": "2026-12-02T13:22:23.720326Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -1045,6 +1118,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-parivision-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x0119da97c61b72b45ebda6112aae9b1efb000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.490997Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Recursion default before 2028?",
+  "revisions": 1,
+  "sha256": "adebf9ea1ed008dd855a8c3ec8cadecb6f04899a8f3b4d24201e54c6bceead38",
+  "slug": "will-recursion-default-before-2028"
  },
  "0x0119e59e1f3559d52575402fcfdbf3d502000000000000000000000000000000": {
   "created_at": "2026-12-04T16:28:31.588657Z",
@@ -1199,6 +1281,15 @@
   "sha256": "c6f708b085ffdb32fde41d632752892bce60eb7ec89dc8e623fd5ab70d9875cb",
   "slug": "will-an-anthropic-ai-model-reach-1520-overall-arena-score-by-march-31-2027"
  },
+ "0x011cd03b123dd283c02148c8f3bc31c307000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:30.614217Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Dario Amodei be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-dario-amodei-be-time-person-of-the-year-2027"
+ },
  "0x011cd9dcb7640b330d4e7c42ad76bfba6a000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:01.607901Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1324,6 +1415,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-billie-eilish-release-an-album-before-2028"
+ },
+ "0x011ffd175b98f05c7758de4cb4672abb52000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.075801Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Perplexity default before 2028?",
+  "revisions": 1,
+  "sha256": "d47c8ced57bbc52d5a0bdbd0cff6b87c753a3b3d63e2bcbb73bbe1fba1d33d6f",
+  "slug": "will-perplexity-default-before-2028"
  },
  "0x01204bc7fd05afb579b48a728bdcf84a88000000000000000000000000000000": {
   "created_at": "2026-12-07T23:25:48.244878Z",
@@ -1468,6 +1568,15 @@
   "revisions": 1,
   "sha256": "276c6bde1dd223c4d747a97310cb80d0997fafdf4b598b3dd29199075838799c",
   "slug": "bip-360-merged-into-bitcoin-core-by-december-31-2027"
+ },
+ "0x0123fa416f846aadbd6d8c3e552bec6e27000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.978759Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Fireworks AI default before 2028?",
+  "revisions": 1,
+  "sha256": "7fe19583adb883596ac71859d85a38093f563f9930052cda3b3630ba1779c612",
+  "slug": "will-fireworks-ai-default-before-2028"
  },
  "0x01245bd4ca885ae99752af3de86d7b02bf000000000000000000000000000000": {
   "created_at": "2026-12-09T21:32:45.818545Z",
@@ -1768,6 +1877,15 @@
   "sha256": "815e8b83d912555398a2304c7123529b587e72ac39919b7926701f5cb028837d",
   "slug": "will-anthropic-ant-q1-revenue-be-above-25b"
  },
+ "0x012b5838a9618878e49edad12870c636c1000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:47.564762Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American guide 2027 De Beers production above 22M carats?",
+  "revisions": 1,
+  "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
+  "slug": "de-beers-2027-production-guidance-above-22m-carats"
+ },
  "0x012b660390e921acffe285f710e16d47c9000000000000000000000000000000": {
   "created_at": "2026-12-08T18:17:48.223902Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -1786,6 +1904,15 @@
   "revisions": 1,
   "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
   "slug": "will-donald-trump-publicly-praise-mark-rutte-by-december-31-2026"
+ },
+ "0x012c7e6aafdf7e711884be5eda64160531000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:28.505057Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Pope Leo XIV be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-pope-leo-xiv-be-time-person-of-the-year-2027"
  },
  "0x012c8e359d100ac47153a4a6982f5a7090000000000000000000000000000000": {
   "created_at": "2026-12-10T02:35:48.895495Z",
@@ -1968,6 +2095,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-mouz-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x013039cd67618bd40fc8ca133405237aaf000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:44.127177Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $95?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-95"
+ },
  "0x013044e954f5bcbdd47220e11664cd7f4d000000000000000000000000000000": {
   "created_at": "2026-12-03T15:24:51.999837Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -1985,6 +2121,15 @@
   "revisions": 1,
   "sha256": "c5a4e21534acb6434345c599daf94217d1fac9084a72138e0045515c8777e6f2",
   "slug": "russia-x-ukraine-peace-combo-by-december-31-2027"
+ },
+ "0x01308e98b7be50f52627745ce4b5c7111e000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.957724Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Figure AI default before 2028?",
+  "revisions": 1,
+  "sha256": "1f0e3cb6f7d800a000d46c5d0fe8b47d22f373e2364de3d3d1db23cf430efc76",
+  "slug": "will-figure-ai-default-before-2028"
  },
  "0x0130916764f617c2bc70eb2dd52d53cae1000000000000000000000000000000": {
   "created_at": "2026-12-10T00:53:14.712391Z",
@@ -2268,6 +2413,15 @@
   "sha256": "a7e74f87224e11db31910c5dcb3f001626370736c0c66e8788becaf075f44966",
   "slug": "will-any-ai-model-reach-1625-overall-arena-score-by-december-31-2027"
  },
+ "0x0138006ffd03c04da587477a31b35bd4c1000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:33.988156Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Benjamin Netanyahu be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-benjamin-netanyahu-be-time-person-of-the-year-2027"
+ },
  "0x013806aa96ff03d8fefd8065850bc932cc000000000000000000000000000000": {
   "created_at": "2026-12-08T18:27:06.062255Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -2313,6 +2467,24 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-justice-ministry-in-the-next-spanish-government"
  },
+ "0x0139690eff2628386da1720e6f76f2b147000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:41.717882Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 66?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-66"
+ },
+ "0x01399a231e0f0e83702c03a0b581602788000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:07:46.856532Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic looped transformer model made available by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "1afd956399fd341913099bf206c733b309385cb6ab0ebdd7e15d075854b8eb8e",
+  "slug": "anthropic-looped-transformer-model-made-available-by-june-30-2027"
+ },
  "0x0139e727d0655cd62e8d2984c694da1453000000000000000000000000000000": {
   "created_at": "2026-12-01T17:49:00.873028Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -2349,6 +2521,15 @@
   "revisions": 1,
   "sha256": "300b2405c7806973bf76c67bfa3c251997a2236a3cd4ec02937a8db852c6af73",
   "slug": "will-blackpink-release-a-song-before-2028"
+ },
+ "0x013a8ad5ee209946a917629baede58f873000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:27.385186Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Zohran Mamdani be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-zohran-mamdani-be-time-person-of-the-year-2027"
  },
  "0x013aa5999c6d4a9157f353c2ce6ce70a91000000000000000000000000000000": {
   "created_at": "2026-12-07T20:49:49.390991Z",
@@ -2398,10 +2579,10 @@
  "0x013b6636913a92d57034dc684839dd18bd000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:44.105253Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Thinking Machines default before 2028?",
-  "revisions": 1,
-  "sha256": "ceafd5dd3b221df8b5f73112b3aa6fe86b8c1bd4025c082b96e66b46dc3b3eaa",
+  "revisions": 2,
+  "sha256": "0a137ed13b39e89080d4e8c047460ab53cb5743251a7b147498952d609ad4cd2",
   "slug": "will-thinking-machines-default-before-2028-1"
  },
  "0x013b77f2b2192edbaa85ab133d91104015000000000000000000000000000000": {
@@ -2421,6 +2602,15 @@
   "revisions": 1,
   "sha256": "7b358ca976d9928b9810fe333283460e55dee6be2c583c03666d1c398117f6cf",
   "slug": "will-the-federal-decree-of-19-june-2026-on-the-approval-of-the-economic-partnership-agreement-between-the-efta-states-and-malaysia-be-approved-in-switzerlands-february-28-2027-popular-vote"
+ },
+ "0x013bf084bad9951dd83edf509caacb771b000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.353785Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Physical Intelligence default before 2028?",
+  "revisions": 1,
+  "sha256": "51824fd2913462702119fcb9e722a24f8269172766f6760389257cbbade16a9f",
+  "slug": "will-physical-intelligence-default-before-2028"
  },
  "0x013bf18221dc0b51fa64a5af70b9c08956000000000000000000000000000000": {
   "created_at": "2026-12-04T21:06:56.206467Z",
@@ -2475,6 +2665,15 @@
   "revisions": 1,
   "sha256": "d22bb179c40e335e9026e025fac89cfc5c0ebbacbc2b8f2af2db08d2543fa419",
   "slug": "sam-altman-out-as-openai-ceo-by-december-31-2027"
+ },
+ "0x013d7196592e2344da151dca9478f2c036000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:27.882179Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will James Talarico be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-james-talarico-be-time-person-of-the-year-2027"
  },
  "0x013d843da3a4c47eb5310aa658a2d37f99000000000000000000000000000000": {
   "created_at": "2026-12-01T23:06:02.003924Z",
@@ -2621,6 +2820,15 @@
   "sha256": "59892dc270f9322ac455d2256dd19176b3deb13ea8290ec3d4c3a6cade812264",
   "slug": "will-an-xai-model-reach-1455-overall-arena-score-by-march-31-2027"
  },
+ "0x013f5abb27d7f3f8235e5acd23ef74c14c000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:59:05.028631Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Jo Hee-de out as Chief Justice of South Korea by May 31, 2027?",
+  "revisions": 1,
+  "sha256": "882f07b8c44437a9a418fb850c1c121c935e02b42f27bb83a2c2f51837e52a55",
+  "slug": "jo-hee-de-out-as-chief-justice-of-south-korea-by-may-31-2027"
+ },
  "0x013f8a65dc44d994ffb05ddcfed182647a000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:01.769232Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -2715,10 +2923,20 @@
   "created_at": "2026-12-08T23:27:00.054274Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,420M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
   "slug": "will-costco-cost-q1-membership-fees-be-above-1420m"
+ },
+ "0x0141431cdb7c14671ab470aea0c4b3e62e000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:29.564044Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Sam Altman be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-sam-altman-be-time-person-of-the-year-2027"
  },
  "0x0141461170d6ccdf1693f87ce864a2fa68000000000000000000000000000000": {
   "created_at": "2026-12-04T02:01:40.280667Z",
@@ -2873,6 +3091,15 @@
   "revisions": 1,
   "sha256": "0d262c7eb6963b2a91674668af0cbce1845c28e5e983577ab2caa8bf39f559f5",
   "slug": "will-a-google-ai-model-reach-1625-overall-arena-score-by-december-31-2027"
+ },
+ "0x0144369ddaf764662dd63f272585e1923b000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.934475Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Mistral AI default before 2028?",
+  "revisions": 1,
+  "sha256": "dab725a65b2ce5a87d7de7f29223c2dfa702635f9bd1e129705b3612d8f3e97b",
+  "slug": "will-mistral-ai-default-before-2028"
  },
  "0x014484fc548122f9751d057c6c88d0629e000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:41.179939Z",
@@ -3201,6 +3428,15 @@
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-12-in-december-2026"
  },
+ "0x014b51fe4cfb43dcb2275f0fcc6cf694b4000000000000000000000000000000": {
+  "created_at": "2026-12-11T01:21:54.745281Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will NVIDIA default before 2028?",
+  "revisions": 1,
+  "sha256": "8a2451bc762b0671da4d69c1635e74357adaed57ea646d651fcb8273d6f29b89",
+  "slug": "will-nvidia-default-before-2028-2"
+ },
  "0x014b7cf4021e252ed42a6e6a885e63340e000000000000000000000000000000": {
   "created_at": "2026-12-01T01:18:41.033407Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3355,6 +3591,24 @@
   "sha256": "b60e15952f73350bab3b4f36a738884bc8aabade859119ce056d0dddcb00c8f2",
   "slug": "will-the-chinese-nuclear-warhead-stockpile-estimate-be-at-least-650-in-2027"
  },
+ "0x014e0e416e90a2f85af1ebfdbf4f70c094000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.860415Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Cohere default before 2028?",
+  "revisions": 1,
+  "sha256": "5a1fd829be991cf3a4a911e0f9e7ad2bd6c2eb2283dbccd6ad2670d9f6e55fa9",
+  "slug": "will-cohere-default-before-2028"
+ },
+ "0x014e2c0f29a555a24e1b2d05d1167a55fe000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.123209Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Cognition default before 2028?",
+  "revisions": 1,
+  "sha256": "8fa7b1f4a0d756d1ebecfb925665125c10455e899f82f35138c385945b236e94",
+  "slug": "will-cognition-default-before-2028"
+ },
  "0x014e2cafde45274afdc196b942ddc83241000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:28.788581Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3454,6 +3708,15 @@
   "sha256": "7c7a0b834a362d5bdfe8b74c6c64de1a809beeead303607790f33da2e8c6fb75",
   "slug": "ethereum-quantum-resistant-signature-upgrade-activated-by-december-31-2027"
  },
+ "0x0150e178a4e4c0c3f9ba1af36bf5ede659000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.251812Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jane Street default before 2028?",
+  "revisions": 1,
+  "sha256": "c07d41645c745e722a6bd4d50447b44e0bce451577f9767423d5400ad092b5c1",
+  "slug": "will-jane-street-default-before-2028"
+ },
  "0x01513aa83220a570482f66dccd8b4ff141000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:38.118856Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -3513,6 +3776,7 @@
   "created_at": "2026-12-08T23:26:58.083142Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,400M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
@@ -3549,10 +3813,10 @@
  "0x0153360b7b863ba3386d75d5ea6aec726a000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:40.594288Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Nscale default before 2028?",
-  "revisions": 1,
-  "sha256": "5303521c1e5b5855e75a073dec962c8a85e12bcb400fd75cb65f06a28f51553a",
+  "revisions": 2,
+  "sha256": "95842f8d9e1638949ad7dded2ca9eea8bb0327e46441668f478e35f3a0456b72",
   "slug": "will-nscale-default-before-2028-1"
  },
  "0x015390d3a1dbf4b7c97ffb968ba065e125000000000000000000000000000000": {
@@ -3586,11 +3850,20 @@
  "0x0153f36bfa13719a279b99d3212b6d500f000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:37.856376Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will CoreWeave default before 2028?",
-  "revisions": 1,
-  "sha256": "0c34b884ba0ed1732bde254d208b8d88fee39b35783c32e28a78c2554445aa16",
+  "revisions": 2,
+  "sha256": "df5d03307c4f1a3e28bd2d77774760e52fcd8c2df5f832b096672b8b916e3f12",
   "slug": "will-coreweave-default-before-2028-1"
+ },
+ "0x0153fbcdb7fb1b98d33fc973f8dca42427000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:33.466603Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Xi Jinping be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-xi-jinping-be-time-person-of-the-year-2027"
  },
  "0x01545d408cfe1270b885208346a0897671000000000000000000000000000000": {
   "created_at": "2026-12-03T18:00:51.164478Z",
@@ -3690,6 +3963,15 @@
   "revisions": 1,
   "sha256": "57a4ad6a7bbea36d02d8c96044f545314922926f4e499cf1b79050a0fa80b88f",
   "slug": "will-iraq-recognize-israel-by-december-31-2027"
+ },
+ "0x0156a412280edba487050ec032891c7820000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:42.71107Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $80?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-80"
  },
  "0x0156b36fa56fd2559f66286b70b0b10a73000000000000000000000000000000": {
   "created_at": "2026-12-02T00:14:23.420046Z",
@@ -3899,6 +4181,15 @@
   "sha256": "b9dc3b19a879582a8efb54538ebd2906a945501c043099a73be51e926e0a3c1b",
   "slug": "bn254-broken-by-june-30-2027"
  },
+ "0x015a0844f5fbd4224fea9317df45c8c1b1000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:05:31.502161Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic's \"Model 7\" released by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "ea34bd5c69b9d605d122f71e998bf2d77bcf4520a14f16a130a917b7d29c836b",
+  "slug": "anthropics-model-7-released-by-december-31-2027"
+ },
  "0x015a2a611b3acb79b1f7ea3e5c52330dbd000000000000000000000000000000": {
   "created_at": "2026-12-03T01:37:20.765775Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -4061,6 +4352,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-the-boeing-company-by-december-31-2027"
  },
+ "0x015e4e549419d40548fadd2a7ee102c9b8000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:30.082175Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jensen Huang be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-jensen-huang-be-time-person-of-the-year-2027"
+ },
  "0x015e77524ba7404b5940d4e1781a5e1a57000000000000000000000000000000": {
   "created_at": "2026-12-09T22:29:05.146205Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -4096,6 +4396,24 @@
   "revisions": 1,
   "sha256": "2233b0613e5b6e80aa9dcc59234861ea473f4dca14714fcadbce2c114f11cc80",
   "slug": "will-any-ai-model-reach-1440-agent-arena-index-by-march-31-2027"
+ },
+ "0x015ea8fd7a00cf2523a581672e63176772000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:07:46.206705Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic looped transformer model made available by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "1afd956399fd341913099bf206c733b309385cb6ab0ebdd7e15d075854b8eb8e",
+  "slug": "anthropic-looped-transformer-model-made-available-by-march-31-2027"
+ },
+ "0x015edca8e21b912a9a25c90dfa0cfa1d73000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:34.51218Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Mojtaba Khamenei be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-mojtaba-khamenei-be-time-person-of-the-year-2027"
  },
  "0x015ee409059eec77cfd89adebba9fe72b9000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:31.694778Z",
@@ -4141,6 +4459,15 @@
   "revisions": 1,
   "sha256": "762e880fd9b90b87d24ccecaa346b809e6cb72ba0b4a22b79b902b0caad5a9c9",
   "slug": "will-a-chinese-ai-model-reach-1500-overall-arena-score-by-march-31-2027"
+ },
+ "0x01604a505fcbe6c8c6caf233f75840b625000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:43.64667Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $90?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-90"
  },
  "0x016088b186a38049dd08aba18d2fda2b5f000000000000000000000000000000": {
   "created_at": "2026-12-07T20:36:41.080548Z",
@@ -4205,6 +4532,15 @@
   "sha256": "357bc6ff2972e8a19cf3323f23f0b1c78db833da1c9db6b375227e20565350a6",
   "slug": "will-revolut-ipo-before-2028"
  },
+ "0x0161f60a27965a48e65521e4d3fcd5387b000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:07:47.365774Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic looped transformer model made available by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1afd956399fd341913099bf206c733b309385cb6ab0ebdd7e15d075854b8eb8e",
+  "slug": "anthropic-looped-transformer-model-made-available-by-december-31-2027"
+ },
  "0x0161fac957c617a49c8c194ade58ddcfdc000000000000000000000000000000": {
   "created_at": "2026-12-01T22:57:18.616188Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -4251,6 +4587,15 @@
   "sha256": "954979ec5000a50aaf355385f90e582fcc1ab126a8e72726ceddb6b1e968ba2f",
   "slug": "will-the-december-2026-government-shutdown-last-1-day-or-more"
  },
+ "0x0163e81588c95457fc05e000d3719d4d0b000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.298414Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Microsoft default before 2028?",
+  "revisions": 1,
+  "sha256": "b96ad45b6530a765987fceca693f259a7b7a4842bc5dd4c1b91c8724da6e5f16",
+  "slug": "will-microsoft-default-before-2028"
+ },
  "0x0164b0a454dfad6253dd802294ac3f231c000000000000000000000000000000": {
   "created_at": "2026-12-08T18:17:56.436043Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -4281,11 +4626,20 @@
  "0x0164fa295cd761c18006338ff5d6b76992000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:44.621377Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Reflection default before 2028?",
-  "revisions": 1,
-  "sha256": "2ec6527d80a9f640568ef0519cb1a619e8e16498d53e7dc8497a82e44f2f2127",
+  "revisions": 2,
+  "sha256": "a378426aaa6dfa1478b326d13f5ded99d64166399251a47126820a72c37a2efb",
   "slug": "will-reflection-default-before-2028-1"
+ },
+ "0x0165261ba5fb7b5d652b344e3716b308fe000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:35.500807Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Mark Carney be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-mark-carney-be-time-person-of-the-year-2027"
  },
  "0x016598f8cc0a9a27aea82efdf3f0d897a6000000000000000000000000000000": {
   "created_at": "2026-12-08T18:18:12.968882Z",
@@ -4561,10 +4915,10 @@
  "0x016d19587c4e7b37cae0438d33e9a35ccd000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:41.875Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Applied Digital default before 2028?",
-  "revisions": 1,
-  "sha256": "589015f2ee66d17741f3cb97e501a93369c6b3822ddeb4097c9b2a5a08c42306",
+  "revisions": 2,
+  "sha256": "ec4cb056f5bdbb3d98f2b3f4b1accabe3102b4247f0340915d6fbc1173b28f5e",
   "slug": "will-applied-digital-default-before-2028-1"
  },
  "0x016d1f5e63bf221e26cc9db7c5ea9cfbdd000000000000000000000000000000": {
@@ -4575,6 +4929,15 @@
   "revisions": 1,
   "sha256": "0d262c7eb6963b2a91674668af0cbce1845c28e5e983577ab2caa8bf39f559f5",
   "slug": "will-a-google-ai-model-reach-1580-overall-arena-score-by-december-31-2027"
+ },
+ "0x016d455c9f50ed08c0dfb1f22cb82c8f37000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:40.703158Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 64?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-64"
  },
  "0x016d45bc5539ea7e5edfccff671434c70e000000000000000000000000000000": {
   "created_at": "2026-12-03T20:54:10.972951Z",
@@ -4666,13 +5029,22 @@
   "sha256": "2e46ac059e7554cc62950018f896d41df8bd61edf33ac3dbc43533da1b827411",
   "slug": "marine-le-pen-drops-out-of-french-presidential-election-by-february-28"
  },
+ "0x016ed2d918ea7097d7252557272eef3319000000000000000000000000000000": {
+  "created_at": "2026-12-11T21:58:19.651193Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "OpenAI reports another AI sandbox escape by January 31, 2027?",
+  "revisions": 1,
+  "sha256": "cdc03f93ee715968ec7adfb7771df05084725224c7f13f68c3b0e62e65c430f6",
+  "slug": "openai-reports-another-ai-sandbox-escape-by-january-31-2027-20261211"
+ },
  "0x016ed4a22c0dbe0c78472f7b6e49ed53dc000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:42.956302Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Core Scientific default before 2028?",
-  "revisions": 1,
-  "sha256": "0e1b1a43601281926eb21843fe3d285bab441f4bfbcfd3e8ab6ae8e69c04207b",
+  "revisions": 2,
+  "sha256": "ba3cf44f9cd7a3ecae6b2fe9da90aa2c103d643b6ba184b9190ba603d186d7df",
   "slug": "will-core-scientific-default-before-2028-1"
  },
  "0x016eee1c5c4d4f1b76d478295c7a386dd9000000000000000000000000000000": {
@@ -4774,6 +5146,15 @@
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
   "slug": "over-20m-committed-to-the-teneo-public-sale"
+ },
+ "0x0171dca999ee3251c15f993fb58da6137f000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:31.438937Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will JD Vance be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-jd-vance-be-time-person-of-the-year-2027"
  },
  "0x01720eca4ea3c1718b63a012d6f5213b7a000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:44.264728Z",
@@ -4910,6 +5291,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-travis-scott-release-an-album-before-2028"
  },
+ "0x017680c045fadc7df83aa69434e03963cf000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:32.489485Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Gavin Newsom be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-gavin-newsom-be-time-person-of-the-year-2027"
+ },
  "0x0176cafd60b0b8b3b2ae4eca54ad7a2983000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:24.516586Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -5026,6 +5416,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-calvin-harris-release-an-album-before-2028"
+ },
+ "0x017967b1379f226ceef66ad322f676e763000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:26.160546Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Donald Trump be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-donald-trump-be-time-person-of-the-year-2027"
  },
  "0x01796ad1be90a5851762f28026216afc6d000000000000000000000000000000": {
   "created_at": "2026-12-01T21:40:28.359483Z",
@@ -5184,6 +5583,7 @@
   "created_at": "2026-12-02T03:28:51.468111Z",
   "first_seen": "2026-12-03T07:20:14Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Russia x Ukraine Peace Combo by June 30, 2027?",
   "revisions": 1,
   "sha256": "c5a4e21534acb6434345c599daf94217d1fac9084a72138e0045515c8777e6f2",
@@ -5235,6 +5635,15 @@
   "sha256": "a22f084484b8767fe5a95abdce687e8a02a59f985b15bde5e3b114a0c54fd042",
   "slug": "will-gpt-astra-6pt3-debut-with-an-hle-diamond-score-of-75-or-higher"
  },
+ "0x017e33841c58f6c44ed28a7aaa0244f10a000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:36.012466Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Taylor Swift be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-taylor-swift-be-time-person-of-the-year-2027"
+ },
  "0x017e5a03324e84a40c9fcc025d6f482a2a000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:17.385452Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -5271,6 +5680,15 @@
   "sha256": "bdb311095d4ed6d62a104e610b63f58aa8dbc24328314bb2b6783302504e0117",
   "slug": "sydney-sweeney-confirmed-converted-to-judaism-before-2028"
  },
+ "0x017f006e13fbf680b67f0eb738189d4f9e000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:32.967179Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Alexandria Ocasio-Cortez be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-alexandria-ocasio-cortez-be-time-person-of-the-year-2027"
+ },
  "0x017f1626f9c4bc5c1be3eae55e5e688d12000000000000000000000000000000": {
   "created_at": "2026-12-03T18:12:47.441053Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -5297,6 +5715,15 @@
   "revisions": 1,
   "sha256": "0bc1aed3bee1a5894068674ae2333c5a5ae55b18e5836d8ce02f0a4b1291f08e",
   "slug": "will-ethena-reach-0pt16-in-december-2026"
+ },
+ "0x017fe3c2760dfd8d50c218b950275a9d14000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.315656Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will G42 default before 2028?",
+  "revisions": 1,
+  "sha256": "881179e63b706cd8e0448cc3412e21f3520810304e37f985b9381725c780f6a2",
+  "slug": "will-g42-default-before-2028"
  },
  "0x0180202bf1f92cfa9dc88c6e4300dfe199000000000000000000000000000000": {
   "created_at": "2026-12-03T20:02:25.48561Z",
@@ -5329,6 +5756,7 @@
   "created_at": "2026-12-08T20:15:36.327856Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will NVIDIA default before 2028?",
   "revisions": 1,
   "sha256": "86510f693136ddef66a2ac9ded2944c78e203a9b226dda8c6cded7179976974c",
@@ -5447,6 +5875,7 @@
   "created_at": "2026-12-08T23:27:00.512405Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,425M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
@@ -5652,6 +6081,15 @@
   "sha256": "b768e65463594e8eff67eba6dba810ae1b1ee09e72c22de1f1a006fe80381922",
   "slug": "will-pete-buttigieg-win-more-than-50-pledged-delegates-in-the-2028-democratic-presidential-primary"
  },
+ "0x0186551a6dabbab307d4840c87c717ac28000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:35.010605Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Vladimir Putin be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-vladimir-putin-be-time-person-of-the-year-2027"
+ },
  "0x0186b2ddedf32b5a31c70b7c29b7d9f1cf000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:45.662274Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -5770,6 +6208,15 @@
   "sha256": "c1ccb8d28df2c8a2f15715eb7772217180bb3b11b00a08f9330308cdb6b9f8ab",
   "slug": "new-serbian-government-sworn-in-by-january-15-2027"
  },
+ "0x0188c90172de39eb997e2ead677d777389000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:39.60121Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 62?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-62"
+ },
  "0x0188f3e337f07fb3260cd3731922d31d4a000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:29.990719Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -5796,6 +6243,15 @@
   "revisions": 1,
   "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
   "slug": "will-donald-trump-publicly-insult-pope-leo-xiv-by-december-31-2026"
+ },
+ "0x018939fb149fb6966eebaf38f91bdcdd73000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:48.535442Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American guide 2027 De Beers production above 26M carats?",
+  "revisions": 1,
+  "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
+  "slug": "de-beers-2027-production-guidance-above-26m-carats"
  },
  "0x0189f15702f1a57cf0560186f6a6e5f3d2000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:46.824038Z",
@@ -5914,6 +6370,15 @@
   "sha256": "b6bf73cc6f1706f5dd9f8a5dce2c2f8aabb488ca2c80bdca9637f51bb538c770",
   "slug": "will-ethereum-reach-2000-in-december-2026"
  },
+ "0x018d1511bd12181672b42b44fcf8918273000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:41.217267Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 65?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-65"
+ },
  "0x018d1c1e02c938c8570dd53c33f21bab34000000000000000000000000000000": {
   "created_at": "2026-12-01T14:59:45.38699Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -5965,6 +6430,7 @@
   "created_at": "2026-12-02T03:31:37.269952Z",
   "first_seen": "2026-12-03T07:20:14Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Oracle default before 2028?",
   "revisions": 1,
   "sha256": "30949648c438ff70037fa84640afe9eea29b38122e9074e0ca22f5b076041d22",
@@ -6033,6 +6499,15 @@
   "revisions": 1,
   "sha256": "ec7041a1c3c8cf4d98427ac558e735b4e3382dfac30ff68f7f02daa5d5fe8a3d",
   "slug": "mh370-black-box-found-by-february-28-2027"
+ },
+ "0x019102858f0f55c2fa864758bb417ad408000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.23064Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Meta default before 2028?",
+  "revisions": 1,
+  "sha256": "80283178c8aaada4cc174fea03e18d6137c56c69b39bf0db7d5c5919fac0a225",
+  "slug": "will-meta-default-before-2028"
  },
  "0x0191a68d5de7d6008718482fb68f4c8559000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:20.354957Z",
@@ -6342,6 +6817,15 @@
   "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
   "slug": "will-signal-messenger-llc-deploy-post-quantum-signatures-by-december-31-2027"
  },
+ "0x0198dac94ea362fcbb37a8ea1b3c486d2e000000000000000000000000000000": {
+  "created_at": "2026-12-11T22:05:30.103254Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Anthropic's \"Model 7\" released by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "ea34bd5c69b9d605d122f71e998bf2d77bcf4520a14f16a130a917b7d29c836b",
+  "slug": "anthropics-model-7-released-by-march-31-2027"
+ },
  "0x0198de5ff6077ce063394811d4a3c5df91000000000000000000000000000000": {
   "created_at": "2026-12-04T23:23:22.038291Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -6381,10 +6865,10 @@
  "0x019a749fd90e2b5e3426375f82ab63928f000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:45.52314Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Fluidstack default before 2028?",
-  "revisions": 1,
-  "sha256": "8e10bb88556711467c02ab47f3499e5299bb3e628ceda9b6dfce23d3d4d4858f",
+  "revisions": 2,
+  "sha256": "430250d1b46ed17e005aef683303b531fcae089fbeba5ce815e9f213132b7b07",
   "slug": "will-fluidstack-default-before-2028-1"
  },
  "0x019ae1eb83b806a3e9c678161b7f08526b000000000000000000000000000000": {
@@ -6585,6 +7069,15 @@
   "revisions": 1,
   "sha256": "6ff19f323618f22e5ba8dcf672fe8e67fb927f82a6b96327bcf9cf85b7dba41a",
   "slug": "will-bytedance-have-a-1-ai-model-by-june-30-2027"
+ },
+ "0x019e48a52598f8d1ad784c5176cd1ba68b000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:40.142045Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 63?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-63"
  },
  "0x019e4983053a12aa97821230ed59d7b277000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:07.119942Z",
@@ -6792,6 +7285,15 @@
   "revisions": 1,
   "sha256": "9755b65df4fa404df0204f347d75f95bb7a62f2624bed04ae1fd4856bd4368b5",
   "slug": "shiite-ministers-resign-from-lebanons-cabinet-by-january-31-2027"
+ },
+ "0x01a2f12bd8bb04cbaab0a2c6168ce73fb3000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.27078Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will D. E. Shaw default before 2028?",
+  "revisions": 1,
+  "sha256": "64bc42cb755bbd796c58a23e49e286526b06a36cf4563f660cd1411474da8ff3",
+  "slug": "will-d-e-shaw-default-before-2028"
  },
  "0x01a38251945bffd583d9e1444c40b6ac6d000000000000000000000000000000": {
   "created_at": "2026-12-07T23:27:43.508669Z",
@@ -7410,13 +7912,22 @@
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
   "slug": "over-250k-committed-to-the-folio-public-sale"
  },
+ "0x01b27fca3cf8f6428853a3a1766bd68108000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.489613Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will SpaceX default before 2028?",
+  "revisions": 1,
+  "sha256": "7a8e8233f69808bec79c1c0bf1f7d4a14256f4e1e0edde555c21142685c7707a",
+  "slug": "will-spacex-default-before-2028"
+ },
  "0x01b29cb19aa5fb3584ff61c4ffbcd87d27000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:40.030109Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Crusoe default before 2028?",
-  "revisions": 1,
-  "sha256": "c06c302ee68cd66d9f64a70487135b2d5b18ec627792a030deb4c8bfe0d046ff",
+  "revisions": 2,
+  "sha256": "1e361024840ee990aff8b1e9d223dc423ab2697736a59b792c118c117dca9275",
   "slug": "will-crusoe-default-before-2028-1"
  },
  "0x01b2bc532ffa73912604618fb40969e572000000000000000000000000000000": {
@@ -7472,6 +7983,24 @@
   "revisions": 1,
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-eric-adams-before-2028"
+ },
+ "0x01b3ddff77e3f97edd2597d0384d71ca9c000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:29.047006Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Elon Musk be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-elon-musk-be-time-person-of-the-year-2027"
+ },
+ "0x01b46a54b30a1473cdb50cf5965e70f595000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.218606Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Safe Superintelligence default before 2028?",
+  "revisions": 1,
+  "sha256": "366a851fae888a165742145478fe35b829554ffae2609e3f492ce3cfc171001b",
+  "slug": "will-safe-superintelligence-default-before-2028"
  },
  "0x01b485d52fa8d545ce8f7f6298ed5b0055000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:40.223418Z",
@@ -7635,6 +8164,15 @@
   "sha256": "f10a7a62efb3f9738d7ab36a46449f3eb9532588970bcf91f74f55531b6acb4a",
   "slug": "will-anthropic-ant-report-fy2027-revenue-guidance-in-q4fy2026-earnings"
  },
+ "0x01b96f1546437a30185e748c75760a2302000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.994064Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Databricks default before 2028?",
+  "revisions": 1,
+  "sha256": "93226fc416d7236b5c5b91cca5cef09fff0c5ccfd8f06889154396ae863f8eec",
+  "slug": "will-databricks-default-before-2028"
+ },
  "0x01b974f0850015363e328664090bfce075000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:35.865014Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -7675,6 +8213,7 @@
   "created_at": "2026-12-08T23:26:59.587881Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,415M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
@@ -7755,10 +8294,10 @@
  "0x01bb6acd178044e68d28d0babfbb85a9cf000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:46.243999Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Together AI default before 2028?",
-  "revisions": 1,
-  "sha256": "269427778b2c5f2138dfd68b05a0dda9d5c68eab89f9e8584bce720ff68c4771",
+  "revisions": 2,
+  "sha256": "23db5c0ad43f8e7e5395e8bdcc92f2e3df60937c8084bede12d9cc4c215a4322",
   "slug": "will-together-ai-default-before-2028-1"
  },
  "0x01bb6f04c433091350c96afc32ced3cc82000000000000000000000000000000": {
@@ -7873,10 +8412,10 @@
  "0x01beaf87411972a319d2e8729c555a75b5000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:39.216478Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Lambda default before 2028?",
-  "revisions": 1,
-  "sha256": "8004dd0a56f024dbec3b9fe4063565d959acecc18255bcd3f862acf2d1522b89",
+  "revisions": 2,
+  "sha256": "c671d9ec12d6097fcc1ed05b01709eff4a04cb5b7afc1b04acf9e64a3d482a8b",
   "slug": "will-lambda-default-before-2028-1"
  },
  "0x01bf258e5efc3ed868881eca5a32471501000000000000000000000000000000": {
@@ -7969,6 +8508,15 @@
   "sha256": "7bb22eadb4f5562fad2912b2069a79bb373d58b4e8d1f108ac641c7cbfde2f51",
   "slug": "will-iran-target-jordan-by-december-31-2026-20261201"
  },
+ "0x01c1371ef18ce84ff3ad5c76ff4046aced000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:49.009873Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American guide 2027 De Beers production above 28M carats?",
+  "revisions": 1,
+  "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
+  "slug": "de-beers-2027-production-guidance-above-28m-carats"
+ },
  "0x01c14ebd69867b2f1921c01f23453d3f97000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:41.716635Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -7990,10 +8538,10 @@
  "0x01c2a0615c2f41da9d7205734506e14cf1000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:36.267733Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Anthropic default before 2028?",
-  "revisions": 1,
-  "sha256": "1fd707d471b3bc6408a6753b850a325e14e763c9006ba0ece3f92fe89ba415a0",
+  "revisions": 2,
+  "sha256": "58bf29248402f1bfb746ae8ae6a5640c3cb2a6f2a16e507566a8f99776731031",
   "slug": "will-anthropic-default-before-2028-1"
  },
  "0x01c302bc9b28ba1d8f08a6c52f53d8c8d4000000000000000000000000000000": {
@@ -8054,10 +8602,10 @@
  "0x01c4a030c0775084f9e3106b679dbcf9b1000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:38.529958Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-03T07:20:14Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will Nebius default before 2028?",
-  "revisions": 1,
-  "sha256": "0842dcbf23477cb4ac4c3144ea69dad7b1a3fc0c7e18f21cbdfafd24d0082f53",
+  "revisions": 2,
+  "sha256": "e73d7bac0125b1e32b6a86b081116a93b8f4d6e5ad2ad06333d07aba84e05e5a",
   "slug": "will-nebius-default-before-2028-1"
  },
  "0x01c4b5915f46a16bbd7684db1d416e4294000000000000000000000000000000": {
@@ -8268,6 +8816,15 @@
   "revisions": 1,
   "sha256": "d41df451eca5e2379dd5f5a4ed4c8e6c9b47150a321d06d1241f94ea76c4559d",
   "slug": "coinbase-delists-wlfi-by-march-31-2027"
+ },
+ "0x01c934c28afe2eb00770fbb809d0066667000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:31.991652Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Marco Rubio be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-marco-rubio-be-time-person-of-the-year-2027"
  },
  "0x01c94eca05bfc4439bcd033cb8a704836d000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:36.460502Z",
@@ -8668,6 +9225,15 @@
   "sha256": "dfa8c4d9e5abc2e90114b0848523835a7afc67a4331c5691abdab09f93583743",
   "slug": "will-an-anthropic-ai-model-reach-1520-overall-arena-score-by-december-31-2027"
  },
+ "0x01d0811f0dc7882156a999d91809f6f52a000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.892676Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hudson River Trading default before 2028?",
+  "revisions": 1,
+  "sha256": "cd23ab52e3343f22e08098a2813f97afa18ac9b956da8e52b34fd03171e624e0",
+  "slug": "will-hudson-river-trading-default-before-2028"
+ },
  "0x01d14d1a5a4c84ab7192e8f36ec635b27b000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:18.545126Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -8739,6 +9305,15 @@
   "revisions": 1,
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-roger-stone-before-2028"
+ },
+ "0x01d22f4f39526883d772168b340f3414b5000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:59:04.381283Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Jo Hee-de out as Chief Justice of South Korea by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "882f07b8c44437a9a418fb850c1c121c935e02b42f27bb83a2c2f51837e52a55",
+  "slug": "jo-hee-de-out-as-chief-justice-of-south-korea-by-march-31-2027"
  },
  "0x01d2395c75c013050100be63f71bfb32b7000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:02.278101Z",
@@ -8938,6 +9513,24 @@
   "revisions": 1,
   "sha256": "43dc8f3f8b413489852a92f37fb96cab884a13609e327b65fd7a83d0d72e1edd",
   "slug": "gadi-eisenkot-announced-resignation-or-removal-by-december-31-2027"
+ },
+ "0x01d86d7dab32fd8781228d8f0078451931000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:45.223422Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Alphabet default before 2028?",
+  "revisions": 1,
+  "sha256": "dee4c0f21a6701ca0d2ed5c78b1762a2bf319736b1b5170cf62e87a558da90fe",
+  "slug": "will-alphabet-default-before-2028"
+ },
+ "0x01d8a6001ce98bbef619be1e1df4185bb7000000000000000000000000000000": {
+  "created_at": "2026-12-11T18:02:36.54968Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Pete Hegseth be TIME Person of the Year 2027?",
+  "revisions": 1,
+  "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
+  "slug": "will-pete-hegseth-be-time-person-of-the-year-2027"
  },
  "0x01d8afcad3ca36666d2dfc4e08f2ed0a62000000000000000000000000000000": {
   "created_at": "2026-12-07T20:12:30.017843Z",
@@ -9186,10 +9779,10 @@
  "0x01df19ccf630db02ac6a5a1e754d5286e6000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:35.530951Z",
   "first_seen": "2026-12-03T07:20:14Z",
-  "last_changed": "2026-12-10T22:43:20Z",
+  "last_changed": "2026-12-11T23:30:48Z",
   "question": "Will OpenAI default before 2028?",
-  "revisions": 2,
-  "sha256": "1b60a635e21c3ffd16eed147a18254875fa53cd8234a99977ba34b045df55490",
+  "revisions": 3,
+  "sha256": "f3515b76167ac3333675282f02086186467207b6dc9d31fa9062b1db4ae644a0",
   "slug": "will-openai-default-before-2028-1"
  },
  "0x01df85fa05e58b60a0b355bdd557319e94000000000000000000000000000000": {
@@ -9572,6 +10165,15 @@
   "sha256": "2f08db9ed35e710ef6ab1f5de87652fc7760f024093c8934fb14a19a757ccd7b",
   "slug": "cyprus-becomes-a-full-schengen-member-before-2028"
  },
+ "0x01e9a7d99344048b9302f52bddc7d529eb000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:45.106433Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price per carat be above $105?",
+  "revisions": 1,
+  "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-105"
+ },
  "0x01e9ec707da3ddac92a5fc9d795955acdf000000000000000000000000000000": {
   "created_at": "2026-12-04T01:55:45.820132Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -9675,6 +10277,7 @@
   "created_at": "2026-12-08T23:26:59.143915Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Costco (COST) Q1 membership fees be above $1,410M?",
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
@@ -9779,6 +10382,15 @@
   "sha256": "afe37e3e45eaac4f506ab9f20d0417b53baf70d76a5969a33887269e71f56b0b",
   "slug": "anthropic-2027-revenue-guidance-above-110b"
  },
+ "0x01ef9070b823b0b8ca222ed653470403eb000000000000000000000000000000": {
+  "created_at": "2026-12-11T01:21:54.800863Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Oracle default before 2028?",
+  "revisions": 1,
+  "sha256": "38c4f1e08d91120d88ab792712fa9895ef373b72039a4775ea6aa81ff821aece",
+  "slug": "will-oracle-default-before-2028-2"
+ },
  "0x01efe06c66dcc3332ae9926b8c05496b14000000000000000000000000000000": {
   "created_at": "2026-12-01T00:20:05.079854Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -9787,6 +10399,15 @@
   "revisions": 1,
   "sha256": "d41df451eca5e2379dd5f5a4ed4c8e6c9b47150a321d06d1241f94ea76c4559d",
   "slug": "upbit-delists-wlfi-by-march-31-2027"
+ },
+ "0x01f04f9214aae563269644b043f43d4f48000000000000000000000000000000": {
+  "created_at": "2026-12-11T15:36:38.935878Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Anglo American (AAL) Q4 2026 De Beers price index be above 61?",
+  "revisions": 1,
+  "sha256": "22cd907a2b8222440fdbc73b0117df890247e7b4264436abcc641c63874f794b",
+  "slug": "will-anglo-american-aal-q4-2026-de-beers-price-index-be-above-61"
  },
  "0x01f052b3f8adcdda2005e091503901ab5e000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:17.447776Z",
@@ -10012,6 +10633,15 @@
   "revisions": 1,
   "sha256": "b5672e623e0d85606b8c01e6887c318bf23ee61e2d121df50c88c03d9d020acb",
   "slug": "haley-stevens-joins-trump-administration-by-march-31-2027"
+ },
+ "0x01f63294aa6dc44c0fccb49e374cd2bc3e000000000000000000000000000000": {
+  "created_at": "2026-12-11T00:51:44.383446Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Runway default before 2028?",
+  "revisions": 1,
+  "sha256": "f95691db0db5b5ecb09852de1f1dd270090643693bd9dac822b65d2389a34b6e",
+  "slug": "will-runway-default-before-2028"
  },
  "0x01f6608abe2c589d6e57814499408435b0000000000000000000000000000000": {
   "created_at": "2026-12-01T15:00:32.500153Z",
@@ -10410,6 +11040,195 @@
   "revisions": 1,
   "sha256": "e5dcb8814b6bbc51a03d333b0e89f41a837ff6303c2300b1313c863075d2bf7d",
   "slug": "will-the-republicans-win-the-new-hampshire-governor-race-in-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000000": {
+  "created_at": "2026-12-10T22:40:40.596445Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Kamala Harris win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-kamala-harris-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000100": {
+  "created_at": "2026-12-10T22:40:43.359192Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Raphael Warnock win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-raphael-warnock-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000200": {
+  "created_at": "2026-12-10T22:40:45.140643Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jon Ossoff win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-jon-ossoff-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000300": {
+  "created_at": "2026-12-10T22:40:45.799143Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Gavin Newsom win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-gavin-newsom-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000400": {
+  "created_at": "2026-12-10T22:40:46.453288Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Cory Booker win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-cory-booker-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000500": {
+  "created_at": "2026-12-10T22:40:47.169112Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Alexandria Ocasio-Cortez win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-alexandria-ocasio-cortez-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000600": {
+  "created_at": "2026-12-10T22:40:49.207251Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will J.B. Pritzker win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-jb-pritzker-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000700": {
+  "created_at": "2026-12-10T22:40:51.522533Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Mark Kelly win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-mark-kelly-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000800": {
+  "created_at": "2026-12-10T22:40:52.165992Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Wes Moore win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-wes-moore-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000900": {
+  "created_at": "2026-12-10T22:40:53.859628Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jon Stewart win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-jon-stewart-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000a00": {
+  "created_at": "2026-12-10T22:40:55.817762Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Rahm Emanuel win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-rahm-emanuel-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000b00": {
+  "created_at": "2026-12-10T22:40:56.472566Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Pete Buttigieg win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-pete-buttigieg-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000c00": {
+  "created_at": "2026-12-10T22:40:57.162277Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Andy Beshear win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-andy-beshear-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000d00": {
+  "created_at": "2026-12-10T22:40:57.797072Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Ro Khanna win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-ro-khanna-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000e00": {
+  "created_at": "2026-12-10T22:40:59.109676Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Michelle Obama win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-michelle-obama-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000f00": {
+  "created_at": "2026-12-10T22:41:01.453573Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Bernie Sanders win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-bernie-sanders-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000001000": {
+  "created_at": "2026-12-10T22:41:02.178837Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will James Talarico win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-james-talarico-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000001100": {
+  "created_at": "2026-12-10T22:41:02.768994Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Roy Cooper win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-roy-cooper-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000001200": {
+  "created_at": "2026-12-10T22:41:05.999281Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Stephen A. Smith win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-stephen-a-smith-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000001300": {
+  "created_at": "2026-12-10T22:41:08.449859Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Josh Shapiro win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-josh-shapiro-win-the-michigan-democratic-presidential-primary-2028"
+ },
+ "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000001400": {
+  "created_at": "2026-12-10T22:41:09.109828Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Rob Sand win the Michigan Democratic primary?",
+  "revisions": 1,
+  "sha256": "a7adaa8f094ffce2d4b72fc09d392eb8dd002639718abbd5867aa2ee3f915bd9",
+  "slug": "will-rob-sand-win-the-michigan-democratic-presidential-primary-2028"
  },
  "0x0203cab2c498f654b9ba8dd0e90b57c187008000000000000000000000000000": {
   "created_at": "2026-12-02T13:44:45.848789Z",
@@ -11301,6 +12120,132 @@
   "revisions": 1,
   "sha256": "85cd29bf355b049194d0dafd12ee5373e0b8f2f63e26bafa6ce667c662e1adfe",
   "slug": "will-mahendra-chaudhry-be-the-next-prime-minister-of-fiji"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:03.60273Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"No Man's Sky\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-no-man-s-sky-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:04.269521Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Dota 2\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-dota-2-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:04.783097Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Stardew Valley\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-stardew-valley-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:05.301728Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Deep Rock Galactic\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-deep-rock-galactic-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:05.882844Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Helldivers 2\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-helldivers-2-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:06.535912Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Rust\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-rust-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:07.164611Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Battlefield 6\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-battlefield-6-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:07.756039Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"RimWorld\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-rimworld-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:08.575667Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Crusader Kings III\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-crusader-kings-iii-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:09.216046Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Cult of the Lamb\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-cult-of-the-lamb-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:09.707979Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Project Zomboid\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-project-zomboid-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000b00": {
+  "created_at": "2026-12-11T15:46:10.190237Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Overwatch\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-overwatch-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000c00": {
+  "created_at": "2026-12-11T15:46:10.663092Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Path of Exile 2\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-path-of-exile-2-win-labor-of-love-steam-awards-20270102"
+ },
+ "0x0215dce77676d0c2466cc494dc301a2461008000000000000000000000000d00": {
+  "created_at": "2026-12-11T15:46:11.135405Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Marvel Rivals\" win Labor of Love at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b43bee106d342ca0c81ae1cc6c8663866e820e48d761e13b3e0521779f620501",
+  "slug": "will-marvel-rivals-win-labor-of-love-steam-awards-20270102"
  },
  "0x02160dce421f2992d8668f988d8630ad1f008000000000000000000000000000": {
   "created_at": "2026-12-10T22:37:36.285875Z",
@@ -12381,6 +13326,96 @@
   "revisions": 1,
   "sha256": "63c4140729ff8c7acb96988e13842cfb4b409ab2918517f8bbf04734136f98af",
   "slug": "will-microsoft-be-the-2-ai-lab-at-the-end-of-february-2027"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:45:45.695369Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Requiem\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-resident-evil-requiem-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:45:46.361371Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Phantom Blade Zero\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-phantom-blade-zero-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:45:46.945979Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PRAGMATA\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-pragmata-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:45:47.451277Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forza Horizon 6\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-forza-horizon-6-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:45:47.973913Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"CONTROL Resonant\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-control-resonant-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:45:48.463615Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Slay the Spire 2\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-slay-the-spire-2-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:45:48.959759Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-mewgenics-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:45:49.463318Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Palworld\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-palworld-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:45:49.954617Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ROB RUN\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-rob-run-win-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02303f003ad68b86450a3badcd3e0f1e11008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:45:50.486879Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Crimson Desert\" win Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "dfbe269283c402615a6ade5ebc5191bb53b45553ee2b17580080320b30d15f03",
+  "slug": "will-crimson-desert-win-game-of-the-year-steam-awards-20270102"
  },
  "0x0232655b970df4ed5c9045ed4caec0ccee008000000000000000000000000000": {
   "created_at": "2026-12-02T14:37:01.039131Z",
@@ -13507,6 +14542,96 @@
   "sha256": "13d22bb97fbdd5f29cf4b74c56ae0ca8e98ed1c3af8ad2c892cc4613fdc4284e",
   "slug": "will-the-republicans-win-the-north-dakota-governor-race-in-2028"
  },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:52.189597Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Requiem\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-resident-evil-requiem-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:52.891662Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"007 First Light\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-007-first-light-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:53.72279Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PRAGMATA\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-pragmata-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:54.531602Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Phantom Blade Zero\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-phantom-blade-zero-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:55.060782Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Final Fantasy Resonance\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-final-fantasy-resonance-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:55.585943Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"The Blood of Dawnwalker\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-the-blood-of-dawnwalker-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:56.306301Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"SILENT HILL: Townfall\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-silent-hill-townfall-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:56.94104Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Star Wars Zero Company\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-star-wars-zero-company-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:57.523311Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Assassin's Creed Black Flag Resynced\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-assassin-s-creed-black-flag-resynced-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
+ "0x024ad67dfd71dfad21cd313d5a38bb09f6008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:58.033918Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Death Stranding 2: On the Beach\" win Outstanding Story-Rich Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3a796a94cf2d81ae053f7546d262ca40fdc5cec3ff039d839de3da7139de4bbf",
+  "slug": "will-death-stranding-2-on-the-beach-win-outstanding-story-rich-game-steam-awards-20270102"
+ },
  "0x024da3536f60c769af73aac4731af38797008000000000000000000000000000": {
   "created_at": "2026-12-08T16:18:40.911917Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -13777,6 +14902,96 @@
   "sha256": "9154bd67b7194f835c9972eea96bfb0ab53185cc293b2c5ddf81b44e03d02998",
   "slug": "will-randy-feenstra-be-the-2028-republican-nominee-for-senate-in-iowa"
  },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:57.388957Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Big Walk\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-big-walk-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:58.012794Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forza Horizon 6\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-forza-horizon-6-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:58.652692Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Heartopia\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-heartopia-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:59.280204Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"TBH: Task Bar Hero\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-tbh-task-bar-hero-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:59.756322Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Aniimo\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-aniimo-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:47:00.44059Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Planet Zoo 2\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-planet-zoo-2-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:47:00.963687Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Dressmaker\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-dressmaker-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:47:01.537949Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Retro Rewind - Video Store Simulator\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-retro-rewind-video-store-simulator-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:47:02.020085Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Pioneers of Pagonia\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-pioneers-of-pagonia-win-sit-back-and-relax-steam-awards-20270102"
+ },
+ "0x0250b8a4d4ee1486a1a0c5201f770c390f008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:47:02.502986Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Fields of Mistria\" win Sit Back and Relax at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8f069ea00c5de2a90287ba21093f45da437779e1644d116b67d228e2452458da",
+  "slug": "will-fields-of-mistria-win-sit-back-and-relax-steam-awards-20270102"
+ },
  "0x0250fac247d61c31e98ac0476d1b909a13008000000000000000000000000000": {
   "created_at": "2026-12-02T15:50:34.008304Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -13911,6 +15126,105 @@
   "revisions": 1,
   "sha256": "2b39129cd945a181777a358d9ec0c4c34b4ee6ae4a7ea8fd0be92c7744313306",
   "slug": "will-the-republicans-win-the-north-carolina-governor-race-in-2028"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:19.448665Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-mewgenics-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:20.078187Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ROB RUN\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-rob-run-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:20.699164Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"MECCHA CHAMELEON\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-meccha-chameleon-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:21.183973Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"How to Fish\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-how-to-fish-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:21.664027Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Death Stranding 2: On the Beach\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-death-stranding-2-on-the-beach-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:22.16009Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"TBH: Task Bar Hero\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-tbh-task-bar-hero-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:22.678271Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Cairn\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-cairn-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:23.233439Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PRAGMATA\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-pragmata-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:23.744895Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"IRON NEST: Heavy Turret Simulator\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-iron-nest-heavy-turret-simulator-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:24.610806Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Big Walk\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-big-walk-win-defies-description-steam-awards-20270102"
+ },
+ "0x025238260dd7158c541db56247a5c55eba008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:25.234442Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Far Far West\" win Defies Description at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "76cafb6f1a589b9daf3b0e5a9c8a6c2f26e688c4a22abc98a7cdcb85303a3697",
+  "slug": "will-far-far-west-win-defies-description-steam-awards-20270102"
  },
  "0x0252f15be2aa4b18eb530ddda9c1635b0c008000000000000000000000000000": {
   "created_at": "2026-12-01T20:46:48.553521Z",
@@ -14715,6 +16029,123 @@
   "sha256": "ca9d4dd410cc4e1993f707aaa9ad9c33e2bd5bfff6d3e85e123b6f87d77b499a",
   "slug": "will-lin-chia-lung-win-the-dpp-nomination-to-contest-the-2028-taiwanese-presidential-election"
  },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000000": {
+  "created_at": "2026-12-11T01:33:48.972054Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will no Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-no-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000100": {
+  "created_at": "2026-12-11T01:33:49.622234Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 1 Fed rate cut happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-1-fed-rate-cut-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000200": {
+  "created_at": "2026-12-11T01:33:50.276366Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 2 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-2-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000300": {
+  "created_at": "2026-12-11T01:33:50.842245Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 3 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-3-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000400": {
+  "created_at": "2026-12-11T01:33:51.379894Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 4 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-4-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000500": {
+  "created_at": "2026-12-11T01:33:52.040999Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 5 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-5-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000600": {
+  "created_at": "2026-12-11T01:33:52.624624Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 6 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-6-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000700": {
+  "created_at": "2026-12-11T01:33:53.134849Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 7 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-7-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000800": {
+  "created_at": "2026-12-11T01:33:53.830506Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 8 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-8-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000900": {
+  "created_at": "2026-12-11T01:33:54.473403Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 9 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-9-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000a00": {
+  "created_at": "2026-12-11T01:33:54.992226Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 10 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-10-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000b00": {
+  "created_at": "2026-12-11T01:33:55.617859Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 11 Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-11-fed-rate-cuts-happen-in-2027"
+ },
+ "0x02694bdbcd08471bf0d12f697c30ff791b008000000000000000000000000c00": {
+  "created_at": "2026-12-11T01:33:56.363215Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 12 or more Fed rate cuts happen in 2027?",
+  "revisions": 1,
+  "sha256": "5d251cdd77b076443b85d7d9165d0e34f42c9d2958978f0b00e9958a763d181b",
+  "slug": "will-12-or-more-fed-rate-cuts-happen-in-2027"
+ },
  "0x02697356c87b1719ee154e48f0f48d9517008000000000000000000000000000": {
   "created_at": "2026-12-08T00:46:33.77494Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -14822,6 +16253,69 @@
   "revisions": 1,
   "sha256": "323f94d644c154959d83bc12c7fe15bd4d6f10fa86ddf8ef217e6df42003ec81",
   "slug": "will-december-2026-core-cpi-mom-be-0pt6-or-higher"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:25:05.230404Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have less than 70mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-less-than-70mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:25:05.932395Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have between 70-80mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-between-70-80mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:25:06.859165Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have between 80-90mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-between-80-90mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:25:07.440508Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have between 90-100mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-between-90-100mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:25:08.039831Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have between 100-120mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-between-100-120mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:25:08.575343Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have between 120-150mm of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-between-120-150mm-of-precipitation-in-december-higher-strikes"
+ },
+ "0x026cf12be3d491320ede79400241951566008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:25:09.093817Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Hong Kong have 150mm or more of precipitation in December?",
+  "revisions": 1,
+  "sha256": "03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a",
+  "slug": "will-hong-kong-have-150mm-or-more-of-precipitation-in-december-higher-strikes"
  },
  "0x026d7c3c549504e187dd630aa95338502a008000000000000000000000000000": {
   "created_at": "2026-12-04T15:43:48.731354Z",
@@ -15831,6 +17325,87 @@
   "sha256": "bc0500b7b41cddd383371e22e479f912bbfdbeef1ee961eafa03a25f175a03c6",
   "slug": "will-alianca-catalana-ac-win-the-barcelona-city-council-election"
  },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000000": {
+  "created_at": "2026-12-11T01:36:15.757587Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will no Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-no-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000100": {
+  "created_at": "2026-12-11T01:36:16.632122Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 1 Fed rate hike happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-1-fed-rate-hike-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000200": {
+  "created_at": "2026-12-11T01:36:17.117941Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 2 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-2-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000300": {
+  "created_at": "2026-12-11T01:36:17.633471Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 3 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-3-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000400": {
+  "created_at": "2026-12-11T01:36:18.355807Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 4 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-4-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000500": {
+  "created_at": "2026-12-11T01:36:18.927235Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 5 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-5-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000600": {
+  "created_at": "2026-12-11T01:36:19.437493Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 6 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-6-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000700": {
+  "created_at": "2026-12-11T01:36:19.984748Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 7 Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-7-fed-rate-hikes-happen-in-2027"
+ },
+ "0x0273dbc5a8e4c0edefe3d4fd895899a564008000000000000000000000000800": {
+  "created_at": "2026-12-11T01:36:22.128849Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will 8 or more Fed rate hikes happen in 2027?",
+  "revisions": 1,
+  "sha256": "9d1049f045ea4566437b23cfa94da35b36d9cfb63f03500fe8311d3bc4e2a1f4",
+  "slug": "will-8-or-more-fed-rate-hikes-happen-in-2027"
+ },
  "0x02762baa9f9ad99de2b1ef6e103013855f008000000000000000000000000000": {
   "created_at": "2026-12-02T17:26:58.593818Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -16366,6 +17941,7 @@
   "created_at": "2026-12-03T20:26:33.519322Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Tommy Morris win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -18288,6 +19864,204 @@
   "sha256": "9a1942ad58e4a2819f3567da1a8da8413f3f7270ea912e7f29f8d56a0409deb8",
   "slug": "will-no-one-replace-pete-hegseth-as-secretary-of-defense-by-december-31-2027"
  },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:16.08736Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Subnautica 2\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-subnautica-2-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:16.635755Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Heroes of Might and Magic: Olden Era\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-heroes-of-might-and-magic-olden-era-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:17.728766Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Timberborn\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-timberborn-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:19.02697Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Palworld\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-palworld-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:19.667174Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-probably-stolen-cyberpunk-shopkeeper-sim-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:20.535575Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Slay the Spire 2\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-slay-the-spire-2-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:21.660623Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"TBH: Task Bar Hero\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-tbh-task-bar-hero-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:22.482332Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Football Manager 27\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-football-manager-27-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:23.529876Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Enshrouded\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-enshrouded-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:24.007781Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-mewgenics-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:25.258499Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Valheim\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-valheim-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x029232d42b0dfbcb8df2c6b45ef9573b81008000000000000000000000000b00": {
+  "created_at": "2026-12-11T15:46:25.96872Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ROB RUN\" win Just Five More Minutes at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "8c56bb77ce079e52433ce0716456399e1cbc16d152230f9ba396087d2e1b1aa0",
+  "slug": "will-rob-run-win-just-five-more-minutes-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:45:50.962701Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Grand Theft Auto V\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-grand-theft-auto-v-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:45:51.693367Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"The Witcher 3: Wild Hunt\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-the-witcher-3-wild-hunt-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:45:52.213071Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PUBG: BATTLEGROUNDS\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-pubg-battlegrounds-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:45:52.858311Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Sekiro: Shadows Die Twice\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-sekiro-shadows-die-twice-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:45:53.477631Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Red Dead Redemption 2\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-red-dead-redemption-2-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:45:53.957417Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Village\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-resident-evil-village-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:45:54.639756Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ELDEN RING\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-elden-ring-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:45:55.204344Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Baldur's Gate 3\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-baldur-s-gate-3-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:45:55.704111Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Black Myth: Wukong\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-black-myth-wukong-win-hall-of-fame-steam-awards-20270102"
+ },
+ "0x0293256fc3676b8edc3136006009a16953008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:45:56.254647Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Hollow Knight: Silksong\" win Hall of Fame at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "944fb8489ac415e0ebf4d3a0b69c5d94c4434d5c8e6eac5f5460df9a170ebaa5",
+  "slug": "will-hollow-knight-silksong-win-hall-of-fame-steam-awards-20270102"
+ },
  "0x0293c315c283a55db37a942b85151bd087008000000000000000000000000000": {
   "created_at": "2026-12-02T15:48:11.833984Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -19385,6 +21159,96 @@
   "revisions": 1,
   "sha256": "f445da79b764a04f0df87975407040b38cbe029f4515120cfa421ff00a3ab15f",
   "slug": "will-vox-vox-win-the-cantabria-regional-election"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:42.209335Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Phantom Blade Zero\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-phantom-blade-zero-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:42.832167Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Nioh 3\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-nioh-3-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:43.332509Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ROB RUN\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-rob-run-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:43.802769Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Slay the Spire 2\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-slay-the-spire-2-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:44.289729Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-mewgenics-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:45.150923Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Requiem\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-resident-evil-requiem-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:45.695008Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Onimusha: Way of the Sword\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-onimusha-way-of-the-sword-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:46.329773Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Marathon\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-marathon-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:46.967188Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mina the Hollower\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-mina-the-hollower-win-best-game-you-suck-at-steam-awards-20270102"
+ },
+ "0x02a6c88cfa9ae513d3c6729c4f18b8134f008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:47.481551Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mortal Shell II\" win Best Game You Suck At at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3e1e4f0529b46c5c6925bc0e5403c1e5aa502c46f6ab698f2e4bef73175ad97b",
+  "slug": "will-mortal-shell-ii-win-best-game-you-suck-at-steam-awards-20270102"
  },
  "0x02a835887dfc1ba9b68acc7f9d7796fc70008000000000000000000000000000": {
   "created_at": "2026-12-02T14:11:53.246953Z",
@@ -20878,6 +22742,105 @@
   "sha256": "22ea6704d70aa958eec9d55b2e1c05098b85341a3e6e666329f654dde47b496f",
   "slug": "will-december-2026-cpi-yoy-be-4pt3-or-higher"
  },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:37.580872Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Phantom Blade Zero\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-phantom-blade-zero-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:38.238993Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forza Horizon 6\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-forza-horizon-6-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:38.837912Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"MOUSE: P.I. For Hire\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-mouse-p-i-for-hire-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:39.317607Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Death Stranding 2: On the Beach\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-death-stranding-2-on-the-beach-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:39.853735Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"CONTROL Resonant\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-control-resonant-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:40.336418Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Requiem\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-resident-evil-requiem-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:40.821807Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Crimson Desert\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-crimson-desert-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:41.312577Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Final Fantasy Resonance\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-final-fantasy-resonance-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:41.839181Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PRAGMATA\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-pragmata-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:42.36272Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Skate Story\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-skate-story-win-outstanding-visual-style-steam-awards-20270102"
+ },
+ "0x02c0eeffb19147aac51d63531d4b396d1c008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:42.927434Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Marathon\" win Outstanding Visual Style at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "69a046b028bb1e8979db0ac05e59143c341ea2db2c7c04067ef4388d5346b0b4",
+  "slug": "will-marathon-win-outstanding-visual-style-steam-awards-20270102"
+ },
  "0x02c19c2a3f222cc0d74fa6ac3ed5697151008000000000000000000000000000": {
   "created_at": "2026-12-03T10:38:34.241868Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -21814,6 +23777,276 @@
   "sha256": "c278a8e5ae87daa6c4da77e23a9021d1e594d2b9a4272b914d88b14152134763",
   "slug": "will-derek-kitchen-win-the-2027-salt-lake-city-mayoral-election"
  },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000000": {
+  "created_at": "2026-12-10T22:40:46.390327Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Kamala Harris win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-kamala-harris-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000100": {
+  "created_at": "2026-12-10T22:40:47.036084Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Raphael Warnock win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-raphael-warnock-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000200": {
+  "created_at": "2026-12-10T22:40:49.085509Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jon Ossoff win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-jon-ossoff-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000300": {
+  "created_at": "2026-12-10T22:40:50.475953Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Gavin Newsom win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-gavin-newsom-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000400": {
+  "created_at": "2026-12-10T22:40:51.615972Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Cory Booker win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-cory-booker-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000500": {
+  "created_at": "2026-12-10T22:40:52.338421Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Alexandria Ocasio-Cortez win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-alexandria-ocasio-cortez-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000600": {
+  "created_at": "2026-12-10T22:40:54.358808Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will J.B. Pritzker win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-jb-pritzker-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000700": {
+  "created_at": "2026-12-10T22:40:55.905328Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Mark Kelly win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-mark-kelly-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000800": {
+  "created_at": "2026-12-10T22:40:56.620854Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Wes Moore win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-wes-moore-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000900": {
+  "created_at": "2026-12-10T22:40:57.212074Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Jon Stewart win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-jon-stewart-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000a00": {
+  "created_at": "2026-12-10T22:40:57.827762Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Rahm Emanuel win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-rahm-emanuel-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000b00": {
+  "created_at": "2026-12-10T22:40:59.250523Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Pete Buttigieg win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-pete-buttigieg-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000c00": {
+  "created_at": "2026-12-10T22:41:01.548205Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Andy Beshear win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-andy-beshear-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000d00": {
+  "created_at": "2026-12-10T22:41:02.190837Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Ro Khanna win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-ro-khanna-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000e00": {
+  "created_at": "2026-12-10T22:41:02.766441Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Michelle Obama win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-michelle-obama-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000000f00": {
+  "created_at": "2026-12-10T22:41:06.01416Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Bernie Sanders win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-bernie-sanders-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000001000": {
+  "created_at": "2026-12-10T22:41:08.448563Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will James Talarico win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-james-talarico-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000001100": {
+  "created_at": "2026-12-10T22:41:09.10211Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Roy Cooper win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-roy-cooper-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000001200": {
+  "created_at": "2026-12-10T22:41:09.681633Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Stephen A. Smith win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-stephen-a-smith-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000001300": {
+  "created_at": "2026-12-10T22:41:11.924516Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Josh Shapiro win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-josh-shapiro-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02cf4ea47e2102d0e095ca44c271de914f008000000000000000000000001400": {
+  "created_at": "2026-12-10T22:41:13.379169Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will Rob Sand win the Virginia Democratic primary?",
+  "revisions": 1,
+  "sha256": "fdde445aedaf88fc966fb134910be4a189714d64700b8de1ed1daea087f4eaf2",
+  "slug": "will-rob-sand-win-the-virginia-democratic-presidential-primary-2028"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:08.729911Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Palworld\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-palworld-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:09.232168Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-mewgenics-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:09.719383Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Valheim\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-valheim-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:10.349136Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Slay the Spire 2\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-slay-the-spire-2-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:10.835444Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Queen's Domain\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-queen-s-domain-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:11.317539Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Dressmaker\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-dressmaker-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:11.859459Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mina the Hollower\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-mina-the-hollower-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:12.369638Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Final Fantasy Resonance\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-final-fantasy-resonance-win-best-handheld-game-steam-awards-20270102"
+ },
+ "0x02d092518c9a179c8b445e693abe35ad43008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:12.83971Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Warhammer Survivors\" win Best Handheld Game at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "b9df19d837b5c84829b6eb2fd194a0954eb0a09955fdf141489c79d689d66835",
+  "slug": "will-warhammer-survivors-win-best-handheld-game-steam-awards-20270102"
+ },
  "0x02d149a33a018ece12495bd03909ddbfe6008000000000000000000000000000": {
   "created_at": "2026-12-10T22:39:53.327172Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -22489,6 +24722,123 @@
   "sha256": "62139402fe67d4c780740ae512ddbc9e67dbfc88f7ca1c4fee067b95319fb701",
   "slug": "will-another-player-be-ranked-1-in-hltvs-top-20-players-of-2026"
  },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:32.723967Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"How to Fish\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-how-to-fish-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:34.02781Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Valheim\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-valheim-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:34.90251Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Palworld\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-palworld-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:36.210407Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Slay the Spire 2\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-slay-the-spire-2-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:36.928277Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Big Walk\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-big-walk-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:37.614755Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"AION 2\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-aion-2-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:38.292954Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Marathon\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-marathon-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:39.353726Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Enshrouded\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-enshrouded-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:40.07595Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Subnautica 2\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-subnautica-2-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:40.774788Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"MECCHA CHAMELEON\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-meccha-chameleon-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:41.604222Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"ROB RUN\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-rob-run-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000b00": {
+  "created_at": "2026-12-11T15:46:42.09677Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Windrose\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-windrose-win-better-with-friends-steam-awards-20270102"
+ },
+ "0x02e31a8b5482556f83b9ca6314a8f3899a008000000000000000000000000c00": {
+  "created_at": "2026-12-11T15:46:42.672832Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forza Horizon 6\" win Better With Friends at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "d600fbfd1e3f9fa65b1ef2563e4a9d61c2526dc0b4d2c2e0d84e5054c1ed91c8",
+  "slug": "will-forza-horizon-6-win-better-with-friends-steam-awards-20270102"
+ },
  "0x02e43e61d3d90d2b5e69c43b6d82d9ca7b008000000000000000000000000000": {
   "created_at": "2026-12-02T21:30:42.571844Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -22551,6 +24901,78 @@
   "revisions": 1,
   "sha256": "54bcab2795524f6ca4f5268d9b5a64f5c96496ba388d67def8c6852aee22d388",
   "slug": "will-the-republicans-win-the-new-york-senate-race-in-2028"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000000": {
+  "created_at": "2026-12-11T20:40:47.131828Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be less than $2.05 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-less-than-2pt05-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000100": {
+  "created_at": "2026-12-11T20:40:47.748313Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.05 and $2.15 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt05-and-2pt15-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000200": {
+  "created_at": "2026-12-11T20:40:48.431129Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.15 and $2.25 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt15-and-2pt25-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000300": {
+  "created_at": "2026-12-11T20:40:49.162957Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.25 and $2.35 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt25-and-2pt35-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000400": {
+  "created_at": "2026-12-11T20:40:49.846847Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.35 and $2.45 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt35-and-2pt45-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000500": {
+  "created_at": "2026-12-11T20:40:50.768299Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.45 and $2.55 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt45-and-2pt55-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000600": {
+  "created_at": "2026-12-11T20:40:51.409175Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be between $2.55 and $2.70 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-between-2pt55-and-2pt70-in-december-2026"
+ },
+ "0x02e51bdd3fb074239482d57c0e1a92fd95008000000000000000000000000700": {
+  "created_at": "2026-12-11T20:40:51.999106Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will egg prices be more than $2.70 in December?",
+  "revisions": 1,
+  "sha256": "bbd8266618113822da999981e01effc60514a4fca78337db0a5930dc5e2d8b55",
+  "slug": "will-egg-prices-be-more-than-2pt70-in-december-2026"
  },
  "0x02e72103a4279011127831f1fa95da0bfa008000000000000000000000000000": {
   "created_at": "2026-12-02T14:36:40.063358Z",
@@ -22804,6 +25226,177 @@
   "sha256": "8226152c35aca3fbcd5bff6d994ea1729de2dd7fc5e68811b36ce2834e28aa5f",
   "slug": "will-teanau-tuiono-be-the-next-new-zealand-minister-of-foreign-affairs"
  },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:45:56.619599Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Thief VR: Legacy of Shadow\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-thief-vr-legacy-of-shadow-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:45:57.451213Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Into the Radius 2\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-into-the-radius-2-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:45:58.381682Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Hot Dogs, Horseshoes & Hand Grenades\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-hot-dogs-horseshoes-and-hand-grenades-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:45:59.205864Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"CONVRGENCE\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-convrgence-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:00.493261Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forefront\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-forefront-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:01.389632Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"PAYDAY: Aces High\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-payday-aces-high-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:02.308989Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Little Nightmares VR: Altered Echoes\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-little-nightmares-vr-altered-echoes-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02ebe157c0f33e07654d3e973381ae4168008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:03.213658Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Teenage Mutant Ninja Turtles: Empire City\" win VR Game of the Year at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "68b81381f266f0eadade5885a58ceb446e0cbb07d274e44771b032281410fd3d",
+  "slug": "will-teenage-mutant-ninja-turtles-empire-city-win-vr-game-of-the-year-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:47.174371Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"007 First Light\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-007-first-light-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:47.896855Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mewgenics\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-mewgenics-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:48.712473Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Resident Evil Requiem\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-resident-evil-requiem-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:49.329729Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Phantom Blade Zero\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-phantom-blade-zero-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:50.090198Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Ace Combat 8: Wings of Theve\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-ace-combat-8-wings-of-theve-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:50.723851Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Forza Horizon 6\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-forza-horizon-6-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:51.371181Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Zenless Zone Zero\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-zenless-zone-zero-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:52.092836Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Final Fantasy Resonance\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-final-fantasy-resonance-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:52.629511Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"CONTROL Resonant\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-control-resonant-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:53.35326Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Crimson Desert\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-crimson-desert-win-best-soundtrack-steam-awards-20270102"
+ },
+ "0x02eddd2ac1548dd2cb8e6ce896d26cbd6f008000000000000000000000000a00": {
+  "created_at": "2026-12-11T15:46:53.995613Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"UNBEATABLE\" win Best Soundtrack at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "3456afe8aa15dbd4f62918c42940030f2bbc5a04dff87be7542bf8a7d21554b7",
+  "slug": "will-unbeatable-win-best-soundtrack-steam-awards-20270102"
+ },
  "0x02ef101becdf636ef533351c40d699332f008000000000000000000000000000": {
   "created_at": "2026-12-02T13:44:33.063868Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -23037,6 +25630,96 @@
   "revisions": 1,
   "sha256": "3107394c393e2339d442fa49cdb3208680fd64297fa45db268c40e3210ec2100",
   "slug": "will-the-republicans-win-the-new-hampshire-senate-race-in-2028"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000000": {
+  "created_at": "2026-12-11T15:46:24.590977Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Football Manager 27\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-football-manager-27-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000100": {
+  "created_at": "2026-12-11T15:46:25.138189Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Dressmaker\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-dressmaker-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000200": {
+  "created_at": "2026-12-11T15:46:25.635016Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Moon Sweepers\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-moon-sweepers-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000300": {
+  "created_at": "2026-12-11T15:46:26.140004Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Probably Stolen - Cyberpunk Shopkeeper Sim\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-probably-stolen-cyberpunk-shopkeeper-sim-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000400": {
+  "created_at": "2026-12-11T15:46:26.622084Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Graveyard Keeper 2\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-graveyard-keeper-2-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000500": {
+  "created_at": "2026-12-11T15:46:27.097963Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"TCG Card Shop Simulator\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-tcg-card-shop-simulator-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000600": {
+  "created_at": "2026-12-11T15:46:27.646708Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"NTE: Neverness to Everness\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-nte-neverness-to-everness-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000700": {
+  "created_at": "2026-12-11T15:46:28.214554Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Shift at Midnight\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-shift-at-midnight-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000800": {
+  "created_at": "2026-12-11T15:46:28.774664Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"My Winter Car\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-my-winter-car-win-this-is-my-job-now-steam-awards-20270102"
+ },
+ "0x02f21316d4fd2ae36d8fcdd32dd3adb18a008000000000000000000000000900": {
+  "created_at": "2026-12-11T15:46:29.706382Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Will \"Mon Bazou\" win This Is My Job Now at the 2026 Steam Awards?",
+  "revisions": 1,
+  "sha256": "16600bdbcc77af1e9c1f323ef4b120a490f71fcef027f9de49e5b45a88b2d1ea",
+  "slug": "will-mon-bazou-win-this-is-my-job-now-steam-awards-20270102"
  },
  "0x02f2a9997a7230196c9c49f5838c532ed4000400000000000000000000000000": {
   "created_at": "2026-12-01T00:22:30.017617Z",
@@ -25422,6 +28105,7 @@
   "created_at": "2026-09-08T16:53:56.498284Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Lyon finish first in UEL league phase?",
   "revisions": 1,
   "sha256": "2400e1c5d44c3237f08de2f262fc6a769cf628dec7d245eab00f0a9892d48fe8",

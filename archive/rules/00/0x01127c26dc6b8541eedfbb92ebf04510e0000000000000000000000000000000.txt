@@ -1,0 +1,63 @@
+This market will resolve to "Yes" if any Group Company of Midjourney has a Credit Event after this market is created and on or before December 31, 2027, 11:59 PM ET. Otherwise, it will resolve to "No". A Credit Event counts even if later reversed.
+
+Note: The markets for Microsoft, Meta, Alphabet, Oracle, NVIDIA and SpaceX use $500 million as the minimum size of a missed payment, covenant breach, distressed restructuring or refusal to pay, and ignore subsidiaries with under $500 million of liabilities, while all other companies use $10 million.
+
+Definitions:
+
+"Midjourney": Midjourney, Inc., or its successor by name change, reincorporation, conversion to another entity type or new holding company, but not any other company that Controls it. If Midjourney lists its shares, or combines with a company formed to take it public (such as a special purpose acquisition company), the listed company is its successor.
+
+"Group Company": Midjourney, any company it Controls (including financing vehicles even if their lenders have no claim on Midjourney), any Sponsored Vehicle, and any company a Sponsored Vehicle Controls, except one with under $10 million of liabilities and no Obligations to outside parties.
+
+"Controls": Directly or indirectly owns more than 50% of the voting shares of, consolidates, or otherwise controls under SEC Regulation S-X Rule 1-02(g).
+
+"Sponsored Vehicle": A company, partnership or trust (a "vehicle") that Midjourney does not Control (including one under common Control with it), whose main business is owning, leasing or financing data centers, chips, power or similar infrastructure, where Midjourney or a company it Controls: (a) holds or has committed equity in the vehicle and develops, builds, manages, or operates the vehicle's assets; or (b) guarantees or backstops the vehicle's borrowing, such as through a residual value guarantee, make-whole or similar commitment.
+
+"Debt": Borrowing of any ranking, including hybrid debt such as AT1 bonds, finance leases, any obligation recorded as debt, and guarantees of others' borrowing. An equity-linked instrument with no debt-like feature, such as a SAFE, is not Debt.
+
+"Obligations": Money a Group Company owes under Debt; any lease; a contract with a financing vehicle, controlled or not, that funds assets it uses (such as off-balance-sheet data centers or chips); any other written commercial contract with at least $10 million committed, including a contract for compute capacity, cloud services, chips, servers, power or data center space; or a final judgment or arbitration award on these. Amounts owed between Group Companies (other than amounts Midjourney or a company it Controls owes a Sponsored Vehicle or a company a Sponsored Vehicle Controls), ordinary trade payables not owed under a contract described above (however they are invoiced), taxes, fines, penalties, wages or benefits are not Obligations.
+
+"Distressed": A Group Company is Distressed if, in the 30 days before a deal or waiver is announced: (a) it, Midjourney or the affected Debt was rated CCC+ or lower (Caa1 or lower at Moody's) by an agency in Credit Event item 7; (b) a US-dollar bond of it or Midjourney had an end-of-day yield at least 10 percentage points above the nearest-maturity US Treasury on 10 trading days in a row (skipping days without trades), per FINRA TRACE or credible reporting; or (c) it said the deal is needed to avoid default or bankruptcy. It is also Distressed if, in the 6 months before the deal or waiver is announced: (d) a counterparty, lender or guarantor said in a securities filing or official statement that it had increased its reserves against, written down or doubted collecting amounts owed to it by the Group Company or Midjourney, because of that company's financial condition and not a dispute over the amount; (e) per a consensus of credible reporting, a floating-rate loan to it or Midjourney was quoted below 70% of face value, other than one first issued below 90%; or a fixed-rate loan or bond of it or Midjourney was quoted at a yield at least 10 percentage points above the nearest-maturity US Treasury, or equivalent government bond for debt in another currency, other than one first issued at that spread or wider; (f) the auditor of it or Midjourney expressed substantial doubt about that company's ability to continue as a going concern; or (g) it or Midjourney breached a minimum liquidity or other financial covenant in its Debt, whether or not the breach was waived.
+
+Credit Events:
+
+1. Bankruptcy: A Group Company files under US Chapter 7 or 11, makes a general assignment for the benefit of creditors, has a receiver appointed over all or substantially all of its assets, or becomes subject to a similar insolvency proceeding anywhere (such as administration, voluntary administration, liquidation or a suspension of payments) or to a scheme of arrangement, restructuring plan or similar court process (such as a Dutch WHOA) that cuts what creditors are owed. A creditors' petition counts once granted, dated at filing if granted within 30 days, otherwise at the grant. A solvent wind-down paying all creditors doesn't count.
+
+2. Missed payment: One or more Group Companies fail to pay at least $10 million of Obligations in total, each amount still unpaid at the later of 30 days after its due date and the end of any grace period (plus 30 days if an outage or cyberattack on payment systems caused the failure). An amount paid by a guarantor, insurer or backstop provider that is not a Group Company is still unpaid. Amounts disputed in a court or arbitration case filed before the due date don't count; market-rent disputes don't qualify. Amounts withheld under a written good-faith dispute notice given under the contract before the due date don't count, unless still unpaid 90 days after the due date. Service credits and offsets applied under a contract's own terms are not unpaid amounts.
+
+3. Covenant breach: A Group Company breaches a covenant on at least $10 million of Debt; it admits the breach or a court finds it; and lenders demand immediate repayment or enforce on its assets, it isn't fixed or waived within 30 days of public disclosure, or it is waived while the Group Company is Distressed for a reason other than that breach. A forbearance or standstill isn't a waiver.
+
+4. Distressed restructuring: While a Group Company is Distressed, at least $10 million of its Obligations (i) is exchanged, tendered or repurchased, in or out of court, for cash, new Debt or stock worth less than face value (listed stock at its closing price when the deal takes effect; unlisted stock at the price in the deal or credible reporting); (ii) has payments cut or delayed; (iii) switches to paying interest in more Debt (PIK); or (iv) is exchanged, tendered or repurchased at any price in a transaction that uses holders' consent to strip or weaken the covenants, security or payment priority of the Obligations left outstanding.
+
+5. Refusal to pay: A Group Company states in a press release, filing or written notice to creditors that becomes public that it won't pay at least $10 million of Obligations, due or past due, or that its board approved a bankruptcy filing. Saying it may be unable to pay, is reviewing options or seeking a standstill, or will use a grace period doesn't count, nor do amounts disputed under item 2.
+
+6. Write-down: A government or regulator cancels or writes down a Group Company's Obligations, or its Debt is written down or converted to stock under its own terms because a financial-condition trigger (such as a capital, solvency or liquidity test) is hit or a regulator or court finds it failing or likely to fail. Other conversions (scheduled, stock-price-triggered, holder-elected or company-induced) don't count here; an induced conversion while Distressed counts under item 4.
+
+7. Default rating: Any of these on a Group Company or its Debt: S&P SD, D or R; Moody's D-PD, /LD or a public statement that a deal is a default; Fitch RD or D; Morningstar DBRS SD or D; KBRA D; or AM Best d, e, f, E or F. Other agencies don't count.
+
+Not Credit Events on their own:
+
+- Open-market bond or loan purchases not tied to a vote, consent or amendment affecting remaining holders
+
+- Relief a landlord, supplier or government gives all its tenants or customers on the same terms
+
+- Events arranged with a creditor to trigger CDS or this market
+
+- Statements or deals not approved by the Group Company's board or authorized officers, except creditors' petitions, missed payments, government or regulator write-downs and default ratings, which count regardless
+
+- Ending or reducing a contract under a right in the contract itself, if every amount due through the end date and any termination fee is paid
+
+- An equity financing at any price, unless it exchanges, repurchases or cancels Debt or Obligations other than by conversion under their original terms
+
+- Paying amounts due with notes or other Debt issued under a facility agreed before the Group Company was Distressed, on that facility's terms
+
+- Changing when payments are due because a counterparty delivered late or did not meet its own obligations
+
+Merger, timing and sources:
+
+If Midjourney merges into another company and ceases to exist (not by name change, reincorporation, conversion, new holding company or a listing described in the definition of Midjourney), this market resolves "No" at closing, once pending payment windows and court cases settle, unless a Credit Event already happened.
+
+Timing (all times ET). Dates: bankruptcy at filing (creditors' petitions per item 1); missed payment at the due date when unpaid Obligations first total $10 million, counting only amounts due after this market was created; covenant breach at first public disclosure or enforcement; restructuring or write-down when it takes effect (it doesn't count if withdrawn or never effective); refusal at the statement, if public within 30 days after December 31, 2027, 11:59 PM ET; default rating at the deal or payment it covers if published within 30 days of it, else at publication. Events dated before this market was created don't count, even if completed, confirmed or announced later.
+
+"Yes" resolves once a Credit Event dated from creation through December 31, 2027, 11:59 PM ET is confirmed. "No" resolves 30 days after December 31, 2027, 11:59 PM ET, unless an item 2 deadline (including grace periods and outage extensions), an item 3 window, or a publicly filed court or arbitration case deciding whether such an event occurred is still open; then it resolves once they settle, within 90 days after December 31, 2027, 11:59 PM ET at the latest, and anything unconfirmed by then doesn't count. Only the first ruling on the merits counts (for creditors' petitions, the grant); appeals and anything confirmed after resolution don't change the result.
+
+Resolution sources: court records; securities and company registry filings in any country by Group Companies or their counterparties, lenders or guarantors; official statements by any of them; rating agency publications; auditor reports; trustee and agent notices; FINRA TRACE; US Treasury and other government bond yield data; and credible reporting. For a missed payment or a refusal to pay, a report that relies only on unnamed sources does not count unless a Group Company, its counterparty, a lender or a guarantor confirms it on the record, or a court or registry filing supports it. Whether a Group Company is Distressed may also be shown by a consensus of credible reporting. A filing that does not name a Group Company counts if the filing and on-record facts together identify it.

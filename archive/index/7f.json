@@ -88,6 +88,7 @@
   "created_at": "2026-09-02T19:30:49.680879Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Democratic Party candidate win the 2026 CA-08 House election by 55% or more?",
   "revisions": 1,
   "sha256": "f4a6d8d916a927c854b5c9e4ed09f048c8663da857a8ab7211da19b67c92022c",
@@ -347,6 +348,7 @@
   "created_at": "2026-09-30T09:19:03.82861Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will Ram Ben-Barak be the next Israeli Minister of National Security?",
   "revisions": 1,
   "sha256": "bc3b8cf5ecd0f9488c0bf350208bc3ced3dae5e893564f4c650f2da778d1a603",
@@ -724,6 +726,7 @@
   "created_at": "2026-10-29T23:12:56.409949Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will the next Israeli government hold fewer than 58 seats?",
   "revisions": 1,
   "sha256": "58082736238c6e764595482f2c8c80a28159e206af25ff6a8bbb2e9b5e0c4a4e",
@@ -1034,6 +1037,7 @@
   "created_at": "2026-09-02T19:33:56.238728Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-11T23:30:48Z",
   "question": "Will a Democratic Party candidate win the 2026 CA-27 House election by 30% or more?",
   "revisions": 1,
   "sha256": "1fae781d4a43f77430bd7af5ad94d0605221fa77899ed5f3abe8cb22aa1bafb5",
@@ -1344,6 +1348,15 @@
   "revisions": 1,
   "sha256": "169ca9f5dbe33b526794de0c27677b3736895c4c3a25bd86a0961418830cb947",
   "slug": "will-nik-bonitto-finish-the-2026-27-nfl-regular-season-with-the-most-sacks-20260715213646523"
+ },
+ "0xd5914538b0df20a8e6b195ebecaf4a3ab328b9b72873d43998f0677e112eb77f": {
+  "created_at": "2026-11-17T02:43:49.129405Z",
+  "first_seen": "2026-12-11T23:30:48Z",
+  "last_changed": "2026-12-11T23:30:48Z",
+  "question": "Samara Weaving announced as next Bond girl?",
+  "revisions": 1,
+  "sha256": "c6a5375979d4639a120bc4b603811e6351c8847b0af746af36c3ac600a5c690c",
+  "slug": "samara-weaving-announced-as-next-bond-girl"
  },
  "0xd69c8d5dfa64583dc0e86cb44dc90e0e9cc6e72f9a2b44a82c1ade7e0301a27f": {
   "created_at": "2026-10-13T15:48:52.253005Z",

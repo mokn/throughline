@@ -1,0 +1,15 @@
+This market will resolve to the bracket within which the U.S. Bureau of Labor Statistics (BLS) average price for "Eggs, grade A, large, per doz. in U.S. city average, average price, not seasonally adjusted" (BLS series APU0000708111) lies for December 2026, as published in the BLS Consumer Price Index Average Price Data (https://data.bls.gov/timeseries/APU0000708111).
+
+The December 2026 figure is presently scheduled to be released with the BLS Consumer Price Index report on January 13, 2027, at 8:30 AM ET. Resolution of this market will take place upon that release.
+
+The primary resolution source for this market is the BLS. If the BLS figure is not accessible, the St. Louis Fed's copy of the same series (https://fred.stlouisfed.org/series/APU0000708111) may be used as a secondary source.
+
+This market will resolve according to the figure for December 2026 as first published by the BLS. Revisions to that figure published after its first publication will not be considered, except as described below for clearly erroneous figures.
+
+If the BLS publishes a December 2026 figure that is clearly erroneous as the result of a technical or operational error, or of unauthorized interference with the BLS or its data, resolution will be postponed until a corrected figure is published or until 7 calendar days after the figure was first published, whichever comes first. If a corrected figure is published within that period, this market will resolve according to the corrected figure. If no corrected figure is published within that period, this market will resolve according to the figure as first published.
+
+The resolution source for this market measures prices to the third decimal place. Thus, this is the level of precision that will be used when resolving the market.
+
+If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.
+
+If the BLS does not release the December 2026 figure on the scheduled date, this market will remain open until the figure is released or until March 31, 2027 (90 days after the end of December 2026), whichever comes first. If the December 2026 figure has not been released by March 31, 2027, this market will resolve according to the figure for the most recent month before December 2026 for which the BLS has published one. Figures for months after December 2026 will not be considered.
