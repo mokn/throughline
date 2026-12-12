@@ -948,10 +948,10 @@
  "0x80973de8c4e9d55f89edb614e51dd92888f11f761a7081bd528c282b4d181f0e": {
   "created_at": "2026-07-02T17:57:31.960925Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Sassuolo win the 2026-27 Serie A Championship?",
-  "revisions": 1,
-  "sha256": "b7f1c3b289ab04e4832a940159319e1df60d9f040189da9a000881ccaa2e4dd2",
+  "revisions": 2,
+  "sha256": "b308457a8d7769aafa1e70ac88fb4ecc2ed2ec7391f580a8f0454593c15b3e3d",
   "slug": "will-sassuolo-win-the-2026-27-serie-a-championship-20260701200118405"
  },
  "0x83aa0feda9fb92947f7cc1ccebdf6b0ed9e086e85924a91cfe724e15363c7d0e": {
@@ -1460,6 +1460,7 @@
   "created_at": "2026-07-20T09:03:41.491281Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Exact Score: FK Dynamo Kyiv 2 - 0 FK Livyi Bereh?",
   "revisions": 1,
   "sha256": "cca76ff43a6c0983c651d7c6205507053933e96fc9b1a3c7ab82510d6fc980f7",

@@ -207,6 +207,7 @@
   "created_at": "2026-11-04T17:37:45.56935Z",
   "first_seen": "2026-11-05T14:39:41Z",
   "last_changed": "2026-11-05T14:39:41Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will G2 Win the PGL Major Singapore 2026?",
   "revisions": 1,
   "sha256": "da29d96ccccd91685879115e10bb340f67df70af1a3db1bd1c0529bda3121c4c",
@@ -419,6 +420,7 @@
   "created_at": "2026-07-21T06:00:08.550615Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Spread: FK Dynamo Kyiv (-2.5)",
   "revisions": 1,
   "sha256": "f682a74d59804f1cf1eaf4bf53eb9ee416a9fbc4814e6c2d6804533a4b2aadf9",
@@ -1232,10 +1234,10 @@
  "0x9fdd044a58c60de1adfc85582c31852b3f34ba680270f0967fde73daf97c92eb": {
   "created_at": "2026-06-24T16:22:32.203788Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Darius Acuff Jr. win the 2026-27 NBA Rookie of the Year?",
-  "revisions": 1,
-  "sha256": "123b695b249629a8988f879acc70a1c191e333e19e09a7c16dd4d5ff008887b9",
+  "revisions": 2,
+  "sha256": "fcdfced66610e2f9693e38bce849bdd2e0b0715d6d85cd8c943da3afda3cb8d6",
   "slug": "will-darius-acuff-jrpt-win-the-2026-27-nba-rookie-of-the-year-20260624161716886"
  },
  "0xa1ddc3eaffe4c7f0b52d7be8e28eb88c6ac68769f4e367b5035564d356f43beb": {

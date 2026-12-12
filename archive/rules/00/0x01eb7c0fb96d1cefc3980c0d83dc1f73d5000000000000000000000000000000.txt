@@ -1,0 +1,11 @@
+The Fed rate is defined in this market by the upper bound of the target range for the federal funds rate, as set by the Federal Open Market Committee (FOMC).
+
+This market will resolve to "Yes" if the upper bound of the target range for the federal funds rate is at or below 2.5% at any point between January 1, 2027, 12:00 AM ET and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to "No". Changes made outside the regularly scheduled FOMC meetings, including emergency changes, will be considered from the time they take effect.
+
+This market may resolve to "Yes" as soon as the Federal Reserve publishes information showing the upper bound is at or below 2.5%.
+
+If the Federal Reserve replaces or reformulates the target range for the federal funds rate with a new or renamed benchmark rate serving the same monetary policy purpose, this market will resolve by reference to the functionally equivalent successor rate.
+
+If the Federal Reserve publishes information that is clearly erroneous as the result of a technical or operational error, resolution will be delayed until the earlier of a corrected figure being published or 7 calendar days after the scheduled resolution date. If a corrected figure is published within that period, it will be used for resolution; otherwise, this market will resolve according to the information available at that time.
+
+The primary resolution source for this market will be official information from the Federal Reserve (https://www.federalreserve.gov/monetarypolicy/openmarket.htm).

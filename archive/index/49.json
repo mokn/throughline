@@ -172,10 +172,10 @@
  "0x12b458b10c4eb70396415f93797aec289828b3ac428ddb42796780db76a28b49": {
   "created_at": "2026-06-24T16:22:33.702139Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Allen Graves win the 2026-27 NBA Rookie of the Year?",
-  "revisions": 1,
-  "sha256": "123b695b249629a8988f879acc70a1c191e333e19e09a7c16dd4d5ff008887b9",
+  "revisions": 2,
+  "sha256": "fcdfced66610e2f9693e38bce849bdd2e0b0715d6d85cd8c943da3afda3cb8d6",
   "slug": "will-allen-graves-win-the-2026-27-nba-rookie-of-the-year-20260624161716898"
  },
  "0x12e7e3aaed06c1ac55f082a0b4282d5f525cdb2106afb1972e9d861bdc7e1649": {
@@ -868,6 +868,7 @@
   "created_at": "2026-08-20T09:36:09.360298Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will Legalise Cannabis win the third-most seats in the next Victorian state election?",
   "revisions": 1,
   "sha256": "f06de10215909c6226ec7fdec1b567357d67489e34b9d108c1644eff50097fb5",
@@ -1420,6 +1421,7 @@
   "created_at": "2026-10-09T14:14:54.01755Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will One Nation win the most seats in the next Victorian Legislative Council election?",
   "revisions": 1,
   "sha256": "c816284eadbe1c11ade7170648bc712c0ad601661b1a015741012cd7a0805e70",

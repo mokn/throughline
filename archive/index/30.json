@@ -623,10 +623,10 @@
  "0x4147ef8d897c95897087489b7ab804d0e943252c2ef96002dcc0d4ccb23f1b30": {
   "created_at": "2026-06-24T16:22:34.422767Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Sergio De Larrea win the 2026-27 NBA Rookie of the Year?",
-  "revisions": 1,
-  "sha256": "123b695b249629a8988f879acc70a1c191e333e19e09a7c16dd4d5ff008887b9",
+  "revisions": 2,
+  "sha256": "fcdfced66610e2f9693e38bce849bdd2e0b0715d6d85cd8c943da3afda3cb8d6",
   "slug": "will-sergio-de-larrea-win-the-2026-27-nba-rookie-of-the-year-20260624161716904"
  },
  "0x41d25de6cd349d9e026ea77c7ab146506dd56c67ab366516efcddeb12fd23b30": {
@@ -1504,6 +1504,7 @@
   "created_at": "2026-09-30T09:20:04.759356Z",
   "first_seen": "2026-11-30T19:12:27Z",
   "last_changed": "2026-11-30T19:12:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will Adi Altschuler be the next Israeli Minister of Interior?",
   "revisions": 1,
   "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",

@@ -379,10 +379,10 @@
  "0x2f5ff8fa8ad8d259c9558c629ea4e6039b6ee2088a4479cbe519a21f9fe1d70f": {
   "created_at": "2026-06-24T16:22:33.5774Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Christian Anderson win the 2026-27 NBA Rookie of the Year?",
-  "revisions": 1,
-  "sha256": "123b695b249629a8988f879acc70a1c191e333e19e09a7c16dd4d5ff008887b9",
+  "revisions": 2,
+  "sha256": "fcdfced66610e2f9693e38bce849bdd2e0b0715d6d85cd8c943da3afda3cb8d6",
   "slug": "will-christian-anderson-win-the-2026-27-nba-rookie-of-the-year-20260624161716897"
  },
  "0x2fd89b28b9ac757570fd95d3cc24a1fe83a690f751946c326dff11fb13ed220f": {
@@ -882,6 +882,7 @@
   "created_at": "2026-09-30T09:20:02.738716Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will Yoram Cohen be the next Israeli Minister of Interior?",
   "revisions": 1,
   "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",

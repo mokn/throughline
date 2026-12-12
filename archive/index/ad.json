@@ -560,10 +560,10 @@
  "0x41d774a44dabbcaa6d4b9a89d69ea5350d8a4334ee3a3cd0b9ea58f454815aad": {
   "created_at": "2026-07-02T17:57:32.803939Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Monza win the 2026-27 Serie A Championship?",
-  "revisions": 1,
-  "sha256": "b7f1c3b289ab04e4832a940159319e1df60d9f040189da9a000881ccaa2e4dd2",
+  "revisions": 2,
+  "sha256": "b308457a8d7769aafa1e70ac88fb4ecc2ed2ec7391f580a8f0454593c15b3e3d",
   "slug": "will-monza-win-the-2026-27-serie-a-championship-20260701200118410"
  },
  "0x42dba12a646764aaafa4f267e2164b8a9fb4b6e85708cb7c16d38cc8f0ce9aad": {
@@ -1643,6 +1643,7 @@
   "created_at": "2026-09-30T09:19:56.851443Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will Israel Katz be the next Israeli Minister of Interior?",
   "revisions": 1,
   "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",

@@ -1473,6 +1473,7 @@
   "created_at": "2026-09-30T09:19:57.350707Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "Will Eli Cohen be the next Israeli Minister of Interior?",
   "revisions": 1,
   "sha256": "de3c698c0556cf751c4d334343c3805fdd838f94303f418b204fb5686f2f9202",
@@ -1528,6 +1529,7 @@
   "created_at": "2026-07-21T06:00:09.854381Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "FK Dynamo Kyiv vs. FK Livyi Bereh: Both Teams to Score",
   "revisions": 1,
   "sha256": "08beba6633fc489d7d59f0bb60115f2f9af340c3597cc5a685d24d4df7fd6548",
@@ -1750,6 +1752,7 @@
   "created_at": "2026-07-21T06:00:13.833764Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-12T22:10:49Z",
   "question": "FK Dynamo Kyiv vs. FK Livyi Bereh: 2nd Half O/U 1.5",
   "revisions": 1,
   "sha256": "35304bc528a8576e401e51978266d2010ee953b1f14840e61fd16ffc1600e07a",
@@ -1768,10 +1771,10 @@
  "0xf07b7911e1da02dd036b1466c837e1dc324ab39b3450f7acb6ea39a6c1e587da": {
   "created_at": "2026-07-02T17:57:31.672264Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-12T22:10:49Z",
   "question": "Will Parma win the 2026-27 Serie A Championship?",
-  "revisions": 1,
-  "sha256": "b7f1c3b289ab04e4832a940159319e1df60d9f040189da9a000881ccaa2e4dd2",
+  "revisions": 2,
+  "sha256": "b308457a8d7769aafa1e70ac88fb4ecc2ed2ec7391f580a8f0454593c15b3e3d",
   "slug": "will-parma-win-the-2026-27-serie-a-championship-20260701200118403"
  },
  "0xf2736824877bbe44197ed0df54dbc74b65ffcab7dd5dac444d2526be30ae9bda": {

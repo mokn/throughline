@@ -1,6 +1,6 @@
 This market will resolve to "Yes" if any Group Company of Fireworks AI has a Credit Event after this market is created and on or before December 31, 2027, 11:59 PM ET. Otherwise, it will resolve to "No". A Credit Event counts even if later reversed.
 
-Note: The markets for Microsoft, Meta, Alphabet, Oracle, NVIDIA and SpaceX use $500 million as the minimum size of a missed payment, covenant breach, distressed restructuring or refusal to pay, and ignore subsidiaries with under $500 million of liabilities, while all other companies use $10 million.
+Note: The markets for Microsoft, Meta, Alphabet, Oracle, NVIDIA and SpaceX use $500 million as the minimum size of a missed payment, covenant breach, distressed restructuring or refusal to pay, and ignore any company other than the parent with under $500 million of liabilities, while all other companies use $10 million.
 
 Definitions:
 
@@ -10,7 +10,7 @@ Definitions:
 
 "Controls": Directly or indirectly owns more than 50% of the voting shares of, consolidates, or otherwise controls under SEC Regulation S-X Rule 1-02(g).
 
-"Sponsored Vehicle": A company, partnership or trust (a "vehicle") that Fireworks AI does not Control (including one under common Control with it), whose main business is owning, leasing or financing data centers, chips, power or similar infrastructure, where Fireworks AI or a company it Controls: (a) holds or has committed equity in the vehicle and develops, builds, manages, or operates the vehicle's assets; or (b) guarantees or backstops the vehicle's borrowing, such as through a residual value guarantee, make-whole or similar commitment.
+"Sponsored Vehicle": A company, partnership or trust (a "vehicle") that Fireworks AI does not Control (including one under common Control with it), whose main business is owning, leasing or financing data centers, chips, power or similar infrastructure, where Fireworks AI or a company it Controls: (a) holds or has committed equity in the vehicle and develops, builds, manages, or operates the vehicle's assets; or (b) guarantees or backstops the vehicle's borrowing, such as through a residual value guarantee, make-whole or similar commitment. A Credit Event of a company which only qualifies as a Sponsored Vehicle under (b), or of any company that vehicle Controls, counts only if credible reporting indicates the Group Company obligor pursuant to such guarantee or backstop fails to pay any amount owed pursuant to such guarantee or backstop when due.
 
 "Debt": Borrowing of any ranking, including hybrid debt such as AT1 bonds, finance leases, any obligation recorded as debt, and guarantees of others' borrowing. An equity-linked instrument with no debt-like feature, such as a SAFE, is not Debt.
 
@@ -22,9 +22,9 @@ Credit Events:
 
 1. Bankruptcy: A Group Company files under US Chapter 7 or 11, makes a general assignment for the benefit of creditors, has a receiver appointed over all or substantially all of its assets, or becomes subject to a similar insolvency proceeding anywhere (such as administration, voluntary administration, liquidation or a suspension of payments) or to a scheme of arrangement, restructuring plan or similar court process (such as a Dutch WHOA) that cuts what creditors are owed. A creditors' petition counts once granted, dated at filing if granted within 30 days, otherwise at the grant. A solvent wind-down paying all creditors doesn't count.
 
-2. Missed payment: One or more Group Companies fail to pay at least $10 million of Obligations in total, each amount still unpaid at the later of 30 days after its due date and the end of any grace period (plus 30 days if an outage or cyberattack on payment systems caused the failure). An amount paid by a guarantor, insurer or backstop provider that is not a Group Company is still unpaid. Amounts disputed in a court or arbitration case filed before the due date don't count; market-rent disputes don't qualify. Amounts withheld under a written good-faith dispute notice given under the contract before the due date don't count, unless still unpaid 90 days after the due date. Service credits and offsets applied under a contract's own terms are not unpaid amounts.
+2. Missed payment: One or more Group Companies fail to pay at least $10 million of Obligations in total at the same time, each amount still unpaid at the later of 30 days after its due date and the end of any grace period (plus 30 days if an outage or cyberattack on payment systems caused the failure). An amount paid by a guarantor, insurer or backstop provider that is not a Group Company is still unpaid. Amounts disputed in a court or arbitration case filed before the due date don't count; market-rent disputes don't qualify. Amounts withheld under a written good-faith dispute notice given under the contract before the due date don't count, unless still unpaid 90 days after the due date. Service credits and offsets applied under a contract's own terms are not unpaid amounts.
 
-3. Covenant breach: A Group Company breaches a covenant on at least $10 million of Debt; it admits the breach or a court finds it; and lenders demand immediate repayment or enforce on its assets, it isn't fixed or waived within 30 days of public disclosure, or it is waived while the Group Company is Distressed for a reason other than that breach. A forbearance or standstill isn't a waiver.
+3. Covenant breach: A Group Company breaches a covenant on at least $10 million of Debt; it admits the breach or a court finds it; and lenders demand immediate repayment or enforce on its assets, it isn't fixed or waived by the later of 30 days after public disclosure and the end of any cure period under the Debt's terms, or it is waived while the Group Company is Distressed for a reason other than that breach. A forbearance or standstill isn't a waiver.
 
 4. Distressed restructuring: While a Group Company is Distressed, at least $10 million of its Obligations (i) is exchanged, tendered or repurchased, in or out of court, for cash, new Debt or stock worth less than face value (listed stock at its closing price when the deal takes effect; unlisted stock at the price in the deal or credible reporting); (ii) has payments cut or delayed; (iii) switches to paying interest in more Debt (PIK); or (iv) is exchanged, tendered or repurchased at any price in a transaction that uses holders' consent to strip or weaken the covenants, security or payment priority of the Obligations left outstanding.
 
@@ -33,6 +33,8 @@ Credit Events:
 6. Write-down: A government or regulator cancels or writes down a Group Company's Obligations, or its Debt is written down or converted to stock under its own terms because a financial-condition trigger (such as a capital, solvency or liquidity test) is hit or a regulator or court finds it failing or likely to fail. Other conversions (scheduled, stock-price-triggered, holder-elected or company-induced) don't count here; an induced conversion while Distressed counts under item 4.
 
 7. Default rating: Any of these on a Group Company or its Debt: S&P SD, D or R; Moody's D-PD, /LD or a public statement that a deal is a default; Fitch RD or D; Morningstar DBRS SD or D; KBRA D; or AM Best d, e, f, E or F. Other agencies don't count.
+
+A Credit Event of a Group Company other than Fireworks AI doesn't count if a consensus of credible reporting indicates it was directly caused by a government other than the United States or the country in which Fireworks AI is incorporated seizing or freezing that company's assets.
 
 Not Credit Events on their own:
 
