@@ -1,0 +1,9 @@
+The Doomsday Clock is a symbolic clock face that represents the likelihood of a man-made global catastrophe, maintained since 1947 by the members of the Bulletin of the Atomic Scientists. The closer the clock is set to midnight, the closer the scientists believe the world is to global disaster.
+
+This market will resolve according to the number of seconds by which the Doomsday Clock is moved relative to its current setting of 85 seconds to midnight (see https://thebulletin.org/doomsday-clock/#nav_menu) by March 31, 2027, 11:59 PM ET.
+
+If the Doomsday Clock is set farther from midnight (i.e. more than 85 seconds to midnight), this market will resolve to "Moves away from midnight". If it remains at 85 seconds to midnight, this market will resolve to "No change". If the Doomsday Clock is moved closer to midnight by a fraction of a second, the movement will be rounded up to the nearest whole second.
+
+If the Bulletin of the Atomic Scientists does not publish its 2027 Doomsday Clock setting by March 31, 2027, 11:59 PM ET, this market will resolve to "No change".
+
+The resolution source for this market will be information released by the Bulletin of the Atomic Scientists.
