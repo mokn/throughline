@@ -49,6 +49,7 @@
   "created_at": "2026-08-18T14:27:16.714342Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-15T01:43:28Z",
   "question": "Will total votes cast in the 2026 midterm election for Senator from West Virginia be between 400,000 and 450,000?",
   "revisions": 1,
   "sha256": "2ff3dfb5a92a5d40625646d1e6026c1a7da595a3281eb8a5535a8290b49e4746",
@@ -791,6 +792,15 @@
   "revisions": 1,
   "sha256": "3f58854febd66e500aac91ac1f0b3001be332ccd556d913b4f25108484e364a2",
   "slug": "will-bo-jackson-be-the-2026-d1-rushing-yards-leader-20260803210835743"
+ },
+ "0x7a65049c83e98605e23518a06f57a6b86f1f2c1ed79077aa40cec3b1587569a7": {
+  "created_at": "2026-12-14T22:23:06.803839Z",
+  "first_seen": "2026-12-15T01:43:28Z",
+  "last_changed": "2026-12-15T01:43:28Z",
+  "question": "US federally charges Cuba leader Miguel Diaz-Canel by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "cf301fb821a1b0908850e271b1c13db96c04b9d8be79c7a649b1c47418f7ae5c",
+  "slug": "us-federally-charges-cuba-leader-miguel-diaz-canel-by-june-30-2027"
  },
  "0x7acb13380f50666f6647ca82871353cc6b32bda6d66affa3634d889caac5b8a7": {
   "created_at": "2026-09-14T20:33:09.498185Z",
