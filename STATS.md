@@ -1,55 +1,55 @@
 # Polymarket open-market statistics
 
-Computed by `watch.py` from a complete sweep of every open market on 2026-12-16T02:19:36Z. Regenerated daily. Source numbers in `archive/stats.json`.
+Computed by `watch.py` from a complete sweep of every open market on 2026-12-16T17:14:24Z. Regenerated daily. Source numbers in `archive/stats.json`.
 
 | | |
 |---|---|
-| Open markets | **107,327** |
-| Visible to plain pagination | 2,100 (2.0%) |
-| Created in the last 7 days | 53,683 |
-| Created in the last 30 days | 70,443 |
-| End date already passed but still open | 15,428 |
+| Open markets | **110,190** |
+| Visible to plain pagination | 2,100 (1.9%) |
+| Created in the last 7 days | 58,395 |
+| Created in the last 30 days | 74,859 |
+| End date already passed but still open | 12,157 |
 | Empty resolution text | 0 (0.0%) |
-| Empty `resolutionSource` | 37,468 (34.9%) |
-| Negative-risk (multi-outcome event) markets | 37,983 (35.4%) |
-| Markets with zero volume | 73,545 (68.5%) |
-| Total volume (USD, as reported) | 4,839,730,796 |
-| Archived (lifetime ≥ 30 days) | 32,192 (30.0%) |
+| Empty `resolutionSource` | 38,024 (34.5%) |
+| Negative-risk (multi-outcome event) markets | 39,134 (35.5%) |
+| Markets with zero volume | 75,590 (68.6%) |
+| Total volume (USD, as reported) | 4,839,459,958 |
+| Archived (lifetime ≥ 30 days) | 32,244 (29.3%) |
 | Archived markets whose rules changed since the archive began | 713 |
 
 ## Market lifetime (end date minus creation)
 
 | lifetime | markets |
 |---|---|
-| <1 day | 3,895 |
-| 1-7 days | 39,727 |
-| 7-30 days | 31,513 |
-| 30-365 days | 27,036 |
-| >1 year | 5,153 |
+| <1 day | 8,507 |
+| 1-7 days | 39,437 |
+| 7-30 days | 30,002 |
+| 30-365 days | 27,025 |
+| >1 year | 5,216 |
 | unknown | 3 |
 
 ## Resolution text length (characters)
 
 | p10 | median | p90 | max | total |
 |---|---|---|---|---|
-| 708 | 1,416 | 3,232 | 12,589 | 192,950,891 |
+| 713 | 1,390 | 3,235 | 12,589 | 198,767,104 |
 
 ## Volume distribution
 
 | bucket | markets |
 |---|---|
-| 0 | 73,545 |
-| <1k | 18,342 |
-| 1k-10k | 9,885 |
-| 10k-100k | 3,962 |
-| 100k-1M | 1,117 |
-| >1M | 476 |
+| 0 | 75,590 |
+| <1k | 18,994 |
+| 1k-10k | 9,958 |
+| 10k-100k | 4,053 |
+| 100k-1M | 1,116 |
+| >1M | 479 |
 
 ## Outcomes per market
 
 | outcomes | markets |
 |---|---|
-| 2 | 107,327 |
+| 2 | 110,190 |
 
 ## Open markets by end month
 
@@ -60,20 +60,20 @@ Computed by `watch.py` from a complete sweep of every open market on 2026-12-16T
 | 2026-01 | 50 |
 | 2026-02 | 4 |
 | 2026-03 | 63 |
-| 2026-04 | 118 |
-| 2026-05 | 271 |
-| 2026-06 | 60 |
-| 2026-07 | 401 |
-| 2026-08 | 4,199 |
-| 2026-09 | 3,470 |
-| 2026-10 | 1,818 |
-| 2026-11 | 827 |
-| 2026-12 | 64,836 |
-| 2027-01 | 10,433 |
-| 2027-02 | 2,334 |
-| 2027-03 | 1,489 |
-| 2027-04 | 3,499 |
-| 2027-05 | 1,329 |
+| 2026-04 | 114 |
+| 2026-05 | 245 |
+| 2026-06 | 53 |
+| 2026-07 | 388 |
+| 2026-08 | 2,901 |
+| 2026-09 | 3,284 |
+| 2026-10 | 1,814 |
+| 2026-11 | 823 |
+| 2026-12 | 69,186 |
+| 2027-01 | 10,403 |
+| 2027-02 | 2,338 |
+| 2027-03 | 1,482 |
+| 2027-04 | 3,512 |
+| 2027-05 | 1,340 |
 | 2027-06 | 3,092 |
 | 2027-07 | 4,179 |
 | 2027-08 | 902 |
@@ -81,16 +81,16 @@ Computed by `watch.py` from a complete sweep of every open market on 2026-12-16T
 | 2027-10 | 226 |
 | 2027-11 | 106 |
 | 2027-12 | 71 |
-| 2028-01 | 2,063 |
+| 2028-01 | 2,095 |
 | 2028-02 | 89 |
 | 2028-03 | 56 |
 | 2028-04 | 38 |
 | 2028-05 | 35 |
-| 2028-06 | 25 |
+| 2028-06 | 41 |
 | 2028-07 | 99 |
 | 2028-08 | 52 |
-| 2028-09 | 34 |
-| 2028-11 | 567 |
+| 2028-09 | 40 |
+| 2028-11 | 577 |
 | 2028-12 | 5 |
 | 2029-01 | 264 |
 | 2029-08 | 1 |

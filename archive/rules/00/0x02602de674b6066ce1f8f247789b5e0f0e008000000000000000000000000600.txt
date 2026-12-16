@@ -1,0 +1,15 @@
+This market will resolve according to the number of snow days at Chicago O'Hare International Airport (KORD) from December 1, 2026, to April 1, 2027, inclusive. Exactly one outcome in this market will resolve to "Yes". The count is a whole number, so it falls in exactly one bracket; for example, 8 snow days resolves "7-8", and 17 or more resolves "17 or more".
+
+A snow day is a day whose "YESTERDAY" value under SNOWFALL (IN) in the National Weather Service (NWS) Daily Climate Report (CLI) for Chicago O'Hare (CLIORD) is 1.0 or more. A trace ("T") counts as 0.0. Snow depth, liquid precipitation and forecast snowfall will not be considered. Each day is the report's climate day, 12:00 AM to 11:59 PM Central Standard Time, including after daylight saving time begins. Values will be used exactly as published by the NWS, without rounding. The CLI reports snowfall to 1 decimal place.
+
+Each day's value is taken from the last CLI covering that full day issued by 2:00 PM ET on the following day; if none is issued by then, the first such report issued afterward governs. Reports issued during the day itself will not be considered. If no such report is issued within 72 hours after the end of a day, or the governing report lists that day's snowfall as missing ("MM"), the NOAA National Centers for Environmental Information (NCEI) daily record for the station (GHCN-Daily USW00094846) will be used for that day; an NCEI snowfall value of 25 millimeters or more counts as 1.0 inch or more. The NCEI value used is the first one published for that day.
+
+This market will resolve once a value is available for every day in the period. If any day's value is unavailable from both sources by April 15, 2027, 11:59 PM ET, this market will resolve according to the days whose values are available, and an unavailable day will not count as a snow day.
+
+Each day's governing value (from its governing CLI, or the first published NCEI value) is final and is that day's revision cutoff; later corrected or updated values will not be considered, except a correction of a clearly erroneous value under the following paragraph.
+
+If the NWS or NCEI publishes a clearly erroneous value because of a technical or operational error or unauthorized interference, a correction published within seven (7) calendar days ET after the erroneous value was first published is eligible, and this market may remain open until that window closes. Otherwise, Polymarket will issue a Clarification.
+
+Revisions remain subject to each day's revision cutoff. The only exception is a correction of a clearly erroneous value under the preceding paragraph, which will be used even if published after the cutoff.
+
+The primary resolution source for this market will be the NWS Daily Climate Report for Chicago O'Hare (CLIORD), published at forecast.weather.gov, with the NCEI daily record used as described above.

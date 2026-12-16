@@ -1,0 +1,17 @@
+The first round of the presidential election is currently scheduled to take place in France on April 18, 2027.
+
+This market will resolve according to the margin of victory between the top two candidates in the first round of the 2027 French presidential election.
+
+For the purpose of this market, the “margin of victory” is defined as the absolute difference between the percentages of valid votes received by the first- and second-place candidates. Percentages of the valid votes received by each candidate will be determined by dividing the total number of valid votes each of the top two candidates receives by the sum of all valid votes cast in the election.
+
+If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.
+
+If Marine Le Pen is not one of the top two candidates in the first round, if no first round is held, or if the top two candidates receive exactly the same number of valid votes, this market will resolve to "Other".
+
+This market will resolve based on the official vote count once the vote count has been made official.
+
+If a recount is initiated before the vote total has been made official, the market will remain open until the recount is completed and the vote is made official.
+
+If the result of this election isn't known definitively by December 31, 2027, 11:59 PM ET, the market will resolve to "Other".
+
+This market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).
