@@ -5,9 +5,497 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-15T01:43:28Z</updated>
+  <updated>2026-12-16T02:19:36Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Will over 58 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-58-senators-vote-for-the-clarity-act-20260729193533309"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/34/0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-58-senators-vote-for-the-clarity-act-20260729193533309
+conditionId: 0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34 (before)
++++ 0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have 65mm or more of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xe7df395eac067f7eafa5011bde1a5dda3c5ecfa665aeb68446c8673011a6523f/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-65mm-or-more-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/3f/0xe7df395eac067f7eafa5011bde1a5dda3c5ecfa665aeb68446c8673011a6523f.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-65mm-or-more-of-precipitation-in-december
+conditionId: 0xe7df395eac067f7eafa5011bde1a5dda3c5ecfa665aeb68446c8673011a6523f
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0xe7df395eac067f7eafa5011bde1a5dda3c5ecfa665aeb68446c8673011a6523f (before)
++++ 0xe7df395eac067f7eafa5011bde1a5dda3c5ecfa665aeb68446c8673011a6523f (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 60 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xc6204378dcae2827b72d9c26be73b72741317f71aeecf4e472ff46a0232a7a44/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-60-senators-vote-for-the-clarity-act-20260729193533310"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/44/0xc6204378dcae2827b72d9c26be73b72741317f71aeecf4e472ff46a0232a7a44.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-60-senators-vote-for-the-clarity-act-20260729193533310
+conditionId: 0xc6204378dcae2827b72d9c26be73b72741317f71aeecf4e472ff46a0232a7a44
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0xc6204378dcae2827b72d9c26be73b72741317f71aeecf4e472ff46a0232a7a44 (before)
++++ 0xc6204378dcae2827b72d9c26be73b72741317f71aeecf4e472ff46a0232a7a44 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have between 15-20mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xb6d37cdc2883bd817dc64c88b47a92975f90a59104b2520461a4c851a1926b1d/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-between-15-20mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1d/0xb6d37cdc2883bd817dc64c88b47a92975f90a59104b2520461a4c851a1926b1d.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-between-15-20mm-of-precipitation-in-december
+conditionId: 0xb6d37cdc2883bd817dc64c88b47a92975f90a59104b2520461a4c851a1926b1d
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0xb6d37cdc2883bd817dc64c88b47a92975f90a59104b2520461a4c851a1926b1d (before)
++++ 0xb6d37cdc2883bd817dc64c88b47a92975f90a59104b2520461a4c851a1926b1d (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 55 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xacd55e9a94b612e1b387fb63b479d0df7d4052b879a8e6705cb4dad77acc2034/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-55-senators-vote-for-the-clarity-act-20260729193533308"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/34/0xacd55e9a94b612e1b387fb63b479d0df7d4052b879a8e6705cb4dad77acc2034.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-55-senators-vote-for-the-clarity-act-20260729193533308
+conditionId: 0xacd55e9a94b612e1b387fb63b479d0df7d4052b879a8e6705cb4dad77acc2034
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0xacd55e9a94b612e1b387fb63b479d0df7d4052b879a8e6705cb4dad77acc2034 (before)
++++ 0xacd55e9a94b612e1b387fb63b479d0df7d4052b879a8e6705cb4dad77acc2034 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have between 20-45mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x8251c2631a7c98601713353400086d917216d128c44564f5614694018d42db1f/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-between-20-45mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1f/0x8251c2631a7c98601713353400086d917216d128c44564f5614694018d42db1f.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-between-20-45mm-of-precipitation-in-december
+conditionId: 0x8251c2631a7c98601713353400086d917216d128c44564f5614694018d42db1f
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0x8251c2631a7c98601713353400086d917216d128c44564f5614694018d42db1f (before)
++++ 0x8251c2631a7c98601713353400086d917216d128c44564f5614694018d42db1f (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 50 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x7dae88f6807b879a1fc30959ea007208f4fc871425626d2cceb2ca15277863e7/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-50-senators-vote-for-the-clarity-act-20260729193533307"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e7/0x7dae88f6807b879a1fc30959ea007208f4fc871425626d2cceb2ca15277863e7.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-50-senators-vote-for-the-clarity-act-20260729193533307
+conditionId: 0x7dae88f6807b879a1fc30959ea007208f4fc871425626d2cceb2ca15277863e7
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0x7dae88f6807b879a1fc30959ea007208f4fc871425626d2cceb2ca15277863e7 (before)
++++ 0x7dae88f6807b879a1fc30959ea007208f4fc871425626d2cceb2ca15277863e7 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have less than 5mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-less-than-5mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/0b/0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-less-than-5mm-of-precipitation-in-december
+conditionId: 0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b (before)
++++ 0x66357eb2cd1402068a9a7baca9fae7ff7266c4262fb335f7f6d0a4689b82070b (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 68 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x5c2567861b05d3a668374730881b7daff81cd8570471b5848ed95f81fadfc05c/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-68-senators-vote-for-the-clarity-act-20260729193533314"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/5c/0x5c2567861b05d3a668374730881b7daff81cd8570471b5848ed95f81fadfc05c.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-68-senators-vote-for-the-clarity-act-20260729193533314
+conditionId: 0x5c2567861b05d3a668374730881b7daff81cd8570471b5848ed95f81fadfc05c
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0x5c2567861b05d3a668374730881b7daff81cd8570471b5848ed95f81fadfc05c (before)
++++ 0x5c2567861b05d3a668374730881b7daff81cd8570471b5848ed95f81fadfc05c (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Ahmed al-Sharaa out as leader of Syria by December 31, 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x568d872051e7b699d8e056b76d470d3f8a0e423c7a79c7aace4dffb60bebfb27/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/ahmed-al-sharaa-out-as-leader-of-syria-before-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/27/0x568d872051e7b699d8e056b76d470d3f8a0e423c7a79c7aace4dffb60bebfb27.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/ahmed-al-sharaa-out-as-leader-of-syria-before-2027
+conditionId: 0x568d872051e7b699d8e056b76d470d3f8a0e423c7a79c7aace4dffb60bebfb27
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 8e200fd27706fd9a2b8b22eb225c884c7804d8bf90d2d0c61ad1d0ff9dfb1b05
+sha256 after:  2621b7dcb2de097d744248ea0f3765f9c9a542a4657b2be6d69c7876f5fea7da
+
+--- 0x568d872051e7b699d8e056b76d470d3f8a0e423c7a79c7aace4dffb60bebfb27 (before)
++++ 0x568d872051e7b699d8e056b76d470d3f8a0e423c7a79c7aace4dffb60bebfb27 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to “Yes” if Ahmed al-Sharaa ceases to be President of Syria for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
++This market will resolve to “Yes” if Ahmed al-Sharaa ceases to be President of Syria for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+ 
+ An announcement of Ahmed al-Sharaa's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have between 10-15mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x51e910f1b1d81dc09931860f1e8a747dc09a4a972b97dcdf4ec243085cdb8de7/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-between-10-15mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e7/0x51e910f1b1d81dc09931860f1e8a747dc09a4a972b97dcdf4ec243085cdb8de7.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-between-10-15mm-of-precipitation-in-december
+conditionId: 0x51e910f1b1d81dc09931860f1e8a747dc09a4a972b97dcdf4ec243085cdb8de7
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0x51e910f1b1d81dc09931860f1e8a747dc09a4a972b97dcdf4ec243085cdb8de7 (before)
++++ 0x51e910f1b1d81dc09931860f1e8a747dc09a4a972b97dcdf4ec243085cdb8de7 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have between 5-10mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x4eea28389266bf083af623375b6cf6f74c5cf54a66a65592a007d2da913ce330/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-between-5-10mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/30/0x4eea28389266bf083af623375b6cf6f74c5cf54a66a65592a007d2da913ce330.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-between-5-10mm-of-precipitation-in-december
+conditionId: 0x4eea28389266bf083af623375b6cf6f74c5cf54a66a65592a007d2da913ce330
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0x4eea28389266bf083af623375b6cf6f74c5cf54a66a65592a007d2da913ce330 (before)
++++ 0x4eea28389266bf083af623375b6cf6f74c5cf54a66a65592a007d2da913ce330 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 64 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-64-senators-vote-for-the-clarity-act-20260729193533312"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f1/0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-64-senators-vote-for-the-clarity-act-20260729193533312
+conditionId: 0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1 (before)
++++ 0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will over 62 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x2fe1981b39e895996ea6d9fc79e344a61a480c7dd1dc3d02da8a5ac65aecfc89/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-62-senators-vote-for-the-clarity-act-20260729193533311"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/89/0x2fe1981b39e895996ea6d9fc79e344a61a480c7dd1dc3d02da8a5ac65aecfc89.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-62-senators-vote-for-the-clarity-act-20260729193533311
+conditionId: 0x2fe1981b39e895996ea6d9fc79e344a61a480c7dd1dc3d02da8a5ac65aecfc89
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0x2fe1981b39e895996ea6d9fc79e344a61a480c7dd1dc3d02da8a5ac65aecfc89 (before)
++++ 0x2fe1981b39e895996ea6d9fc79e344a61a480c7dd1dc3d02da8a5ac65aecfc89 (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
+  <entry>
+    <title>Will Hong Kong have between 45-65mm of precipitation in December?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x06d39fb01883cb3bcb8513e730c5ce538aa06a0c369e8d99e8a1109c895fce6f/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hong-kong-have-between-45-65mm-of-precipitation-in-december"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/6f/0x06d39fb01883cb3bcb8513e730c5ce538aa06a0c369e8d99e8a1109c895fce6f.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-hong-kong-have-between-45-65mm-of-precipitation-in-december
+conditionId: 0x06d39fb01883cb3bcb8513e730c5ce538aa06a0c369e8d99e8a1109c895fce6f
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 03a85e0b2888d0f9cac4b963cc347521bb0eb76e2a9dbaacaaab55c2a166ad6a
+sha256 after:  fe1c55d68b40c21bdc89c21d46cccb44439f7604ed3d08567dac7400abfe7eea
+
+--- 0x06d39fb01883cb3bcb8513e730c5ce538aa06a0c369e8d99e8a1109c895fce6f (before)
++++ 0x06d39fb01883cb3bcb8513e730c5ce538aa06a0c369e8d99e8a1109c895fce6f (after)
+@@ -1,3 +1,3 @@
+-This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, according to the Hong Kong Observatory.
++This market will resolve according to the total precipitation in mm in Hong Kong between December 1 and December 31, 2026, 11:59 PM ET, according to the Hong Kong Observatory.
+ 
+ If the reported data falls exactly between two brackets, this market will resolve to the higher bracket.
+</content>
+  </entry>
+  <entry>
+    <title>Will over 66 Senators vote for the Clarity Act?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca/2</id>
+    <updated>2026-12-16T02:19:36Z</updated>
+    <published>2026-12-16T02:19:36Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-over-66-senators-vote-for-the-clarity-act-20260729193533313"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ca/0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-16T02:19:36Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-over-66-senators-vote-for-the-clarity-act-20260729193533313
+conditionId: 0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca
+revision: 2
+seen: 2026-12-16T02:19:36Z
+sha256 before: 35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693
+sha256 after:  fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5
+
+--- 0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca (before)
++++ 0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca (after)
+@@ -1,13 +1,13 @@
+-This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before January 1, 2027 is above the number specified in this market's title. Otherwise, this market will resolve to "No".
++This market will resolve to "Yes" if the number of Senators voting "Yea" on the first Senate vote on final passage of crypto market structure legislation occurring before December 31, 2026, 11:59 PM ET is above the number specified in this market's title. Otherwise, this market will resolve to "No".
+ 
+ "Above" means strictly greater than the number specified in the title. For example, a market titled "Above 58" will resolve to "Yes" only if 59 or more Senators vote "Yea".
+ 
+-For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's "Crypto Market Structure legislation becomes law in 2026?" market: https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088
++For purposes of this market, "crypto market structure legislation" is defined identically to Polymarket's ["Crypto Market Structure legislation becomes law in 2026?"](https://polymarket.com/event/crypto-market-structure-legislation-becomes-law-in-2026-20260727223933088) market.
+ 
+ The qualifying vote must be a vote on final passage of the bill conducted in the full Senate - not a committee vote, and not a vote on a motion to proceed, a motion to invoke cloture, or an amendment. Not every Senator needs to have participated in the vote. The first vote on final passage will be used for resolution regardless of whether the bill passes on that vote; subsequent votes on passage — including any re-vote following a motion to reconsider, or a vote on a conference report or House-amended version — will not be considered.
+ 
+-If no qualifying vote occurs before January 1, 2027, this market will resolve to "No". If qualifying legislation passes the Senate before January 1, 2027 without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
++If no qualifying vote occurs before December 31, 2026, 11:59 PM ET, this market will resolve to "No". If qualifying legislation passes the Senate before December 31, 2026, 11:59 PM ET without a prior recorded vote on final passage (e.g., passage by voice vote or unanimous consent), this market will resolve to "Yes" regardless of the number specified in this market's title.
+ 
+ Once the result of the vote has been announced, any subsequent request by a Senator to add, remove, or change a vote will not be considered for purposes of this market, regardless of any change to the official vote tally.
+ 
+-This market will resolve according to official records of the U.S. Senate (http://senate.gov) and Library of Congress (http://congress.gov).
++This market will resolve according to official records of the [U.S. Senate](http://senate.gov) and [Library of Congress](http://congress.gov).
+</content>
+  </entry>
   <entry>
     <title>Will Inter Milan win the 2026-27 Serie A Championship?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xfce63f3ddcc6fb3409de3ac48ec4e1c457f0cacac51017a349ab7f219496042e/2</id>
@@ -6662,454 +7150,6 @@ sha256 after:  3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75
 +Pyth's prices for Palantir Technologies Inc. (PLTR), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Palantir Technologies Inc. (PLTR) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
  
  In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Netflix (NFLX) close above $70 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xebf979d343b59f216e6c48ce65f3f017ecf010979387737e732f4d73f54da1c4/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/nflx-above-70-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/c4/0xebf979d343b59f216e6c48ce65f3f017ecf010979387737e732f4d73f54da1c4.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/nflx-above-70-on-december-31-2026
-conditionId: 0xebf979d343b59f216e6c48ce65f3f017ecf010979387737e732f4d73f54da1c4
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 7555ff455aa02622930f29a4ad7badc141cb3ec07fdb4d8b23c8e75258206051
-sha256 after:  97d302f747ca16fc58bb4b2b2e74bf5ec9376d8fdf1180114bf85b802b5a7581
-
---- 0xebf979d343b59f216e6c48ce65f3f017ecf010979387737e732f4d73f54da1c4 (before)
-+++ 0xebf979d343b59f216e6c48ce65f3f017ecf010979387737e732f4d73f54da1c4 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Netflix, Inc. (NFLX), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Netflix, Inc. (NFLX) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Netflix, Inc. (NFLX) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Opendoor Technologies Inc. (OPEN) hit (LOW) $1.00 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xebe8181cabc28187eea4a5996f1d632b158f3496bd97ce6153110a0bcfdd0815/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-open-dip-to-1-00-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/15/0xebe8181cabc28187eea4a5996f1d632b158f3496bd97ce6153110a0bcfdd0815.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-open-dip-to-1-00-in-december-2026
-conditionId: 0xebe8181cabc28187eea4a5996f1d632b158f3496bd97ce6153110a0bcfdd0815
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 8debd5f6e4f25d1f7bd96b6d5ad426da017abb9b14e6325a586ff8565c65e290
-sha256 after:  276e78c0750612f39d1a0dc13bf712e05419598945e9b0b2c11b10f1e3df60da
-
---- 0xebe8181cabc28187eea4a5996f1d632b158f3496bd97ce6153110a0bcfdd0815 (before)
-+++ 0xebe8181cabc28187eea4a5996f1d632b158f3496bd97ce6153110a0bcfdd0815 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Opendoor Technologies Inc. (OPEN), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Opendoor Technologies Inc. (OPEN) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Micron (MU) close above $560 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/mu-above-560-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/2f/0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/mu-above-560-on-december-31-2026
-conditionId: 0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: af54a783b830798c6d38dca115ce3d52b4318f9d7251a19062219d9e035ed685
-sha256 after:  7f88f794101830593bcba47790b674d2c23a2bf67286595e858ee7d0d7b4c1bd
-
---- 0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f (before)
-+++ 0xeb31e32a54cc8be97788a8de2d9008b75be8a1041c05a9b4657c29f684be3e2f (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Micron Technology, Inc. (MU), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Micron Technology, Inc. (MU) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Micron Technology, Inc. (MU) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will SK hynix (SKHY) hit (HIGH) $150 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-skhy-reach-150-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/70/0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-skhy-reach-150-in-december-2026
-conditionId: 0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 47dca323a45b579b4a1b1355e8d467db19d2b086f6891165b055f4c49a590291
-sha256 after:  5805cc548e2cfe1804bdfe6fec1c28ecf95de343d1c2e6482a71347207210729
-
---- 0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570 (before)
-+++ 0xea5f3b7fb535a3cf5e95d8c03a4694ffe0c3b9ff452e4f4362ac8200f5b77570 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for SK hynix (SKHY), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for SK hynix (SKHY) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Apple (AAPL) hit (HIGH) $392 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe9e386b4088e27e665a2ab180ed4e8501674afeb8801e76b894081fc2c23cfe6/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-aapl-reach-392-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e6/0xe9e386b4088e27e665a2ab180ed4e8501674afeb8801e76b894081fc2c23cfe6.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-aapl-reach-392-in-december-2026
-conditionId: 0xe9e386b4088e27e665a2ab180ed4e8501674afeb8801e76b894081fc2c23cfe6
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 14a433d59bb4ce023b5ff79713220cc7865c9e7fe56139d49c9484add868e58e
-sha256 after:  7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a
-
---- 0xe9e386b4088e27e665a2ab180ed4e8501674afeb8801e76b894081fc2c23cfe6 (before)
-+++ 0xe9e386b4088e27e665a2ab180ed4e8501674afeb8801e76b894081fc2c23cfe6 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Apple (AAPL), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Apple (AAPL) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will NVIDIA (NVDA) hit (LOW) $96 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe92588ae0e458e37069a1e7346fe298cac4cd066e22829f26ffa33cdefdadd83/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-nvda-dip-to-96-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/83/0xe92588ae0e458e37069a1e7346fe298cac4cd066e22829f26ffa33cdefdadd83.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-nvda-dip-to-96-in-december-2026
-conditionId: 0xe92588ae0e458e37069a1e7346fe298cac4cd066e22829f26ffa33cdefdadd83
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 4b387451543e51040db4c7b56f145145aef32d8cf34fc6541309efc9db19d42b
-sha256 after:  02c3c84ae22a120bd8696c97cd5bfb2e2b532929be74e400c0d4874cf2741ef4
-
---- 0xe92588ae0e458e37069a1e7346fe298cac4cd066e22829f26ffa33cdefdadd83 (before)
-+++ 0xe92588ae0e458e37069a1e7346fe298cac4cd066e22829f26ffa33cdefdadd83 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for NVIDIA (NVDA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for NVIDIA (NVDA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Apple (AAPL) close above $380 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe9036e110c6bb36b8477b87f85128729100b15ba989b4a93157e646556066ed3/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/aapl-above-380-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/d3/0xe9036e110c6bb36b8477b87f85128729100b15ba989b4a93157e646556066ed3.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/aapl-above-380-on-december-31-2026
-conditionId: 0xe9036e110c6bb36b8477b87f85128729100b15ba989b4a93157e646556066ed3
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 5d71064f0a16528697709977752e483a8985a48f239311c98fcfde93198fe9aa
-sha256 after:  6fc021f0bd151d4a561fc4ce5ad54f207e4078c14c4c4c28e95f240e036f1528
-
---- 0xe9036e110c6bb36b8477b87f85128729100b15ba989b4a93157e646556066ed3 (before)
-+++ 0xe9036e110c6bb36b8477b87f85128729100b15ba989b4a93157e646556066ed3 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Apple (AAPL), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Apple (AAPL) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Apple (AAPL) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will MicroStrategy (MSTR) hit (LOW) $10 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe83155eecc66a72c7cbe2f8a25b38765f5f772dc4c410d444d91cf1c727ab7f2/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-mstr-dip-to-10-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f2/0xe83155eecc66a72c7cbe2f8a25b38765f5f772dc4c410d444d91cf1c727ab7f2.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-mstr-dip-to-10-in-december-2026
-conditionId: 0xe83155eecc66a72c7cbe2f8a25b38765f5f772dc4c410d444d91cf1c727ab7f2
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 33e34e125dcb1e785ab4371f373c917e6403e5cf39dfebf1e3a7d4299c6b538c
-sha256 after:  b2d5ac2dac2a02a79b9bb71b768650c84945dda92a5d11229b7246e2e7a13790
-
---- 0xe83155eecc66a72c7cbe2f8a25b38765f5f772dc4c410d444d91cf1c727ab7f2 (before)
-+++ 0xe83155eecc66a72c7cbe2f8a25b38765f5f772dc4c410d444d91cf1c727ab7f2 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for MicroStrategy (MSTR), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for MicroStrategy (MSTR) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Robinhood Markets, Inc. (HOOD) hit (LOW) $55 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe66fe7497009dcc594007814c7001e6782caa137b810f49735db152eff5de543/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-hood-dip-to-55-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/43/0xe66fe7497009dcc594007814c7001e6782caa137b810f49735db152eff5de543.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-hood-dip-to-55-in-december-2026
-conditionId: 0xe66fe7497009dcc594007814c7001e6782caa137b810f49735db152eff5de543
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: ab114263aae2ff8c5fbda093579265315946cb30e201119cd897928467bcec48
-sha256 after:  8dcb41bf0b60c953cb2db34cedf481ea5dadbbcba864c0bfbdf98b380e2ed2df
-
---- 0xe66fe7497009dcc594007814c7001e6782caa137b810f49735db152eff5de543 (before)
-+++ 0xe66fe7497009dcc594007814c7001e6782caa137b810f49735db152eff5de543 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Robinhood Markets, Inc. (HOOD), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Robinhood Markets, Inc. (HOOD) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Tesla (TSLA) close above $340 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/tsla-above-340-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/07/0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/tsla-above-340-on-december-31-2026
-conditionId: 0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4
-sha256 after:  49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1
-
---- 0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07 (before)
-+++ 0xe642c08f5bd04d9fae5f837d1a0d1dba75200bb0d9f92f08365b50626b5aaf07 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Tesla, Inc. (TSLA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Tesla, Inc. (TSLA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Tesla, Inc. (TSLA) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Tesla, Inc. (TSLA) hit (LOW) $300 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe551b407648e820a057bbc82086c3b4f228b126204b69dc8817017f0f3fa8cb9/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-tsla-dip-to-300-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b9/0xe551b407648e820a057bbc82086c3b4f228b126204b69dc8817017f0f3fa8cb9.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-tsla-dip-to-300-in-december-2026
-conditionId: 0xe551b407648e820a057bbc82086c3b4f228b126204b69dc8817017f0f3fa8cb9
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 6ce1712027598d432cef08acea8ae93a1123d96e6955d7ecd603a17c5e93877a
-sha256 after:  c5251de993b60758ebdcecf52847bdba998ac445f4935d4a83278b8bacb50d53
-
---- 0xe551b407648e820a057bbc82086c3b4f228b126204b69dc8817017f0f3fa8cb9 (before)
-+++ 0xe551b407648e820a057bbc82086c3b4f228b126204b69dc8817017f0f3fa8cb9 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Tesla, Inc. (TSLA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Tesla, Inc. (TSLA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Opendoor (OPEN) close above $4.00 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe54e7d7f181e39e0eae38987ddb0328a1678aeea7a5a81c50a3c91432faa95b9/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/open-above-4-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b9/0xe54e7d7f181e39e0eae38987ddb0328a1678aeea7a5a81c50a3c91432faa95b9.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/open-above-4-on-december-31-2026
-conditionId: 0xe54e7d7f181e39e0eae38987ddb0328a1678aeea7a5a81c50a3c91432faa95b9
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: f5d33df829c899a6f6b4dc32333187c13a40a608ce942e6c864023ea7c8c8a1d
-sha256 after:  3d4061b4307577597f3b43f866be30998398cf43a1ab8e94e7db2686cf80b7f2
-
---- 0xe54e7d7f181e39e0eae38987ddb0328a1678aeea7a5a81c50a3c91432faa95b9 (before)
-+++ 0xe54e7d7f181e39e0eae38987ddb0328a1678aeea7a5a81c50a3c91432faa95b9 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Opendoor Technologies Inc. (OPEN), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Opendoor Technologies Inc. (OPEN) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Opendoor Technologies Inc. (OPEN) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Natural Gas (NG) hit (LOW) $2.80 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-ng-dip-to-2-80-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/a0/0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-ng-dip-to-2-80-in-december-2026
-conditionId: 0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: ba7da591eff36a2be58b77b8fa7ef6e45b10b09379b2f75eef03206e40b330d5
-sha256 after:  7e2578753ec9e8edd73bf893bb7d8b06b43b445bfe4ba82d31f2982e47782e63
-
---- 0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0 (before)
-+++ 0xe4a741212b55ced0dcfac79ddc744cb586b599c34fbda9c9a7d7239087d118a0 (after)
-@@ -1,5 +1,7 @@
- This market will resolve to "Yes" if, at any point after market creation and during a trading session of December 2026, any Pyth 1-minute candle for the Active Month of ICE Futures U.S. Henry LD1 Fixed Price Future (denoted by Pyth as "HN") has a final "High" or "Low" price equal to or beyond (above for ↑ High Prices, below for ↓ Low Prices) the listed price. Otherwise, this market will resolve to "No".
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for the Active Month of ICE Futures U.S. Henry LD1 Fixed Price Future, including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for the Active Month of ICE Futures U.S. Henry LD1 Fixed Price Future may differ from prices shown by ICE Futures U.S., NYMEX or other trading venues, brokers, news sites or other data providers, including ICE Futures U.S. or NYMEX settlement, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- Only prices achieved during an applicable trading session of the specified timeframe's business days will be considered (See: "Trading Hours" at https://www.ice.com/products/6590258/Henry-LD1-Fixed-Price-Future). The trading session for a given business day typically begins at 7:50 PM ET on the prior calendar date, except for the session dated Monday, which begins at 5:50 PM ET on the preceding Sunday, and where modified by holiday or other special hours (See: https://www.ice.com/holiday-hours).
-</content>
-  </entry>
-  <entry>
-    <title>Will Google (GOOGL) close above $270 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/googl-above-270-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/2c/0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/googl-above-270-on-december-31-2026
-conditionId: 0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 5d755c6e1cf3aa981aaafb0ff2ce1257736dd75d916fa97a8ddee9871ea771db
-sha256 after:  da2e8e184ad9b6eb0a841eff96890ff160dcb0088c6238b024a59880b774b115
-
---- 0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c (before)
-+++ 0xe39733124ecadab0f836634c253e93068d8032da07b344915396f0e6dfa2482c (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Alphabet Inc. (GOOGL), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Alphabet Inc. (GOOGL) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Alphabet Inc. (GOOGL) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Tesla (TSLA) close above $460 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/tsla-above-460-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/a9/0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/tsla-above-460-on-december-31-2026
-conditionId: 0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: c61d9d2483fd467e06dcd8c1453b2fb2a45b98a133a2a0631b2cd7e1fce40ee4
-sha256 after:  49e03eac498bf85d4f37fecd9c3fd8b62370fbd8eddce04d598ae9f3484004d1
-
---- 0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9 (before)
-+++ 0xe3758cd828388adaa5954f6d5ddce32acce7d4633076538b14718b25f2cccea9 (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Tesla, Inc. (TSLA), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Tesla, Inc. (TSLA) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Tesla, Inc. (TSLA) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will SpaceX (SPCX) close above $100 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xe30cc29bcdd584d4ed07da24d39b972afe303a37eabca43ff030327c5f74d01a/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/spcx-above-100-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1a/0xe30cc29bcdd584d4ed07da24d39b972afe303a37eabca43ff030327c5f74d01a.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/spcx-above-100-on-december-31-2026
-conditionId: 0xe30cc29bcdd584d4ed07da24d39b972afe303a37eabca43ff030327c5f74d01a
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 6ddb8335d50b3f075a61ad007b5afe425dd290be541478feeb7603f81929c17f
-sha256 after:  6d7c1f414f4cae501762154d73915543869163dc358fd5129e8e03acd7df5fa4
-
---- 0xe30cc29bcdd584d4ed07da24d39b972afe303a37eabca43ff030327c5f74d01a (before)
-+++ 0xe30cc29bcdd584d4ed07da24d39b972afe303a37eabca43ff030327c5f74d01a (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for SpaceX (SPCX), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for SpaceX (SPCX) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If SpaceX (SPCX) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
 </content>
   </entry>
 </feed>

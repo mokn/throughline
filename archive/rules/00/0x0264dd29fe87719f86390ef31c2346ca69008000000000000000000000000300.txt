@@ -1,0 +1,11 @@
+This market will resolve according to the total term of imprisonment imposed on Luigi Mangione at sentencing in his federal criminal case (United States v. Luigi Nicholas Mangione, No. 25-cr-176, U.S. District Court for the Southern District of New York) by June 30, 2027, 11:59 PM ET.
+
+The total term of imprisonment is the combined prison term imposed across all federal counts to which Mangione pleaded guilty. Terms ordered to run concurrently are counted once (e.g., two concurrent 30-year terms equal 30 years), and terms ordered to run consecutively are added together (e.g., two consecutive 30-year terms equal 60 years). Any sentence imposed in the separate New York State case (People of the State of New York v. Luigi Mangione) will not be considered, including whether it runs concurrently or consecutively with the federal sentence. Supervised release, fines, restitution, and credit for time served will not be considered.
+
+A sentence of life imprisonment on any count will resolve this market to "Life". Sentences stated in months will be converted at 12 months per year.
+
+If the total term of imprisonment falls exactly between two brackets, then this market will resolve to the higher bracket.
+
+This market will resolve based on the first sentence imposed in this case, regardless of any appeal, later modification, or resentencing. If no sentence is imposed by June 30, 2027, 11:59 PM ET, this market will resolve to "<25 years".
+
+The primary resolution source for this market will be official information from the U.S. District Court for the Southern District of New York or the U.S. Department of Justice; however, a consensus of credible reporting may also be used.

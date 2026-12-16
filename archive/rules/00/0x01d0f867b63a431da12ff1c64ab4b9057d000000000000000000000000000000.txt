@@ -1,0 +1,7 @@
+This market will resolve to “Yes” if the U.S. Department of Agriculture Animal and Plant Health Inspection Service (USDA APHIS) confirms a detection of highly pathogenic avian influenza (HPAI) in a commercial flock in Iowa with a confirmed date between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+
+A detection will qualify if USDA APHIS lists it as a confirmed detection in a commercial flock in Iowa on its [Confirmations of HPAI in Commercial and Backyard Flocks](https://www.aphis.usda.gov/livestock-poultry-disease/avian/avian-influenza/hpai-detections/commercial-backyard-flocks) page, with a confirmed date within this market's timeframe. Detections in backyard flocks, wild birds, live bird markets and mammals will not qualify.
+
+The confirmed date listed by USDA APHIS governs, not the date samples were taken or the date a detection is announced by the State of Iowa. Detections with a confirmed date within this market's timeframe that USDA APHIS lists up to 14 days after the specified date will still count.
+
+The resolution source for this market will be USDA APHIS; however, a consensus of credible reporting may also be used.

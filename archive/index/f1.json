@@ -531,10 +531,10 @@
  "0x3e83ba4aac726ede80624a5abe110e54b207be79589116a5945305064a0826f1": {
   "created_at": "2026-07-29T19:59:14.930938Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-16T02:19:36Z",
   "question": "Will over 64 Senators vote for the Clarity Act?",
-  "revisions": 1,
-  "sha256": "35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693",
+  "revisions": 2,
+  "sha256": "fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5",
   "slug": "will-over-64-senators-vote-for-the-clarity-act-20260729193533312"
  },
  "0x3ee534c9747d34b192ff04919fb72911fa30abcc970285f801dc08698906a9f1": {
@@ -982,6 +982,7 @@
   "created_at": "2026-09-20T09:15:07.78618Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Will Port Vale FC win on 2026-10-03?",
   "revisions": 1,
   "sha256": "0c20ba754b405cdb4290f6c370096cf76bfb19175d96982efde803b5b5751967",
@@ -1075,6 +1076,7 @@
   "created_at": "2026-10-15T10:09:47.588043Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Will \"Chains of Love\" from Wuthering Heights win Best Original Song at the 99th Academy Awards?",
   "revisions": 1,
   "sha256": "f94679c260a204693f8476892f5d3c073648c61459d5ba2e9f0e6aad40861559",

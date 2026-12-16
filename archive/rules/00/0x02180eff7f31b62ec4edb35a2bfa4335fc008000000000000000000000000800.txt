@@ -1,0 +1,17 @@
+This market will resolve according to the company that developed the first AI model to display an accuracy of 80.00% or higher on the Vals Index leaderboard between market creation and June 30, 2027, 11:59 PM ET.
+
+If no AI model displays an accuracy of 80.00% or higher by June 30, 2027, 11:59 PM ET, this market will resolve to "None by June 30".
+
+Results from the "Accuracy" column of the "Vals Index" leaderboard table at https://www.vals.ai/benchmarks/vals_index, with "View" set to "All Models" and "Task" set to "Overall", will be used to resolve this market. Accuracy values will be evaluated at the level of precision displayed in the table.
+
+If models from two or more companies first display qualifying accuracy values at the same time (e.g., in the same leaderboard update), the company whose model displays the higher accuracy will be considered first; if a tie still remains, the company whose model is listed higher in the table will be considered first.
+
+Any value displayed on the leaderboard will be considered regardless of the index version shown or any change to the index's methodology, weighting or component benchmarks. Once a qualifying accuracy value has been displayed on the leaderboard, it will count regardless of any later revision, recalculation or removal of that value, subject to the provision below.
+
+Models will be attributed to the company listed for them on the Vals AI website. Company names displayed by Vals AI that differ slightly from those in this market group will count for the matching listed company (e.g., "Moonshot AI" counts for Moonshot; "zAI" counts for Z.ai; "NVIDIA" counts for Nvidia).
+
+If the first company to qualify is not listed in this market group, this market will resolve to "Other".
+
+In the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.
+
+The resolution source for this market is the Vals Index (https://www.vals.ai/benchmarks/vals_index).

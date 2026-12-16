@@ -1,0 +1,17 @@
+A presidential election is scheduled to take place in France on April 18, 2027.
+
+This market will resolve to "Yes" if the specified candidate receives the most valid votes in at least one department of metropolitan France in the first round of this election. Otherwise, this market will resolve to "No".
+
+For the purposes of this market, the departments of metropolitan France are the 96 departments of mainland France and Corsica, including Paris. Overseas departments and collectivities, and votes cast by French citizens living abroad, will not count.
+
+Candidates will be ranked in each department by order of valid votes won. If two or more candidates are tied for the most valid votes in a department, ties will be broken by alphabetical order of the candidates’ full names.
+
+If the specified candidate does not appear on the ballot in the first round, or otherwise receives no valid votes, this market will resolve to "No".
+
+This market will resolve based on the official vote count.
+
+If a recount is initiated before the vote total has been made official, the market will remain open until the recount is completed and the vote is made official.
+
+If the result of this election isn't known definitively by December 31, 2027, 11:59 PM ET, this market will resolve to "No".
+
+This market will resolve based on the result of the election, as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).

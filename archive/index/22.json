@@ -36,6 +36,15 @@
   "sha256": "c92bdb73e8ec5723d3bed68d31af3134c92af45f392ac3fc4e0a4b041b2bcfc9",
   "slug": "will-lille-be-relegated-from-ligue-1-2026-27"
  },
+ "0x07ec0a62e6f3a5e4023df606858c812e5b0cfbd930e65eb8b558db60ccf49a22": {
+  "created_at": "2026-07-14T16:12:51.065895Z",
+  "first_seen": "2026-12-16T02:19:36Z",
+  "last_changed": "2026-12-16T02:19:36Z",
+  "question": "Will Nikos Dendias be the next Prime Minister of Greece?",
+  "revisions": 1,
+  "sha256": "72415f54239b3096f4c7f0f76423f43be7d60c5c0016d8af2000214d81c30c5e",
+  "slug": "will-nikos-dendias-be-the-next-prime-minister-of-greece"
+ },
  "0x0ae54f05e48992a280bc4c2a70f58be23c9abd46d38ddfb3ad17325145d44522": {
   "created_at": "2026-10-13T15:56:41.085352Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -468,6 +477,7 @@
   "created_at": "2026-09-20T09:46:53.747108Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Colchester United FC vs. Port Vale FC: Colchester United FC 2nd Half O/U 2.5",
   "revisions": 1,
   "sha256": "78d10a53fb6b38c8cf0f4c0dac940e151f6edbee6e21178739efd03d9135f665",
@@ -669,6 +679,7 @@
   "created_at": "2026-09-20T08:46:08.235576Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Peterborough United FC vs. Notts County FC: Notts County FC O/U 5.5",
   "revisions": 1,
   "sha256": "706b6b17d350149e2df191a0222a6f29176386bf3a8bc711da400c771776f349",
@@ -1859,6 +1870,7 @@
   "created_at": "2026-09-20T08:45:52.487499Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Barnsley FC vs. Milton Keynes Dons FC: Milton Keynes Dons FC O/U 1.5",
   "revisions": 1,
   "sha256": "60ef972399254d0a72d3f148ba2dbfa138baa071d29115e2f2b2c077e67a2a63",

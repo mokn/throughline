@@ -373,6 +373,7 @@
   "created_at": "2026-10-14T13:21:28.721504Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Will \"All of a Sudden\" be nominated for Best Casting at the 99th Academy Awards?",
   "revisions": 1,
   "sha256": "1458563aa4152c2f3071b7bcbae04151175fb41cecc803ace023c8e65779e8dc",
@@ -411,6 +412,7 @@
   "created_at": "2026-09-20T09:44:56.16434Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Colchester United FC vs. Port Vale FC: 1st Half O/U 3.5 Total Corners",
   "revisions": 1,
   "sha256": "f25b04d39b5d88ee1e56ede61f25aa0f48a550954b383c9fabb289c98ea274d8",
@@ -551,6 +553,15 @@
   "sha256": "a4c59b5d9ac52eefaac1fcee1c3eddea1e14c46484cde4b4f20d81568d83c75d",
   "slug": "will-ahmed-galadima-win-the-2027-adamawa-state-gubernatorial-election"
  },
+ "0x45ef6a47c17ccbb86f1de9694b78478a69581ebda032b1b1e4ac7624fd0d2f68": {
+  "created_at": "2026-07-14T16:12:51.225459Z",
+  "first_seen": "2026-12-16T02:19:36Z",
+  "last_changed": "2026-12-16T02:19:36Z",
+  "question": "Will Tasos Potsepis be the next Prime Minister of Greece?",
+  "revisions": 1,
+  "sha256": "72415f54239b3096f4c7f0f76423f43be7d60c5c0016d8af2000214d81c30c5e",
+  "slug": "will-tasos-potsepis-be-the-next-prime-minister-of-greece"
+ },
  "0x46961f4af790010cac195bc364dbe3c640485dfd6469346c6bbca6885712d468": {
   "created_at": "2026-09-18T08:45:37.347629Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -677,6 +688,7 @@
   "created_at": "2026-09-20T08:45:56.260363Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Barnsley FC vs. Milton Keynes Dons FC: Milton Keynes Dons FC 2nd Half O/U 1.5",
   "revisions": 1,
   "sha256": "c39c3be7643403d74ec24400f469a83ce5b29b19a12e57c2056e352a3969a77e",

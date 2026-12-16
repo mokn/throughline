@@ -41,6 +41,7 @@
   "created_at": "2026-09-20T09:46:47.418032Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Colchester United FC vs. Port Vale FC: O/U 5.5",
   "revisions": 1,
   "sha256": "8d4d5fc022406b3d82ba22c0e733dd5e6e28485cb23c0efd248f4a4d0fa322d0",
@@ -58,10 +59,10 @@
  "0x030df3fbe4400458e8cb36f6c5591a8858c27db126ec9840979eb21e16c016ca": {
   "created_at": "2026-07-29T19:59:15.202456Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-16T02:19:36Z",
   "question": "Will over 66 Senators vote for the Clarity Act?",
-  "revisions": 1,
-  "sha256": "35bc95d63e4844ffa3e9a9da459623dff33e3680fbff097227b70aa8a6aab693",
+  "revisions": 2,
+  "sha256": "fcac3d11c40e31994ae42ae1418b85418400e2341c98f494443312c2c0ff1db5",
   "slug": "will-over-66-senators-vote-for-the-clarity-act-20260729193533313"
  },
  "0x04816f7f30a810111bd4e3d7e06952889f81f280f23370f2ff59323d9a202cca": {
@@ -1048,6 +1049,7 @@
   "created_at": "2026-09-20T08:15:45.550448Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Peterborough United FC leading at halftime?",
   "revisions": 1,
   "sha256": "5e16103d6808aeae387c9f6de67111bf689e006a5a59240a25f2599b5310e583",
@@ -1691,6 +1693,7 @@
   "created_at": "2026-09-13T08:15:49.214894Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-16T02:19:36Z",
   "question": "Doncaster Rovers FC vs. Oxford United FC: Second half draw?",
   "revisions": 1,
   "sha256": "17ced7e9ceb69ee95b65d5717dba7d6ef705a2ec1d576b8aa62fb27ec21fd8a1",

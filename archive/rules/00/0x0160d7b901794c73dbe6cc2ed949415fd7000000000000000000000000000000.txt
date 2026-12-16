@@ -1,0 +1,13 @@
+On December 8, 2026, South Korean President Lee Jae-myung told CNBC, in an interview at the Presidential Office in Seoul ahead of the G20 summit: "Believe in the Korean market, in the commitment of our policymakers, and in the capabilities of Korean companies – and I'd say now may be the cheapest time to buy." The official KOSPI closing value on December 8, 2026 was 5,328.41.
+
+This market will resolve to "Yes" if the official closing value of the KOSPI Composite Index on the listed date (Korea Standard Time) is higher than 5,328.41. Otherwise, this market will resolve to "No".
+
+If the listed date is not a trading day on the Korea Exchange (for example, the Korea Exchange is closed on the last business day of each year), the official closing value from the most recent trading day before the listed date will be used.
+
+Only the closing value on the relevant trading day will be considered. Closing values on any other day and intraday values will not count. A closing value exactly equal to 5,328.41 will not qualify. All figures will be rounded to the nearest hundredth using standard rounding.
+
+If the relevant trading day is shortened (for example, due to a market holiday schedule), the official closing value published for that shortened session will be used. If the official closing value for the relevant trading day is not published (for example, due to a trading halt or system issue), this market will wait up to 7 calendar days for that value to be published. If no official closing value has been published after 7 calendar days, the most recent official closing value published before that trading day will be used.
+
+If a published closing value is erroneous (for example, a misprint, a data-feed error, or a value inconsistent with the official close reported by the Korea Exchange), it will not be used. If the resolution source corrects or revises a closing value within 7 calendar days of its original publication, the corrected value will be used. Corrections or revisions published after that will not be considered. If an erroneous value is not corrected within 7 calendar days, it will be treated as not published, and the previous paragraph will apply.
+
+The resolution source for this market is Yahoo Finance, specifically the KOSPI Composite Index (^KS11) "Close" values available at https://finance.yahoo.com/quote/%5EKS11/history. If Yahoo Finance is unavailable or clearly in error, the KOSPI "Close" values published by the Wall Street Journal under "Historical Prices" at https://www.wsj.com/market-data/quotes/index/KR/XKRX/SEU/historical-prices may be used.

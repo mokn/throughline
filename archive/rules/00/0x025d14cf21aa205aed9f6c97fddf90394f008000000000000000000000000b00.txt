@@ -1,0 +1,13 @@
+This market will resolve according to the company that developed the AI model with the highest displayed accuracy on the Vals Science Index when it is checked on January 31, 2027, 12:00 PM ET.
+
+Results from the "Accuracy" column of the "Vals Science Index" leaderboard table at https://www.vals.ai/benchmarks/science_index, with "View" set to "All Models" and "Task" set to "Overall", will be used to resolve this market.
+
+AI companies will be ordered by the highest displayed accuracy among their models at the market's check time. If two or more companies' best models are tied on the displayed value, the company whose model is listed higher in the table will be ranked ahead; if a tie still remains, alphabetical order of company names as listed in this market group will be used as a final tiebreaker. This market will resolve based on the company that occupies first place under this ranking, regardless of the index version shown or any change to the index's methodology, weighting or component benchmarks.
+
+Models will be attributed to the company listed for them on the Vals AI website. Company names displayed by Vals AI that differ slightly from those in this market group will count for the matching listed company (e.g., "Moonshot AI" counts for Moonshot; "zAI" counts for Z.ai; "NVIDIA" counts for Nvidia).
+
+If the company that occupies first place is not listed in this market group, this market will resolve to "Other".
+
+In the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.
+
+The resolution source for this market is the Vals Science Index (https://www.vals.ai/benchmarks/science_index). If this resolution source is unavailable at check time, this market will remain open until it comes back online and will resolve based on the first check after it becomes available. If it becomes permanently unavailable, this market will resolve to "Other".
