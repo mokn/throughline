@@ -5,9 +5,57 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-16T17:14:24Z</updated>
+  <updated>2026-12-17T13:04:31Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>U.S. enacts AI safety bill before December 31, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e/2</id>
+    <updated>2026-12-17T13:04:31Z</updated>
+    <published>2026-12-17T13:04:31Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/uptspt-enacts-ai-safety-bill-before-december-31-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/7e/0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-17T13:04:31Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/uptspt-enacts-ai-safety-bill-before-december-31-2027
+conditionId: 0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e
+revision: 2
+seen: 2026-12-17T13:04:31Z
+sha256 before: 0ddcbc24b13eb823033a4ad1a76cc6bf3fff1bc682a61441944eacac74da439c
+sha256 after:  135e3d6c631163485cadd38d56f0ea0d40f1bc88281abc5c350d1ce0216cf454
+
+--- 0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e (before)
++++ 0x4c22f1d4958949fe5b4e94a512ea4cf218ae534f5d512a12561e3bad2a4a017e (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States  by December 31, 2026, 11:59 PM ET. 
++This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States by the specified date, 11:59 PM ET. 
+ 
+ - Prohibition on Creation or Release: Forbids the creation or release of specific AI systems or models.
+</content>
+  </entry>
+  <entry>
+    <title>U.S. enacts AI safety bill before June 30, 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x3f5345acbd6c1bf2eca2e5f99bb093599c290f796f67169adce98e8c41f2f5b7/2</id>
+    <updated>2026-12-17T13:04:31Z</updated>
+    <published>2026-12-17T13:04:31Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/uptspt-enacts-ai-safety-bill-before-june-30-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/b7/0x3f5345acbd6c1bf2eca2e5f99bb093599c290f796f67169adce98e8c41f2f5b7.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-17T13:04:31Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/uptspt-enacts-ai-safety-bill-before-june-30-2027
+conditionId: 0x3f5345acbd6c1bf2eca2e5f99bb093599c290f796f67169adce98e8c41f2f5b7
+revision: 2
+seen: 2026-12-17T13:04:31Z
+sha256 before: 0ddcbc24b13eb823033a4ad1a76cc6bf3fff1bc682a61441944eacac74da439c
+sha256 after:  135e3d6c631163485cadd38d56f0ea0d40f1bc88281abc5c350d1ce0216cf454
+
+--- 0x3f5345acbd6c1bf2eca2e5f99bb093599c290f796f67169adce98e8c41f2f5b7 (before)
++++ 0x3f5345acbd6c1bf2eca2e5f99bb093599c290f796f67169adce98e8c41f2f5b7 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States  by December 31, 2026, 11:59 PM ET. 
++This market will resolve to "Yes" if a bill that includes at least one of the following provisions is signed into federal law in the United States by the specified date, 11:59 PM ET. 
+ 
+ - Prohibition on Creation or Release: Forbids the creation or release of specific AI systems or models.
+</content>
+  </entry>
   <entry>
     <title>Will over 58 Senators vote for the Clarity Act?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xfc8fec03848728e014c222dc778e0b64a8034c6879c90158ce1f370de84a8f34/2</id>
@@ -7092,62 +7140,6 @@ sha256 after:  7c8bbcd2f74b5bf3c8b8876ba0ebba4a8cf998ba37a238f2a6f9777587ca219a
 +Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
 +
 +Pyth's prices for Apple (AAPL), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Apple (AAPL) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Meta (META) close above $740 end of December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/meta-above-740-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/2a/0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/meta-above-740-on-december-31-2026
-conditionId: 0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: 79273b232009a0a995ab62d36f94651bc9858e3c261ed3596eebb15bfd383dc8
-sha256 after:  e5c2664c9cf92f0bf5f2d214f0ffbbc7a2a3858ba26323616e1738a60be6233b
-
---- 0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a (before)
-+++ 0xed72ac158ff7474133cfa0e6d1a640a0d90a29d03df562fd96127f9e122d832a (after)
-@@ -3,5 +3,7 @@
- If the two specified prices are exactly equal, this market will resolve to "No".
- 
--Closing prices will be used exactly as published by Pyth, without rounding.
-+Closing prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Meta Platforms, Inc. (META), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Meta Platforms, Inc. (META) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
- 
- If Meta Platforms, Inc. (META) does not trade at all during the regular session of the final trading day of the month, the market will resolve 50-50.
-</content>
-  </entry>
-  <entry>
-    <title>Will Palantir Technologies Inc. (PLTR) hit (HIGH) $198 in December?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053/2</id>
-    <updated>2026-12-03T07:20:14Z</updated>
-    <published>2026-12-03T07:20:14Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-pltr-reach-198-in-december-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/53/0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-03T07:20:14Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-pltr-reach-198-in-december-2026
-conditionId: 0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053
-revision: 2
-seen: 2026-12-03T07:20:14Z
-sha256 before: d127c8dda6c90db9ec3193c20aa3cdf91a57fe41e4e59dfda56bf1257a38a401
-sha256 after:  3995fb649fdf7ca412f135628c8fd21813ce126f224e936ccd8f127590bc0e75
-
---- 0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053 (before)
-+++ 0xec782059ce90dd05bd8e1cb0968f9cd9b270fc4245dc0e424bad101b92c12053 (after)
-@@ -3,5 +3,7 @@
- Only prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.
- 
--Prices will be used exactly as published by Pyth, without rounding.
-+Prices will be used at the full precision published by Pyth, without rounding. Only the prices Pyth publishes once per second (its fixed_rate@1000ms feed), which are the prices shown in the 1-minute candles on the Pyth chart, will be considered. Prices published on any Pyth feed with a cadence under 1000ms, including its real-time, 50-millisecond and 200-millisecond feeds, will not be considered. If the Pyth chart displays a price rounded to fewer decimal places than Pyth publishes, the full published value will be used.
-+
-+Pyth's prices for Palantir Technologies Inc. (PLTR), including the prices in its 1-minute candles, are Pyth's aggregate price: the median of the prices submitted by Pyth's data publishers at each moment. They are indicative prices only. They may or may not match the price of any actual trade, and no trade needs to occur at any level shown in a Pyth candle for that price to count. Only Pyth's aggregate price counts; Pyth's best bid, best ask, EMA price and confidence values do not. Pyth's prices for Palantir Technologies Inc. (PLTR) may differ from prices shown by the primary listing exchange or other trading venues, brokers, news sites or other data providers, including the primary exchange's official opening, closing, high and low prices. Except where these rules provide a fallback for a Pyth outage, none of those prices count, even if they differ from Pyth's.
  
  In the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.
 </content>
