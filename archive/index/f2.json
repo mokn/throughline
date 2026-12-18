@@ -921,6 +921,7 @@
   "created_at": "2026-09-14T22:12:46.946615Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-18T12:45:04Z",
   "question": "Will the ECB announce a 50+ bps increase at the December 2026 meeting?",
   "revisions": 1,
   "sha256": "f28b5ae481d8300b4fd040b773b8db725e90c91c52666a623a2099f49d712958",
@@ -1380,6 +1381,15 @@
   "revisions": 1,
   "sha256": "fd3cb1ee32a60ff2840f9dd04ec78f8f84eb0e5475414ed9fad2c96037dad3d9",
   "slug": "lal-ray-bil-2026-10-10-first-half-first-to-score-away"
+ },
+ "0xc13d8b358c36c4229b154bd4699bfa8281ef966d9216794c606629fc7ae6d2f2": {
+  "created_at": "2026-11-17T17:30:32.231932Z",
+  "first_seen": "2026-12-18T12:45:04Z",
+  "last_changed": "2026-12-18T12:45:04Z",
+  "question": "Will Chuck Espy be the Democratic nominee for Mississippi Governor?",
+  "revisions": 1,
+  "sha256": "a59e6a7fde28afb6f8d5758dcdd5a391ea200d638cf386d1c0b0b1411979de48",
+  "slug": "will-chuck-espy-be-the-democratic-nominee-for-mississippi-governor"
  },
  "0xc20de3e3413ae15d797be59da736509dc134be3b4cb38a460d1f56c05b6709f2": {
   "created_at": "2026-11-18T21:07:25.463411Z",

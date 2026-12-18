@@ -943,6 +943,15 @@
   "sha256": "e5542726942937d32cb4b304b41495f3b9e84f74102fd1d300cbfcabfc2eea3d",
   "slug": "will-amare-thomas-be-the-2026-big-12-receiving-tds-leader"
  },
+ "0x9510090c01cf1b52c36657cca16068cb0eca3f040295c99cb5e112309631cfa8": {
+  "created_at": "2026-11-03T22:35:26.577686Z",
+  "first_seen": "2026-12-18T12:45:04Z",
+  "last_changed": "2026-12-18T12:45:04Z",
+  "question": "Will Abdul El-Sayed win the Nevada Democratic primary?",
+  "revisions": 1,
+  "sha256": "464024317ffa50dec85d166b8e70de558a7071a75c42342d349bc2ac292e4ea2",
+  "slug": "will-abdul-el-sayed-win-the-nevada-democratic-presidential-primary-2028"
+ },
  "0x9758f5b16bcc76875392d7c7447d50c61ab72b8a0c34bf650d6b2922c97f43a8": {
   "created_at": "2026-08-17T21:13:41.770741Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1210,6 +1219,7 @@
   "created_at": "2026-10-15T13:23:13.420063Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-18T12:45:04Z",
   "question": "Will Micron Q1 NAND revenue be above $18.0B?",
   "revisions": 1,
   "sha256": "f660cc24adc1427e1781fe56f874c92020924db42f59ee55c2dcba80617478c7",
@@ -1502,6 +1512,7 @@
   "created_at": "2026-10-15T11:00:25.051275Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-18T12:45:04Z",
   "question": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
   "revisions": 1,
   "sha256": "b571c188aa5495064c82d611a7655ca26b6e162d19654db73fbd1b7f15c0614c",

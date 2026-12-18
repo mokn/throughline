@@ -500,6 +500,7 @@
   "created_at": "2026-08-26T21:46:11.432491Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-18T12:45:04Z",
   "question": "Will Hurac\u00e1n be relegated from the 2026 Liga Profesional (Argentina)?",
   "revisions": 1,
   "sha256": "a2cf5a67666d98154eea25f38b4918363037c31ed1ee1d77612bc9b7284f8447",
@@ -735,6 +736,15 @@
   "revisions": 1,
   "sha256": "af580f6e24e481b7fb249344673d3f0f75da3decf65be8face22d5b5772e133c",
   "slug": "will-universitatea-craiova-be-relegated-from-romania-superliga-2026-27"
+ },
+ "0x7843b23a0cd0402273dbb69d0aa4075a8da5415e4a327b0ad55d0d2726fdb03a": {
+  "created_at": "2026-11-27T19:57:39.643719Z",
+  "first_seen": "2026-12-18T12:45:04Z",
+  "last_changed": "2026-12-18T12:45:04Z",
+  "question": "Will Megan Thomas win the 2027 Wisconsin Supreme Court election?",
+  "revisions": 1,
+  "sha256": "8900b184206c227281542debd27acd72588409d35401d7435ec6464206d502b6",
+  "slug": "will-megan-thomas-win-the-2027-wisconsin-supreme-court-election"
  },
  "0x788d4484584bb5c7112d3e2f492ddbb401f8c4d01681b348a8af06db5de91e3a": {
   "created_at": "2026-11-24T02:15:50.742712Z",

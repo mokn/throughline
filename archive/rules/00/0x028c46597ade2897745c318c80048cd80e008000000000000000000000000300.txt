@@ -1,0 +1,9 @@
+This market will resolve according to the share of OpenRouter tokens processed by open-weight models in the final full OpenRouter week of 2027, the week of December 20 to December 26, 2027.
+
+The share is the open-weight percentage displayed for that week in the Open / Closed chart, set to Percentage, on [OpenRouter's LLM Rankings page](https://openrouter.ai/rankings#open-closed). OpenRouter's weeks run from 12:00 AM Coordinated Universal Time (UTC) on Monday to 11:59 PM UTC on Sunday, and a week's figures continue to update until the following week's figures are first displayed.
+
+This market will resolve according to the percentage displayed for the week of December 20 to December 26, 2027 once the figures for the week of December 27, 2027 are first displayed. If the figures for the week of December 27, 2027 have not been displayed by 11:59 PM ET on December 31, 2027, this market will resolve according to the percentage displayed for the week of December 20 to December 26, 2027 at that time. If no figure is displayed for that week at that time, this market will resolve to "<60%".
+
+This market will resolve based on the percentage as displayed on the chart, including any rounding applied by OpenRouter. If OpenRouter renames or redesigns the Open / Closed chart, the equivalent weekly open-weight share of tokens shown on OpenRouter's rankings page will be used. If the displayed percentage falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.
+
+The resolution source for this market is https://openrouter.ai/rankings.
