@@ -2,10 +2,10 @@
  "0x00d67a60d65f09f04edfe55438c44e6cf002113d97b8a373cd70da9a3070a0d2": {
   "created_at": "2026-10-02T18:37:49.742193Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Erdo\u011fan out by December 31, 2027?",
-  "revisions": 1,
-  "sha256": "2c05bb10785a06f0864fefc7cf3b5e6ab7330433b173e3c3a69c283d93256fd1",
+  "revisions": 2,
+  "sha256": "a868a2ed23f9c8d4e7f52ed76c315e752409be24bf1d11487917702e4a8055a5",
   "slug": "erdogan-out-by-december-31-2027"
  },
  "0x0238b267df73981e956d19399642ae062883b408359d28f2ca40d73fdcedc5d2": {
@@ -218,10 +218,10 @@
  "0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2": {
   "created_at": "2026-11-24T22:21:30.847737Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Z.ai GLM (5.5+) released by February 28, 2027?",
-  "revisions": 1,
-  "sha256": "744d5621311147ef26926dc1aee8340e4ce325b5d57103333ceee4dd0334a6c4",
+  "revisions": 2,
+  "sha256": "0dda47154ec694c0690d692dc975541f03dca1bea70a2cf3de359ec9f147fef3",
   "slug": "next-zptai-glm-5pt5-released-by-february-28-2027"
  },
  "0x24825f790bc1494296efd57fd90b8667a175d0ff84a48d7be02c7a8b393a3fd2": {
@@ -635,10 +635,10 @@
  "0x50a8fe54ff3c3f46be279d6ec3d64cac4fe746838b029e7714203cd6a4cd0dd2": {
   "created_at": "2026-11-14T02:43:16.417133Z",
   "first_seen": "2026-11-14T13:31:33Z",
-  "last_changed": "2026-11-14T13:31:33Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Mythos Model (5.3+) released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "64826c4a7e4c3c6da03c640c61e32575c6805b47030ca79d85b59f1de12201cb",
+  "revisions": 2,
+  "sha256": "f42b85ef7ec0b7e923a3e263ba1b334b7e6abe0651bf7ff3be6367d07dcedc46",
   "slug": "next-mythos-model-5pt3-released-by-december-31-2026"
  },
  "0x51a0e15865aa6abdafcb43d38188ef42df8e914a2a5523e909b10cb56b0429d2": {
@@ -1204,10 +1204,10 @@
  "0xa4cb12edee5a8cf86bddf9402848e8640aaf30b423fee0c74ba5419f43ec24d2": {
   "created_at": "2026-10-07T23:30:23.237687Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Mistral Medium (3.6+) released by January 31, 2027?",
-  "revisions": 1,
-  "sha256": "8fe1624ab049a4a3d91bb8c247662f065fa310b65b0e84e67955d450a70ae007",
+  "revisions": 2,
+  "sha256": "85de36adc90d5aae47f66aaf64fd986983462b79af765394d11d8c4efb897e00",
   "slug": "next-mistral-medium-3pt6-released-by-january-31-2027"
  },
  "0xa5325a2ab3197b2885b2507022e79ba95a689ab31bef274a6f2e2f0600fc7ad2": {
@@ -1346,10 +1346,10 @@
  "0xb57a1b17f61d4f63a74ab7a70fab1c94c7d4e577bc53c8581a5723b0b47addd2": {
   "created_at": "2026-11-14T02:42:01.543806Z",
   "first_seen": "2026-11-14T13:31:33Z",
-  "last_changed": "2026-11-14T13:31:33Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Hydrogen (4.1+) released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c8cf5c7f24658987b8f477beb51e2f52eec781ec9e7b20f7bb3573e26b239492",
+  "revisions": 2,
+  "sha256": "507a16c21e392fb0d89ed7b6df3eb686deee897d9a7cd58186dddb3ecf8a65ee",
   "slug": "next-gemini-hydrogen-4pt1-released-by-december-31-2026"
  },
  "0xb6757c4aea80d4d4c881e35d777899a05318520c6e065a50faeee29816dee9d2": {
@@ -1797,6 +1797,7 @@
   "created_at": "2026-05-19T04:16:46.471418Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Anthropic's valuation hit (HIGH) $2.0T by December 31?",
   "revisions": 1,
   "sha256": "40cc4b1c1591e8310a1db6419b4d06d79a98216f31c40ed270f34c21b899a05f",

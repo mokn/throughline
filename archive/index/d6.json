@@ -636,10 +636,10 @@
  "0x565f2cf79abdfd2a67c95baf7ef123dca373d3243ed634e121a4093dbabd28d6": {
   "created_at": "2026-11-11T01:15:10.074173Z",
   "first_seen": "2026-11-11T14:22:59Z",
-  "last_changed": "2026-11-11T14:22:59Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Gemini Krypton released by March 31, 2027?",
-  "revisions": 1,
-  "sha256": "d588788be0d378dbe21252cee01a2de8b31895425a5d48d8d7e8f64c9bff4d8d",
+  "revisions": 2,
+  "sha256": "fe146a3a0bbc3369b43486791d7ad16e7fd604dc158c8cbf44f87d7637240fd8",
   "slug": "gemini-krypton-released-by-march-31-2027-20261110"
  },
  "0x56bf7e20edcf8ba524ee09348b86026a3ab8dfba9046c3bab492fb64b0272ed6": {
@@ -1284,6 +1284,7 @@
   "created_at": "2026-11-25T05:01:51.530506Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will SpaceX (SPCX) hit (HIGH) $155 in December?",
   "revisions": 2,
   "sha256": "05568c82088ffefce8dcc64b67f87af1b6cd2917f5bb124c09f0eac06223f699",

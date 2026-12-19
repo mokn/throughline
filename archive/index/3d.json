@@ -694,10 +694,10 @@
  "0x68270a02c6e45e29f2417f7b30bba029d04eac33f316d5f74de337cb924de73d": {
   "created_at": "2026-08-28T19:07:47.727385Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will OpenAI IPO by June 30, 2027?",
-  "revisions": 1,
-  "sha256": "7ee7af7435b52770e3046a48414371cfe04b5daca2ee1cdcb6d2fce5fb904039",
+  "revisions": 2,
+  "sha256": "127a95d6d2e514ad9d02d5064da94c46ffcbd802e68063c813aa461d97104b8c",
   "slug": "will-openai-ipo-by-june-30-2027"
  },
  "0x6910e657d93f94c2c305aa8a9e5b36322a317ff978925c6a532d338a0489af3d": {
@@ -1186,6 +1186,7 @@
   "created_at": "2026-11-25T05:19:59.645428Z",
   "first_seen": "2026-11-25T17:14:03Z",
   "last_changed": "2026-11-25T17:14:03Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Military action against Crimean Bridge by December 31?",
   "revisions": 1,
   "sha256": "bca90efd064e1957bc97ae5b579b38aaa5bf53556decd4ee4a974f9469a04531",

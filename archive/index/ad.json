@@ -116,6 +116,7 @@
   "created_at": "2026-04-01T17:55:23.488785Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Tom Holland as Spider-Man?",
   "revisions": 1,
   "sha256": "e86b707da123e51ca67e2a6de161720d5b4a0c77c21de1b560d2b14fd84200a2",
@@ -764,10 +765,10 @@
  "0x5d938c956fccaba75d3bc4e2a0d9d5c6b99e82cd8e51459eab95afc0322ffcad": {
   "created_at": "2026-11-24T22:21:30.095652Z",
   "first_seen": "2026-11-25T17:14:03Z",
-  "last_changed": "2026-11-25T17:14:03Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Z.ai GLM (5.5+) released by January 31, 2027?",
-  "revisions": 1,
-  "sha256": "744d5621311147ef26926dc1aee8340e4ce325b5d57103333ceee4dd0334a6c4",
+  "revisions": 2,
+  "sha256": "0dda47154ec694c0690d692dc975541f03dca1bea70a2cf3de359ec9f147fef3",
   "slug": "next-zptai-glm-5pt5-released-by-january-31-2027"
  },
  "0x5ef7925e11203ebd524e69e6f7752a1ef26ed73d0237e38c2d7b66cb59ee02ad": {

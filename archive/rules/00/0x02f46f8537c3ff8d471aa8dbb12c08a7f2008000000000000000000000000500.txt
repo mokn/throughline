@@ -1,0 +1,11 @@
+This is a market about inflation in the United Kingdom over the 12-month period ending December 2026 as reported by the UK Office for National Statistics.
+
+This market will resolve to the percentage change in the UK Consumer Prices Index (CPI) over the 12-month period ending in December 2026 according to the monthly Office for National Statistics (ONS) report.
+
+The resolution source for this market will be the ONS “Consumer Prices Index, UK” report released for December 2026 (https://www.ons.gov.uk/economy/inflationandpriceindices#publications), currently scheduled to be released on January 20, 2027. Resolution of this market will take place upon release of the aforementioned data.
+
+Note: this market will resolve only based on the Consumer Prices Index (CPI) figure. The “Consumer Prices Index including owner occupiers’ housing costs” (CPIH) will not qualify. 
+
+Note: the resolution source for this market will be the official monthly ONS CPI UK news release, which reports inflation over 12-month periods to only one decimal point (e.g., 2.9%). Thus, this is the level of precision that will be used when resolving the market.
+
+If the ONS does not release the relevant figures on the scheduled date, this market may remain open up until the scheduled release time of the next CPI report (https://www.ons.gov.uk/releasecalendar). If the information is not released by that time, this market will resolve according to the figures of the most recent previous month with available data.

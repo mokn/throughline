@@ -1,0 +1,9 @@
+This market will resolve according to the UK seasonally adjusted unemployment rate (aged 16+) for September 2026 to November 2026 reported by the Office for National Statistics (ONS) in the ‘Employment in the UK’ release for the specified period.
+
+The resolution source for this market is the 'Employment in the UK' release, published by the ONS every month at https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/employmentintheuk/previousreleases
+
+The next data release is currently scheduled to be released on January 19, 2027. This market will resolve as soon as the relevant data is issued. Any revisions to the data after the first release will not count toward this market's resolution.
+
+If no relevant data for the specified period is released by the date the next period’s data is scheduled to be released, this market will resolve based on data from the last available ‘Employment in the UK’ release.
+
+Note: the resolution source for this market reports unemployment to one decimal point. Thus, this is the level of precision that will be used when resolving the market.

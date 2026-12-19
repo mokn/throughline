@@ -197,6 +197,7 @@
   "created_at": "2026-11-19T22:49:55.770439Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will the next Gemini model family be named Gemini Xenon?",
   "revisions": 1,
   "sha256": "7e9720a1be7646dea8b3d40790f882663e23d892603b07cdaa2767d8a5be5050",
@@ -1593,10 +1594,10 @@
  "0xc6e54956b79ddf6f8640df06eea9ffb1f5e558907b2a9031aa00cefeb5f3ab22": {
   "created_at": "2026-01-04T19:45:34.06585Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "US strike on Colombia by December 31?",
-  "revisions": 1,
-  "sha256": "1d1c086f999affcbdce1239aa64a1298d402224d35a8406a48895b11429b3bd8",
+  "revisions": 2,
+  "sha256": "ac2d88c117349d9422ce4a3ee7fd56ecb3f6fd1e0c56d50ef068a34e697c7143",
   "slug": "us-strike-on-colombia-by-december-31"
  },
  "0xc9c45970a2b948e7071f4e92791b76dd4e95b8bfc86f6805780f60cdcfcb7e22": {

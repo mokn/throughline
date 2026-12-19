@@ -1,0 +1,11 @@
+This is a market about the monthly variation of consumer prices in Canada, before seasonal adjustment, as reported by Statistics Canada.
+
+This market will resolve according to the month-over-month percentage change in the Consumer Price Index (CPI) for December 2026, not seasonally adjusted, as reported in the monthly Statistics Canada report. This is the headline monthly figure Statistics Canada reports as the CPI change “month over month” (e.g., for November 2026, “The CPI fell 0.6% month over month in November”). The seasonally adjusted monthly figure, which Statistics Canada reports separately, will not be used.
+
+A reported change of -0.8% or lower will resolve the “≤-0.8%” market, and a reported change of -0.4% or higher will resolve the “≥-0.4%” market.
+
+The resolution source for this market will be the Statistics Canada Consumer Price Index monthly report released for December 2026 (https://www.statcan.gc.ca/en/subjects-start/prices_and_price_indexes/consumer_price_indexes), currently scheduled to be released on January 18, 2027. Resolution of this market will take place upon release of the aforementioned data. If no data for the specified month is released by the date the next month's data is scheduled to be released, this market will resolve based on data from the last available month.
+
+This figure is reported in the Statistics Canada CPI release for the relevant month, both in the release headline and in the release’s table of the not seasonally adjusted CPI (“All-items” row, % change from the previous month).
+
+Note: the resolution source for this market will be the official monthly Statistics Canada CPI news release which reports the monthly change to only one decimal point (e.g. 0.2%). Thus, this is the level of precision that will be used when resolving the market. For the full release schedule, see: https://www150.statcan.gc.ca/n1/dai-quo/cal1-eng.htm?sk=3665

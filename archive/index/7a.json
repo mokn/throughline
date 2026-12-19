@@ -12,10 +12,10 @@
  "0x0049b3aa3da4286417af030c4ed4fbf6265d0cdad731a999f87cfa5e4bc7987a": {
   "created_at": "2026-09-29T15:07:53.672733Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Claude Sonnet (5.6+) released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "2a8b9f1bfc78941e517e18339e50073c3418dd14e8ffe29772870b28cd824356",
+  "revisions": 2,
+  "sha256": "3c3bad88507ce9c90fe5b56b00e6f9e052843370853c6bad294dda5b557658de",
   "slug": "next-claude-sonnet-5pt6-released-by-december-31-2026"
  },
  "0x0157dff28b3a6e8fb16485da5a0515fa25209cbdd08e98a1bd6ad3888adf107a": {
@@ -814,10 +814,10 @@
  "0x6eb990d7210ce454ec236e143cf3c9d25ab0cad20dbbf2760bc04a756e16bb7a": {
   "created_at": "2026-07-10T14:12:11.573355Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will the Ornn H200 Index be at least $7.50 on December 31, 2026?",
-  "revisions": 1,
-  "sha256": "d9e5cba872f82c175f068910ac54fc6b239d245ccb395ae885a8fcc09c794136",
+  "revisions": 2,
+  "sha256": "4e38579d50c231f3a655d374d7d98df9169f2322266a7fc5fcc00832720e0c5b",
   "slug": "will-the-ornn-h200-index-be-at-least-7pt50-on-december-31-2026-20260709164949071"
  },
  "0x6f94ee518ab075e14f13601f12e31c3cc84b28bc17f8e9fac83e622977b0d07a": {
@@ -852,6 +852,7 @@
   "created_at": "2026-09-09T15:41:38.718208Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will South Sudan win AFCON 2027 qualifying Group B?",
   "revisions": 1,
   "sha256": "fcae0d2f25ccada46a683ceb31a27ea56d8484f17b852b84986612093861c22d",

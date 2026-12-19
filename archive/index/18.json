@@ -691,6 +691,7 @@
   "created_at": "2026-02-06T22:57:19.950671Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will New England Revolution win the 2026 MLS Cup?",
   "revisions": 1,
   "sha256": "d6f522c00936c03b8c2049913f0da00091a5d704ee163919a2dedc8c2e2a932c",
@@ -910,10 +911,10 @@
  "0x86febec45e4089829983b1cd847e9de41ddfff1a792081e8b370b21f3efcb118": {
   "created_at": "2026-10-28T01:37:06.848171Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Flash Model (3.9+) released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "db6eb85427bc8b22415c15c9ebc0cf489c8e0e3b84fc9abd393006be94cf6825",
+  "revisions": 2,
+  "sha256": "14e00e47814c25fce719e768ebe6b99c140aa75b5fe3ace7248de204d7f3faab",
   "slug": "next-gemini-flash-model-3pt9-released-by-december-31-2026"
  },
  "0x8763703324fca6455d4d9fa930ef2f9031be8983c59d0efecfdc39ef9e6b5518": {

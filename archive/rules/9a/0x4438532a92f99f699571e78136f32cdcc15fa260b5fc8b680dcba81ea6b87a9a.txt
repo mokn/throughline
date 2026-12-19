@@ -1,4 +1,4 @@
-This market will resolve to “Yes” if OpenAI's ChatGPT experiences any incident classified as 'Full Outage' as of the time it is marked as “Resolved” between market creation and the listed date (ET). Otherwise, this market will resolve to “No”.
+This market will resolve to “Yes” if OpenAI's ChatGPT experiences any incident classified as 'Full Outage' as of the time it is marked as “Resolved” between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
 
 Only incidents listing ChatGPT under 'Affected components' will be considered. Incidents labeled as affecting 'APIs,' 'Codex,' 'FedRamp,' or 'Ads Platform,' but not ChatGPT, will have no bearing on the resolution of this market.
 

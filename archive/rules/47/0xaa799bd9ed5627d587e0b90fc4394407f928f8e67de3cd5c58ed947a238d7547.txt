@@ -1,4 +1,4 @@
-This market will resolve to "Yes" if Anthropic's next Claude Sonnet model (5.6+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
+This market will resolve to "Yes" if Anthropic's next Claude Sonnet model (5.6+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
 
 A qualifying model must have a name or model identifier that includes "Sonnet" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 5.6 or higher named in the same manner as Claude Sonnet 5 or Claude Sonnet 5.5 would qualify, including a new whole-number generation such as Claude Sonnet 6, while models whose name does not include "Sonnet" or which retain a version designation below 5.6, such as Claude Sonnet 5.5, including any rollout, promotion, or snapshot of it, will not qualify.
 

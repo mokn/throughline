@@ -873,6 +873,15 @@
   "sha256": "16f112905ef15fff094087a14ef9e48573dd4360899ec55079d23b5f60b5f689",
   "slug": "will-xi-jinping-purge-zhao-leji-in-2026"
  },
+ "0x7584366158fed49527f591b3c7bf165da6ad8e7664306f143bf2fcc837b33162": {
+  "created_at": "2026-11-17T17:09:33.024298Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Jen McEwen be the Democratic nominee for the Minnesota Senate special election?",
+  "revisions": 1,
+  "sha256": "3443d51c1b2433d46b5c3a00c11b51e49fc4b0cc9d1b9f27d7eaf57a0f8585e4",
+  "slug": "will-jen-mcewen-be-the-democratic-nominee-for-the-minnesota-senate-special-election"
+ },
  "0x75bfee422fc358468af65d1ee1d15b1d2941511f1b2add7b8022db8fe4ecba62": {
   "created_at": "2026-08-24T16:32:18.705978Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -924,10 +933,10 @@
  "0x80bdbe1b7d1f99f9e95c587e3a9ed4f20c54dfb1dc45b02977bf9bec040d8262": {
   "created_at": "2025-11-11T22:36:10.629708Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Modi out by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "6c95ed19156adcdcc33ceaaca89bd44b4e42ab10d49490906641f27d3f905206",
+  "revisions": 2,
+  "sha256": "ecf13b3389266ae7580a0777d7ab4e3e64a4f95c496194ddceeb0ef50536f5be",
   "slug": "modi-out-before-2027"
  },
  "0x80e9c2ee17fe15954bacb5673976ae35a58a65dfcecf33b0f2ed0d86f5657362": {

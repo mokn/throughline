@@ -154,6 +154,7 @@
   "created_at": "2026-09-09T15:42:14.483516Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Namibia win AFCON 2027 qualifying Group G?",
   "revisions": 1,
   "sha256": "3ad080076fabe37ce2c0284d8b03a5fcc13db873ae1cf90d06f6ce3ff93b21ab",
@@ -408,6 +409,7 @@
   "created_at": "2026-09-09T15:42:28.293142Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Liberia win AFCON 2027 qualifying Group K?",
   "revisions": 1,
   "sha256": "25269987ad42c5b43fc7494496bfc2ffede93fb401e1346821e1e488c6f8918a",
@@ -1001,10 +1003,10 @@
  "0x6f146e13d853df3843345211fb2f83d32cef5fb4490b48e0cd5afb42eb76053c": {
   "created_at": "2026-11-19T22:57:46.521376Z",
   "first_seen": "2026-11-20T15:27:46Z",
-  "last_changed": "2026-11-20T15:27:46Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Carbon (4.1+) released by January 31, 2027?",
-  "revisions": 1,
-  "sha256": "dd17860d27354ec7bf42c67fa81d60bc3c1a2f083f34856a4ae25c041e5e3356",
+  "revisions": 2,
+  "sha256": "ce87a1f47d1aa259de8a1c44161321779d1d2a07bde33122a2da89db6b37f631",
   "slug": "next-gemini-carbon-4pt1-released-by-january-31-2027"
  },
  "0x6f45052fdf7650b1fc245ee2a16d00477da8c6a1e261a1407496e8d2f147b63c": {
@@ -1694,10 +1696,10 @@
  "0xcbac06e53a332298ba921cac34bf293bc9bdfd0aeccb37e6f7f1d100956fbe3c": {
   "created_at": "2026-07-06T21:32:16.920505Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Putin out as President of Russia by June 30, 2027?",
-  "revisions": 1,
-  "sha256": "64860566eec5a3aee202d38bf40515c5b787f8e21372101aa02be3deea4a38eb",
+  "revisions": 2,
+  "sha256": "d00d2fe7ceac86b99c9ac378836bf0dff5dd7621d4594f3a6b4f4d7f9f6903d0",
   "slug": "putin-out-as-president-of-russia-by-june-30-2027"
  },
  "0xcbdb86fb597d3a4ece7ddfdb230f45e4dee000deaebf07b91ef789fc104bb83c": {

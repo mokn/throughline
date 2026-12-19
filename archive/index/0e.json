@@ -1168,10 +1168,10 @@
  "0x972b274bc9e10720fc8dea99210193d58706f5ebe8856ed12fd5c5374731770e": {
   "created_at": "2026-11-11T23:48:45.285941Z",
   "first_seen": "2026-11-12T15:15:16Z",
-  "last_changed": "2026-11-12T15:15:16Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Qwen Max (4.1+) released by March 31, 2027?",
-  "revisions": 1,
-  "sha256": "6155ac341a368e12694d6efb4e9c63b854cd17e9953ef2ed78bfb8be83bef351",
+  "revisions": 2,
+  "sha256": "e63563165b1c02c6b63ceb3439ce3c24106e29d5ef56a80fef3099c5099ef515",
   "slug": "next-qwen-max-4pt1-released-by-march-31-2027"
  },
  "0x983cb79639952d089f8a15c11085609fd2c26b1f845075c2ffce50c18882fd0e": {
@@ -1255,6 +1255,7 @@
   "created_at": "2026-11-27T21:17:47.201943Z",
   "first_seen": "2026-11-28T15:31:03Z",
   "last_changed": "2026-11-28T15:31:03Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will there be at least 9000 measles cases in the U.S. in 2026?",
   "revisions": 1,
   "sha256": "aff22e838d8c514d1ed5bb653d1182c926a0bb95468faf559bcf2e26e6281b21",

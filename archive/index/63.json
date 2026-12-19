@@ -272,6 +272,7 @@
   "created_at": "2026-09-09T15:42:32.951406Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Madagascar win AFCON 2027 qualifying Group L?",
   "revisions": 1,
   "sha256": "2023353bc6fc71a4cf429073b8bb70002ccb45447576ac2a78fc4850bdfc3df5",
@@ -1142,10 +1143,10 @@
  "0x82e65eb5f745e71e107bddb6dbe8426cd768c57f31217fcb3cad2a16d926a763": {
   "created_at": "2026-09-03T22:23:34.712747Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will USD be between 2.0M and 2.5M Iranian rials on December 31?",
-  "revisions": 1,
-  "sha256": "52396a2707a4a2c42558fbded6b1cddee4a1d2d7bb1547cfbf4f6543f7c94a5b",
+  "revisions": 2,
+  "sha256": "14e7d152631f223545fc3019d52d4a2a8d093ccc746c716ed01748f148496445",
   "slug": "will-usd-be-between-2pt0m-and-2pt5m-iranian-rials-on-december-31"
  },
  "0x82f004d8379458293e7d80eb47d21c7ddbcb6635924e74f5f2c05ae9d0ce2e63": {

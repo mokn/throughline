@@ -527,6 +527,7 @@
   "created_at": "2026-11-10T02:27:01.396245Z",
   "first_seen": "2026-11-10T14:52:55Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will the total domestic gross for \"Godzilla Minus Zero\" be between $160M and $180M by December 15?",
   "revisions": 2,
   "sha256": "b1fd34eacc0686331bbdcf78aa08533baf920a03b3357e068998c26d64cbeba3",
@@ -1378,10 +1379,10 @@
  "0xa85d8d39f532b305bf20eb7d48f954e4c98f704e2463cda198ba46e9221f3413": {
   "created_at": "2026-11-03T21:31:57.629604Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will the Ornn A100 Index be at least $1.50 on December 31, 2026?",
-  "revisions": 1,
-  "sha256": "ff793fc8d457e3d88d172fa2a90219ba3314062683b9b65342634956c219f84b",
+  "revisions": 2,
+  "sha256": "781dbdf73697bb5b8a255e16dfa693bdeeec70b8229016a0348c3bbf523502c0",
   "slug": "will-the-ornn-a100-index-be-at-least-1pt50-on-december-31-2026"
  },
  "0xa885bfe10688056a9d0f4e9a1523bfa18f66fda065f0400d714ba54776083713": {

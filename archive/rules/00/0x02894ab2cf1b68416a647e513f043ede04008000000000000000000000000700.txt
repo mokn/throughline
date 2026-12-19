@@ -1,0 +1,21 @@
+This market will resolve according to OpenAI's private market valuation as of January 29, 2027, the last trading day of January 2027, as published by Nasdaq Private Market (NPM). OpenAI's private market valuation is the "Valuation" figure shown on its NPM page, not its price per share.
+
+If the determined value falls exactly on the boundary between two brackets, this market will resolve to the higher bracket.
+
+NPM publishes valuations once a day at 1:00 PM ET, as of the previous trading day, and does not publish on weekends or days its offices are closed. The valuation as of January 29, 2027 will therefore be published on February 1, 2027 or, if NPM's offices are closed that day, on the next day they are open.
+
+If NPM has not published the valuation as of January 29, 2027 by 11:59 PM ET on February 3, 2027 (the third business day after January 29, 2027), this market will resolve using the most recent valuation NPM has published by that time, as of a date on or before January 29, 2027.
+
+If NPM stops publishing valuations for OpenAI before January 29, 2027 for any reason other than an IPO or direct listing, the most recent valuation NPM published for OpenAI before it stopped will be used.
+
+If the company completes an IPO or direct listing on or before January 29, 2027, this market will consider the company's public market capitalization on January 29, 2027.
+
+Public market capitalization will be determined through appropriate calculation using the final official regular-hours closing prices published for the company's listed equities on its primary exchange for January 29, 2027, multiplied by the company's total number of shares outstanding at the relevant time. If necessary, to accurately capture the company's total market capitalization, rather than a stock-class-specific market capitalization, the calculation will include all outstanding share classes and apply any stated conversion ratios to the publicly traded class. Where no conversion right exists, such shares will be counted at their stated outstanding amount without discount, unless official filings explicitly specify differently. The number of outstanding shares will be determined from official company filings or disclosures (e.g., SEC filings).
+
+If the company merges with or acquires another entity and remains the parent company, no change to resolution methodology applies.
+
+If the company is acquired, merges into another entity and is no longer the surviving parent company, or otherwise ceases to exist as an independent entity on or before January 29, 2027, only the most recent NPM valuation or, following an IPO or direct listing, public market capitalization published before the transaction completed will be considered for resolution. No transaction, acquisition, or merger consideration will be considered for resolution.
+
+Revisions to previously published NPM data made after their initial release will not be considered, unless made to correct clearly erroneous data. If NPM publishes clearly erroneous data, this market may remain open until 11:59 PM ET on February 4, 2027 for a correction to be published; if none is published by then, the market will resolve using the data as published.
+
+The resolution source for this market is NPM's valuation page for OpenAI (https://fe.secondmarket.com/companies/company-30839e0b-2730-4495-839f-1bf638fa9cca/data). The resolution source for any period following an IPO, direct listing, or relevant corporate action will be official exchange trading data and publicly reported share counts.

@@ -267,10 +267,10 @@
  "0x010577e80e586119a87d0b41208eeee1c8000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:33.857053Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly praise Volodymyr Zelenskyy by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
+  "revisions": 2,
+  "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-volodymyr-zelenskyy-by-december-31-2026"
  },
  "0x0105839040a0078ea3106c5d2fc9e27515000000000000000000000000000000": {
@@ -2056,6 +2056,15 @@
   "sha256": "81c61fda59e9895c86444ef189ac1978ac3fac497fc463daa29e826e51918a3e",
   "slug": "will-hyperliquid-reach-80-in-december-2026"
  },
+ "0x0122322f6fd89a32da44c93bdc3df09054000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:36.349445Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index dip to 13,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9f4d876023db7fbac6415f126fa6f472a21ed38f0f352b556bae6ffc110a5540",
+  "slug": "will-the-dfm-real-estate-index-dip-to-13000-in-2027"
+ },
  "0x01224b26c8367e59d9141ed2df333d3806000000000000000000000000000000": {
   "created_at": "2026-12-03T10:32:35.987296Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -2132,6 +2141,7 @@
   "created_at": "2026-12-09T21:32:45.818545Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $500k committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -2259,10 +2269,10 @@
  "0x0126f999e1b30f155d98557224022e0220000000000000000000000000000000": {
   "created_at": "2026-12-02T01:35:58.702399Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult someone on December 31, 2026?",
-  "revisions": 1,
-  "sha256": "d05adb8979d099b3067000ab8e3d64a00b15d8a0a7d320f4789102a991286a61",
+  "revisions": 2,
+  "sha256": "aedba28a0b2ccf5add30fe2413101ced1e5d061bcac41dac3d7cd69f5f5464d9",
   "slug": "will-donald-trump-publicly-insult-someone-on-december-31-2026"
  },
  "0x01274169d5dd54a5f34fadfa7aa7f03d02000000000000000000000000000000": {
@@ -2623,10 +2633,10 @@
  "0x012d23f458d0256cb55d105a3c9b68585d000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:15.172303Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Zohran Mamdani by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-zohran-mamdani-by-december-31-2026"
  },
  "0x012d25ca74d0052f5cf2c11d41f5ce004c000000000000000000000000000000": {
@@ -2934,10 +2944,10 @@
  "0x01314f4361878469244a7128e306488576000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:35.412507Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly praise Kim Jong Un by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
+  "revisions": 2,
+  "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-kim-jong-un-by-december-31-2026"
  },
  "0x0131b9c275921270163c2e3c997b79e30c000000000000000000000000000000": {
@@ -3049,6 +3059,15 @@
   "revisions": 1,
   "sha256": "e384be2d1ef0c525d391b8fe881e070797a1449ec1546884629c920d8830e76a",
   "slug": "will-zelenskyy-speak-to-putin-by-june-30-2027"
+ },
+ "0x0134442f63167c9c387fe4c2b01a370159000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:33.718373Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index hit 16,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9c6fd92b6184ae2c21088333c3e3a5999108f26acbde83d867b93af7d916e93e",
+  "slug": "will-the-dfm-real-estate-index-hit-16000-in-2027"
  },
  "0x01345ccc04693cba3fbdb9b7d392f98675000000000000000000000000000000": {
   "created_at": "2026-12-01T21:04:01.100375Z",
@@ -3231,6 +3250,15 @@
   "revisions": 1,
   "sha256": "21eefecad15895ed7276ebf40502e462fe604ee21b3610e776b35e9f44493363",
   "slug": "will-maria-pappas-advance-to-the-runoff-in-the-2027-chicago-mayoral-election"
+ },
+ "0x0137c3677c33503f8d00f63d4b249c480c000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:37.830043Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index dip to 11,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9f4d876023db7fbac6415f126fa6f472a21ed38f0f352b556bae6ffc110a5540",
+  "slug": "will-the-dfm-real-estate-index-dip-to-11000-in-2027"
  },
  "0x0137e9bc15525561445cf4e327391503f5000000000000000000000000000000": {
   "created_at": "2026-12-04T22:46:44.375798Z",
@@ -3426,6 +3454,7 @@
   "created_at": "2026-12-16T21:04:08.536545Z",
   "first_seen": "2026-12-17T13:04:31Z",
   "last_changed": "2026-12-17T13:04:31Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Next general-purpose Gemini model released by February 28, 2027?",
   "revisions": 1,
   "sha256": "2a668f9587d71fd2e3ade671c1d3b0695b9244eef6e3592f09974e6b8774922f",
@@ -3639,6 +3668,15 @@
   "sha256": "219c2f661ac9f38f5916c87672db535c428a80e000b5d044498264397189f257",
   "slug": "nvidia-q1-fy2028-revenue-guidance-above-147pt5b"
  },
+ "0x013df9385b65d2b1a73c82c12b6cee5c88000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:35.585896Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index hit 14,500 in 2027?",
+  "revisions": 1,
+  "sha256": "9c6fd92b6184ae2c21088333c3e3a5999108f26acbde83d867b93af7d916e93e",
+  "slug": "will-the-dfm-real-estate-index-hit-14500-in-2027"
+ },
  "0x013e081f3861ad805019a4287e104d467e000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:32.871691Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3806,10 +3844,10 @@
  "0x014022a3c40e989c327c5708fd646b8104000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:01.315353Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Vladimir Putin by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-vladimir-putin-by-december-31-2026"
  },
  "0x01403cf9494026ef36b93bf4723d297065000000000000000000000000000000": {
@@ -4191,6 +4229,7 @@
   "created_at": "2026-12-09T21:33:06.486036Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $30M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -4411,6 +4450,7 @@
   "created_at": "2026-12-14T19:38:27.055982Z",
   "first_seen": "2026-12-15T01:43:28Z",
   "last_changed": "2026-12-15T01:43:28Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Databricks' valuation hit (HIGH) $200B by June 30, 2027?",
   "revisions": 1,
   "sha256": "c8f7dd7a50132a2cff6f5edc8aeb323b9cd74faaedee060512c535859ce64ca6",
@@ -4594,6 +4634,7 @@
   "created_at": "2026-12-02T03:31:01.754597Z",
   "first_seen": "2026-12-03T07:20:14Z",
   "last_changed": "2026-12-03T07:20:14Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Tanker or bulk carrier struck in the Black Sea by December 31, 2026?",
   "revisions": 1,
   "sha256": "12176e9b830fc14b68ba85e4106c607fae9b39c62681a6a41ae195fcdcaaea76",
@@ -4643,6 +4684,15 @@
   "revisions": 1,
   "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
   "slug": "curve25519-broken-by-december-31-2028"
+ },
+ "0x014caccdb056a7a125c7d2ce17dced42e2000000000000000000000000000000": {
+  "created_at": "2026-12-18T17:41:54.210004Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will USA500 ETF hit (HIGH) $780 in January?",
+  "revisions": 1,
+  "sha256": "a75209d1e27872e0295c29f8767a0efe36a682b1178eba3fa824b1efb7da6ba0",
+  "slug": "will-usa500-etf-reach-780-in-january-2027"
  },
  "0x014cd90eea4b7ea5a6350e511e90ebc3a6000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:22.988072Z",
@@ -4766,10 +4816,10 @@
  "0x014e4be31d41f99bccc837fe52bd90fa2f000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:05.699793Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Hasan Piker by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-hasan-piker-by-december-31-2026"
  },
  "0x014e5eb112d0f9eb6524be6805eed049ba000000000000000000000000000000": {
@@ -4965,10 +5015,10 @@
  "0x01526a89a1bf4bff67e17c14b1bdc7b158000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:34.404962Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly praise Fl\u00e1vio Bolsonaro by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
+  "revisions": 2,
+  "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-flavio-bolsonaro-by-december-31-2026"
  },
  "0x015274bdbbf47083f0425f5f0e161b0b75000000000000000000000000000000": {
@@ -5067,10 +5117,10 @@
  "0x0153c1baaadaad77e1d1bc459a877e6243000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:32.230182Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly praise Delcy Rodriguez by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
+  "revisions": 2,
+  "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-delcy-rodriguez-by-december-31-2026"
  },
  "0x0153f36bfa13719a279b99d3212b6d500f000000000000000000000000000000": {
@@ -6200,6 +6250,15 @@
   "sha256": "16647ee3f95175d437a754889c09337d47f305d08cf99fc9672c6dd09c2e3f14",
   "slug": "will-databricks-valuation-hit-low-120b-by-december-31-2027"
  },
+ "0x0167475d10bb6c9f5e205a544bfa693220000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:32:15.222202Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Situational Awareness announces fund wind-down by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "9e24e795b9df751fd9c3eca9b6fa5a562b21c024b2ab5816a34eda540a99bab5",
+  "slug": "situational-awareness-announces-fund-wind-down-by-december-31-2027"
+ },
  "0x01674c56e7a6780a50d133d9cf4237350f000000000000000000000000000000": {
   "created_at": "2026-12-16T02:38:43.308878Z",
   "first_seen": "2026-12-16T17:14:24Z",
@@ -6456,10 +6515,10 @@
  "0x016c9ebb292812d6d5f5a63f24839acd3a000000000000000000000000000000": {
   "created_at": "2026-12-16T21:05:34.876149Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Decision (2.1+) released by June 30, 2027?",
-  "revisions": 1,
-  "sha256": "e7782b986fd1cc669f94aacc0c083087ebd088a5fd5ba714e5aa56129970654f",
+  "revisions": 2,
+  "sha256": "fbbe13bda22e55202c2631a2ed40af75c0f96e19e889cc4b7d85d4638b942640",
   "slug": "next-gemini-decision-2pt1-released-by-june-30-2027"
  },
  "0x016cb3e604b4209151a6ef0abc7eb8bd60000000000000000000000000000000": {
@@ -6710,6 +6769,7 @@
   "created_at": "2026-12-09T21:33:04.542893Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $10M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -6800,6 +6860,7 @@
   "created_at": "2026-12-09T21:33:05.870202Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $20M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -7179,6 +7240,7 @@
   "created_at": "2026-12-09T21:32:48.060893Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $5M committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -7675,6 +7737,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-pfizer-incpt-by-december-31-2027"
  },
+ "0x0181b13dcb4741c2b56f12d4ca3427c14a000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:32:14.449524Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Situational Awareness announces fund wind-down by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "65566e034eae64e0162200e913cf33260879940dfa2e3c155c930b77ce9afac6",
+  "slug": "situational-awareness-announces-fund-wind-down-by-june-30-2027"
+ },
  "0x0181bc51c05e294e244184171cdc5db898000000000000000000000000000000": {
   "created_at": "2026-12-01T21:12:36.06832Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -7818,6 +7889,7 @@
   "created_at": "2026-12-15T21:58:17.322636Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Skydive available on Windows by January 31, 2027?",
   "revisions": 1,
   "sha256": "e491a4c1d3bd57203fdbaf21f3829bf6d366a9ffe5c305fb62873da4fc435434",
@@ -7917,10 +7989,10 @@
  "0x018559cb425706ea83b70d43a9dd4ec864000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:02.070718Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Benjamin Netanyahu by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-benjamin-netanyahu-by-december-31-2026"
  },
  "0x01855c089e18747f1dd7c35f851ed994a6000000000000000000000000000000": {
@@ -8180,10 +8252,10 @@
  "0x01890eeb61d5ba3921041cc1fc7d9fbe8d000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:00.517051Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Pope Leo XIV by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-pope-leo-xiv-by-december-31-2026"
  },
  "0x018939fb149fb6966eebaf38f91bdcdd73000000000000000000000000000000": {
@@ -8263,6 +8335,7 @@
   "created_at": "2026-12-16T21:04:07.253646Z",
   "first_seen": "2026-12-17T13:04:31Z",
   "last_changed": "2026-12-17T13:04:31Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Next general-purpose Gemini model released by January 15, 2027?",
   "revisions": 1,
   "sha256": "2a668f9587d71fd2e3ade671c1d3b0695b9244eef6e3592f09974e6b8774922f",
@@ -8307,10 +8380,10 @@
  "0x018b170d5e2e57c8c9ec79fba5b64c0f2b000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:09.341353Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Greg Abbott by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-greg-abbott-by-december-31-2026"
  },
  "0x018ba821e0a761a4c226c7c0eed3da374e000000000000000000000000000000": {
@@ -8473,10 +8546,10 @@
  "0x018ee92ba0d6464e547f35ca4f32e04731000000000000000000000000000000": {
   "created_at": "2026-12-02T01:42:59.844903Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Tucker Carlson by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-tucker-carlson-by-december-31-2026"
  },
  "0x018efae79569f5ea430800819828fd3e2a000000000000000000000000000000": {
@@ -8780,6 +8853,15 @@
   "sha256": "e5c0faa5c1e43f5c5074c4eef335d2d19b8aa5d79fb55c054819d31df2fef3ac",
   "slug": "will-god-of-war-laufey-have-a-metascore-of-at-least-90"
  },
+ "0x0194e0d4b97a7a5f0bea9bde097f332e73000000000000000000000000000000": {
+  "created_at": "2026-12-18T16:04:55.934666Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Jeremiah Smith declare for the Draft?",
+  "revisions": 1,
+  "sha256": "2284748d3a351cd78ee023d9dafee9815bc04d95e18cd14141b3a0e37d9251e6",
+  "slug": "will-jeremiah-smith-declare-for-the-draft"
+ },
  "0x0194e8eb014d3c9115f5db8e838afb7324000000000000000000000000000000": {
   "created_at": "2026-12-01T01:10:34.217484Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -8945,10 +9027,10 @@
  "0x0197c5268bbed8aea58cbfc0a1a010f82a000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:05.010991Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Ilhan Omar by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-ilhan-omar-by-december-31-2026"
  },
  "0x0198205212442ffba473ea3b7023975d91000000000000000000000000000000": {
@@ -9032,6 +9114,15 @@
   "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
   "slug": "will-more-than-1930-games-be-played-in-the-2027-mlb-regular-season"
  },
+ "0x0199927dfd077cfb5a421db88d6f14be28000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:38.504367Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index dip to 10,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9f4d876023db7fbac6415f126fa6f472a21ed38f0f352b556bae6ffc110a5540",
+  "slug": "will-the-dfm-real-estate-index-dip-to-10000-in-2027"
+ },
  "0x0199b7df131fc5e63e101752507eb73674000000000000000000000000000000": {
   "created_at": "2026-12-18T00:19:50.307365Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -9071,10 +9162,10 @@
  "0x019af6bc40972e3a4d7c71bda6c219c419000000000000000000000000000000": {
   "created_at": "2026-12-16T21:05:33.653725Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Decision (2.1+) released by January 31, 2027?",
-  "revisions": 1,
-  "sha256": "e7782b986fd1cc669f94aacc0c083087ebd088a5fd5ba714e5aa56129970654f",
+  "revisions": 2,
+  "sha256": "fbbe13bda22e55202c2631a2ed40af75c0f96e19e889cc4b7d85d4638b942640",
   "slug": "next-gemini-decision-2pt1-released-by-january-31-2027"
  },
  "0x019b4430a245333b4e04ab8c91880755d0000000000000000000000000000000": {
@@ -9208,6 +9299,7 @@
   "created_at": "2026-12-09T21:32:46.940563Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $2M committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -9353,6 +9445,7 @@
   "created_at": "2026-12-09T21:32:47.469284Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $3M committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -9433,10 +9526,10 @@
  "0x01a013941ee2573b43a0725d3e419f140c000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:02.839299Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Xi Jinping by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-xi-jinping-by-december-31-2026"
  },
  "0x01a09ceb55db3b59927a808d42a470a69b000000000000000000000000000000": {
@@ -9460,10 +9553,10 @@
  "0x01a0c23aa787954729b809956c49655706000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:33.378254Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly praise Nicki Minaj by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "e9649fb26bf982c05288c7e037c8fa392b6de9df3b3f1cc92475b3d4d037e340",
+  "revisions": 2,
+  "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-nicki-minaj-by-december-31-2026"
  },
  "0x01a0cd3b862db165a250ae351874aedd98000000000000000000000000000000": {
@@ -9686,6 +9779,7 @@
   "created_at": "2026-12-09T21:33:05.138105Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $15M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -9838,10 +9932,10 @@
  "0x01a6b9e0ce6af198c92282c86475a21147000000000000000000000000000000": {
   "created_at": "2026-12-16T21:06:43.944292Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Lyria (4.1+) released by September 30, 2027?",
-  "revisions": 1,
-  "sha256": "439d6177c3856ba09e6a9e489b138a339a8863980158e3796761a329f43b01e2",
+  "revisions": 2,
+  "sha256": "a127b65679fa6c3df964d58fbd3a306ea120fc268d53c9eca69452183ab5376b",
   "slug": "next-lyria-4pt1-released-by-september-30-2027"
  },
  "0x01a6e8c4c9bc7f2d385dbd87704e0053c7000000000000000000000000000000": {
@@ -9903,6 +9997,7 @@
   "created_at": "2026-12-09T21:32:46.452958Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $1M committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -9976,6 +10071,7 @@
   "created_at": "2026-12-09T21:32:48.581404Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $10M committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -10266,10 +10362,10 @@
  "0x01ae4c4cf361c0ec88a6facb7e993c91b8000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:03.517428Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Elon Musk by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-elon-musk-by-december-31-2026"
  },
  "0x01ae72f4be776f0be551602e9b1ab3f937000000000000000000000000000000": {
@@ -10392,10 +10488,10 @@
  "0x01b04635497f07221daded803c68d23997000000000000000000000000000000": {
   "created_at": "2026-12-16T21:06:43.332778Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Lyria (4.1+) released by June 30, 2027?",
-  "revisions": 1,
-  "sha256": "439d6177c3856ba09e6a9e489b138a339a8863980158e3796761a329f43b01e2",
+  "revisions": 2,
+  "sha256": "a127b65679fa6c3df964d58fbd3a306ea120fc268d53c9eca69452183ab5376b",
   "slug": "next-lyria-4pt1-released-by-june-30-2027"
  },
  "0x01b04994ea7f7b14c8c5fb3f89a03b0a38000000000000000000000000000000": {
@@ -10428,10 +10524,10 @@
  "0x01b0b1ec364a841570e304ebf32bb32fe6000000000000000000000000000000": {
   "created_at": "2026-12-16T21:06:42.163473Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Lyria (4.1+) released by March 31, 2027?",
-  "revisions": 1,
-  "sha256": "439d6177c3856ba09e6a9e489b138a339a8863980158e3796761a329f43b01e2",
+  "revisions": 2,
+  "sha256": "a127b65679fa6c3df964d58fbd3a306ea120fc268d53c9eca69452183ab5376b",
   "slug": "next-lyria-4pt1-released-by-march-31-2027"
  },
  "0x01b0bec75ed5a2152f6b8280731f1743d3000000000000000000000000000000": {
@@ -10501,6 +10597,7 @@
   "created_at": "2026-12-09T21:32:44.961285Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $250k committed to the Folio public sale?",
   "revisions": 1,
   "sha256": "099f70ae566892c844a104062d83332f3bc536de9b569bcdf3c60046a40906b1",
@@ -10886,6 +10983,15 @@
   "sha256": "35234c1af4fe64f3855688be884e9946460dfdb18020e2e9aeff0b9116a457fa",
   "slug": "will-databricks-default-before-2028"
  },
+ "0x01b974b54c386636ce06ad24fdcca4725d000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:37.037539Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index dip to 12,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9f4d876023db7fbac6415f126fa6f472a21ed38f0f352b556bae6ffc110a5540",
+  "slug": "will-the-dfm-real-estate-index-dip-to-12000-in-2027"
+ },
  "0x01b974f0850015363e328664090bfce075000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:35.865014Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -11203,6 +11309,15 @@
   "sha256": "2ab843e717de5606329e00b5d8b965045e5fa0875dd916afca209615a6b5bd33",
   "slug": "will-alvaro-lopez-miera-visit-turkiye-by-june-30-2027"
  },
+ "0x01be9c5c8ba370d59d0c9f3037d9050391000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:32.832956Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index hit 18,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9c6fd92b6184ae2c21088333c3e3a5999108f26acbde83d867b93af7d916e93e",
+  "slug": "will-the-dfm-real-estate-index-hit-18000-in-2027"
+ },
  "0x01beac4eef970535724507d7446392ef13000000000000000000000000000000": {
   "created_at": "2026-12-04T01:08:33.535912Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -11310,6 +11425,15 @@
   "revisions": 1,
   "sha256": "7b3f192cf7a7a1a627bd2ebfee8906aab288e41afd2ab759d2914d39ad7cc8c0",
   "slug": "any-candidates-democratic-nomination-odds-hit-40-by-february-28-2027"
+ },
+ "0x01c0b3e6ad2d3f9c39f0250cd60f75d793000000000000000000000000000000": {
+  "created_at": "2026-12-18T23:39:34.755288Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the DFM Real Estate Index hit 15,000 in 2027?",
+  "revisions": 1,
+  "sha256": "9c6fd92b6184ae2c21088333c3e3a5999108f26acbde83d867b93af7d916e93e",
+  "slug": "will-the-dfm-real-estate-index-hit-15000-in-2027"
  },
  "0x01c0c4748deadb3f99f9d10f4234fffb02000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:27.794083Z",
@@ -11870,10 +11994,10 @@
  "0x01ca8924554c64875e37d7ea6364a3dce7000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:07.09916Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Letitia James by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-letitia-james-by-december-31-2026"
  },
  "0x01ca9c5bfd5ca137b029d2a4f0f4aad143000000000000000000000000000000": {
@@ -12232,10 +12356,10 @@
  "0x01cfc480345dd2f0655a5aa1a42cfe41ae000000000000000000000000000000": {
   "created_at": "2026-12-16T21:05:34.298754Z",
   "first_seen": "2026-12-17T13:04:31Z",
-  "last_changed": "2026-12-17T13:04:31Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next Gemini Decision (2.1+) released by March 31, 2027?",
-  "revisions": 1,
-  "sha256": "e7782b986fd1cc669f94aacc0c083087ebd088a5fd5ba714e5aa56129970654f",
+  "revisions": 2,
+  "sha256": "fbbe13bda22e55202c2631a2ed40af75c0f96e19e889cc4b7d85d4638b942640",
   "slug": "next-gemini-decision-2pt1-released-by-march-31-2027"
  },
  "0x01cff9646decce139561ff9523ba580486000000000000000000000000000000": {
@@ -12440,10 +12564,10 @@
  "0x01d26af04e58b802939e90204be232a091000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:06.372757Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Marjorie Taylor Greene by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-marjorie-taylor-greene-by-december-31-2026"
  },
  "0x01d26d79042edff3e929448254c23a57f5000000000000000000000000000000": {
@@ -12495,6 +12619,7 @@
   "created_at": "2026-12-16T21:04:07.906342Z",
   "first_seen": "2026-12-17T13:04:31Z",
   "last_changed": "2026-12-17T13:04:31Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Next general-purpose Gemini model released by January 31, 2027?",
   "revisions": 1,
   "sha256": "2a668f9587d71fd2e3ade671c1d3b0695b9244eef6e3592f09974e6b8774922f",
@@ -12548,10 +12673,10 @@
  "0x01d4e7e2bdc1fd29bb46140d808ef525b6000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:09.857179Z",
   "first_seen": "2026-12-02T02:29:19Z",
-  "last_changed": "2026-12-02T02:29:19Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump publicly insult Hakeem Jeffries by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "c51dcab177fd8879fad42295d680b2adcd2a2d8e565842257925e52e9115a541",
+  "revisions": 2,
+  "sha256": "43442bdecf235bd12234676f9fc352c9694bc85297d13d12f25fe2e215e4a391",
   "slug": "will-donald-trump-publicly-insult-hakeem-jeffries-by-december-31-2026"
  },
  "0x01d4eb97fbdbbee416224d71f0e95c86d8000000000000000000000000000000": {
@@ -13049,6 +13174,7 @@
   "created_at": "2026-12-09T21:33:03.844452Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $5M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -13367,6 +13493,7 @@
   "created_at": "2026-12-04T02:26:55.489183Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Howard Lutnick pleads the Fifth in public Senate Banking hearing?",
   "revisions": 1,
   "sha256": "d5ce1796c44e9d297b311c4e2a02b22ed929a22c75d5cfd16131a92ec1e9a80c",
@@ -14663,6 +14790,7 @@
   "created_at": "2026-12-09T21:33:03.025811Z",
   "first_seen": "2026-12-10T22:43:20Z",
   "last_changed": "2026-12-10T22:43:20Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Over $2.5M committed to the Teneo public sale?",
   "revisions": 1,
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
@@ -14885,6 +15013,51 @@
   "revisions": 1,
   "sha256": "e5dcb8814b6bbc51a03d333b0e89f41a837ff6303c2300b1313c863075d2bf7d",
   "slug": "will-the-republicans-win-the-new-hampshire-governor-race-in-2028"
+ },
+ "0x02021ea30ea37c62f8cc94e589c4f83362008000000000000000000000000000": {
+  "created_at": "2026-12-18T21:01:57.969844Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico decrease the target for the overnight interbank interest rate by 50+ bps at the March meeting?",
+  "revisions": 1,
+  "sha256": "bf1132db8221b4acc90476f78a7d869428abcb29fcd0ea0dbb1d7fcc5b4574dc",
+  "slug": "will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-50-bps-at-the-march-2027-meeting"
+ },
+ "0x02021ea30ea37c62f8cc94e589c4f83362008000000000000000000000000100": {
+  "created_at": "2026-12-18T21:01:58.66782Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico decrease the target for the overnight interbank interest rate by 25 bps at the March meeting?",
+  "revisions": 1,
+  "sha256": "bf1132db8221b4acc90476f78a7d869428abcb29fcd0ea0dbb1d7fcc5b4574dc",
+  "slug": "will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-march-2027-meeting"
+ },
+ "0x02021ea30ea37c62f8cc94e589c4f83362008000000000000000000000000200": {
+  "created_at": "2026-12-18T21:01:59.24097Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico make no change to the target for the overnight interbank interest rate at the March meeting?",
+  "revisions": 1,
+  "sha256": "bf1132db8221b4acc90476f78a7d869428abcb29fcd0ea0dbb1d7fcc5b4574dc",
+  "slug": "will-the-bank-of-mexico-make-no-change-to-the-target-for-the-overnight-interbank-interest-rate-at-the-march-2027-meeting"
+ },
+ "0x02021ea30ea37c62f8cc94e589c4f83362008000000000000000000000000300": {
+  "created_at": "2026-12-18T21:01:59.7242Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 25 bps at the March meeting?",
+  "revisions": 1,
+  "sha256": "bf1132db8221b4acc90476f78a7d869428abcb29fcd0ea0dbb1d7fcc5b4574dc",
+  "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-march-2027-meeting"
+ },
+ "0x02021ea30ea37c62f8cc94e589c4f83362008000000000000000000000000400": {
+  "created_at": "2026-12-18T21:02:00.209308Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 50+ bps at the March meeting?",
+  "revisions": 1,
+  "sha256": "bf1132db8221b4acc90476f78a7d869428abcb29fcd0ea0dbb1d7fcc5b4574dc",
+  "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-50-bps-at-the-march-2027-meeting"
  },
  "0x0202bf6f5e0129a0d11d415e9b5fdf0cad008000000000000000000000000000": {
   "created_at": "2026-12-10T22:40:40.596445Z",
@@ -17093,6 +17266,15 @@
   "revisions": 1,
   "sha256": "6ae6be0b2daad712669c8235e385150ed4b3b6499d5826da46216883646e9474",
   "slug": "will-robert-burns-be-the-2028-republican-nominee-for-governor-of-north-carolina"
+ },
+ "0x021973020898bec2b94c02638c925665a4008000000000000000000000000800": {
+  "created_at": "2026-12-18T22:17:49.535099Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Richard Hudson be the 2028 Republican nominee for Governor of North Carolina?",
+  "revisions": 1,
+  "sha256": "6ae6be0b2daad712669c8235e385150ed4b3b6499d5826da46216883646e9474",
+  "slug": "will-richard-hudson-be-the-2028-republican-nominee-for-governor-of-north-carolina"
  },
  "0x0219d61bdaa87a305b01acca2323fd8b40008000000000000000000000000000": {
   "created_at": "2026-12-02T14:12:54.020943Z",
@@ -22714,6 +22896,60 @@
   "sha256": "9d287459879c73b7fdeb1dd85c1d48fc3b75604b369cbc73e30a386c2eccd438",
   "slug": "will-moshe-kahlon-be-the-next-president-of-israel"
  },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000000": {
+  "created_at": "2026-12-18T22:19:52.955089Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be \u22644.5%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt5"
+ },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000100": {
+  "created_at": "2026-12-18T22:19:53.549738Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.6%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt6"
+ },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000200": {
+  "created_at": "2026-12-18T22:19:54.051849Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.7%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt7"
+ },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000300": {
+  "created_at": "2026-12-18T22:19:54.592215Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.8%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt8"
+ },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000400": {
+  "created_at": "2026-12-18T22:19:55.10713Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be 4.9%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-4pt9"
+ },
+ "0x024c9dfdc31506c2a159097f06eeae3e46008000000000000000000000000500": {
+  "created_at": "2026-12-18T22:19:55.607553Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the U.K.\u2019s September 2026\u2013November 2026 unemployment rate be \u22655.0%?",
+  "revisions": 1,
+  "sha256": "012d459a719714f85d11c90eb70f85b6c80c93ccf40e55de34f8ed8d5dca48aa",
+  "slug": "will-the-uks-september-2026november-2026-unemployment-rate-be-5pt0"
+ },
  "0x024da3536f60c769af73aac4731af38797008000000000000000000000000000": {
   "created_at": "2026-12-08T16:18:40.911917Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -22992,6 +23228,15 @@
   "revisions": 1,
   "sha256": "9154bd67b7194f835c9972eea96bfb0ab53185cc293b2c5ddf81b44e03d02998",
   "slug": "will-randy-feenstra-be-the-2028-republican-nominee-for-senate-in-iowa"
+ },
+ "0x024f5e57d5a97cf43532ce06f765d66342008000000000000000000000000800": {
+  "created_at": "2026-12-18T22:15:03.254894Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Ashley Hinson be the 2028 Republican nominee for Senate in Iowa?",
+  "revisions": 1,
+  "sha256": "9154bd67b7194f835c9972eea96bfb0ab53185cc293b2c5ddf81b44e03d02998",
+  "slug": "will-ashley-hinson-be-the-2028-republican-nominee-for-senate-in-iowa"
  },
  "0x024f74f503d48dd34bd8abb1a769e74823008000000000000000000000000000": {
   "created_at": "2026-12-14T21:52:54.522362Z",
@@ -23610,6 +23855,69 @@
   "revisions": 1,
   "sha256": "0c8e08d43aed7448a946a14163e7f569dddd53622a359b433d6fd4328052d324",
   "slug": "will-andi-amran-sulaiman-be-the-next-vice-president-of-indonesia"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000000": {
+  "created_at": "2026-12-18T22:21:20.453366Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be less than -1.1%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-less-than-negative-1pt1"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000100": {
+  "created_at": "2026-12-18T22:21:21.185896Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -1.1% and -0.9%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-1pt1-and-negative-0pt9"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000200": {
+  "created_at": "2026-12-18T22:21:22.231526Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.8% and -0.6%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt8-and-negative-0pt6"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000300": {
+  "created_at": "2026-12-18T22:21:23.227099Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.5% and -0.3%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt5-and-negative-0pt3"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000400": {
+  "created_at": "2026-12-18T22:21:23.836641Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between -0.2% and 0.0%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-negative-0pt2-and-0pt0"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000500": {
+  "created_at": "2026-12-18T22:21:24.308561Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be between 0.1% and 0.3%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-between-0pt1-and-0pt3"
+ },
+ "0x025350d19a048182906933bc68761930b9008000000000000000000000000600": {
+  "created_at": "2026-12-18T22:21:24.778232Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Brazil's Q4 2026 GDP growth rate (QoQ) be at least 0.4%?",
+  "revisions": 1,
+  "sha256": "766afcf8b0705605a0490fc20b1357b5047d5b163e40a4c2e1981b4bdb4d60c5",
+  "slug": "will-brazils-q4-2026-gdp-growth-rate-qoq-be-at-least-0pt4"
  },
  "0x0253f3cd93de1d2c76589f2854f02b0678008000000000000000000000000000": {
   "created_at": "2026-12-17T20:57:00.748173Z",
@@ -24920,6 +25228,7 @@
   "created_at": "2026-12-15T22:47:30.52688Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to less than 25 years in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -24929,6 +25238,7 @@
   "created_at": "2026-12-15T22:47:31.594821Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to between 25 and 40 years in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -24938,6 +25248,7 @@
   "created_at": "2026-12-15T22:47:32.863676Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to between 40 and 55 years in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -24947,6 +25258,7 @@
   "created_at": "2026-12-15T22:47:33.84413Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to between 55 and 70 years in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -24956,6 +25268,7 @@
   "created_at": "2026-12-15T22:47:34.877476Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to 70 or more years in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -24965,6 +25278,7 @@
   "created_at": "2026-12-15T22:47:35.958956Z",
   "first_seen": "2026-12-16T02:19:36Z",
   "last_changed": "2026-12-16T02:19:36Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Luigi Mangione be sentenced to life in federal prison?",
   "revisions": 1,
   "sha256": "8222dd74d3378b580231aa041f42c41dc093c83f5cfaa4fba3a76ee72b3cfdb7",
@@ -27435,6 +27749,7 @@
   "created_at": "2026-12-03T20:26:18.359639Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Peter Wright win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -27557,6 +27872,7 @@
   "created_at": "2026-12-03T20:26:30.733171Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Mickey Mansell win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -27566,6 +27882,7 @@
   "created_at": "2026-12-03T20:26:31.706487Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Brendan Dolan win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -27743,6 +28060,7 @@
   "created_at": "2026-12-03T20:26:42.355453Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Mario Vandenbogaerde win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28066,6 +28384,7 @@
   "created_at": "2026-12-03T20:27:00.61585Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Jose Marques win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28209,6 +28528,7 @@
   "created_at": "2026-12-03T20:27:08.468872Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Fallon Sherrock win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28227,6 +28547,7 @@
   "created_at": "2026-12-03T20:27:09.622407Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Leon Weber win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28256,6 +28577,7 @@
   "created_at": "2026-12-03T20:27:11.16841Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Lihao Wen win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28463,6 +28785,7 @@
   "created_at": "2026-12-01T16:38:02.774866Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28472,6 +28795,7 @@
   "created_at": "2026-12-01T16:38:03.435101Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Elon Musk be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28481,6 +28805,7 @@
   "created_at": "2026-12-01T16:38:03.946323Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Donald Trump be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28490,6 +28815,7 @@
   "created_at": "2026-12-01T16:38:04.47685Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Kevin Warsh be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28499,6 +28825,7 @@
   "created_at": "2026-12-01T16:38:05.050609Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Xi Jinping be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28508,6 +28835,7 @@
   "created_at": "2026-12-01T16:38:05.553366Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Sam Altman be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28517,6 +28845,7 @@
   "created_at": "2026-12-01T16:38:06.117988Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Jensen Huang be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28526,6 +28855,7 @@
   "created_at": "2026-12-01T16:38:06.626965Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will P\u00e9ter Magyar be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28535,6 +28865,7 @@
   "created_at": "2026-12-01T16:38:07.151737Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Mark Carney be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28544,6 +28875,7 @@
   "created_at": "2026-12-01T16:38:07.715717Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Zohran Mamdani be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28553,6 +28885,7 @@
   "created_at": "2026-12-01T16:38:08.383243Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Volodymyr Zelenskyy be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28562,6 +28895,7 @@
   "created_at": "2026-12-01T16:38:09.077953Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Mohammed bin Zayed be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28571,6 +28905,7 @@
   "created_at": "2026-12-01T16:38:09.617158Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Scott Bessent be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28580,6 +28915,7 @@
   "created_at": "2026-12-01T16:38:10.282593Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Pope Leo XIV be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28589,6 +28925,7 @@
   "created_at": "2026-12-01T16:38:10.828851Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Sundar Pichai be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28598,6 +28935,7 @@
   "created_at": "2026-12-01T16:38:11.422996Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Mark Zuckerberg be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28607,6 +28945,7 @@
   "created_at": "2026-12-01T16:38:11.979412Z",
   "first_seen": "2026-12-02T02:29:19Z",
   "last_changed": "2026-12-02T02:29:19Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Jerome Powell be the Financial Times Person of the Year for 2026?",
   "revisions": 1,
   "sha256": "ca3ed155e9ea5dbe2641c814651bd81de7097d5cb12d6214db06d53ee1dc37c8",
@@ -28674,6 +29013,51 @@
   "revisions": 1,
   "sha256": "310842e31a35d1685a868134bc1e96203d45eed3017934ca723acf815f9c59b6",
   "slug": "will-feeld-be-the-top-dating-app-on-the-us-app-store-on-february-15"
+ },
+ "0x027c8da7eb965b7663c7e4ff52f0d70eec008000000000000000000000000000": {
+  "created_at": "2026-12-18T21:02:07.964789Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico decrease the target for the overnight interbank interest rate by 50+ bps at the February meeting?",
+  "revisions": 1,
+  "sha256": "9caaea02523a06ad8caa651f02c83a812ce5713f55e07447af927fa143b62a62",
+  "slug": "will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-50-bps-at-the-february-2027-meeting"
+ },
+ "0x027c8da7eb965b7663c7e4ff52f0d70eec008000000000000000000000000100": {
+  "created_at": "2026-12-18T21:02:08.62549Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico decrease the target for the overnight interbank interest rate by 25 bps at the February meeting?",
+  "revisions": 1,
+  "sha256": "9caaea02523a06ad8caa651f02c83a812ce5713f55e07447af927fa143b62a62",
+  "slug": "will-the-bank-of-mexico-decrease-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting"
+ },
+ "0x027c8da7eb965b7663c7e4ff52f0d70eec008000000000000000000000000200": {
+  "created_at": "2026-12-18T21:02:09.272085Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico make no change to the target for the overnight interbank interest rate at the February meeting?",
+  "revisions": 1,
+  "sha256": "9caaea02523a06ad8caa651f02c83a812ce5713f55e07447af927fa143b62a62",
+  "slug": "will-the-bank-of-mexico-make-no-change-to-the-target-for-the-overnight-interbank-interest-rate-at-the-february-2027-meeting"
+ },
+ "0x027c8da7eb965b7663c7e4ff52f0d70eec008000000000000000000000000300": {
+  "created_at": "2026-12-18T21:02:09.980926Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 25 bps at the February meeting?",
+  "revisions": 1,
+  "sha256": "9caaea02523a06ad8caa651f02c83a812ce5713f55e07447af927fa143b62a62",
+  "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-25-bps-at-the-february-2027-meeting"
+ },
+ "0x027c8da7eb965b7663c7e4ff52f0d70eec008000000000000000000000000400": {
+  "created_at": "2026-12-18T21:02:10.619469Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Bank of Mexico increase the target for the overnight interbank interest rate by 50+ bps at the February meeting?",
+  "revisions": 1,
+  "sha256": "9caaea02523a06ad8caa651f02c83a812ce5713f55e07447af927fa143b62a62",
+  "slug": "will-the-bank-of-mexico-increase-the-target-for-the-overnight-interbank-interest-rate-by-50-bps-at-the-february-2027-meeting"
  },
  "0x027cf5b3e49a27410958e8fa1a8456188b008000000000000000000000000000": {
   "created_at": "2026-12-17T21:05:56.289668Z",
@@ -29980,6 +30364,78 @@
   "sha256": "21041dd09f2c4b6588c9f800b36e2fadb26536c031d4e7efb2d2fa0bbe8d210d",
   "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-pyrenees-atlantiques"
  },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000000": {
+  "created_at": "2026-12-18T21:31:53.033209Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be less than $850B at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-less-than-850b-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000100": {
+  "created_at": "2026-12-18T21:31:53.601433Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $850B and $950B at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-850b-and-950b-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000200": {
+  "created_at": "2026-12-18T21:31:54.162679Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $950B and $1.05T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-950b-and-1pt05t-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000300": {
+  "created_at": "2026-12-18T21:31:54.646031Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $1.05T and $1.15T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-1pt05t-and-1pt15t-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000400": {
+  "created_at": "2026-12-18T21:31:55.168298Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $1.15T and $1.25T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-1pt15t-and-1pt25t-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000500": {
+  "created_at": "2026-12-18T21:31:59.145583Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $1.25T and $1.35T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-1pt25t-and-1pt35t-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000600": {
+  "created_at": "2026-12-18T21:31:59.806452Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be between $1.35T and $1.50T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-between-1pt35t-and-1pt50t-at-the-end-of-january-2027"
+ },
+ "0x02894ab2cf1b68416a647e513f043ede04008000000000000000000000000700": {
+  "created_at": "2026-12-18T21:32:00.291667Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will OpenAI\u2019s valuation be at least $1.50T at the end of January 2027?",
+  "revisions": 1,
+  "sha256": "c0bcb5886532e1e6b8af69b7a68525d1712c1f4d19fa4ef2bb7c01525932cfdf",
+  "slug": "will-openais-valuation-be-at-least-1pt50t-at-the-end-of-january-2027"
+ },
  "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000000": {
   "created_at": "2026-12-02T18:51:24.86344Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -30834,6 +31290,15 @@
   "revisions": 1,
   "sha256": "7bf9d68d38213798ceba503ed49e9e2fdfb10a8324cb3e3ad5da8220ba574c28",
   "slug": "will-lakesha-womack-be-the-2028-democratic-nominee-for-senate-in-north-carolina"
+ },
+ "0x02908aea80918ad84504f89f0b831ed2c4008000000000000000000000000c00": {
+  "created_at": "2026-12-18T22:18:40.278962Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Rachel Hunt be the 2028 Democratic nominee for Senate in North Carolina?",
+  "revisions": 1,
+  "sha256": "7bf9d68d38213798ceba503ed49e9e2fdfb10a8324cb3e3ad5da8220ba574c28",
+  "slug": "will-rachel-hunt-be-the-2028-democratic-nominee-for-senate-in-north-carolina"
  },
  "0x0290d3d78513191cc4a3e3e5c8c4537459008000000000000000000000000000": {
   "created_at": "2026-12-08T16:18:23.660914Z",
@@ -36052,6 +36517,15 @@
   "sha256": "3a15eaee79e46d5d09c7f65bf0a2b0ce9f573278187ce2931ea2448b0d2d1101",
   "slug": "will-josh-shapiro-be-the-2028-democratic-nominee-for-senate-in-pennsylvania"
  },
+ "0x02c4d123f467708581e9bdad4e1e0f22e6008000000000000000000000000800": {
+  "created_at": "2026-12-18T21:59:45.516011Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Ahmed Moor be the 2028 Democratic nominee for Senate in Pennsylvania?",
+  "revisions": 1,
+  "sha256": "3a15eaee79e46d5d09c7f65bf0a2b0ce9f573278187ce2931ea2448b0d2d1101",
+  "slug": "will-ahmed-moor-be-the-2028-democratic-nominee-for-senate-in-pennsylvania"
+ },
  "0x02c6df29ff9e42b00e6bf23552326da0ba008000000000000000000000000000": {
   "created_at": "2026-12-02T14:13:10.321449Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -37023,6 +37497,15 @@
   "revisions": 1,
   "sha256": "6f06be49c0b9fdae68cae1d49e23d646748c7a1a75f4bd8e1b809e400bdfb615",
   "slug": "will-doug-ducey-be-the-2028-republican-nominee-for-senate-in-arizona"
+ },
+ "0x02cc80f010360b81b6e5877f4db1ead930008000000000000000000000000a00": {
+  "created_at": "2026-12-18T22:15:38.86791Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Andy Biggs be the 2028 Republican nominee for Senate in Arizona?",
+  "revisions": 1,
+  "sha256": "6f06be49c0b9fdae68cae1d49e23d646748c7a1a75f4bd8e1b809e400bdfb615",
+  "slug": "will-andy-biggs-be-the-2028-republican-nominee-for-senate-in-arizona"
  },
  "0x02cd28ce1561faf132cae999fc102ceafe008000000000000000000000000000": {
   "created_at": "2026-12-14T04:14:45.989268Z",
@@ -38460,6 +38943,51 @@
   "revisions": 1,
   "sha256": "d14bb2f089fcd9339ff299ea31f73a41588aeb66ed6aa8e1d5611e734c7fe65a",
   "slug": "will-no-ai-model-reach-90-on-hle-diamond-by-december-31-2027"
+ },
+ "0x02d773ffcb538fd38a1ddca1957d2e7a54008000000000000000000000000000": {
+  "created_at": "2026-12-18T22:19:39.190659Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's annual inflation increase by \u22642.2% in December?",
+  "revisions": 1,
+  "sha256": "9bc6b4f44206ca266f287c5fc58d9827c327319147d44d5f037659f41739d635",
+  "slug": "will-canadas-annual-inflation-increase-by-2pt2-in-december-20270118"
+ },
+ "0x02d773ffcb538fd38a1ddca1957d2e7a54008000000000000000000000000100": {
+  "created_at": "2026-12-18T22:19:39.868738Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's annual inflation increase by 2.3% in December?",
+  "revisions": 1,
+  "sha256": "9bc6b4f44206ca266f287c5fc58d9827c327319147d44d5f037659f41739d635",
+  "slug": "will-canadas-annual-inflation-increase-by-2pt3-in-december-20270118"
+ },
+ "0x02d773ffcb538fd38a1ddca1957d2e7a54008000000000000000000000000200": {
+  "created_at": "2026-12-18T22:19:40.53983Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's annual inflation increase by 2.4% in December?",
+  "revisions": 1,
+  "sha256": "9bc6b4f44206ca266f287c5fc58d9827c327319147d44d5f037659f41739d635",
+  "slug": "will-canadas-annual-inflation-increase-by-2pt4-in-december-20270118"
+ },
+ "0x02d773ffcb538fd38a1ddca1957d2e7a54008000000000000000000000000300": {
+  "created_at": "2026-12-18T22:19:41.132882Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's annual inflation increase by 2.5% in December?",
+  "revisions": 1,
+  "sha256": "9bc6b4f44206ca266f287c5fc58d9827c327319147d44d5f037659f41739d635",
+  "slug": "will-canadas-annual-inflation-increase-by-2pt5-in-december-20270118"
+ },
+ "0x02d773ffcb538fd38a1ddca1957d2e7a54008000000000000000000000000400": {
+  "created_at": "2026-12-18T22:19:41.80738Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's annual inflation increase by \u22652.6% in December?",
+  "revisions": 1,
+  "sha256": "9bc6b4f44206ca266f287c5fc58d9827c327319147d44d5f037659f41739d635",
+  "slug": "will-canadas-annual-inflation-increase-by-2pt6-in-december-20270118"
  },
  "0x02d78ff8f610acaff17be9409882c8cb68008000000000000000000000000000": {
   "created_at": "2026-12-17T21:01:31.64261Z",
@@ -40012,6 +40540,96 @@
   "sha256": "a609d2c3c6cd23e7783a4f4c7ea1543f9d51698f6bbc4dbe479afbb0a5e48e07",
   "slug": "will-50plus-win-the-most-seats-in-the-2027-dutch-provincial-elections"
  },
+ "0x02ea2863cb2e2a3a13dfb4bf6ea0a9236e008000000000000000000000000000": {
+  "created_at": "2026-12-19T05:32:00.554827Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Reserve Bank of Australia decrease the cash rate target by 50+ bps at the May meeting?",
+  "revisions": 1,
+  "sha256": "93b942b5bfe71a34038f2016ec20cbfc0b9a64546cbdd6f4ad1b8728756b03ae",
+  "slug": "will-the-reserve-bank-of-australia-decrease-the-cash-rate-target-by-50-bps-at-the-may-2027-meeting"
+ },
+ "0x02ea2863cb2e2a3a13dfb4bf6ea0a9236e008000000000000000000000000100": {
+  "created_at": "2026-12-19T05:32:01.208676Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Reserve Bank of Australia decrease the cash rate target by 25 bps at the May meeting?",
+  "revisions": 1,
+  "sha256": "93b942b5bfe71a34038f2016ec20cbfc0b9a64546cbdd6f4ad1b8728756b03ae",
+  "slug": "will-the-reserve-bank-of-australia-decrease-the-cash-rate-target-by-25-bps-at-the-may-2027-meeting"
+ },
+ "0x02ea2863cb2e2a3a13dfb4bf6ea0a9236e008000000000000000000000000200": {
+  "created_at": "2026-12-19T05:32:02.366716Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Reserve Bank of Australia make no change to the cash rate target at the May meeting?",
+  "revisions": 1,
+  "sha256": "93b942b5bfe71a34038f2016ec20cbfc0b9a64546cbdd6f4ad1b8728756b03ae",
+  "slug": "will-the-reserve-bank-of-australia-make-no-change-to-the-cash-rate-target-at-the-may-2027-meeting"
+ },
+ "0x02ea2863cb2e2a3a13dfb4bf6ea0a9236e008000000000000000000000000300": {
+  "created_at": "2026-12-19T05:32:02.915155Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Reserve Bank of Australia increase the cash rate target by 25 bps at the May meeting?",
+  "revisions": 1,
+  "sha256": "93b942b5bfe71a34038f2016ec20cbfc0b9a64546cbdd6f4ad1b8728756b03ae",
+  "slug": "will-the-reserve-bank-of-australia-increase-the-cash-rate-target-by-25-bps-at-the-may-2027-meeting"
+ },
+ "0x02ea2863cb2e2a3a13dfb4bf6ea0a9236e008000000000000000000000000400": {
+  "created_at": "2026-12-19T05:32:03.408025Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will the Reserve Bank of Australia increase the cash rate target by 50+ bps at the May meeting?",
+  "revisions": 1,
+  "sha256": "93b942b5bfe71a34038f2016ec20cbfc0b9a64546cbdd6f4ad1b8728756b03ae",
+  "slug": "will-the-reserve-bank-of-australia-increase-the-cash-rate-target-by-50-bps-at-the-may-2027-meeting"
+ },
+ "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000000": {
+  "created_at": "2026-12-18T22:19:26.428395Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's monthly inflation decrease by 0.8% or more in December?",
+  "revisions": 1,
+  "sha256": "9fbd79033ca3d6e8a278034cd980fce168f52d3dc667e405db594661416a67f5",
+  "slug": "will-canadas-monthly-inflation-decrease-by-0pt8-or-more-in-december-20270118"
+ },
+ "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000100": {
+  "created_at": "2026-12-18T22:19:28.897456Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's monthly inflation decrease by 0.7% in December?",
+  "revisions": 1,
+  "sha256": "9fbd79033ca3d6e8a278034cd980fce168f52d3dc667e405db594661416a67f5",
+  "slug": "will-canadas-monthly-inflation-decrease-by-0pt7-in-december-20270118"
+ },
+ "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000200": {
+  "created_at": "2026-12-18T22:19:29.608105Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's monthly inflation decrease by 0.6% in December?",
+  "revisions": 1,
+  "sha256": "9fbd79033ca3d6e8a278034cd980fce168f52d3dc667e405db594661416a67f5",
+  "slug": "will-canadas-monthly-inflation-decrease-by-0pt6-in-december-20270118"
+ },
+ "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000300": {
+  "created_at": "2026-12-18T22:19:30.183045Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's monthly inflation decrease by 0.5% in December?",
+  "revisions": 1,
+  "sha256": "9fbd79033ca3d6e8a278034cd980fce168f52d3dc667e405db594661416a67f5",
+  "slug": "will-canadas-monthly-inflation-decrease-by-0pt5-in-december-20270118"
+ },
+ "0x02ea8b4b1a2340f2638a19d4c67344ba84008000000000000000000000000400": {
+  "created_at": "2026-12-18T22:19:30.74424Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Canada's monthly inflation be -0.4% or higher in December?",
+  "revisions": 1,
+  "sha256": "9fbd79033ca3d6e8a278034cd980fce168f52d3dc667e405db594661416a67f5",
+  "slug": "will-canadas-monthly-inflation-be-negative-0pt4-or-higher-in-december-20270118"
+ },
  "0x02eb55f925b8f738a8fbc3c62ece239708008000000000000000000000000000": {
   "created_at": "2026-12-09T19:25:46.935221Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -40920,6 +41538,60 @@
   "revisions": 1,
   "sha256": "961cfbb9a5e70fc3ec76168c89923a856fcd721bb9fb63096c5cfb967449f1b2",
   "slug": "will-there-be-3-or-more-confirmed-vei-4-or-higher-volcanic-eruptions-worldwide-in-2027"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000000": {
+  "created_at": "2026-12-18T22:20:14.491469Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be 3.1% or less in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-3pt1-or-less-in-december"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000100": {
+  "created_at": "2026-12-18T22:20:15.181675Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be between 3.2% and 3.4% in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-between-3pt2-and-3pt4-in-december"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000200": {
+  "created_at": "2026-12-18T22:20:15.739426Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be between 3.5% and 3.7% in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-between-3pt5-and-3pt7-in-december"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000300": {
+  "created_at": "2026-12-18T22:20:16.331022Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be between 3.8% and 4% in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-between-3pt8-and-4-in-december"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000400": {
+  "created_at": "2026-12-18T22:20:17.037114Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be between 4.1% and 4.3% in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-between-4pt1-and-4pt3-in-december"
+ },
+ "0x02f46f8537c3ff8d471aa8dbb12c08a7f2008000000000000000000000000500": {
+  "created_at": "2026-12-18T22:20:17.693109Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will UK annual inflation be at least 4.4% in December?",
+  "revisions": 1,
+  "sha256": "3e3a3b3827ca6a0e3f92519cb5dcfa90c6b567334e4b9734aa85fc4cd67a2167",
+  "slug": "will-uk-annual-inflation-be-at-least-4pt4-in-december"
  },
  "0x02f49f36ce00884ed66d1df5af24e47290008000000000000000000000000000": {
   "created_at": "2026-12-02T17:19:33.097467Z",
@@ -41977,6 +42649,15 @@
   "sha256": "5eccee63ccfcc7ce076c632f37e700bfb0c9d07f3660417822214a9bcc512156",
   "slug": "will-spencer-pratt-be-the-2028-republican-nominee-for-senate-in-south-dakota"
  },
+ "0x02ff2ee6cc747cd582559b1a743aa390bf008000000000000000000000000500": {
+  "created_at": "2026-12-18T22:15:24.145153Z",
+  "first_seen": "2026-12-19T12:07:02Z",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Will Dusty Johnson be the 2028 Republican nominee for Senate in South Dakota?",
+  "revisions": 1,
+  "sha256": "5eccee63ccfcc7ce076c632f37e700bfb0c9d07f3660417822214a9bcc512156",
+  "slug": "will-dusty-johnson-be-the-2028-republican-nominee-for-senate-in-south-dakota"
+ },
  "0x02ff5f5e0b9bf3911edcf677d21cd41e28008000000000000000000000000000": {
   "created_at": "2026-12-08T00:46:37.459065Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -42730,10 +43411,10 @@
  "0x393d5b30b8508af6bc3e830443820aa0d70910fd1efa49d270d7999d12fa2300": {
   "created_at": "2026-07-30T19:57:26.987807Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will Bloomberg IPO by September 30, 2027?",
-  "revisions": 1,
-  "sha256": "08ccffe507ce38bdf5817a424df884621b7bff683327d3d940a81d4621e63c87",
+  "revisions": 2,
+  "sha256": "45786721c8cbd955774e27a53df4093ec7c27e6b0215ec83af6afdde2db4ea75",
   "slug": "will-bloomberg-ipo-by-september-30-2027-20260729141424617"
  },
  "0x39ab92c20398588c4253e2504e68d496b9795fbf726973826d64ac6d3d078900": {

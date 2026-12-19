@@ -487,19 +487,19 @@
  "0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607": {
   "created_at": "2026-03-09T02:55:04.203706Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
-  "question": "Iran leadership change by December 31?",
-  "revisions": 1,
-  "sha256": "124b16de324847cf3f1cace4004fe2b39a032f843f63c4c6aa245d83e3fbf485",
+  "last_changed": "2026-12-19T12:07:02Z",
+  "question": "Iran leadership change by December 31, 2026?",
+  "revisions": 2,
+  "sha256": "d41a0f52d64061e5d5c947d44e511de012faad4197b224855640e0ec382a82c3",
   "slug": "iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827"
  },
  "0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007": {
   "created_at": "2026-11-11T01:15:09.221128Z",
   "first_seen": "2026-11-11T14:22:59Z",
-  "last_changed": "2026-11-11T14:22:59Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Gemini Krypton released by December 31, 2026?",
-  "revisions": 1,
-  "sha256": "d588788be0d378dbe21252cee01a2de8b31895425a5d48d8d7e8f64c9bff4d8d",
+  "revisions": 2,
+  "sha256": "fe146a3a0bbc3369b43486791d7ad16e7fd604dc158c8cbf44f87d7637240fd8",
   "slug": "gemini-krypton-released-by-december-31-2026-20261110"
  },
  "0x3f3b60fc72a1e30e6828d3d3fc0d8f1e0d13f44833947b34527b6950e9e6fa07": {
@@ -1613,6 +1613,7 @@
   "created_at": "2026-11-10T02:26:59.555817Z",
   "first_seen": "2026-11-10T14:52:55Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will the total domestic gross for \"Godzilla Minus Zero\" be between $100M and $120M by December 15?",
   "revisions": 2,
   "sha256": "b1fd34eacc0686331bbdcf78aa08533baf920a03b3357e068998c26d64cbeba3",

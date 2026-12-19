@@ -306,10 +306,10 @@
  "0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169": {
   "created_at": "2026-09-03T22:23:34.519984Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Will USD be less than 2.0M Iranian rials on December 31?",
-  "revisions": 1,
-  "sha256": "52396a2707a4a2c42558fbded6b1cddee4a1d2d7bb1547cfbf4f6543f7c94a5b",
+  "revisions": 2,
+  "sha256": "14e7d152631f223545fc3019d52d4a2a8d093ccc746c716ed01748f148496445",
   "slug": "will-usd-be-less-than-2pt0m-iranian-rials-on-december-31"
  },
  "0x2b4b6f85aca7c669bd07110ddbe0d7c7fce5506d07b1bd51c71a513a3226ac69": {
@@ -2159,6 +2159,7 @@
   "created_at": "2026-08-05T16:18:01.614469Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will BYU make College Football Playoff Quarterfinals?",
   "revisions": 1,
   "sha256": "8840ac4333ed939eeb19925b1050821fa51fc02783f43eaf857110e41abe1548",

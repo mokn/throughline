@@ -258,6 +258,7 @@
   "created_at": "2026-02-06T22:57:28.022673Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-19T12:07:02Z",
   "question": "Will Vancouver Whitecaps FC win the 2026 MLS Cup?",
   "revisions": 1,
   "sha256": "d6f522c00936c03b8c2049913f0da00091a5d704ee163919a2dedc8c2e2a932c",
@@ -475,10 +476,10 @@
  "0x4450d9210e30b8b7c5b086b985bb040332674983f68e267af425bdb711475942": {
   "created_at": "2026-11-19T22:54:58.013121Z",
   "first_seen": "2026-11-20T15:27:46Z",
-  "last_changed": "2026-12-09T20:58:15Z",
+  "last_changed": "2026-12-19T12:07:02Z",
   "question": "Next GPT Sol (6.3+) released by December 31, 2026?",
-  "revisions": 2,
-  "sha256": "981290bc66a1ed378c8894b0235c3adc148982b0c9fa3fd02a555245796aee03",
+  "revisions": 3,
+  "sha256": "d38271951e5c24493b8741ece227ab21282b1d9fe4568f349eca503e5818b81f",
   "slug": "next-gpt-sol-6pt3-released-by-december-31-2026"
  },
  "0x4886eb0e7ba9429184fe01592ec2d01bc3b2c2957caa4039991dee7f0caab742": {
