@@ -1,0 +1,9 @@
+This market will resolve according to the numerical rank of how hot 2027 is when compared against all other years in the resolution source's record.
+
+Years will be ranked in descending order by their figures as published in the resolution source, starting with the hottest as number 1, the second hottest as number 2, etc. Years with equal figures share a rank, and each following year's rank counts every year above it (e.g., 1, 2, 2, 4).
+
+If 2027 ties with any other year, it will resolve according to the place the year it ties with occupies.
+
+This market will resolve using the resolution source's data as of its first publication of an annual figure for 2027, regardless of any later revision.
+
+The primary resolution source for this market will be the figure found in the table titled "Land-Ocean Temperature Index (C)" under the column "No_Smoothing" in the row "2027" (https://data.giss.nasa.gov/gistemp/graphs/graph_data/Global_Mean_Estimates_based_on_Land_and_Ocean_Data/graph.txt). If this figure has not been published in this table by March 1, 2028, 11:59 PM ET, this market will resolve according to NOAA NCEI's Global Land and Ocean January - December average temperature departures (https://www.ncei.noaa.gov/access/monitoring/climate-at-a-glance/global/time-series). If NOAA has not published a 2027 figure by that time, this market will resolve according to the Copernicus Climate Change Service (C3S) ERA5 annual global average surface air temperature (https://climate.copernicus.eu/climate-bulletins). If none of these sources has published a 2027 figure by that time, this market will resolve based on a consensus of credible reporting.

@@ -403,6 +403,15 @@
   "sha256": "a01c704b53b67b0940099b402f3ebd30400695906172e4c9b47d11424b6dd3a4",
   "slug": "f1-qatar-grand-prix-practice-1-fastest-lap-alexander-albon-2026-11-27"
  },
+ "0x3caa3ab60bc909efebadbe9b5c3458bbebe4fba99fb5306c6b947df8dbf607d0": {
+  "created_at": "2026-12-19T19:44:32.651092Z",
+  "first_seen": "2026-12-20T12:16:33Z",
+  "last_changed": "2026-12-20T12:16:33Z",
+  "question": "Will Russia capture Kupiansk by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "40af89e21b34574314e727e2681f6e58137c8e8d7ba8c9b2363d9caefa2842c3",
+  "slug": "will-russia-capture-kupiansk-by-march-31-2027"
+ },
  "0x3ec139e058ca5b5e7ac46be6efe9baf98057bd004be7eff68fcae8051420eed0": {
   "created_at": "2026-09-20T08:44:45.310387Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1234,6 +1243,7 @@
   "created_at": "2026-08-26T21:46:11.2906Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-20T12:16:33Z",
   "question": "Will Gimnasia y Esgrima (LP) be relegated from the 2026 Liga Profesional (Argentina)?",
   "revisions": 1,
   "sha256": "a2cf5a67666d98154eea25f38b4918363037c31ed1ee1d77612bc9b7284f8447",
