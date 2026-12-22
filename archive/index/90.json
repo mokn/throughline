@@ -342,6 +342,7 @@
   "created_at": "2026-10-02T23:00:16.349973Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: Al Ittihad Saudi Club 1st Half O/U 3.5",
   "revisions": 1,
   "sha256": "a7d726e67f6dbc807f878f5ed3fed52e33cbc5b1e441bd159efaf07fdb0cb9a2",
@@ -680,6 +681,15 @@
   "revisions": 1,
   "sha256": "1cc680c68e0aba9ee95a5fb4b54135ad74e2b13323397d3a799ca72401d5cf59",
   "slug": "will-willhelm-sundman-be-the-next-regional-board-chair-of-region-orebro-county-1786127814370"
+ },
+ "0x62d1254cf70289cf5f3d3065144a7821b454c0a962cddcec2cf380a067ae7d90": {
+  "created_at": "2026-10-13T15:49:41.377141Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Bones Hyland win the 2026-27 NBA Sixth Man of the Year?",
+  "revisions": 1,
+  "sha256": "3ba639a3a4a5cc68da4f62f2530636643263f0a4bf248b9fefa1fb7198b009b1",
+  "slug": "will-bones-hyland-win-the-2026-27-nba-sixth-man-of-the-year"
  },
  "0x65e6bbe77f4cfd65fa6c4dc1eb496cc93d0eaef678596c8c8de189a2b07abd90": {
   "created_at": "2025-11-11T17:52:05.228269Z",

@@ -226,6 +226,15 @@
   "sha256": "b0a3103a5c80009628dc3e5c80e13e441a483c0b4f21daf1a032599edece41e0",
   "slug": "will-david-fennell-win-the-california-lieutenant-governor-election-in-2026"
  },
+ "0x22bfc42f418e7d59c73f7c6589efdbc21fb128c88c71b70ed57fe465058a311a": {
+  "created_at": "2026-08-19T15:50:37.086889Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Gustavo Varela be the top goalscorer of the 2026-27 Serie A season?",
+  "revisions": 1,
+  "sha256": "5507d9281c5f249277249eef68a82a87e30f0df4d5534313bfa64cc8c8418d20",
+  "slug": "will-gustavo-varela-be-the-top-goalscorer-of-the-2026-27-serie-a-season"
+ },
  "0x24ee0ccbe7266f634c15bb3d56974875812291ee3de35af985effc7d29a3271a": {
   "created_at": "2026-09-04T19:52:37.773757Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1048,6 +1057,7 @@
   "created_at": "2026-11-19T20:19:51.656796Z",
   "first_seen": "2026-11-20T15:27:46Z",
   "last_changed": "2026-11-20T15:27:46Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Will \"Dune: Part Three\" score at least 87 on the Rotten Tomatoes Tomatometer?",
   "revisions": 1,
   "sha256": "0b01a1a56179f470331b7b066eb907b624e33762064b0812b5421ef3d398f135",

@@ -50,6 +50,7 @@
   "created_at": "2026-10-02T23:00:10.510374Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Spread: Al Ittihad Saudi Club (-2.5)",
   "revisions": 1,
   "sha256": "edfaf77405adf26603c77f5c86d5b103008ba643ee31c77aa16c087944fab0e7",
@@ -1199,6 +1200,15 @@
   "revisions": 1,
   "sha256": "47704f31b1a0ba2b3b5799179481daea9c571d0e61b0b154e9a73354044e704e",
   "slug": "will-the-republican-party-candidate-win-the-2026-wi-05-house-election-by-5-10"
+ },
+ "0xa0f73b37ad7646be6e0774cddfea6c13c0520cc6c46e579919c05fd818d734ad": {
+  "created_at": "2026-11-17T17:30:32.949757Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Cindy Hyde-Smith be the Republican nominee for Mississippi Governor?",
+  "revisions": 1,
+  "sha256": "ccefb16853124a35651453447829ff3ed12d01227bf1f633d7492d8d97efeeed",
+  "slug": "will-cindy-hyde-smith-be-the-republican-nominee-for-mississippi-governor"
  },
  "0xa27ff8f214d6cfc8c29c8b8f6e2be5fd25243b8e5ca61321df6fa2b387c0d3ad": {
   "created_at": "2025-11-19T22:51:08.616843Z",

@@ -387,6 +387,15 @@
   "sha256": "8d302d4ee4c4e243b8df2d90cd6c868248889730496e0d0fbea47ca6812ff602",
   "slug": "will-ivanka-trump-announce-a-presidential-run-before-2027"
  },
+ "0x3a54c5e9ba1f90c0e9e94d62c618fa2ca6b249ff34a250275b5bfa30952927db": {
+  "created_at": "2026-10-15T20:36:08.775212Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will James Harden win the 2026-27 NBA MVP?",
+  "revisions": 1,
+  "sha256": "3a2287c69794667bcccbf22f6c18173730051d89e5759498e6f05dc12ff50744",
+  "slug": "will-james-harden-win-the-2026-27-nba-mvp"
+ },
  "0x3bba4bf709630ba269860e8aa663283d734c7fca67b5bbc08d105f51aa1604db": {
   "created_at": "2026-08-05T10:48:25.401979Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1287,6 +1296,7 @@
   "created_at": "2026-10-02T23:00:15.522977Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Al Ittihad Saudi Club vs. Al Shabab Saudi Club: Al Shabab Saudi Club O/U 4.5",
   "revisions": 1,
   "sha256": "78c6f710a3f76234c38729e89951c2536ea07e596a7dd8f00a6e247d27acf0ae",

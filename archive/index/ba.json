@@ -637,6 +637,7 @@
   "created_at": "2025-11-12T16:58:35.549852Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-11T14:22:59Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Will Dune: Messiah have the best domestic opening weekend in 2026?",
   "revisions": 2,
   "sha256": "00dbe608b751d47eea70c217c7155db08c74cce5f15a71d50c681e4abe810836",
@@ -1576,6 +1577,15 @@
   "revisions": 1,
   "sha256": "8e4acbde024ee91cde4ee466b9fb66b9a8866e0f49e0bc6530b7c575e67337cd",
   "slug": "will-marved-play-for-mibr-in-2027"
+ },
+ "0xe00ece004b587b447b6ff7f12b5baf1ac09d07917bd0772d9ecf5f24b57be9ba": {
+  "created_at": "2026-10-29T21:01:17.525604Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Mark Byington win the Men's 2027 Naismith Coach of the Year award?",
+  "revisions": 1,
+  "sha256": "ac6538e89d91ae3454454563d14199a2025b9b3073cb187d6bb8478d91d6d6ef",
+  "slug": "will-mark-byington-win-the-mens-2027-naismith-coach-of-the-year-award"
  },
  "0xe04ef1b27ae3d2b43a3e4b5a103bdc07c71eea2a103d38e4741a7faf03c416ba": {
   "created_at": "2026-09-20T08:44:08.768875Z",

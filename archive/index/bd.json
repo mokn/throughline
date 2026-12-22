@@ -133,6 +133,15 @@
   "sha256": "60c281c4821d9b84e940204ce2eefedc6483fcba17dcea46d59436ef3d0ae369",
   "slug": "b300-average-rental-price-in-february-2027-above-9pt00"
  },
+ "0x0e29535ae147706f6b546f1d4e50f45390e955441a18fb36d0dd81250a6bf9bd": {
+  "created_at": "2026-10-16T23:03:13.224543Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Damon Thayer be the Republican nominee for Kentucky Governor?",
+  "revisions": 1,
+  "sha256": "44ff1809172673a153da06536f5a959715c9117e615349a8bb9eefde4fb118ff",
+  "slug": "will-damon-thayer-be-the-republican-nominee-for-kentucky-governor"
+ },
  "0x0e5926ba2f0127468a3bee3de5374a2bd39863c460cced848b32c68debb464bd": {
   "created_at": "2026-11-13T00:35:54.572695Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -1747,6 +1756,15 @@
   "revisions": 1,
   "sha256": "c8c958b5281cf290dee0c420ee012b3ee3fcbae3c1a5f90fb54b486659a9dea5",
   "slug": "will-the-bank-of-israel-increase-the-bank-of-israel-interest-rate-by-25-bps-at-the-january-2027-meeting"
+ },
+ "0xefe14bcb2f76f3c8d7341112ff687891632f231b4df434437469bbfd390028bd": {
+  "created_at": "2026-11-17T17:09:33.828826Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Al Franken be the Democratic nominee for the Minnesota Senate special election?",
+  "revisions": 1,
+  "sha256": "3443d51c1b2433d46b5c3a00c11b51e49fc4b0cc9d1b9f27d7eaf57a0f8585e4",
+  "slug": "will-al-franken-be-the-democratic-nominee-for-the-minnesota-senate-special-election"
  },
  "0xf101e6b6930686fe8b6622d0cc982e781d10d5d5dc0ca0bb478594f61362cfbd": {
   "created_at": "2026-09-14T20:33:19.970476Z",

@@ -9,6 +9,15 @@
   "sha256": "dcf3225e5006f1a7404353975309ddfdf60cc9ca6ab54432e819fc8ce3ec826c",
   "slug": "es2-cas-eib-2026-11-06-exact-score-4-2"
  },
+ "0x0557b77a75c8ec0a8fbfa9dd7ed3e1d7f6e7102d8b746be3ae0465c4ffd65cf1": {
+  "created_at": "2026-07-24T01:47:30.351792Z",
+  "first_seen": "2026-12-22T14:00:03Z",
+  "last_changed": "2026-12-22T14:00:03Z",
+  "question": "Will Dan Campbell win the 2026 NFL Coach of the Year award for the 2026-27 NFL season?",
+  "revisions": 1,
+  "sha256": "bba4086cdbda56ab4ffd857fe33ae796d520c110b756969bfe356ca67678471d",
+  "slug": "will-dan-campbell-win-the-2026-nfl-coach-of-the-year-award-for-the-2026-27-nfl-season"
+ },
  "0x05d09c3a7a741e73bbc72e4b8146dcf99338f500d197a77469cabdfaf07b36f1": {
   "created_at": "2026-07-29T21:12:55.977822Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -917,6 +926,7 @@
   "created_at": "2026-08-26T21:46:30.107916Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-22T14:00:03Z",
   "question": "Will Universidad Central (UCV) finish 13th in the 2026 Venezuelan Primera Divisi\u00f3n?",
   "revisions": 1,
   "sha256": "a3dffe7c4c865ca8fabc4a039c0952e14dca5324b801b306a2c71523574e8928",
