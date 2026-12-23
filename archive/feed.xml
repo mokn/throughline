@@ -5,9 +5,33 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-22T14:00:03Z</updated>
+  <updated>2026-12-23T13:48:19Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>DOJ criminally charges NVIDIA by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5/2</id>
+    <updated>2026-12-23T13:48:19Z</updated>
+    <published>2026-12-23T13:48:19Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/nvidia-criminally-charged-by-doj-by-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f5/0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-23T13:48:19Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/nvidia-criminally-charged-by-doj-by-december-31
+conditionId: 0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5
+revision: 2
+seen: 2026-12-23T13:48:19Z
+sha256 before: da766290b5ef7e24b03419c7fb8da4ad0c8a29f9f38857a2336459ac792e7712
+sha256 after:  8491294d32edf5d2e4b8e96c8c905247b345220c46bb99cb37bc3ac713b69158
+
+--- 0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5 (before)
++++ 0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to “Yes” if the United States Department of Justice formally charges, files a criminal complaint against, or otherwise announces a criminal indictment of NVIDIA Corporation or any of its subsidiaries or successors between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.
++This market will resolve to “Yes” if the United States Department of Justice formally charges, files a criminal complaint against, or otherwise announces a criminal indictment of NVIDIA Corporation or any of its subsidiaries or successors between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+ 
+ A federal criminal complaint, information, or indictment naming NVIDIA Corporation or any of its subsidiaries or successors as a defendant will qualify. Charges filed under seal will qualify only once they are unsealed or publicly announced by the US federal government within this market's timeframe, regardless of when they were originally filed.
+</content>
+  </entry>
   <entry>
     <title>Mojtaba Khamenei seen in public by December 31?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0xfed2dd1e83691ca08b8bc08d2bed09cb19003730f2be47da6a467ee37df96fbb/2</id>
@@ -4816,30 +4840,6 @@ sha256 after:  803b77f674c5fe7c4ba78f4fb412c7b82237e27004f6d1eeb257e7ab6e440004
 +This market will resolve to "Yes" if Anthropic's next Claude Haiku model (5.6+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
  
  A qualifying model must have a name or model identifier that includes "Haiku" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 5.6 or higher named in the same manner as Claude Haiku 4.5 or Claude Haiku 5.5 would qualify, including a new whole-number generation such as Claude Haiku 6, while models whose name does not include "Haiku" or which retain a version designation below 5.6, such as Claude Haiku 5.5, including any rollout, promotion, or snapshot of it, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Will the Ornn H200 Index be between $2.50 and $3.00 on December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x1d1764fa7e4c118a794ee1d783836dded62cb79d3959a63e150160c2a0d62aa9/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-the-ornn-h200-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164949061"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/a9/0x1d1764fa7e4c118a794ee1d783836dded62cb79d3959a63e150160c2a0d62aa9.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-the-ornn-h200-index-be-between-2pt50-and-3pt00-on-december-31-2026-20260709164949061
-conditionId: 0x1d1764fa7e4c118a794ee1d783836dded62cb79d3959a63e150160c2a0d62aa9
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: d9e5cba872f82c175f068910ac54fc6b239d245ccb395ae885a8fcc09c794136
-sha256 after:  4e38579d50c231f3a655d374d7d98df9169f2322266a7fc5fcc00832720e0c5b
-
---- 0x1d1764fa7e4c118a794ee1d783836dded62cb79d3959a63e150160c2a0d62aa9 (before)
-+++ 0x1d1764fa7e4c118a794ee1d783836dded62cb79d3959a63e150160c2a0d62aa9 (after)
-@@ -5,3 +5,3 @@
- The resolution source for this market is Ornnai.com (ornnai.com), specifically, the H200 Index chart data available at https://dashboard.ornnai.com. The specified finalized daily value shown on the chart will be used for resolution. Daily data will be considered finalized once the following day’s data point is published.
- 
--Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
-+Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
 </content>
   </entry>
 </feed>

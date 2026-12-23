@@ -1,0 +1,17 @@
+This market will resolve to "Yes" if, between market creation and June 30, 2027, 11:59 PM ET, NVIDIA Corporation officially confirms that it is supplying, or has agreed to supply, NVIDIA Vera Rubin systems to one or more cloud providers under a lease, rental or similar arrangement in which the cloud provider does not take ownership of the systems. Otherwise, this market will resolve to "No".
+
+The resolution sources are NVIDIA's filings with the U.S. Securities and Exchange Commission (SEC), as published on SEC EDGAR (a Current Report on Form 8-K, including any exhibit to it, such as an earnings press release filed as Exhibit 99.1, a Quarterly Report on Form 10-Q or an Annual Report on Form 10-K), and press releases or announcements published on NVIDIA's official website (nvidianews.nvidia.com or investor.nvidia.com). The first qualifying confirmation published in any of these sources will be used.
+
+The confirmation must state that at least one such arrangement is in effect or has been agreed (for example, that NVIDIA has begun leasing or renting Vera Rubin systems to a cloud provider, or has entered into an agreement to do so). A statement that NVIDIA will lease or rent Vera Rubin systems to a specific, named cloud provider, or is partnering with a specific, named cloud provider on such an arrangement, will count as an agreed arrangement, even if delivery has not yet begun. The confirmation does not need to state that this is the only way NVIDIA supplies Vera Rubin systems, and it will still qualify if NVIDIA continues to sell Vera Rubin systems outright to the same or other customers. Statements that NVIDIA plans, intends, expects, is considering or is working toward such arrangements, without stating that at least one is in effect or has been agreed, will not qualify.
+
+Jensen Huang's December 10, 2026 written statement to the U.S. House Permanent Select Committee on Intelligence, which said NVIDIA plans to offer Vera Rubin to regional cloud providers only under an ownership-retention framework, will not qualify, nor will restatements of that plan. Congressional testimony, media interviews, social media posts and third-party reports will not qualify.
+
+Any cloud provider counts, including regional, neocloud and hyperscale cloud providers. The confirmation does not need to use the words "lease" or "rent" or name the cloud provider. Arrangements with customers that are not cloud providers will not qualify.
+
+"Vera Rubin systems" means any NVIDIA product or configuration based on the Vera Rubin or Rubin platform.
+
+During the arrangement, the systems may be owned by NVIDIA, an entity it controls, or a partner working with NVIDIA on the arrangement (for example, a financing partner or leasing vehicle). NVIDIA must be a party to the arrangement or offer it together with that partner; leases or rentals of NVIDIA systems by third parties without NVIDIA's participation will not qualify. Arrangements under which NVIDIA rents, leases back or buys computing capacity from cloud providers (for example, DGX Cloud or capacity purchase agreements) will not qualify.
+
+If NVIDIA ends or changes such an arrangement after a qualifying confirmation has been made, this market will still resolve to "Yes".
+
+The timing of a confirmation is the date and time it is first published on SEC EDGAR or on NVIDIA's official website, whichever is earlier.

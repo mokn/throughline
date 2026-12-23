@@ -1313,6 +1313,7 @@
   "created_at": "2026-09-13T08:45:47.028446Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 1.5",
   "revisions": 1,
   "sha256": "0e36b0e8ae21fcf8e43775ed18fafe126502c2ca5c181f8f640295238242c39d",
@@ -1474,6 +1475,7 @@
   "created_at": "2026-09-13T08:45:47.974519Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC 1st Half O/U 1.5",
   "revisions": 1,
   "sha256": "dac558b14686be15494f99c21050fd370091134e722f81f9e50c0d6da0b59e91",
@@ -1903,6 +1905,15 @@
   "revisions": 1,
   "sha256": "aec6cfbaf620e8a57d0824e2d3170a975f755cc7484dfc644510f5aa371dfb94",
   "slug": "will-ittihad-tanger-be-relegated-from-morocco-botola-pro-2026-27"
+ },
+ "0xf8e80a88f6ec7eb07d20f4731947e8822ee23f26f7b3f814ff7234e08edb5cff": {
+  "created_at": "2026-07-18T20:23:17.032928Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will someone else be the #1 searched actor on Google this year?",
+  "revisions": 1,
+  "sha256": "fa6468ca85b46a9aeff21e48bc905d6d40204fc94c1ad2e5fc6635272cdb7ac9",
+  "slug": "will-someone-else-be-the-1-searched-actor-on-google-this-year-20260717224316203"
  },
  "0xf96a6c0fe7030201bb39c2ecdd0c5ef51859173734a725bcc7c86c79135a29ff": {
   "created_at": "2026-10-02T20:14:36.870518Z",

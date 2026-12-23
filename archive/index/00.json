@@ -1,4 +1,13 @@
 {
+ "0x01001116510e6c50b6d2049e0276eedb98000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:23.416047Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.44 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-44-per-pound-in-2027"
+ },
  "0x01003b0dca8138d9bd1967f997a4a908ba000000000000000000000000000000": {
   "created_at": "2026-12-08T01:06:47.282936Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -7,6 +16,15 @@
   "revisions": 1,
   "sha256": "1c185653db6cbbff7ab7a8f75d3de161a6d30110d18a710bda73dcfa79288304",
   "slug": "mike-waltz-announced-resignation-or-removal-by-september-30-2027"
+ },
+ "0x0100a863923668b0cce63d715945762902000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:16.521582Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $4,500 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-4-500-in-2027"
  },
  "0x0100f1f13c2cf8305d17f542c81d203e6c000000000000000000000000000000": {
   "created_at": "2026-12-17T17:18:11.885142Z",
@@ -110,6 +128,15 @@
   "sha256": "c809bd9b25af2fe1b3cc6f637a79eb4dec4bcaf84537d487e7580408203d6164",
   "slug": "will-ambarella-be-acquired-before-2028"
  },
+ "0x0102712296a15f44f757a9ec8dea39575e000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:18.680342Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1250 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "1adb58e0b9c2c28ccd00326ff7eb723f037d6d3994625725a37fbe4514266578",
+  "slug": "will-usd-krw-hit-1250-low-before-2028"
+ },
  "0x01028133eeb42b83b0aed98f3354586121000000000000000000000000000000": {
   "created_at": "2026-12-15T17:16:57.429232Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -146,6 +173,15 @@
   "sha256": "a4ee4a63e6c904acc2f3c4f2681d035d6059b7c00788a51f6fd74c0df8e5d18c",
   "slug": "will-iren-default-before-2028-1"
  },
+ "0x010357037f6e72cc7a22e9967dcc2aecad000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:37.425056Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Chile this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-chile-this-month-20270203"
+ },
  "0x01035fc9386ff3294012e92c163a7087ce000000000000000000000000000000": {
   "created_at": "2026-12-07T21:52:07.505603Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -181,6 +217,15 @@
   "revisions": 1,
   "sha256": "3924b7675808bb45fe45f7b2475e68fb5cba6ed7e2934fb28981dc3c877c5964",
   "slug": "will-anthropic-ant-2027-revenue-be-above-160b"
+ },
+ "0x0104099e638318da2b0f44daec69a91450000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:41.678228Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 0.98 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "3823bd68c50ea71ec6c75773e2f36c84f7b6e9aba138b16f5a8802d81d2f1b5b",
+  "slug": "will-eur-usd-hit-0-98-low-before-2028"
  },
  "0x010436a87053755c36631f4a76588fff6a000000000000000000000000000000": {
   "created_at": "2026-12-11T18:02:26.815741Z",
@@ -226,6 +271,15 @@
   "revisions": 1,
   "sha256": "5cc32111324cbd60310122110c0ab8c65b7f87e4ece71b695642e24f982e6e27",
   "slug": "anduril-ipo-by-june-30-2027"
+ },
+ "0x0104d445ee36f941935d7b8fd2bb731dd7000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:12.531612Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 4.75 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "86e8a909c82efc7a60fa77fbc37b0c9e015fab261fe9825d0075484c5baaef1e",
+  "slug": "will-usd-brl-hit-4-75-low-before-2028"
  },
  "0x0104e5bceed4ddef164be51a78ac59404e000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:23.219244Z",
@@ -508,6 +562,15 @@
   "sha256": "4348998f6605f2242671beb091b6e74cf47c83fa9f17784ba11de0ad76852566",
   "slug": "aws-service-disrupted-by-january-31-2027"
  },
+ "0x01095375704110891a8c10fbe905a0427f000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:35.484705Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $87.87 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-30pct-below-pre-jensen-return-low-by-march-31"
+ },
  "0x01095c767102d30ea91e1d515f1de925b3000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:32.420167Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -543,6 +606,15 @@
   "revisions": 1,
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-young-thug-before-2028"
+ },
+ "0x0109ee052aefca47399ceed45f30ad0c4a000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:39.216011Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.38 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "5029aedccc144f31288250c3d149143232ceb2e7256d5d86dabeecc3bc3bf8c9",
+  "slug": "will-gbp-usd-hit-1-38-high-before-2028"
  },
  "0x0109f1e6f6594e5f484ca02b5ab820b07b000000000000000000000000000000": {
   "created_at": "2026-12-14T15:28:41.087206Z",
@@ -733,6 +805,24 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-health-ministry-in-the-next-spanish-government"
  },
+ "0x010bf24b0d6f9e06fa6716317dc771f602000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:40.589339Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.34 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "5029aedccc144f31288250c3d149143232ceb2e7256d5d86dabeecc3bc3bf8c9",
+  "slug": "will-gbp-usd-hit-1-34-high-before-2028"
+ },
+ "0x010bff5fd1147aa4db66f535e4d0395906000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:14.827674Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1475 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "0e39255771de5920d97365b80982a4919b6d4b0232dd7c4752b64d375a74f72b",
+  "slug": "will-usd-krw-hit-1475-high-before-2028"
+ },
  "0x010c0ee43671e6ccd1531b91cedcf945b3000000000000000000000000000000": {
   "created_at": "2026-12-17T13:22:27.823554Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -741,6 +831,15 @@
   "revisions": 1,
   "sha256": "db540c0cb7fbf22679e3742776abb432325c7368a0bff29295b796d588bbb195",
   "slug": "will-esteban-lazo-leave-cuba-by-june-30-2027"
+ },
+ "0x010c266a5b0d7e10e5dd9dad726f2f739b000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:17.360391Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $4,000 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-4-000-in-2027"
  },
  "0x010c45dcbb25b74fa5e861ddcca380e209000000000000000000000000000000": {
   "created_at": "2026-12-05T17:25:52.914967Z",
@@ -805,6 +904,15 @@
   "sha256": "8165a047f357a1bbf028ae33360d95070b4055b18493d37090fa49e123cb267f",
   "slug": "will-a-chinese-ai-model-reach-1530-overall-arena-score-by-december-31-2027"
  },
+ "0x010ccbd575dadeb6e5705ea87c48bb4628000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:10.260403Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 6.50 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "70ea75b754488729885c759603dfd7b85993352b3abe462094c59ff76d5c0de7",
+  "slug": "will-usd-brl-hit-6-50-high-before-2028"
+ },
  "0x010ceaa89ef3e6250a69271c1527066d80000000000000000000000000000000": {
   "created_at": "2026-12-11T15:36:43.181366Z",
   "first_seen": "2026-12-11T23:30:48Z",
@@ -822,6 +930,15 @@
   "revisions": 1,
   "sha256": "c4e147d3f55defe77b25dfe9a9031ae2eea403c49e82844c077f2488762be66c",
   "slug": "sha-256-collision-released-by-december-31-2030"
+ },
+ "0x010d2888bf296f0062af358598c87065b9000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:16.06504Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1425 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "0e39255771de5920d97365b80982a4919b6d4b0232dd7c4752b64d375a74f72b",
+  "slug": "will-usd-krw-hit-1425-high-before-2028"
  },
  "0x010d6f78a2418d2c8dac39ce321bcc43bf000000000000000000000000000000": {
   "created_at": "2026-12-07T23:25:46.997877Z",
@@ -913,6 +1030,15 @@
   "sha256": "57a4ad6a7bbea36d02d8c96044f545314922926f4e499cf1b79050a0fa80b88f",
   "slug": "will-bangladesh-recognize-israel-by-december-31-2027"
  },
+ "0x010f71be2ae1de540e77dcb1c2e7348483000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:18.462631Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jet2 file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "190148fb14ea8a5e7087e98d35a92b6183692555d2d8145295a80228c2ac5c53",
+  "slug": "will-jet2-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x010f73978b9f927468fec5728a9c140100000000000000000000000000000000": {
   "created_at": "2026-12-02T00:05:09.118325Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -932,6 +1058,15 @@
   "sha256": "4bd4a9aae289a40b7ef07e03c21fc6e35bae8e7fcdb360583aa088f75bdaca3e",
   "slug": "will-nvidia-nvda-fy2028-data-center-revenue-be-above-800b-copy"
  },
+ "0x01100c43a5273997717ecfb7cd8617df20000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:35.23Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (LOW) $60 before 2028?",
+  "revisions": 1,
+  "sha256": "a805939d36347eae7b3fcb4b1ebb64d2281363964e803dd23bdd1d777ba2cbe6",
+  "slug": "will-anthropic-ant-hit-low-60-before-2028"
+ },
  "0x0110689331219e53e658a99766a224b937000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:32.351313Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -950,6 +1085,15 @@
   "revisions": 1,
   "sha256": "17b730ff22b1c5c33dcaa0eca51a0758d5dc3a10bac39d0e20aabdebe4828a13",
   "slug": "will-solana-reach-100-in-december-2026"
+ },
+ "0x0110bd26cb0fab7c878713e5b7c3861f11000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:19.6354Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) dip to (LOW) $3,000 in 2027?",
+  "revisions": 1,
+  "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
+  "slug": "will-gold-gc-dip-to-low-3-000-in-2027"
  },
  "0x0110c0d9c3773620fa28107d0a50b69c41000000000000000000000000000000": {
   "created_at": "2026-12-03T01:36:12.148372Z",
@@ -977,6 +1121,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-nemiga-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01119beb667ef116cea4e4119fd0930272000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:51.182972Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 8.5+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-8pt5-earthquake-occur-worldwide-by-january-31"
  },
  "0x0111cd721171131848ee67447970d2d9ab000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:34.220149Z",
@@ -1104,6 +1257,15 @@
   "sha256": "d4e4e19fefdd9ddcddccac89c864f68cfa8a9c19e9fa170c9a14797aef3c0ee7",
   "slug": "will-james-clapper-be-arrested-before-2028"
  },
+ "0x011384cf7cf11a78d23f28f4b824d4e7c3000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:38.498321Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.15 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "d8af93700750056382675bc5711afc160ba2535fe8bbeb8390f6da8d62c589f6",
+  "slug": "will-eur-usd-hit-1-15-high-before-2028"
+ },
  "0x011395392ea814ac996fec853a22025704000000000000000000000000000000": {
   "created_at": "2026-12-08T23:16:05.761182Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -1141,6 +1303,15 @@
   "sha256": "405211cc575e1cbea99498ad99dd4aebbc5aea9f799fba033dd2f17958bf6e1f",
   "slug": "next-gemini-helium-released-by-january-31-2027"
  },
+ "0x01144e1beddf2492977418245c82069eba000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:38.241073Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.40 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "5029aedccc144f31288250c3d149143232ceb2e7256d5d86dabeecc3bc3bf8c9",
+  "slug": "will-gbp-usd-hit-1-40-high-before-2028"
+ },
  "0x01148426216fda4a9ff9dcce39969a9860000000000000000000000000000000": {
   "created_at": "2026-12-04T23:32:00.159791Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -1158,6 +1329,24 @@
   "revisions": 1,
   "sha256": "21eefecad15895ed7276ebf40502e462fe604ee21b3610e776b35e9f44493363",
   "slug": "will-john-kelly-advance-to-the-runoff-in-the-2027-chicago-mayoral-election"
+ },
+ "0x01149d56aa723e26ba57313b6169cccd52000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:41.669791Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.20 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "2191b9e235a40878fae6dd31bffecd368b6f02cb9239f393a61792dc7d6dc389",
+  "slug": "will-gbp-usd-hit-1-20-low-before-2028"
+ },
+ "0x0114b97611a30f4908ecb16aa20bee57b9000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:58.116479Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Rocket Lab's Neutron rocket launch by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "6e3cd40a8d2d04ad2d410baa094c04ba19838c4ac414aee836b054fd8d78cd4e",
+  "slug": "rocket-labs-neutron-rocket-launch-by-june-30-2027"
  },
  "0x0114c680c03e29605358410b680d658dbf000000000000000000000000000000": {
   "created_at": "2026-12-08T01:03:35.521407Z",
@@ -1215,6 +1404,15 @@
   "sha256": "6ff19f323618f22e5ba8dcf672fe8e67fb927f82a6b96327bcf9cf85b7dba41a",
   "slug": "will-openai-have-a-1-ai-model-by-june-30-2027"
  },
+ "0x0115920f202a8160fba08d40594a4465d2000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:17.902195Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will easyJet file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "329e9f98c7d4995529307b30777eee82786845eefd585c688c5e89ffdfaae94f",
+  "slug": "will-easyjet-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x0115be309190fe3e9620945ab22af47f47000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:03.261106Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1224,6 +1422,15 @@
   "revisions": 1,
   "sha256": "8bd6c9257bd953f800bcdf56c9ae54cceb5f63764dba34003ef148374174c528",
   "slug": "will-hyperliquid-dip-to-64-in-december-2026"
+ },
+ "0x0115df3ebbae8ce55861b4be3058b5f17c000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:16.763959Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Breeze Airways file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "46aac60361086dabe2c2d5b6070ea20829c86f12d8dd8ab23a91fd4757a6e4bc",
+  "slug": "will-breeze-airways-file-for-bankruptcy-by-december-31-2027"
  },
  "0x0115eab5f37fdb4186cec1e7543d2ddb75000000000000000000000000000000": {
   "created_at": "2026-12-14T15:29:35.396925Z",
@@ -1904,6 +2111,15 @@
   "sha256": "2ab843e717de5606329e00b5d8b965045e5fa0875dd916afca209615a6b5bd33",
   "slug": "will-miguel-diaz-canel-visit-turkiye-by-june-30-2027"
  },
+ "0x011f96809a556defa9e5f093dead981697000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:36.07972Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Indonesia this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-indonesia-this-month-20270203"
+ },
  "0x011fe8f059f6be36ef13e427b23f9ffa4d000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:33.282082Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2139,6 +2355,15 @@
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-18-in-december-2026"
  },
+ "0x0123d3f4f8fd60c0fcbf15f7623e52a611000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:34.69769Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (LOW) $80 before 2028?",
+  "revisions": 1,
+  "sha256": "a805939d36347eae7b3fcb4b1ebb64d2281363964e803dd23bdd1d777ba2cbe6",
+  "slug": "will-anthropic-ant-hit-low-80-before-2028"
+ },
  "0x0123e20026d476934a283ab29134adda04000000000000000000000000000000": {
   "created_at": "2026-12-03T16:16:51.495307Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -2240,6 +2465,15 @@
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-ellen-degeneres-be-named-in-newly-released-epstein-files-by-march-31-2027"
  },
+ "0x01267cbb1f7be54d63da2c41625542b93c000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:33.343835Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Artemis III launch by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "3e93acea55f1d7e84f2fe8ad8ef910235ebc2b6c1f5af337d461e06d6a585db2",
+  "slug": "will-artemis-iii-launch-by-june-30-2027"
+ },
  "0x0126824125eb61c2c404aa58d4090f4eeb000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:18.261711Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -2249,6 +2483,15 @@
   "revisions": 1,
   "sha256": "ab66d30bcd49f571ee829828e86d693bf72e57116af6315c1b52cda92ae620d4",
   "slug": "will-any-ai-model-reach-1900-webdev-arena-score-by-march-31-2027"
+ },
+ "0x0126870c3686944f17cb6f8878986ae94e000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:31.306288Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $112.98 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-10pct-below-pre-jensen-return-low-by-march-31"
  },
  "0x01268d0a5e091b6b369d17f0b85ded00fa000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:11.457204Z",
@@ -2413,6 +2656,15 @@
   "sha256": "cc995eb3e58363df0391febf69cbaa29be9cd79244bb29db5310beb5abb28d84",
   "slug": "will-fable-have-a-metascore-of-at-least-70"
  },
+ "0x0129161464798e753e8f1d8197e76f697e000000000000000000000000000000": {
+  "created_at": "2026-12-22T22:29:12.107624Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the US nationalize AI compute by December 31, 2028?",
+  "revisions": 1,
+  "sha256": "246b223f8d73f5afafa6ad023fd47f45ee0533b09aa64581cd26f1355a69963a",
+  "slug": "will-the-us-nationalize-ai-compute-by-december-31-2028"
+ },
  "0x012937cf0d701f90b0303034266063e1f3000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:51.178451Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -2504,6 +2756,15 @@
   "revisions": 1,
   "sha256": "a7e74f87224e11db31910c5dcb3f001626370736c0c66e8788becaf075f44966",
   "slug": "will-any-ai-model-reach-1550-overall-arena-score-by-december-31-2027"
+ },
+ "0x012a6ea35ddebf01b960ed45204e02aeb2000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:32.482943Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $180 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-180-before-2028"
  },
  "0x012abb4e25723329ba11de38e50c45e513000000000000000000000000000000": {
   "created_at": "2026-12-22T02:47:28.522552Z",
@@ -2687,6 +2948,15 @@
   "sha256": "2ab843e717de5606329e00b5d8b965045e5fa0875dd916afca209615a6b5bd33",
   "slug": "will-lazaro-alberto-alvarez-casas-visit-turkiye-by-june-30-2027"
  },
+ "0x012d76805cef2d90c532c8248b8a971526000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:39.656929Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Peru this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-peru-this-month-20270203"
+ },
  "0x012d7911c7ea3c905c7dc36403763d10a1000000000000000000000000000000": {
   "created_at": "2026-12-15T02:39:26.203443Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -2851,6 +3121,15 @@
   "sha256": "d4e4e19fefdd9ddcddccac89c864f68cfa8a9c19e9fa170c9a14797aef3c0ee7",
   "slug": "will-hasan-piker-be-arrested-before-2028"
  },
+ "0x012f96d14751ffc9933d89018fe4922130000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:39.557033Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.12 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "d8af93700750056382675bc5711afc160ba2535fe8bbeb8390f6da8d62c589f6",
+  "slug": "will-eur-usd-hit-1-12-high-before-2028"
+ },
  "0x012fac5e53068a23c7ae4694f6a94c8acd000000000000000000000000000000": {
   "created_at": "2026-12-07T20:06:37.494371Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -2878,6 +3157,15 @@
   "revisions": 1,
   "sha256": "18711fb5639b064f87fad63acd7f1182c62a4b29e0b2b064234d84bfe9ccbdd0",
   "slug": "will-gpt-astra-6pt3-debut-at-a-score-of-at-least-1430-by-june-30-2027"
+ },
+ "0x012fff457f533d3c09169e0fa6dfb2b2e4000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:37.170878Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Artemis III launch by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "a2b2e7dded6507f38badec66625449939adf044859eb15217d62785ca0f8e003",
+  "slug": "will-artemis-iii-launch-by-december-31-2027"
  },
  "0x01301721f84bc8c0bf5523473d4089aa10000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:07.600732Z",
@@ -3810,6 +4098,15 @@
   "sha256": "2233b0613e5b6e80aa9dcc59234861ea473f4dca14714fcadbce2c114f11cc80",
   "slug": "will-any-ai-model-reach-1525-agent-arena-index-by-march-31-2027"
  },
+ "0x013ec75487dc156a954d31d604f47e5aa3000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:21.176741Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.38 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "9e0d4ff1f09f935704ca1a523617b67f1e631d459a2d0a8d25f61fe01eeebb7c",
+  "slug": "will-usd-cad-hit-1-38-low-before-2028"
+ },
  "0x013ed41dc53c45087b6f6bb7a4f0dad9b5000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:30.0908Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -4030,6 +4327,15 @@
   "sha256": "f6f709191a6bbc258054d25ed2816ad6891bbbb7b991e1f29360dfa8713dbd66",
   "slug": "will-bitcoin-reach-72pt5k-in-december-2026"
  },
+ "0x01416a38f9dab6fa2abc5a3d614fa40c1b000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:10.234357Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Frontier Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "9f7224ca9489b06187850b94df2812709422395db580c4c2eb4f4b9b35c3c2de",
+  "slug": "will-frontier-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x014175f8633818131ee3fa1df163317bb0000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:17.693598Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -4131,6 +4437,15 @@
   "sha256": "b34f4c60bb3606b4223511646cc8857a6025f3d33f8776cb2ff5851b4a863a4c",
   "slug": "next-astra-model-6pt4-released-by-january-31-2027"
  },
+ "0x014351e03d041670ddd8dfcb7b71ce859b000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:13.631361Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1525 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "0e39255771de5920d97365b80982a4919b6d4b0232dd7c4752b64d375a74f72b",
+  "slug": "will-usd-krw-hit-1525-high-before-2028"
+ },
  "0x01436096a89b55aef8eec52ea9981631fc000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:08.598582Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -4212,6 +4527,15 @@
   "revisions": 2,
   "sha256": "6e38693252b258d5b70630bc8dcce30a7382fa32d0532cf666587f19eae326e9",
   "slug": "will-mistral-ai-default-before-2028"
+ },
+ "0x0144477d7cc49782d9a36e3b32212ad3d0000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:14.676439Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.32 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-32-per-pound-in-2027"
  },
  "0x014484fc548122f9751d057c6c88d0629e000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:41.179939Z",
@@ -4350,6 +4674,15 @@
   "revisions": 1,
   "sha256": "f0c9baa3b44756f63259390b2f3e6c25343a2eeb1e30e8f16a543965aa6e4801",
   "slug": "will-an-open-weights-model-rank-in-the-top-10-on-the-vals-index-by-march-31-2027"
+ },
+ "0x0146c68b469c8763855489600639c69e91000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:22.012772Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) dip to (LOW) $2,500 in 2027?",
+  "revisions": 1,
+  "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
+  "slug": "will-gold-gc-dip-to-low-2-500-in-2027"
  },
  "0x0146d440f52d7f56f13f4711ac1ec1b12c000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:24.303138Z",
@@ -4490,6 +4823,15 @@
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
   "slug": "will-the-bitcoin-volatility-index-dip-to-50-by-december-31-2026"
  },
+ "0x0148ca574363b9bd708ea581414eb4854b000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:30.812766Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $250 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-250-before-2028"
+ },
  "0x0148d32efdb32b574aef298c98ed8121cb000000000000000000000000000000": {
   "created_at": "2026-12-01T21:36:57.248417Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -4516,6 +4858,15 @@
   "revisions": 1,
   "sha256": "e0a8fbebecd7049c591759369ed72f953569e22b23bc0b553daeb95bad2df913",
   "slug": "will-any-ai-model-reach-1570-overall-arena-score-by-march-31-2027"
+ },
+ "0x01494c13360856b1e4479e55aa067a57bd000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:10.896413Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Allegiant file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "26c6e6f327a2292f667b856ca7cfc5bb9e80b1be87d4aa0ee9f9f2ece4be352e",
+  "slug": "will-allegiant-file-for-bankruptcy-by-december-31-2027"
  },
  "0x014977e49c7ba67a886c9499ce961c489d000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:11.601086Z",
@@ -4839,6 +5190,15 @@
   "sha256": "49528adb2933cbba835c4ac4c9d0be09d2e8d1aac991683adc9119505e1d192f",
   "slug": "will-baidu-have-a-1-ai-model-by-december-31-2027"
  },
+ "0x014d6b39d95d7bed956fc9b950db9d24aa000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:42.734088Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.16 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "2191b9e235a40878fae6dd31bffecd368b6f02cb9239f393a61792dc7d6dc389",
+  "slug": "will-gbp-usd-hit-1-16-low-before-2028"
+ },
  "0x014d6c52afe2d36cf204e62a21b387a2e4000000000000000000000000000000": {
   "created_at": "2026-12-09T21:45:45.442443Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -4983,6 +5343,15 @@
   "sha256": "bca90efd064e1957bc97ae5b579b38aaa5bf53556decd4ee4a974f9469a04531",
   "slug": "military-action-against-crimean-bridge-by-december-31-2027"
  },
+ "0x014f873037382efbbda8aef800541fb49b000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:27:58.468512Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap hit $3T before 2028?",
+  "revisions": 1,
+  "sha256": "9e1f71fef66e0dda61f4b4cd24681442bd29419fad23210c4379a9ec77dfc7e2",
+  "slug": "will-anthropics-market-cap-hit-3t-before-2028"
+ },
  "0x014fa2e94924d5c0f3ca47ea2579477237000000000000000000000000000000": {
   "created_at": "2026-12-04T22:13:24.401393Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -5046,6 +5415,15 @@
   "sha256": "7c7a0b834a362d5bdfe8b74c6c64de1a809beeead303607790f33da2e8c6fb75",
   "slug": "ethereum-quantum-resistant-signature-upgrade-activated-by-december-31-2027"
  },
+ "0x0150596fda0acebd603f0173807b003ef5000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:28.335726Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.00 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-00-per-pound-in-2027"
+ },
  "0x01507086612a53fd0a2aba514df2539c49000000000000000000000000000000": {
   "created_at": "2026-12-17T23:11:29.23987Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -5054,6 +5432,15 @@
   "revisions": 1,
   "sha256": "ef236106e19f6f913e314d99fb527257532f0fc7b97957a9704a05db46aab83c",
   "slug": "will-howard-lutnick-testify-to-congress-about-epstein-20261217"
+ },
+ "0x0150d154e3a989785f825a825b0468b010000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:49.625876Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 7.0+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-7pt0-earthquake-occur-worldwide-by-january-31"
  },
  "0x0150e178a4e4c0c3f9ba1af36bf5ede659000000000000000000000000000000": {
   "created_at": "2026-12-11T00:51:45.251812Z",
@@ -5347,6 +5734,15 @@
   "revisions": 1,
   "sha256": "b4226f20d24322d81d081ea90f3c36e7244de30e3bff8506be438e7c4427ab37",
   "slug": "fda-approves-retatrutide-by-june-30-2027"
+ },
+ "0x0155e9b52c4bcefc357a9783897aa1efaf000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:17.683295Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.53 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "28db88a5d8da144ae8405364d0788a34b2c8f860a104087eee9d6d7c688ba7ce",
+  "slug": "will-usd-cad-hit-1-53-high-before-2028"
  },
  "0x0155f4c11fd78a9afe27c66ebbe24aad9e000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:06.112348Z",
@@ -5660,6 +6056,7 @@
   "created_at": "2026-12-03T17:44:47.217499Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Cloudflare warning finding revealed as classical by March 31?",
   "revisions": 1,
   "sha256": "7e35ed5ff51a0286ed02a33b5f40269e8f8972ad1b09a8702bed3cd1ca0c3876",
@@ -5740,6 +6137,15 @@
   "sha256": "4f0c092b7060154a3a8e78e113720625974eee8e9d2c5e84df580334628f97a8",
   "slug": "will-an-openai-ai-model-reach-1510-overall-arena-score-by-march-31-2027"
  },
+ "0x015af02b5715d571ab5d43a999b4f12b59000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:48.965075Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.5+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-6pt5-earthquake-occur-worldwide-by-january-31"
+ },
  "0x015afa230585be5b7ea0771039c35d9317000000000000000000000000000000": {
   "created_at": "2026-12-04T23:18:02.732199Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -5811,6 +6217,15 @@
   "revisions": 1,
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-jay-z-be-named-in-newly-released-epstein-files-by-march-31-2027"
+ },
+ "0x015c209a01ed6e7d07984a9bb7dbc60e7d000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:21.526286Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.05 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-05-per-pound-in-2027"
  },
  "0x015c2e152682d865920b3439ebf5f6bdb0000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:05.539265Z",
@@ -6012,6 +6427,24 @@
   "sha256": "5f7eb11a382748524eadcecaefa24b65d502cbd79360b01a5a4bfe5fba057627",
   "slug": "will-adelante-andalucia-be-in-the-next-spanish-government"
  },
+ "0x015f44aaa7b5a334e9c815502fe97a746e000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:47.089623Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 150 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "f7900f2f5c75d1f9b4dfbcd833d3fbd426907ad359b1eb309c567dbe77207684",
+  "slug": "will-usd-jpy-hit-150-low-before-2028"
+ },
+ "0x015fc631a255cd5345153538f8b7411421000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:45.494579Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 177.5 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "3be5764bce2dbea23344336a7aa20dda0f1673bccd13f1967190c563c2177c3b",
+  "slug": "will-usd-jpy-hit-177-5-high-before-2028"
+ },
  "0x015fe747a21d07c0019b515396f5f6597f000000000000000000000000000000": {
   "created_at": "2026-12-07T23:25:37.66231Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -6029,6 +6462,15 @@
   "revisions": 1,
   "sha256": "33d6aa54806e88daedee9b33bad13966014f1a5748e5df6b1585a357bbb62c7e",
   "slug": "will-anglo-american-aal-q4-2026-de-beers-price-per-carat-be-above-90"
+ },
+ "0x01604e26b890f1aa95243068a660628e36000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:34.900862Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $94.15 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-25pct-below-pre-jensen-return-low-by-march-31"
  },
  "0x016071ca631ec0ae0c1780c6689a1a5b2e000000000000000000000000000000": {
   "created_at": "2026-12-14T19:40:27.337015Z",
@@ -6111,6 +6553,15 @@
   "sha256": "158d5422e109f7912b5aba5a1332d196b03175f59df0afae3f85319e59b28a4d",
   "slug": "jensen-huang-publicly-testifies-before-congress-again-by-january-31-2027"
  },
+ "0x0161a59241de85770655ecea34bdc40cad000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:24.033377Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.40 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-40-per-pound-in-2027"
+ },
  "0x0161b3d119dabf711fae79df5ae4f7e381000000000000000000000000000000": {
   "created_at": "2026-12-01T19:34:35.335325Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -6119,6 +6570,15 @@
   "revisions": 1,
   "sha256": "784bbedc03ec294225c425c0b37e36c3e9dc7c0a4fed919e84e3b235cf1b8442",
   "slug": "will-artificial-score-at-least-90-on-the-rotten-tomatoes-tomatometer-20270111"
+ },
+ "0x0161c7c3c22e631e9ac29b75acb775e2d9000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:47.633196Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 147.5 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "f7900f2f5c75d1f9b4dfbcd833d3fbd426907ad359b1eb309c567dbe77207684",
+  "slug": "will-usd-jpy-hit-147-5-low-before-2028"
  },
  "0x0161de16122e1e57e146d7c3cd74c76290000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:05.269494Z",
@@ -6173,6 +6633,24 @@
   "revisions": 1,
   "sha256": "ea769be2de178e60341a2741157b0a488f8999bb768235a254c0aa5be391b29f",
   "slug": "icc-convicts-duterte-of-crimes-against-humanity-by-december-31-2027"
+ },
+ "0x0162afd3b2385df64605b97b2d5f50430d000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:09.684936Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 6.75 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "70ea75b754488729885c759603dfd7b85993352b3abe462094c59ff76d5c0de7",
+  "slug": "will-usd-brl-hit-6-75-high-before-2028"
+ },
+ "0x01637487cd532919eadd12b088af14ad10000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:13.263097Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $7,000 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-7-000-in-2027"
  },
  "0x01638f1545f38b145074636344b5cd2871000000000000000000000000000000": {
   "created_at": "2026-12-08T18:18:14.229211Z",
@@ -6342,6 +6820,24 @@
   "sha256": "2bb73a62bb96cb450ac3ba6206ffef16752065d7334535e0499482dfb8727e3e",
   "slug": "chatgpt-outage-by-december-31-2026-20261201"
  },
+ "0x016695b04cb7559f9f4f1ac77d229b0740000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:16.202644Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.20 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-20-per-pound-in-2027"
+ },
+ "0x0166a2d104098f8c8276ad0c020a07e659000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:22.52968Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.49 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-49-per-pound-in-2027"
+ },
  "0x0166a39db8390ea696e371d90b2ca49632000000000000000000000000000000": {
   "created_at": "2026-12-09T17:30:53.086344Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -6445,6 +6941,7 @@
   "created_at": "2026-12-09T20:31:05.58715Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Pakistan military action against Afghanistan by January 31, 2027?",
   "revisions": 1,
   "sha256": "2d29e15f2c362ae549802aba551af749c4ff6dc64fbe981ade92f5dff48f6711",
@@ -6941,6 +7438,15 @@
   "sha256": "d99e35aea099b8919efaf2045a67600df43c496506f0bf7ef141eb8b09abb0e8",
   "slug": "will-the-houthis-enter-saudi-arabia-by-march-31-2027"
  },
+ "0x016fdcaeff3f8d9fa7f9318d6d5cb96147000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:38.52079Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in United States this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-united-states-this-month-20270203"
+ },
  "0x016ffb81664e47776cf95417f356e8ed16000000000000000000000000000000": {
   "created_at": "2026-12-15T14:40:30.189254Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -6958,6 +7464,15 @@
   "revisions": 1,
   "sha256": "59892dc270f9322ac455d2256dd19176b3deb13ea8290ec3d4c3a6cade812264",
   "slug": "will-an-xai-model-reach-1500-overall-arena-score-by-march-31-2027"
+ },
+ "0x01705e8f6f2346c7148db1894caafe4302000000000000000000000000000000": {
+  "created_at": "2026-12-22T21:37:11.853712Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA confirm leasing Vera Rubin by June 30?",
+  "revisions": 1,
+  "sha256": "4a447892320223ab6d74ee9b62c0957367c51ac71d124a8db40284d680123d1b",
+  "slug": "will-nvidia-confirm-leasing-vera-rubin-by-june-30"
  },
  "0x017060affaad452aa457f5dff3804fbc4c000000000000000000000000000000": {
   "created_at": "2026-12-21T21:38:14.702748Z",
@@ -7040,6 +7555,15 @@
   "revisions": 1,
   "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
   "slug": "will-jd-vance-be-time-person-of-the-year-2027"
+ },
+ "0x0171f3239beb6bde33d670abde637aa96f000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:17.176476Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.14 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-14-per-pound-in-2027"
  },
  "0x017209412d90d5eec499b093c7806f9b94000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:42.292323Z",
@@ -7177,6 +7701,15 @@
   "sha256": "9a5587e3b4e3cf7bb269310deff497e10f2db20c0b26c471697c78bb15787685",
   "slug": "will-an-xai-model-reach-1540-overall-arena-score-by-december-31-2027"
  },
+ "0x0174ff03ccc510464cfa4195fee21cd4c6000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:08:33.290298Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "NYSE marketwide circuit breaker by March 31?",
+  "revisions": 1,
+  "sha256": "adbca12141978507990d6e0aea17e95e619effcea8324bfa2e63d56dd36ab157",
+  "slug": "nyse-marketwide-circuit-breaker-by-march-31-2027"
+ },
  "0x01750327bc846fad7504d19f4a23b7e761000000000000000000000000000000": {
   "created_at": "2026-12-03T15:51:01.515432Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -7258,6 +7791,15 @@
   "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
   "slug": "will-gavin-newsom-be-time-person-of-the-year-2027"
  },
+ "0x01769fd5f68ec571c79a1e5772f0523b88000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:34.14804Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (LOW) $100 before 2028?",
+  "revisions": 1,
+  "sha256": "a805939d36347eae7b3fcb4b1ebb64d2281363964e803dd23bdd1d777ba2cbe6",
+  "slug": "will-anthropic-ant-hit-low-100-before-2028"
+ },
  "0x0176cafd60b0b8b3b2ae4eca54ad7a2983000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:24.516586Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -7311,6 +7853,24 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-ninjas-in-pyjamas-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01774c65bcaf9050e7a6f97bbfa1a4925f000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:12:09.394973Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Trump veto the chip export bill?",
+  "revisions": 1,
+  "sha256": "cefe0fd8db3eb73edbc763a65a9752867c2828f1cd8f31bf91642f2e4452f602",
+  "slug": "will-trump-veto-the-chip-export-bill"
+ },
+ "0x017769c88fe5b85a64891a909c7314a217000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:40.110248Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.02 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "3823bd68c50ea71ec6c75773e2f36c84f7b6e9aba138b16f5a8802d81d2f1b5b",
+  "slug": "will-eur-usd-hit-1-02-low-before-2028"
  },
  "0x01778d1fefc8943e522943c108279358f0000000000000000000000000000000": {
   "created_at": "2026-12-07T22:59:29.177919Z",
@@ -7392,6 +7952,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-calvin-harris-release-an-album-before-2028"
+ },
+ "0x0178f9c076c826c2848c76ccc33102e762000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:22.103881Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.37 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "9e0d4ff1f09f935704ca1a523617b67f1e631d459a2d0a8d25f61fe01eeebb7c",
+  "slug": "will-usd-cad-hit-1-37-low-before-2028"
  },
  "0x017967b1379f226ceef66ad322f676e763000000000000000000000000000000": {
   "created_at": "2026-12-11T18:02:26.160546Z",
@@ -7484,6 +8053,15 @@
   "sha256": "7e3e39be214f27a06748b372ea734c86aab77f0e225f37ac20b73bef8bfa2824",
   "slug": "will-perplexitys-valuation-hit-low-17pt5b-by-june-30-2027"
  },
+ "0x017ac8664bc6c792209cbb5682e99b925a000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:08:35.297824Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "NYSE marketwide circuit breaker by December 31?",
+  "revisions": 1,
+  "sha256": "312ca36378313b51caadfa8590b3dbbbe4b99a885a6e4ce4edb33dee9a6efc6b",
+  "slug": "nyse-marketwide-circuit-breaker-by-december-31-2027"
+ },
  "0x017afdde142d1a75df0814d027cf280ef2000000000000000000000000000000": {
   "created_at": "2026-12-04T23:18:04.425097Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -7528,6 +8106,15 @@
   "revisions": 1,
   "sha256": "6c024019199cf331bd3e9745b8715fdc0d408596cdc5a35a0cb7232ef8a67944",
   "slug": "will-dogecoin-reach-0pt2-in-december-2026"
+ },
+ "0x017bb20c8aebbaa365453b6e3eacf004c1000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:33.735314Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $100.42 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-20pct-below-pre-jensen-return-low-by-march-31"
  },
  "0x017bd53e93ef29cd16b39036c5cdb3244f000000000000000000000000000000": {
   "created_at": "2026-12-15T17:16:53.549502Z",
@@ -7685,6 +8272,15 @@
   "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
   "slug": "will-taylor-swift-be-time-person-of-the-year-2027"
  },
+ "0x017e43bf649905cc4b89936455892ab844000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:36.78762Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Japan this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-japan-this-month-20270203"
+ },
  "0x017e5a03324e84a40c9fcc025d6f482a2a000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:17.385452Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -7730,6 +8326,15 @@
   "sha256": "bdb311095d4ed6d62a104e610b63f58aa8dbc24328314bb2b6783302504e0117",
   "slug": "sydney-sweeney-confirmed-converted-to-judaism-before-2028"
  },
+ "0x017ec50b8207d96c87af582ae14091306e000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:24.862688Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.35 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-35-per-pound-in-2027"
+ },
  "0x017f006e13fbf680b67f0eb738189d4f9e000000000000000000000000000000": {
   "created_at": "2026-12-11T18:02:32.967179Z",
   "first_seen": "2026-12-11T23:30:48Z",
@@ -7747,6 +8352,15 @@
   "revisions": 1,
   "sha256": "0bf00e494b50ac472d186651600f3297e08831e25a810b972c56464ea6044106",
   "slug": "sm2-curve-broken-by-december-31-2027"
+ },
+ "0x017f30d1e9ae3a0e6d8b1c7714d998ee6c000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:33.571929Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (LOW) $120 before 2028?",
+  "revisions": 1,
+  "sha256": "a805939d36347eae7b3fcb4b1ebb64d2281363964e803dd23bdd1d777ba2cbe6",
+  "slug": "will-anthropic-ant-hit-low-120-before-2028"
  },
  "0x017f3f2667d62d49c3ebef42a05736020b000000000000000000000000000000": {
   "created_at": "2026-12-15T04:55:37.967311Z",
@@ -7819,6 +8433,15 @@
   "revisions": 1,
   "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
   "slug": "cloudflare-warning-revealed-as-a-post-quantum-cryptography-weakness-by-march-31"
+ },
+ "0x01803a41ce14b467deaa72857f00c7498d000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:23.438381Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1175 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "1adb58e0b9c2c28ccd00326ff7eb723f037d6d3994625725a37fbe4514266578",
+  "slug": "will-usd-krw-hit-1175-low-before-2028"
  },
  "0x0180507c283a0ed03eb3631c2f10e866c9000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:54.69922Z",
@@ -7921,6 +8544,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-pfizer-incpt-by-december-31-2027"
  },
+ "0x0181a137629f211c740696ab812b4a90fb000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:41.100633Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.21 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "2191b9e235a40878fae6dd31bffecd368b6f02cb9239f393a61792dc7d6dc389",
+  "slug": "will-gbp-usd-hit-1-21-low-before-2028"
+ },
  "0x0181b13dcb4741c2b56f12d4ca3427c14a000000000000000000000000000000": {
   "created_at": "2026-12-18T23:32:14.449524Z",
   "first_seen": "2026-12-19T12:07:02Z",
@@ -7995,6 +8627,15 @@
   "revisions": 1,
   "sha256": "5f0ecbc8ae7eafcddfe3e48d37b54843d836d1d46dbe8791fb6cc63b9f26e092",
   "slug": "will-costco-cost-q1-membership-fees-be-above-1425m"
+ },
+ "0x0182fd3df8fc4b74f6b386ef4820d3d700000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:50.672069Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 8.0+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-8pt0-earthquake-occur-worldwide-by-january-31"
  },
  "0x01830bb55a5f06a369a3f60ff9446f7bfe000000000000000000000000000000": {
   "created_at": "2026-12-01T00:59:21.569075Z",
@@ -8078,6 +8719,15 @@
   "revisions": 1,
   "sha256": "e491a4c1d3bd57203fdbaf21f3829bf6d366a9ffe5c305fb62873da4fc435434",
   "slug": "skydive-available-on-windows-by-january-31-2027"
+ },
+ "0x01846e97004b1ccc2c8412f26684a384e8000000000000000000000000000000": {
+  "created_at": "2026-12-22T21:37:10.862322Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA confirm leasing Vera Rubin by March 31?",
+  "revisions": 1,
+  "sha256": "988b95a9d53ae6887c54ad9d99ba9ddd01d89650dec343b0f9e93a7668dad6ae",
+  "slug": "will-nvidia-confirm-leasing-vera-rubin-by-march-31"
  },
  "0x0184793d986243f9f0b5a16f8ebcea4fe0000000000000000000000000000000": {
   "created_at": "2026-12-18T00:19:43.568726Z",
@@ -8271,6 +8921,15 @@
   "sha256": "0f9ae9898e838df56b853cffe191e4ccb0225b95913d4f6dc9e291829e71effe",
   "slug": "will-vladimir-putin-be-time-person-of-the-year-2027"
  },
+ "0x01866828aa54f90758427bf6fb72742e9a000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:17.931664Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) dip to (LOW) $3,500 in 2027?",
+  "revisions": 1,
+  "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
+  "slug": "will-gold-gc-dip-to-low-3-500-in-2027"
+ },
  "0x0186b2ddedf32b5a31c70b7c29b7d9f1cf000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:45.662274Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -8298,6 +8957,15 @@
   "revisions": 1,
   "sha256": "5746e4fa958414cf5abfc20ec8ebf8a515910c4145b04a391161a42df6cee26c",
   "slug": "generative-ai-designed-cancer-drug-phase-3-trial-begins-by-december-31-2028"
+ },
+ "0x01872e0ea90c856a7e2347c8bdcedbe5b6000000000000000000000000000000": {
+  "created_at": "2026-12-22T16:12:09.507189Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Ebola pandemic in 2027?",
+  "revisions": 1,
+  "sha256": "c0783a036f4f355e5fe53d81e8d987d3af019a87b7939016213ee11e60c22ecc",
+  "slug": "ebola-pandemic-in-2027"
  },
  "0x018745636f61ef34a395fd8db90e5ab960000000000000000000000000000000": {
   "created_at": "2026-12-01T23:50:21.132934Z",
@@ -8388,6 +9056,24 @@
   "revisions": 1,
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-rachel-maddow-be-named-in-newly-released-epstein-files-by-march-31-2027"
+ },
+ "0x01881e8d896cf0a07d9a9eaa529bb6798b000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:23.995371Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.34 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "9e0d4ff1f09f935704ca1a523617b67f1e631d459a2d0a8d25f61fe01eeebb7c",
+  "slug": "will-usd-cad-hit-1-34-low-before-2028"
+ },
+ "0x01884cf6a6d60bd1bfd53206525bd7b3ba000000000000000000000000000000": {
+  "created_at": "2026-12-23T04:43:34.875232Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "McEntee's Republican nomination odds hit 20% by March 31?",
+  "revisions": 1,
+  "sha256": "d62c08ac47262810c0077220e95fca31de2872978f641e299f31758f19b9d208",
+  "slug": "mcentees-republican-nomination-odds-hit-20-by-march-31-2027"
  },
  "0x0188845aebab6b96148391e67162d77a70000000000000000000000000000000": {
   "created_at": "2026-12-07T20:12:29.327697Z",
@@ -8544,6 +9230,15 @@
   "sha256": "f6119a48d27588090738b7696c642afff6f63963c29d12a25b9fe3df9645ce68",
   "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026"
  },
+ "0x018ad465bd09937da01804a739fe644fca000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:46.027831Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 175 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "3be5764bce2dbea23344336a7aa20dda0f1673bccd13f1967190c563c2177c3b",
+  "slug": "will-usd-jpy-hit-175-high-before-2028"
+ },
  "0x018b0afb80e7bd5ac40748e8a394fe9db8000000000000000000000000000000": {
   "created_at": "2026-12-07T23:25:41.346155Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -8653,6 +9348,15 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-family-ministry-in-the-next-spanish-government"
  },
+ "0x018d692d995f0fa9b1b3740414f9efc005000000000000000000000000000000": {
+  "created_at": "2026-12-22T22:29:12.95263Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the US nationalize AI compute by December 31, 2029?",
+  "revisions": 1,
+  "sha256": "246b223f8d73f5afafa6ad023fd47f45ee0533b09aa64581cd26f1355a69963a",
+  "slug": "will-the-us-nationalize-ai-compute-by-december-31-2029"
+ },
  "0x018d879ff3845326d7be6d912c21cb1b06000000000000000000000000000000": {
   "created_at": "2026-12-16T02:22:14.108733Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -8710,6 +9414,15 @@
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
   "slug": "will-the-bitcoin-volatility-index-hit-65-by-december-31-2026"
  },
+ "0x018e7887c3ca605e2b15dbbb05fd77ac1a000000000000000000000000000000": {
+  "created_at": "2026-12-22T22:29:11.154879Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the US nationalize AI compute by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "246b223f8d73f5afafa6ad023fd47f45ee0533b09aa64581cd26f1355a69963a",
+  "slug": "will-the-us-nationalize-ai-compute-by-december-31-2027"
+ },
  "0x018e7f910af49ffc1b342c292d346f6647000000000000000000000000000000": {
   "created_at": "2026-12-16T18:16:45.380677Z",
   "first_seen": "2026-12-17T13:04:31Z",
@@ -8718,6 +9431,15 @@
   "revisions": 1,
   "sha256": "b330b74d84d05d6ca744750b42fb755b0a7476c1830914a9f69c14be65a6b66b",
   "slug": "will-viking-therapeutics-be-acquired-before-2028"
+ },
+ "0x018e8d954125f4435787cc8dc4222fbb94000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:08.99431Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 7.00 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "70ea75b754488729885c759603dfd7b85993352b3abe462094c59ff76d5c0de7",
+  "slug": "will-usd-brl-hit-7-00-high-before-2028"
  },
  "0x018ed0b33236b54e3465a194136c692ac0000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:10.789663Z",
@@ -8746,6 +9468,15 @@
   "revisions": 1,
   "sha256": "57a4ad6a7bbea36d02d8c96044f545314922926f4e499cf1b79050a0fa80b88f",
   "slug": "will-pakistan-recognize-israel-by-december-31-2027"
+ },
+ "0x018f73fd98e32ccf970c0cfa38a791a01b000000000000000000000000000000": {
+  "created_at": "2026-12-23T04:43:37.036226Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "McEntee's Republican nomination odds dip to 5% by March 31?",
+  "revisions": 1,
+  "sha256": "690935fe00e4efc203de7653e00d8de47a47298479bbe7cb1e00ff0df5fd4a7d",
+  "slug": "mcentees-republican-nomination-odds-dip-to-5-by-march-31-2027"
  },
  "0x018f802cb53a3ba49b5f34df33a5c3458a000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:31.834542Z",
@@ -9328,6 +10059,24 @@
   "sha256": "5fdb1c1b64b3e9f488c36005dc5c4f253660cbd9549ff9126bde56c0a9462ccd",
   "slug": "will-waymo-launch-in-sacramento-ca-by-december-31-2027"
  },
+ "0x0199f2c47887f5b1ac90e7850165407eac000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:21.311536Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1225 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "1adb58e0b9c2c28ccd00326ff7eb723f037d6d3994625725a37fbe4514266578",
+  "slug": "will-usd-krw-hit-1225-low-before-2028"
+ },
+ "0x019a3703cade2b1a73e15112ec8382f612000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:38.011798Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Mexico this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-mexico-this-month-20270203"
+ },
  "0x019a3e4363a6e914b761644afd41b7de7d000000000000000000000000000000": {
   "created_at": "2026-12-03T10:32:34.171955Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -9490,6 +10239,15 @@
   "revisions": 1,
   "sha256": "5fdb1c1b64b3e9f488c36005dc5c4f253660cbd9549ff9126bde56c0a9462ccd",
   "slug": "will-waymo-launch-in-madrid-spain-by-december-31-2027"
+ },
+ "0x019cc3db12bb899730bf498dea4b4f570a000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:20.279101Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.49 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "28db88a5d8da144ae8405364d0788a34b2c8f860a104087eee9d6d7c688ba7ce",
+  "slug": "will-usd-cad-hit-1-49-high-before-2028"
  },
  "0x019ce2665a513f54af31f132dfb11ba97e000000000000000000000000000000": {
   "created_at": "2026-12-09T21:32:46.940563Z",
@@ -9864,6 +10622,15 @@
   "sha256": "d4e4e19fefdd9ddcddccac89c864f68cfa8a9c19e9fa170c9a14797aef3c0ee7",
   "slug": "will-brandon-johnson-be-arrested-before-2028"
  },
+ "0x01a28b4d201ab0706174b5a5c3d9048841000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:12.017681Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Alaska Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "6efcbdc42938371aa137f397eb3202a8402e3a45a2743272f2b5947b2a3230eb",
+  "slug": "will-alaska-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01a2a959d7222d6bde90d6b344820d8921000000000000000000000000000000": {
   "created_at": "2026-12-02T13:24:49.597772Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -9927,6 +10694,15 @@
   "sha256": "a6bafb7363b2fb0eb7bb7fc5379dac9fd71961a8e46d8e05c785581b1cf48053",
   "slug": "curve25519-broken-by-june-30-2027"
  },
+ "0x01a3dfdd3a1ad07f17427f99ca94566180000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:13.19612Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 4.50 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "86e8a909c82efc7a60fa77fbc37b0c9e015fab261fe9825d0075484c5baaef1e",
+  "slug": "will-usd-brl-hit-4-50-low-before-2028"
+ },
  "0x01a3e52d90445bee4d3312188e195b9656000000000000000000000000000000": {
   "created_at": "2026-12-04T23:32:06.318294Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -9982,6 +10758,15 @@
   "sha256": "5189280408a6482c753fc78bdf3fab93a52fd6e18ecbb78428d7733a11e6852b",
   "slug": "over-15m-committed-to-the-teneo-public-sale"
  },
+ "0x01a4bb31842862aadb2d8bc6a1c79fc165000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:23.034136Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.36 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "9e0d4ff1f09f935704ca1a523617b67f1e631d459a2d0a8d25f61fe01eeebb7c",
+  "slug": "will-usd-cad-hit-1-36-low-before-2028"
+ },
  "0x01a4ea1fe60c9c18611a663d3fe848e08c000000000000000000000000000000": {
   "created_at": "2026-12-07T23:58:52.040073Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -9990,6 +10775,15 @@
   "revisions": 1,
   "sha256": "e2b7bac4e399c2cf5be5ee90a452ceb623899f3d3ab2d2f53c387dd2443a08d2",
   "slug": "hezbollah-ministers-resign-from-lebanons-cabinet-by-january-31-2027"
+ },
+ "0x01a4ff4b2f7332cadf8a3369bcbd9a6356000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:20.245345Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) dip to (LOW) $2,750 in 2027?",
+  "revisions": 1,
+  "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
+  "slug": "will-gold-gc-dip-to-low-2-750-in-2027"
  },
  "0x01a524887183ae10a5e70162be5fe5c4eb000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:33.696836Z",
@@ -10053,6 +10847,15 @@
   "revisions": 1,
   "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
   "slug": "will-the-2027-mlb-regular-season-begin-by-august-31-2027"
+ },
+ "0x01a6291c44272ce633ddd324ce984af0b4000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:19.457512Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.50 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "28db88a5d8da144ae8405364d0788a34b2c8f860a104087eee9d6d7c688ba7ce",
+  "slug": "will-usd-cad-hit-1-50-high-before-2028"
  },
  "0x01a62e6f44c8b0da7d4cd56275e0aa32a1000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:32.449212Z",
@@ -10311,6 +11114,15 @@
   "sha256": "ef236106e19f6f913e314d99fb527257532f0fc7b97957a9704a05db46aab83c",
   "slug": "will-bill-gates-testify-to-congress-about-epstein-20261217"
  },
+ "0x01a8f30a60186c3f8a9b6b168b3dad96b6000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:44.999484Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 180 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "3be5764bce2dbea23344336a7aa20dda0f1673bccd13f1967190c563c2177c3b",
+  "slug": "will-usd-jpy-hit-180-high-before-2028"
+ },
  "0x01a91caad06afad39b49ecb510410b74ca000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:41.58368Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -10328,6 +11140,15 @@
   "revisions": 1,
   "sha256": "6d0bc861e6183eba8a38316b804e62afa122536c0df19eb67e6542da3a329c7c",
   "slug": "will-any-ai-model-reach-90-on-hle-diamond-by-january-31-2027"
+ },
+ "0x01a998a9269265a7b2b5421cffd6cd3bf3000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:18.935237Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.09 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-09-per-pound-in-2027"
  },
  "0x01a9c0b8967f4c771cfee7322015354286000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:14.843393Z",
@@ -10355,6 +11176,15 @@
   "revisions": 1,
   "sha256": "6794f93b563ae94d6544388e22571529761b52f89d3b1f71d59338dc8580fba2",
   "slug": "will-lovable-be-acquired-before-2028"
+ },
+ "0x01aaf02d725f087d19ce85ff39d1552289000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:15.094983Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $5,500 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-5-500-in-2027"
  },
  "0x01aaf5f68c7d1793e7cdf45ce315851d49000000000000000000000000000000": {
   "created_at": "2026-12-07T23:56:10.948891Z",
@@ -10419,6 +11249,15 @@
   "revisions": 1,
   "sha256": "f67f358bbe99a12f787a330fc4f42da1feb080d02dc7178738718373c8fcb2cd",
   "slug": "merck-moderna-mergeracquisition-announced-in-2027"
+ },
+ "0x01abac27f063be1043f89e2c6fe0c46cbf000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:18.385247Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/CAD hit 1.52 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "28db88a5d8da144ae8405364d0788a34b2c8f860a104087eee9d6d7c688ba7ce",
+  "slug": "will-usd-cad-hit-1-52-high-before-2028"
  },
  "0x01abc43b43bff3cad9241e9c6c36b7b97d000000000000000000000000000000": {
   "created_at": "2026-12-03T18:12:46.522111Z",
@@ -10492,6 +11331,15 @@
   "revisions": 1,
   "sha256": "49528adb2933cbba835c4ac4c9d0be09d2e8d1aac991683adc9119505e1d192f",
   "slug": "will-alibaba-have-a-1-ai-model-by-december-31-2027"
+ },
+ "0x01accee3ad5cbdc4498b5a30d6265086b6000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:05.847423Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will JetBlue file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a915d7a43d5e25a93015392a554d8405c61ae15862d53283655b992381c08c4",
+  "slug": "will-jetblue-file-for-bankruptcy-by-december-31-2027"
  },
  "0x01ace7e6b2c7dc68b7af64638c0a2f2c46000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:39.810774Z",
@@ -10582,6 +11430,15 @@
   "revisions": 1,
   "sha256": "c6a27f57d0ee6867b97be2f0b0b1516ae96832d20d919990da14ec3282f817dc",
   "slug": "will-periodic-labs-be-acquired-or-acquihired-before-2028"
+ },
+ "0x01aea209560aed8d39a028fa49756778c0000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:37.354349Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.17 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "d8af93700750056382675bc5711afc160ba2535fe8bbeb8390f6da8d62c589f6",
+  "slug": "will-eur-usd-hit-1-17-high-before-2028"
  },
  "0x01aeafcb21c73174dd10551d3cce3993c1000000000000000000000000000000": {
   "created_at": "2026-12-04T23:31:54.454326Z",
@@ -10764,6 +11621,15 @@
   "sha256": "ae2b9b56d7dc628294f0a2c42f73ac7acea323b658b728f271b8e1cc2224a2c8",
   "slug": "will-stripes-valuation-hit-high-200b-by-december-31-2027"
  },
+ "0x01b1cf5ff72c5937814f40315c5535a361000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:22.688567Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1200 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "1adb58e0b9c2c28ccd00326ff7eb723f037d6d3994625725a37fbe4514266578",
+  "slug": "will-usd-krw-hit-1200-low-before-2028"
+ },
  "0x01b1d51e433e886dd39dbe1b0a54f999f1000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:26.807681Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -10855,6 +11721,15 @@
   "revisions": 1,
   "sha256": "1c185653db6cbbff7ab7a8f75d3de161a6d30110d18a710bda73dcfa79288304",
   "slug": "mike-waltz-announced-resignation-or-removal-by-december-31-2027"
+ },
+ "0x01b33145248b8271e74230a4a944448d0d000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:15.780446Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $5,000 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-5-000-in-2027"
  },
  "0x01b361a494aac817b67546aca41a4db908000000000000000000000000000000": {
   "created_at": "2026-12-08T18:27:12.050231Z",
@@ -10973,6 +11848,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-furia-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x01b5140327ab910236e2566660cd424656000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:50.124827Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 7.5+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-7pt5-earthquake-occur-worldwide-by-january-31"
+ },
  "0x01b530318b1344e016b6c4774e83eff3e0000000000000000000000000000000": {
   "created_at": "2026-12-09T18:10:53.611212Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -10981,6 +11865,15 @@
   "revisions": 1,
   "sha256": "4bd4a9aae289a40b7ef07e03c21fc6e35bae8e7fcdb360583aa088f75bdaca3e",
   "slug": "will-nvidia-nvda-fy2028-data-center-revenue-be-above-700b-copy"
+ },
+ "0x01b54011b8e52a3332710262e0ca4e90bf000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:48.25414Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 145 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "f7900f2f5c75d1f9b4dfbcd833d3fbd426907ad359b1eb309c567dbe77207684",
+  "slug": "will-usd-jpy-hit-145-low-before-2028"
  },
  "0x01b57b68f92cab05c9c0459826f62f2186000000000000000000000000000000": {
   "created_at": "2026-12-02T13:22:35.411533Z",
@@ -11026,6 +11919,15 @@
   "revisions": 1,
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-hunter-biden-before-2028"
+ },
+ "0x01b5e2ad58dd37103c19afc9aa355f5811000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:31.416114Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $220 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-220-before-2028"
  },
  "0x01b5ee77c31517b8615a6bf83f404b9a73000000000000000000000000000000": {
   "created_at": "2026-12-03T15:24:52.62804Z",
@@ -11272,6 +12174,15 @@
   "sha256": "c915049fa67556e4c962ca3e77ad8deefc3ff137dd6b0ca3e00b9a5536b94d5e",
   "slug": "will-anthropic-ant-q4-100k-customers-be-above-17950"
  },
+ "0x01ba82f1c0961b1355cf0f5cb807b874fe000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:11.386435Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will American Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "473a88ab042338d74ab6076c13a1a0b0a3d20e2bd4fb5740f1879b8073c58442",
+  "slug": "will-american-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01ba947c29d35fd8cac5332067acdfe752000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:34.644788Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -11343,6 +12254,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-rufus-du-sol-release-an-album-before-2028"
+ },
+ "0x01bbcfcf6ee5de10aec8bc15d2033e6eee000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:39.924318Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.36 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "5029aedccc144f31288250c3d149143232ceb2e7256d5d86dabeecc3bc3bf8c9",
+  "slug": "will-gbp-usd-hit-1-36-high-before-2028"
  },
  "0x01bbea8694524146ea445e52c8c3026c57000000000000000000000000000000": {
   "created_at": "2026-12-01T01:42:47.907285Z",
@@ -11444,6 +12364,15 @@
   "sha256": "57a4ad6a7bbea36d02d8c96044f545314922926f4e499cf1b79050a0fa80b88f",
   "slug": "will-syria-recognize-israel-by-december-31-2027"
  },
+ "0x01bd67cdd0166317e32188d3a3af53a843000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:08:34.400449Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "NYSE marketwide circuit breaker by June 30?",
+  "revisions": 1,
+  "sha256": "17f9f0455b5bf76ee2278ef6a60f1fbf1cde19a04c0573a4c646b6d21e6ab373",
+  "slug": "nyse-marketwide-circuit-breaker-by-june-30-2027"
+ },
  "0x01bda7972bb56cdf19fbf6b718f2cfea99000000000000000000000000000000": {
   "created_at": "2026-12-15T04:56:50.159992Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -11452,6 +12381,15 @@
   "revisions": 1,
   "sha256": "95e9b30f050b1be5a91a26fad3d72944f25ac3a71ca5db7a5a75c0e06001d0c5",
   "slug": "will-insani-play-for-natus-vincere-at-blast-bounty-2027-season-1"
+ },
+ "0x01bdc445c3d169580c52e89273580d44ea000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:41.170142Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.00 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "3823bd68c50ea71ec6c75773e2f36c84f7b6e9aba138b16f5a8802d81d2f1b5b",
+  "slug": "will-eur-usd-hit-1-00-low-before-2028"
  },
  "0x01bdda942121726485d09e6ab2e540a404000000000000000000000000000000": {
   "created_at": "2026-12-16T01:49:08.280182Z",
@@ -11606,6 +12544,15 @@
   "sha256": "ad5f683be12037e2a87216b9d711275e3baee84b693e79625ca259ece5e73f8c",
   "slug": "will-the-2027-mlb-regular-season-begin-by-june-30-2027"
  },
+ "0x01bffc4528bc2fce6451c9b4786bde9314000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:13.192809Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will United Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "9116eb824c433ef9329ae7308e48319529f7dd9fd379e5e8954cd1bdea6c837e",
+  "slug": "will-united-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01c006783c0a5d44fe07b4ea06d1e38cff000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:48.445508Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -11659,6 +12606,15 @@
   "revisions": 1,
   "sha256": "2233b0613e5b6e80aa9dcc59234861ea473f4dca14714fcadbce2c114f11cc80",
   "slug": "will-any-ai-model-reach-1450-agent-arena-index-by-march-31-2027"
+ },
+ "0x01c0e336eafa8d94dce1402d156d7819c1000000000000000000000000000000": {
+  "created_at": "2026-12-23T04:43:36.205468Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "McEntee's Republican nomination odds hit 12% by March 31?",
+  "revisions": 1,
+  "sha256": "2aa39412542b9a621b9f7fe4c10f8e57dd584c0f52813874033a1397df3cd345",
+  "slug": "mcentees-republican-nomination-odds-hit-12-by-march-31-2027"
  },
  "0x01c0f45202372650276519b747dc14a7a8000000000000000000000000000000": {
   "created_at": "2026-12-02T00:03:35.658629Z",
@@ -11797,6 +12753,15 @@
   "sha256": "8ce6e4a9adad3d8fe0b31f289d32cf8b81956a0a903f29241e23d6a8a4d98e06",
   "slug": "will-xrp-reach-1-in-december-2026"
  },
+ "0x01c49b73a2d95a8197b2582a2c2c733705000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:52:51.688784Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 9.0+ earthquake occur worldwide by January 31?",
+  "revisions": 1,
+  "sha256": "de7f77035a1e61f04555de89e26d433225f69baa39c48292cb4a9ecdcb2f94e3",
+  "slug": "will-a-9pt0-earthquake-occur-worldwide-by-january-31"
+ },
  "0x01c4a030c0775084f9e3106b679dbcf9b1000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:38.529958Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -11814,6 +12779,15 @@
   "revisions": 1,
   "sha256": "b46d9f83191eac6657615be4429fbfd8866e7c113a86831410ff9b7625dd0b75",
   "slug": "will-any-ai-model-reach-1450-agent-arena-index-by-december-31-2027"
+ },
+ "0x01c4bc0b63e285c10cf30464b4e3019ff0000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:12.899165Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef hit (HIGH) $7.62 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
+  "slug": "will-ground-beef-hit-high-7-62-per-pound-in-2027"
  },
  "0x01c4e3b76d0ed0663ec2c761bfb98c0362000000000000000000000000000000": {
   "created_at": "2026-12-14T23:59:45.147545Z",
@@ -11906,6 +12880,15 @@
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-woody-allen-be-named-in-newly-released-epstein-files-by-march-31-2027"
  },
+ "0x01c60bd65063a0ac24ab96d61212d6637e000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:11.084247Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 6.30 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "70ea75b754488729885c759603dfd7b85993352b3abe462094c59ff76d5c0de7",
+  "slug": "will-usd-brl-hit-6-30-high-before-2028"
+ },
  "0x01c630d2ebb325f97d64f1f4ac4f73f53b000000000000000000000000000000": {
   "created_at": "2026-12-14T23:59:50.996109Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -11941,6 +12924,15 @@
   "revisions": 1,
   "sha256": "0484528d481fc48436d424fcc4e0f2ad83ab7c2700c82ec50dabcc8cd83977fd",
   "slug": "us-iran-nuclear-deal-by-march-31-2027"
+ },
+ "0x01c6f4559e593c283ce6433f07d19ec355000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:00:42.243221Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will GBP/USD hit 1.18 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "2191b9e235a40878fae6dd31bffecd368b6f02cb9239f393a61792dc7d6dc389",
+  "slug": "will-gbp-usd-hit-1-18-low-before-2028"
  },
  "0x01c7291254960e9161b53a51472ada6493000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:06.660633Z",
@@ -12163,6 +13155,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-anduril-industries-incpt-by-december-31-2027"
  },
+ "0x01ca1192b65a207c442dc1961ac92e445a000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:30.326142Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $119.25 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-5pct-below-pre-jensen-return-low-by-march-31"
+ },
  "0x01ca4146cf92741ff8719e162c7274ae10000000000000000000000000000000": {
   "created_at": "2026-12-09T20:32:39.046906Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -12181,6 +13182,15 @@
   "revisions": 1,
   "sha256": "954979ec5000a50aaf355385f90e582fcc1ab126a8e72726ceddb6b1e968ba2f",
   "slug": "will-the-december-2026-government-shutdown-last-21-days-or-more"
+ },
+ "0x01ca4e2d31c2e64c40aaa9fd2e161441fd000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:54:36.682935Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Is Earth flat?",
+  "revisions": 1,
+  "sha256": "5948f612df003c0a26273f49e9f916aa204ec9aca42c45682772f26e2218f811",
+  "slug": "is-earth-flat-2027"
  },
  "0x01ca5ec6b8e14047c56311c956e2e01bcc000000000000000000000000000000": {
   "created_at": "2026-12-15T04:55:38.737371Z",
@@ -12318,6 +13328,15 @@
   "sha256": "ad03a9b2c530a1a63bcf419461519c951e3eed787ed68812cc634a425117c769",
   "slug": "p-256-broken-by-december-31-2027"
  },
+ "0x01cbfdccd96c9d260307a41e7f99f0c622000000000000000000000000000000": {
+  "created_at": "2026-12-22T17:42:27.078876Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will ground beef dip to (LOW) $6.24 per pound in 2027?",
+  "revisions": 1,
+  "sha256": "de8dd32124f4c9d702c6c66aeda09bbb4ef05ebe648b07f917e187d7e295f880",
+  "slug": "will-ground-beef-dip-to-low-6-24-per-pound-in-2027"
+ },
  "0x01cc01973b110cfabd92c89aa68bbb3c49000000000000000000000000000000": {
   "created_at": "2026-12-13T13:48:57.750989Z",
   "first_seen": "2026-12-13T21:36:00Z",
@@ -12362,6 +13381,15 @@
   "revisions": 1,
   "sha256": "f2e9fe19fa3e05c2de379acf23caf2d69be25e9fd6515a5ed8a08de99f84f09e",
   "slug": "cheng-li-wun-announced-resignation-or-removal-by-june-30-2027"
+ },
+ "0x01cc51f5e4a742ba23e9dd633b1e53d918000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:40.625194Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.01 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "3823bd68c50ea71ec6c75773e2f36c84f7b6e9aba138b16f5a8802d81d2f1b5b",
+  "slug": "will-eur-usd-hit-1-01-low-before-2028"
  },
  "0x01cc943bba7001fd50cce622f06935512b000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:09.079522Z",
@@ -12489,6 +13517,15 @@
   "revisions": 1,
   "sha256": "8347edb29ed3fab8030566ee74375e91a031a3c7eaf282ad8cc153a60ac9f39f",
   "slug": "will-times-person-of-the-year-for-2026-be-a-woman"
+ },
+ "0x01ce0c8a0b0dd000e3eaa213e8f71cbd51000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:39.026677Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.14 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "d8af93700750056382675bc5711afc160ba2535fe8bbeb8390f6da8d62c589f6",
+  "slug": "will-eur-usd-hit-1-14-high-before-2028"
  },
  "0x01ce58c49042e8161f74bd8bf8ba4b60fb000000000000000000000000000000": {
   "created_at": "2026-12-01T01:42:41.297131Z",
@@ -12898,6 +13935,15 @@
   "sha256": "791023f9f22248b20941f9a517a19facbbb9891271f089b271bbe28a31bf4fc9",
   "slug": "will-the-kospi-close-at-or-above-586125-by-december-31-2027"
  },
+ "0x01d4c0ce4b927414e406e313d52ec7f4ea000000000000000000000000000000": {
+  "created_at": "2026-12-23T04:43:35.513562Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "McEntee's Republican nomination odds hit 15% by March 31?",
+  "revisions": 1,
+  "sha256": "e4f786791eb1391f035679c796cadfd65320c9f686ac34724f56d3b762c6fb3a",
+  "slug": "mcentees-republican-nomination-odds-hit-15-by-march-31-2027"
+ },
  "0x01d4e7e2bdc1fd29bb46140d808ef525b6000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:09.857179Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -12944,6 +13990,15 @@
   "sha256": "28af15115ef41b396f067ddcfaedb6f557036f1f05a8dcb3ab23c20dc49c2436",
   "slug": "will-andurils-valuation-hit-high-150b-by-june-30-2027"
  },
+ "0x01d55fd16ac070b5d5b1eb5ec07038db4c000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:45:33.043155Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will NVIDIA close at or below $106.70 by March 31, 2027?",
+  "revisions": 1,
+  "sha256": "3e1b105cb63e13932a100f259cf314bee179859e1e3b7ba87c8706482072c3b0",
+  "slug": "will-nvidia-close-15pct-below-pre-jensen-return-low-by-march-31"
+ },
  "0x01d5603a4565ee5c23dee399d5217f690c000000000000000000000000000000": {
   "created_at": "2026-12-15T02:39:32.849478Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -12952,6 +14007,15 @@
   "revisions": 1,
   "sha256": "ec9cf3270acd46a9a3d52768a1dbd7db8004a762c1c3b1644e0c17d23b36c6a0",
   "slug": "will-pete-hegseth-visit-cuba-by-march-31-2027"
+ },
+ "0x01d56c976f99b8d4d04e27a7cb0648f797000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:15.402622Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1450 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "0e39255771de5920d97365b80982a4919b6d4b0232dd7c4752b64d375a74f72b",
+  "slug": "will-usd-krw-hit-1450-high-before-2028"
  },
  "0x01d5b36476d3af7b0806cdae0dcbf2606d000000000000000000000000000000": {
   "created_at": "2026-12-01T22:37:35.253068Z",
@@ -13161,6 +14225,15 @@
   "sha256": "16647ee3f95175d437a754889c09337d47f305d08cf99fc9672c6dd09c2e3f14",
   "slug": "will-databricks-valuation-hit-high-300b-by-december-31-2027"
  },
+ "0x01da0f6358ea7ba9d92629f18b33095dec000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:33.88736Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Artemis III launch by September 30, 2027?",
+  "revisions": 1,
+  "sha256": "76969ecba0f7307830ddc0a72e7fa99429625ba603b5fdcbb599ecd3b548522d",
+  "slug": "will-artemis-iii-launch-by-september-30-2027"
+ },
  "0x01da5c9a036e5378465517d68542d34378000000000000000000000000000000": {
   "created_at": "2026-12-04T22:46:46.474662Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -13206,6 +14279,15 @@
   "sha256": "c915049fa67556e4c962ca3e77ad8deefc3ff137dd6b0ca3e00b9a5536b94d5e",
   "slug": "will-anthropic-ant-q4-100k-customers-be-above-18950"
  },
+ "0x01db45b54cbb4841f5096a03895a024208000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:30.091978Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $300 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-300-before-2028"
+ },
  "0x01db4ca2940f2032f8a7118b913e8b7d9e000000000000000000000000000000": {
   "created_at": "2026-12-14T19:43:09.933368Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -13214,6 +14296,15 @@
   "revisions": 1,
   "sha256": "1f10cde8778dd49be7e4ed7d22f13888517b47cbfa666b8399d3d465395b0501",
   "slug": "will-andurils-valuation-hit-low-75b-by-december-31-2027"
+ },
+ "0x01db5090ad7acec478f2ecf7945f5d11ee000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:18.952703Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) dip to (LOW) $3,250 in 2027?",
+  "revisions": 1,
+  "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
+  "slug": "will-gold-gc-dip-to-low-3-250-in-2027"
  },
  "0x01db7a6976a90d45e41b550b45098122d5000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:30.788458Z",
@@ -13544,6 +14635,15 @@
   "sha256": "28f8bc6aabb4b0660f4bd3bd43fe0896553ea735835b0dc7525f95141bf78009",
   "slug": "will-rybakina-or-sabalenka-go-further-at-the-2027-australian-open"
  },
+ "0x01e05f5a264ee57b58ac0b80433d0ce2b0000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:15.772808Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Avelo Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "d83071c85988102d357c6ffc43ab7d666acf9f083b061984599c6f3664e44d57",
+  "slug": "will-avelo-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01e084f07091ee0338218322f1b01d0424000000000000000000000000000000": {
   "created_at": "2026-12-03T18:00:53.29261Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -13608,6 +14708,15 @@
   "sha256": "267421d7317a14c7b641754f8aa2de89920088825ff408dd187c1b0b73be2a5e",
   "slug": "will-the-120th-congress-confirm-a-federal-judge-by-january-3-2029"
  },
+ "0x01e1939cd0fe6bda1bc227555d31bd2d01000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:19.363564Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Norwegian Air Shuttle file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "440eb0fe8d9e63c829699fb3e93ba08f2d276d0ea17fd2f87ff68fd235f765b2",
+  "slug": "will-norwegian-air-shuttle-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01e1b247227f00c44a6b4991259eda65a5000000000000000000000000000000": {
   "created_at": "2026-12-01T01:03:10.3793Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -13616,6 +14725,15 @@
   "revisions": 1,
   "sha256": "8845a8225aeb9382f47a59881bd70f1170608d9be9ed0e05ff13f56588090e28",
   "slug": "will-the-total-us-effective-tariff-rate-for-q4-be-at-least-6"
+ },
+ "0x01e1d8ed61d52257417b0ec80c1cb7568d000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:33.063562Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $160 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-160-before-2028"
  },
  "0x01e1dea7beee9d14a0edde2837cb0b6327000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:31.654437Z",
@@ -13672,6 +14790,15 @@
   "revisions": 1,
   "sha256": "b3d6fb094e2d101b1d2f06da6ccb4a8de7f6cb432108258182cf49a46102fa7a",
   "slug": "natacha-polony-drops-out-of-french-presidential-election-by-february-28"
+ },
+ "0x01e326f8041705c5b90c34bc21a3764b2a000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:46.611403Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/JPY hit 172.5 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "3be5764bce2dbea23344336a7aa20dda0f1673bccd13f1967190c563c2177c3b",
+  "slug": "will-usd-jpy-hit-172-5-high-before-2028"
  },
  "0x01e3549dfe6d26b24e67746feba44c6f36000000000000000000000000000000": {
   "created_at": "2026-12-08T09:34:41.567187Z",
@@ -13800,6 +14927,15 @@
   "sha256": "b6bf73cc6f1706f5dd9f8a5dce2c2f8aabb488ca2c80bdca9637f51bb538c770",
   "slug": "will-ethereum-reach-3000-in-december-2026"
  },
+ "0x01e58fbc9291e0eba12f03241d2532f163000000000000000000000000000000": {
+  "created_at": "2026-12-22T18:27:39.12205Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will a 6.0+ magnitude earthquake occur in Philippines this month?",
+  "revisions": 1,
+  "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
+  "slug": "will-a-6pt0-magnitude-earthquake-occur-in-philippines-this-month-20270203"
+ },
  "0x01e59e03f21ec86fbf5a316d54762ca276000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:30.970721Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -13854,6 +14990,15 @@
   "sha256": "5c46373e79e77f2dedf7efbe02debcc4fcd9ccb31a96ff2708e110128b12533b",
   "slug": "open-weight-models-above-50pct-of-openrouter-spend-by-december-31-2027"
  },
+ "0x01e6b7899e35a4dc3e1296c02edf92fd88000000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:58.745121Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Rocket Lab's Neutron rocket launch by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "5dcb8792b4176bad69868a32f22ee02387f56dc2957fc7ac2a3c58c159f14c11",
+  "slug": "rocket-labs-neutron-rocket-launch-by-december-31-2027"
+ },
  "0x01e6c6c47ab2af70ee2142fea21489a2b1000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:33.081406Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -13890,6 +15035,15 @@
   "revisions": 1,
   "sha256": "c3313606fcc7bd37601931cf006fc7493ee670885cfb2af1265aaa8f23612348",
   "slug": "will-nebius-group-be-acquired-before-2028"
+ },
+ "0x01e8101611d42b72169e65152ba4533e13000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:37.98248Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will EUR/USD hit 1.16 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "d8af93700750056382675bc5711afc160ba2535fe8bbeb8390f6da8d62c589f6",
+  "slug": "will-eur-usd-hit-1-16-high-before-2028"
  },
  "0x01e8355ac2189cfb1ca39bcfbdb7bc9a9f000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:50.357288Z",
@@ -14145,6 +15299,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-1win-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x01eb9fad0f4890eca99ef657375fba5273000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:12.508466Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Southwest Airlines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "8afe3ecb37fa0d743c9743e513b84f55a1003e6c73028c8fd9a5b836564bc650",
+  "slug": "will-southwest-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01ebb0b79bef814f54b4a66b01a0991147000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:45.194332Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -14218,6 +15381,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-9z-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x01ecbaffcf68742494ab8888a9212b603f000000000000000000000000000000": {
+  "created_at": "2026-12-22T20:29:31.968315Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic (ANT) hit (HIGH) $200 before 2028?",
+  "revisions": 1,
+  "sha256": "805d823ddcb57f3d5b078a6492c29b8a92e9fd4121abc24887065ae80d191e3c",
+  "slug": "will-anthropic-ant-hit-high-200-before-2028"
+ },
  "0x01ecf06bdb2bc6874400690bac6c53b827000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:15.234314Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -14253,6 +15425,15 @@
   "revisions": 1,
   "sha256": "3dc66863d774880d371d6512c0b4a1c9c2e9e700f02f5cdfa6f551c731b7a0f9",
   "slug": "will-any-ai-model-score-85-or-higher-on-the-vals-index-by-june-30-2027"
+ },
+ "0x01ed8239313aedd0090c14092cd0ac4d89000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:01:14.194765Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/KRW hit 1500 (High) before 2028?",
+  "revisions": 1,
+  "sha256": "0e39255771de5920d97365b80982a4919b6d4b0232dd7c4752b64d375a74f72b",
+  "slug": "will-usd-krw-hit-1500-high-before-2028"
  },
  "0x01edc50af534418ea913685ab3f6d4335d000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:40.276266Z",
@@ -14371,6 +15552,15 @@
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-justin-trudeau-be-named-in-newly-released-epstein-files-by-march-31-2027"
  },
+ "0x01ef7b6cd565b949362518cc75586bb5ea000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:17.417793Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Wizz Air file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "ec15a4eea233043c9449209f28a07991b4f07a5568854e4741c279f26fd30932",
+  "slug": "will-wizz-air-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01ef9070b823b0b8ca222ed653470403eb000000000000000000000000000000": {
   "created_at": "2026-12-11T01:21:54.800863Z",
   "first_seen": "2026-12-11T23:30:48Z",
@@ -14406,6 +15596,15 @@
   "revisions": 1,
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1200-in-december-2026"
+ },
+ "0x01f09b2e526556796995cd4e4e2405bf9e000000000000000000000000000000": {
+  "created_at": "2026-12-22T23:02:11.888151Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will USD/BRL hit 5.00 (Low) before 2028?",
+  "revisions": 1,
+  "sha256": "86e8a909c82efc7a60fa77fbc37b0c9e015fab261fe9825d0075484c5baaef1e",
+  "slug": "will-usd-brl-hit-5-00-low-before-2028"
  },
  "0x01f0f9da4543166285eb58558b0d253ccc000000000000000000000000000000": {
   "created_at": "2026-12-14T19:42:52.496718Z",
@@ -14533,6 +15732,15 @@
   "sha256": "348d3be4ea997d580965af52f31c5164cfc0cb685ab3126b75606b6e63805649",
   "slug": "curve448-broken-by-december-31-2028"
  },
+ "0x01f2b579cec4a0b40a05f321de51268d00000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:14.626222Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Delta Air Lines file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "615bcc74e9dbf2bc516617d1271c1a3d687177f14f5608eb7c099bdf12ae86d0",
+  "slug": "will-delta-air-lines-file-for-bankruptcy-by-december-31-2027"
+ },
  "0x01f2ebb30a4a9f7d2f59f7931294321488000000000000000000000000000000": {
   "created_at": "2026-12-15T14:40:31.09269Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -14633,6 +15841,15 @@
   "sha256": "a3cb078477409efb8956c7a0dab3b17ed1e766022722104ce2af4ff6bd7a16c8",
   "slug": "will-stripes-valuation-hit-low-150b-by-june-30-2027"
  },
+ "0x01f4af59d92490909b5fca0f1eca3f8b93000000000000000000000000000000": {
+  "created_at": "2026-12-23T02:02:58.367027Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic be the world's largest company before 2028?",
+  "revisions": 1,
+  "sha256": "af60d805acafaaa6125572d61ad2e5a5b45f84d1b5bc17ba364cfe0ab8f1adb3",
+  "slug": "will-anthropic-be-the-worlds-largest-company-before-2028"
+ },
  "0x01f500dc0c8316ade4f0717a6579769c4c000000000000000000000000000000": {
   "created_at": "2026-12-04T23:18:05.219297Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -14706,6 +15923,15 @@
   "revisions": 1,
   "sha256": "0f41db90cb65c973e352e982b19ac7078a91103ed5702866c5265cbdee270894",
   "slug": "will-gpt-astra-6pt3-debut-in-the-top-50-of-the-text-arena-leaderboard-by-june-30-2027"
+ },
+ "0x01f5efb80a8be20276e9efa528f3567312000000000000000000000000000000": {
+  "created_at": "2026-12-22T19:55:14.28953Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gold (GC) hit (HIGH) $6,000 in 2027?",
+  "revisions": 1,
+  "sha256": "040c4f73f5a3eb1880811d591eb9cde8f7cb2cdd8a6ac99d570cb720bda17605",
+  "slug": "will-gold-gc-hit-high-6-000-in-2027"
  },
  "0x01f6218988343fdb913e119f569ce9dbc0000000000000000000000000000000": {
   "created_at": "2026-12-09T21:06:37.270646Z",
@@ -14797,6 +16023,15 @@
   "revisions": 1,
   "sha256": "405211cc575e1cbea99498ad99dd4aebbc5aea9f799fba033dd2f17958bf6e1f",
   "slug": "next-gemini-helium-released-by-march-31-2027"
+ },
+ "0x01f8f45b147ae83202d24f423ab38c1b96000000000000000000000000000000": {
+  "created_at": "2026-12-23T00:14:20.29305Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Ryanair file for bankruptcy by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "66b9f716a9e1acd611f02d7f5d69617f750cb9e544d6b56a034e9aa32ec81d42",
+  "slug": "will-ryanair-file-for-bankruptcy-by-december-31-2027"
  },
  "0x01f8f5b2aa961ad879a5c7e8ecf40f91dd000000000000000000000000000000": {
   "created_at": "2026-12-01T23:05:57.171109Z",
@@ -15297,6 +16532,231 @@
   "revisions": 1,
   "sha256": "9473dfc535811b1b411edb701b8db3676a4e7f557fbe54b8b350d3c44a2c7421",
   "slug": "next-new-zealand-government-formed-by-january-31-2027"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000000": {
+  "created_at": "2026-12-22T20:20:00.15749Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Amanda Anisimova be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-amanda-anisimova"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000100": {
+  "created_at": "2026-12-22T20:20:00.808924Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Aryna Sabalenka be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-aryna-sabalenka"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000200": {
+  "created_at": "2026-12-22T20:20:01.369415Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Barbora Krejcikova be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-barbora-krejcikova"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000300": {
+  "created_at": "2026-12-22T20:20:02.267643Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Coco Gauff be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-coco-gauff"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000400": {
+  "created_at": "2026-12-22T20:20:02.863919Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Ekaterina Alexandrova be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-ekaterina-alexandrova"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000500": {
+  "created_at": "2026-12-22T20:20:03.46351Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Elena Rybakina be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-elena-rybakina"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000600": {
+  "created_at": "2026-12-22T20:20:04.130606Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Elina Svitolina be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-elina-svitolina"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000700": {
+  "created_at": "2026-12-22T20:20:04.761555Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Emma Navarro be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-emma-navarro"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000800": {
+  "created_at": "2026-12-22T20:20:05.3875Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Emma Raducanu be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-emma-raducanu"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000900": {
+  "created_at": "2026-12-22T20:20:05.883195Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Iga Swiatek be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-iga-swiatek"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000a00": {
+  "created_at": "2026-12-22T20:20:06.380948Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Iva Jovic be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-iva-jovic"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000b00": {
+  "created_at": "2026-12-22T20:20:06.874155Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jasmine Paolini be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-jasmine-paolini"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000c00": {
+  "created_at": "2026-12-22T20:20:07.383731Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jelena Ostapenko be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-jelena-ostapenko"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000d00": {
+  "created_at": "2026-12-22T20:20:07.88063Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jessica Pegula be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-jessica-pegula"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000e00": {
+  "created_at": "2026-12-22T20:20:08.405485Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Karolina Muchova be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-karolina-muchova"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000000f00": {
+  "created_at": "2026-12-22T20:20:08.889445Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Leylah Fernandez be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-leylah-fernandez"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001000": {
+  "created_at": "2026-12-22T20:20:09.367895Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Madison Keys be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-madison-keys"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001100": {
+  "created_at": "2026-12-22T20:20:09.843406Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Maja Chwalinska be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-maja-chwalinska"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001200": {
+  "created_at": "2026-12-22T20:20:10.326478Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Maria Sakkari be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-maria-sakkari"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001300": {
+  "created_at": "2026-12-22T20:20:12.541883Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Marta Kostyuk be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-marta-kostyuk"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001400": {
+  "created_at": "2026-12-22T20:20:13.310423Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Mirra Andreeva be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-mirra-andreeva"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001500": {
+  "created_at": "2026-12-22T20:20:14.608764Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Naomi Osaka be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-naomi-osaka"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001600": {
+  "created_at": "2026-12-22T20:20:15.10077Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Paula Badosa be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-paula-badosa"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001700": {
+  "created_at": "2026-12-22T20:20:15.583599Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Qinwen Zheng be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-qinwen-zheng"
+ },
+ "0x020126123cd376917964aee90e7fd921ef008000000000000000000000001800": {
+  "created_at": "2026-12-22T20:20:16.132946Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Victoria Mboko be WTA No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b49d2fe0316f94c9f473b7cf2b60007c2629e51a3d24f6f26e601874774b77fd",
+  "slug": "2027-wta-year-end-no-1-victoria-mboko"
  },
  "0x0201b9acbbe332b62616c04fbba5de8488008000000000000000000000000000": {
   "created_at": "2026-12-08T17:01:05.594431Z",
@@ -17745,6 +19205,303 @@
   "sha256": "7168b7a53c1bd01376bfa3cf3ad73e497d19e555364aa0607ead42f2243b3a54",
   "slug": "will-movimiento-por-la-dignidad-y-la-ciudadania-mdyc-win-the-ceuta-assembly-election"
  },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000000": {
+  "created_at": "2026-12-22T20:19:46.283125Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Alex de Minaur be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-alex-de-minaur"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000100": {
+  "created_at": "2026-12-22T20:19:46.94437Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Alexander Bublik be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-alexander-bublik"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000200": {
+  "created_at": "2026-12-22T20:19:47.48146Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Alexander Zverev be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-alexander-zverev"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000300": {
+  "created_at": "2026-12-22T20:19:47.954479Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Andrey Rublev be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-andrey-rublev"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000400": {
+  "created_at": "2026-12-22T20:19:48.425566Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Arthur Fils be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-arthur-fils"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000500": {
+  "created_at": "2026-12-22T20:19:48.899988Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Ben Shelton be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-ben-shelton"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000600": {
+  "created_at": "2026-12-22T20:19:49.378775Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Cameron Norrie be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-cameron-norrie"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000700": {
+  "created_at": "2026-12-22T20:19:49.842978Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Carlos Alcaraz be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-carlos-alcaraz"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000800": {
+  "created_at": "2026-12-22T20:19:50.328411Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Casper Ruud be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-casper-ruud"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000900": {
+  "created_at": "2026-12-22T20:19:50.815108Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Daniil Medvedev be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-daniil-medvedev"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000a00": {
+  "created_at": "2026-12-22T20:19:51.315793Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Dino Prizmic be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-dino-prizmic"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000b00": {
+  "created_at": "2026-12-22T20:19:51.807781Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Felix Auger-Aliassime be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-felix-auger-aliassime"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000c00": {
+  "created_at": "2026-12-22T20:19:52.288874Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Flavio Cobolli be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-flavio-cobolli"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000d00": {
+  "created_at": "2026-12-22T20:19:52.820025Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Frances Tiafoe be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-frances-tiafoe"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000e00": {
+  "created_at": "2026-12-22T20:19:53.275983Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Francisco Cerundolo be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-francisco-cerundolo"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000000f00": {
+  "created_at": "2026-12-22T20:19:53.760453Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Gabriel Diallo be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-gabriel-diallo"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001000": {
+  "created_at": "2026-12-22T20:19:54.227169Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Holger Rune be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-holger-rune"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001100": {
+  "created_at": "2026-12-22T20:19:54.70011Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Hubert Hurkacz be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-hubert-hurkacz"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001200": {
+  "created_at": "2026-12-22T20:19:55.163516Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jack Draper be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-jack-draper"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001300": {
+  "created_at": "2026-12-22T20:19:55.618801Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jakub Mensik be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-jakub-mensik"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001400": {
+  "created_at": "2026-12-22T20:19:56.067349Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jan-Lennard Struff be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-jan-lennard-struff"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001500": {
+  "created_at": "2026-12-22T20:19:56.530252Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Jannik Sinner be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-jannik-sinner"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001600": {
+  "created_at": "2026-12-22T20:19:56.998587Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Joao Fonseca be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-joao-fonseca"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001700": {
+  "created_at": "2026-12-22T20:19:57.482741Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Karen Khachanov be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-karen-khachanov"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001800": {
+  "created_at": "2026-12-22T20:19:57.942764Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Learner Tien be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-learner-tien"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001900": {
+  "created_at": "2026-12-22T20:19:58.423693Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Lorenzo Musetti be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-lorenzo-musetti"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001a00": {
+  "created_at": "2026-12-22T20:19:58.882189Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Novak Djokovic be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-novak-djokovic"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001b00": {
+  "created_at": "2026-12-22T20:19:59.344278Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Rafael Jodar be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-rafael-jodar"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001c00": {
+  "created_at": "2026-12-22T20:19:59.8165Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Sebastian Korda be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-sebastian-korda"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001d00": {
+  "created_at": "2026-12-22T20:20:00.298697Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Stefanos Tsitsipas be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-stefanos-tsitsipas"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001e00": {
+  "created_at": "2026-12-22T20:20:00.781624Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Taylor Fritz be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-taylor-fritz"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000001f00": {
+  "created_at": "2026-12-22T20:20:01.270242Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Tommy Paul be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-tommy-paul"
+ },
+ "0x021aa14984b3f9f5ba3ec67bf2190d47b3008000000000000000000000002000": {
+  "created_at": "2026-12-22T20:20:01.750328Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Valentin Vacherot be ATP No. 1 at the end of 2027?",
+  "revisions": 1,
+  "sha256": "b1b5ea06d7e1b4413fddeb12082c15e8213dba14a755891968cd054166735d04",
+  "slug": "2027-atp-year-end-no-1-valentin-vacherot"
+ },
  "0x021b73e0f6c7d2b17059eddedcb960c7c3008000000000000000000000000000": {
   "created_at": "2026-12-17T20:54:12.01755Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -17807,6 +19564,42 @@
   "revisions": 1,
   "sha256": "1cfdeebdc80357038d83456d430f3c475d1a0b40e136007f57ee00fc85541541",
   "slug": "will-the-republicans-win-the-missouri-governor-race-in-2028"
+ },
+ "0x021c6933f834c786c9b437a10e30a242d0008000000000000000000000000000": {
+  "created_at": "2026-12-22T18:36:27.757658Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will January 2027 be the 1st hottest on record?",
+  "revisions": 1,
+  "sha256": "e78835babe05ab81a7e2c320b0bcf28ab375620dbe5c3838af4a2a363598948b",
+  "slug": "will-january-2027-be-the-1st-hottest-on-record"
+ },
+ "0x021c6933f834c786c9b437a10e30a242d0008000000000000000000000000100": {
+  "created_at": "2026-12-22T18:36:28.845537Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will January 2027 be the 2nd hottest on record?",
+  "revisions": 1,
+  "sha256": "e78835babe05ab81a7e2c320b0bcf28ab375620dbe5c3838af4a2a363598948b",
+  "slug": "will-january-2027-be-the-2nd-hottest-on-record"
+ },
+ "0x021c6933f834c786c9b437a10e30a242d0008000000000000000000000000200": {
+  "created_at": "2026-12-22T18:36:29.73453Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will January 2027 be the 3rd hottest on record?",
+  "revisions": 1,
+  "sha256": "e78835babe05ab81a7e2c320b0bcf28ab375620dbe5c3838af4a2a363598948b",
+  "slug": "will-january-2027-be-the-3rd-hottest-on-record"
+ },
+ "0x021c6933f834c786c9b437a10e30a242d0008000000000000000000000000300": {
+  "created_at": "2026-12-22T18:36:30.660757Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will January 2027 be the 4th or lower on record?",
+  "revisions": 1,
+  "sha256": "e78835babe05ab81a7e2c320b0bcf28ab375620dbe5c3838af4a2a363598948b",
+  "slug": "will-january-2027-be-the-4th-or-lower-on-record"
  },
  "0x021caee1a004e911144f05269c5a2169b2008000000000000000000000000000": {
   "created_at": "2026-12-17T21:04:14.355572Z",
@@ -21104,6 +22897,69 @@
   "sha256": "deff9eaf1d804b7ca664080e1d641c37048128a2c96c3f2283eea2ee4cc64569",
   "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-guadeloupe"
  },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:26.560263Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have less than 100 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-less-than-100-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000100": {
+  "created_at": "2026-12-22T15:55:27.165959Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have between 100-119 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-between-100-119-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000200": {
+  "created_at": "2026-12-22T15:55:27.688618Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have between 120-139 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-between-120-139-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000300": {
+  "created_at": "2026-12-22T15:55:28.281679Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have between 140-159 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-between-140-159-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000400": {
+  "created_at": "2026-12-22T15:55:28.90855Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have between 160-179 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-between-160-179-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000500": {
+  "created_at": "2026-12-22T15:55:29.464464Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have between 180-199 launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-between-180-199-launches-in-2027"
+ },
+ "0x023a0242cf33b1078e08791eb12cbd08a4008000000000000000000000000600": {
+  "created_at": "2026-12-22T15:55:30.231095Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have 200 or more launches in 2027?",
+  "revisions": 1,
+  "sha256": "f84e78cc70fdf2485a6f9d2ad42b1bee54b044afe58210f98ba64c179a2acae9",
+  "slug": "will-spacex-have-200-or-more-launches-in-2027"
+ },
  "0x023a46ab4f59b06bfdccdfefc6bd0c49d7008000000000000000000000000000": {
   "created_at": "2026-12-02T14:36:29.793316Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -22075,6 +23931,51 @@
   "revisions": 1,
   "sha256": "1e7b926d98a231f12e3acc1c37fb97e5f3f0aad3556dca76af4eb917cdca2ba4",
   "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-wallis-et-futuna"
+ },
+ "0x0241d28dde673c27b19127caa8ed134236008000000000000000000000000000": {
+  "created_at": "2026-12-22T15:50:06.127694Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will there be under 10 tornadoes in the US in January 2027?",
+  "revisions": 1,
+  "sha256": "fda658e96e744dd2eab8b2669d1cb9f4ef23af26f3e5c9141f51225adfbe5024",
+  "slug": "will-there-be-under-10-tornadoes-in-the-us-in-january-2027"
+ },
+ "0x0241d28dde673c27b19127caa8ed134236008000000000000000000000000100": {
+  "created_at": "2026-12-22T15:50:06.780586Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will there be between 10 and 19 tornadoes in the US in January 2027?",
+  "revisions": 1,
+  "sha256": "fda658e96e744dd2eab8b2669d1cb9f4ef23af26f3e5c9141f51225adfbe5024",
+  "slug": "will-there-be-between-10-and-19-tornadoes-in-the-us-in-january-2027"
+ },
+ "0x0241d28dde673c27b19127caa8ed134236008000000000000000000000000200": {
+  "created_at": "2026-12-22T15:50:07.278258Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will there be between 20 and 34 tornadoes in the US in January 2027?",
+  "revisions": 1,
+  "sha256": "fda658e96e744dd2eab8b2669d1cb9f4ef23af26f3e5c9141f51225adfbe5024",
+  "slug": "will-there-be-between-20-and-34-tornadoes-in-the-us-in-january-2027"
+ },
+ "0x0241d28dde673c27b19127caa8ed134236008000000000000000000000000300": {
+  "created_at": "2026-12-22T15:50:07.768621Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will there be between 35 and 54 tornadoes in the US in January 2027?",
+  "revisions": 1,
+  "sha256": "fda658e96e744dd2eab8b2669d1cb9f4ef23af26f3e5c9141f51225adfbe5024",
+  "slug": "will-there-be-between-35-and-54-tornadoes-in-the-us-in-january-2027"
+ },
+ "0x0241d28dde673c27b19127caa8ed134236008000000000000000000000000400": {
+  "created_at": "2026-12-22T15:50:08.260331Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will there be 55 or more tornadoes in the US in January 2027?",
+  "revisions": 1,
+  "sha256": "fda658e96e744dd2eab8b2669d1cb9f4ef23af26f3e5c9141f51225adfbe5024",
+  "slug": "will-there-be-55-or-more-tornadoes-in-the-us-in-january-2027"
  },
  "0x02422029fc9e6523fff9f0750438f17c4d008000000000000000000000000000": {
   "created_at": "2026-12-02T17:17:22.800188Z",
@@ -25713,6 +27614,60 @@
   "sha256": "c37e2e18d77378767c901779ce8d86775aa1cab2d761630c0b55d200501d0014",
   "slug": "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-50-bps-at-the-april-2027-interest-rate-announcement"
  },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000000": {
+  "created_at": "2026-12-22T23:24:03.344481Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be less than 150?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-less-than-150"
+ },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000100": {
+  "created_at": "2026-12-22T23:24:04.208229Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be between 150 and 155?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-between-150-and-155"
+ },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000200": {
+  "created_at": "2026-12-22T23:24:04.924586Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be between 155 and 160?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-between-155-and-160"
+ },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000300": {
+  "created_at": "2026-12-22T23:24:05.612456Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be between 160 and 165?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-between-160-and-165"
+ },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000400": {
+  "created_at": "2026-12-22T23:24:06.544241Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be between 165 and 170?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-between-165-and-170"
+ },
+ "0x025ee474a473c47cb94ef7dc5ff14f9a5d008000000000000000000000000500": {
+  "created_at": "2026-12-22T23:24:07.473441Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will the close USD/JPY price at the end of 2027 be at least 170?",
+  "revisions": 1,
+  "sha256": "ef152ccd619889643a0b380c9460a080b102330a7a6235f0946be81b7def40de",
+  "slug": "will-the-close-usd-jpy-price-at-the-end-of-2027-be-at-least-170"
+ },
  "0x025f4105a032e5548a665b977f4ac88d43008000000000000000000000000000": {
   "created_at": "2026-12-01T21:34:14.86122Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -28588,6 +30543,7 @@
   "created_at": "2026-12-03T20:26:03.284955Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Danny Noppert win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28661,6 +30617,7 @@
   "created_at": "2026-12-03T20:26:09.150961Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Dirk van Duijvenbode win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28793,6 +30750,7 @@
   "created_at": "2026-12-03T20:26:19.534833Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Michael Smith win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28940,6 +30898,7 @@
   "created_at": "2026-12-03T20:26:33.023622Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Mensur Suljovic win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -28959,6 +30918,7 @@
   "created_at": "2026-12-03T20:26:33.999504Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Rob Owen win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -29151,6 +31111,7 @@
   "created_at": "2026-12-03T20:26:44.933289Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Lukas Wenig win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -29209,6 +31170,7 @@
   "created_at": "2026-12-03T20:26:48.213067Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Henry Coates win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -29472,6 +31434,7 @@
   "created_at": "2026-12-03T20:27:02.844965Z",
   "first_seen": "2026-12-04T14:51:40Z",
   "last_changed": "2026-12-04T14:51:40Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Will Paolo Nebrida win the 2027 PDC World Darts Championship?",
   "revisions": 1,
   "sha256": "b2607dd10103f813fc3fa82d529fd9016c63a266ce9ab146bc9c2d14c67516a8",
@@ -31596,6 +33559,87 @@
   "revisions": 1,
   "sha256": "ad10d125fe42e91b4cbad175a30b755ab9bf834ab455a008f91ff1f8f6ad84d9",
   "slug": "will-jordan-bardella-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-vienne"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000000": {
+  "created_at": "2026-12-22T19:40:27.101219Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with Adidas?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-adidas"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000100": {
+  "created_at": "2026-12-22T19:40:28.788079Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with ANTA?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-anta"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000200": {
+  "created_at": "2026-12-22T19:40:29.532953Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with Li-Ning?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-li-ning"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000300": {
+  "created_at": "2026-12-22T19:40:30.665777Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with Puma?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-puma"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000400": {
+  "created_at": "2026-12-22T19:40:31.174918Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with New Balance?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-new-balance"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000500": {
+  "created_at": "2026-12-22T19:40:31.683438Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with Under Armour?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-under-armour"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000600": {
+  "created_at": "2026-12-22T19:40:32.174258Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with 361\u00b0?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-361"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000700": {
+  "created_at": "2026-12-22T19:40:32.679044Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant's next footwear or apparel deal be with Nike?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durants-next-footwear-or-apparel-deal-be-with-nike"
+ },
+ "0x028aaf055395027772553e75a4c344a9d7008000000000000000000000000800": {
+  "created_at": "2026-12-22T19:40:33.197576Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Kevin Durant sign no new footwear or apparel deal by September 30, 2027?",
+  "revisions": 1,
+  "sha256": "9a88e088e50f8103fed1d25b9fd199d9b129283f8c86b696ca2a490d0d184ef4",
+  "slug": "will-kevin-durant-sign-no-new-footwear-or-apparel-deal-by-september-30-2027"
  },
  "0x028b70cdee15921cff4bf2805415371643008000000000000000000000000000": {
   "created_at": "2026-12-04T21:17:52.294193Z",
@@ -35103,6 +37147,51 @@
   "revisions": 1,
   "sha256": "da6c5ffdf747586eafe430448adf2d9b2e46e70428741ad1b43281e8b48bee92",
   "slug": "will-qiulae-wong-be-the-next-new-zealand-minister-of-finance"
+ },
+ "0x02a9d1193c3332cfce8e9e8f5a8f84d2cf008000000000000000000000000000": {
+  "created_at": "2026-12-22T15:50:26.341859Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have fewer than 8 launches in January 2027?",
+  "revisions": 1,
+  "sha256": "10fadd6f42d7d297fb46b239a9cb2ff330a611021f9ce9a04dde17a4dc7cb087",
+  "slug": "will-spacex-have-fewer-than-8-launches-in-january-2027"
+ },
+ "0x02a9d1193c3332cfce8e9e8f5a8f84d2cf008000000000000000000000000100": {
+  "created_at": "2026-12-22T15:50:27.251302Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have exactly 8 launches in January 2027?",
+  "revisions": 1,
+  "sha256": "10fadd6f42d7d297fb46b239a9cb2ff330a611021f9ce9a04dde17a4dc7cb087",
+  "slug": "will-spacex-have-exactly-8-launches-in-january-2027"
+ },
+ "0x02a9d1193c3332cfce8e9e8f5a8f84d2cf008000000000000000000000000200": {
+  "created_at": "2026-12-22T15:50:30.21491Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have exactly 9 launches in January 2027?",
+  "revisions": 1,
+  "sha256": "10fadd6f42d7d297fb46b239a9cb2ff330a611021f9ce9a04dde17a4dc7cb087",
+  "slug": "will-spacex-have-exactly-9-launches-in-january-2027"
+ },
+ "0x02a9d1193c3332cfce8e9e8f5a8f84d2cf008000000000000000000000000300": {
+  "created_at": "2026-12-22T15:50:30.867609Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have exactly 10 launches in January 2027?",
+  "revisions": 1,
+  "sha256": "10fadd6f42d7d297fb46b239a9cb2ff330a611021f9ce9a04dde17a4dc7cb087",
+  "slug": "will-spacex-have-exactly-10-launches-in-january-2027"
+ },
+ "0x02a9d1193c3332cfce8e9e8f5a8f84d2cf008000000000000000000000000400": {
+  "created_at": "2026-12-22T15:50:31.724643Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will SpaceX have 11+ launches in January 2027?",
+  "revisions": 1,
+  "sha256": "10fadd6f42d7d297fb46b239a9cb2ff330a611021f9ce9a04dde17a4dc7cb087",
+  "slug": "will-spacex-have-11-launches-in-january-2027"
  },
  "0x02aa92667fd34862f74745690730a4b229008000000000000000000000000000": {
   "created_at": "2026-12-02T14:12:08.38337Z",
@@ -40965,6 +43054,69 @@
   "sha256": "d67597dec8e9df2d2bdced07d67a1af965eef6f7d3a48c5a390ed06ffea6b143",
   "slug": "jensen-huang-resigned-or-removed-again-and-nvidia-4t-end-of-2027-not-resigned-under"
  },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000000": {
+  "created_at": "2026-12-22T15:55:19.258256Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will less than 5 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-less-than-5-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000100": {
+  "created_at": "2026-12-22T15:55:20.7805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 5-9 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-5-9-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000200": {
+  "created_at": "2026-12-22T15:55:27.537146Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 10-14 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-10-14-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000300": {
+  "created_at": "2026-12-22T15:55:28.341227Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 15-19 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-15-19-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000400": {
+  "created_at": "2026-12-22T15:55:29.105171Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 20-24 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-20-24-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000500": {
+  "created_at": "2026-12-22T15:55:29.8385Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 25-29 SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-25-29-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
+ "0x02dd620ca75a0d4c422fff8912a2772857008000000000000000000000000600": {
+  "created_at": "2026-12-22T15:55:30.571916Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will 30 or more SpaceX Starship launches successfully reach Space in 2027?",
+  "revisions": 1,
+  "sha256": "e6a459c9ece7058af3ccae6bf342d69d917701eddf5d263fa45ae43a611a45dc",
+  "slug": "will-30-or-more-spacex-starship-launches-successfully-reach-space-in-2027"
+ },
  "0x02ddcdfab64c19a83583572f329f2b52c0008000000000000000000000000000": {
   "created_at": "2026-12-08T00:56:43.268866Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -43886,6 +46038,15 @@
   "sha256": "fe30b36e50d149254d4d352fa26e54cab289057b22cfb41665583915da4e1d22",
   "slug": "will-hock-tan-be-times-ceo-of-the-year-for-2026"
  },
+ "0x02fc1334827da4a9ac9d59f69552566603008000000000000000000000000d00": {
+  "created_at": "2026-12-01T16:55:25.051416Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will another person/thing be TIME's CEO of the Year for 2026?",
+  "revisions": 1,
+  "sha256": "fe30b36e50d149254d4d352fa26e54cab289057b22cfb41665583915da4e1d22",
+  "slug": "will-another-person-thing-be-times-ceo-of-the-year-for-2026"
+ },
  "0x02fc5973093bbaeff23421b74f70139722008000000000000000000000000000": {
   "created_at": "2026-12-17T20:52:51.961519Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -44474,6 +46635,114 @@
   "revisions": 1,
   "sha256": "905cc6a7b5aced51c0df2e6320d0fa98f14208433fc9729928d1bf604750a26a",
   "slug": "will-a-hurricane-make-landfall-in-louisiana-by-november-30-2026"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000800a00": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $1T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-10"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000800f00": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $1.5T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-15"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000801400": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $2T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-20"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000801900": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $2.5T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-25"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000801e00": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $3T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-30"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000802800": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $4T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-40"
+ },
+ "0x0456b265fc06482ff4924d2e060b2a3eb5006500000000000000000000803200": {
+  "created_at": "2026-12-23T01:08:48.55805Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $5T on December 31, 2027?",
+  "revisions": 1,
+  "sha256": "1a218d80e4374b4d5f00e41961f23a9f728563df0f941e4a0f9890b8d22eafdd",
+  "slug": "anthropics-market-cap-on-december-31-2027-1-threshold-50"
+ },
+ "0x04cce273cd5bb5f111d8f6565a4bab561e005100000000000000000000800a00": {
+  "created_at": "2026-12-23T01:08:33.970057Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $1T on June 30, 2027?",
+  "revisions": 1,
+  "sha256": "229db0682d0adef8ba7fb91ecb775255e0c9cc0f109cf890d7431227f67ec10d",
+  "slug": "anthropics-market-cap-on-june-30-2027-1-threshold-10"
+ },
+ "0x04cce273cd5bb5f111d8f6565a4bab561e005100000000000000000000800f00": {
+  "created_at": "2026-12-23T01:08:33.970057Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $1.5T on June 30, 2027?",
+  "revisions": 1,
+  "sha256": "229db0682d0adef8ba7fb91ecb775255e0c9cc0f109cf890d7431227f67ec10d",
+  "slug": "anthropics-market-cap-on-june-30-2027-1-threshold-15"
+ },
+ "0x04cce273cd5bb5f111d8f6565a4bab561e005100000000000000000000801400": {
+  "created_at": "2026-12-23T01:08:33.970057Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $2T on June 30, 2027?",
+  "revisions": 1,
+  "sha256": "229db0682d0adef8ba7fb91ecb775255e0c9cc0f109cf890d7431227f67ec10d",
+  "slug": "anthropics-market-cap-on-june-30-2027-1-threshold-20"
+ },
+ "0x04cce273cd5bb5f111d8f6565a4bab561e005100000000000000000000801900": {
+  "created_at": "2026-12-23T01:08:33.970057Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $2.5T on June 30, 2027?",
+  "revisions": 1,
+  "sha256": "229db0682d0adef8ba7fb91ecb775255e0c9cc0f109cf890d7431227f67ec10d",
+  "slug": "anthropics-market-cap-on-june-30-2027-1-threshold-25"
+ },
+ "0x04cce273cd5bb5f111d8f6565a4bab561e005100000000000000000000801e00": {
+  "created_at": "2026-12-23T01:08:33.970057Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "Will Anthropic's market cap be at least $3T on June 30, 2027?",
+  "revisions": 1,
+  "sha256": "229db0682d0adef8ba7fb91ecb775255e0c9cc0f109cf890d7431227f67ec10d",
+  "slug": "anthropics-market-cap-on-june-30-2027-1-threshold-30"
  },
  "0x04d35a2c992ef1d0cccc1d6a52574fb086008000000000000000000000800400": {
   "created_at": "2026-12-16T16:43:30.229577Z",

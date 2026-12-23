@@ -709,6 +709,15 @@
   "sha256": "1dcbfc19570e6e92ea056ebedc02101ca33a22ab6a02b7cd3209f808c490491c",
   "slug": "will-el-salvador-hold-1b-of-btc-by-december-31-2026"
  },
+ "0x59d3ad5387e635f91d4d94eb9712cb16b16da3072250d914ff51c847e31a94e8": {
+  "created_at": "2026-12-22T17:17:30.298971Z",
+  "first_seen": "2026-12-23T13:48:19Z",
+  "last_changed": "2026-12-23T13:48:19Z",
+  "question": "DOJ criminally charges NVIDIA by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "8491294d32edf5d2e4b8e96c8c905247b345220c46bb99cb37bc3ac713b69158",
+  "slug": "doj-criminally-charges-nvidia-by-december-31-2027"
+ },
  "0x59ef8f05ac0d1036103f2aba4e25b43388a0b408a980742f27418b1a3bbe74e8": {
   "created_at": "2026-08-10T23:56:42.359788Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -2012,6 +2021,7 @@
   "created_at": "2026-09-13T08:45:47.184115Z",
   "first_seen": "2026-12-09T20:58:15Z",
   "last_changed": "2026-12-09T20:58:15Z",
+  "last_seen_open": "2026-12-23T13:48:19Z",
   "question": "Mansfield Town FC vs. Leyton Orient FC: Mansfield Town FC O/U 2.5",
   "revisions": 1,
   "sha256": "2065001b2f5ae938e44552ca1d08cf2479bcb7451e4fc5d0a93a6a07e91c2528",

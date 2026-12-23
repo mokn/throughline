@@ -1,0 +1,15 @@
+This market will resolve to "Yes" if NVIDIA Corporation's common stock (Nasdaq: NVDA) has an official closing price at or below the price listed for that market on any trading day between market creation and March 31, 2027 (ET), inclusive. Otherwise, this market will resolve to "No".
+
+Each listed price is the stated percentage below $125.53, rounded to the nearest cent. $125.53 is NVDA's official closing price on November 20, 2026, the last trading day before NVIDIA's board reinstated Jensen Huang as President and CEO on November 23, 2026, and NVDA's lowest official closing price after the board accepted Huang's resignation on November 11, 2026.
+
+The official closing price is Nasdaq's official closing price (NOCP) for NVDA, as shown on Nasdaq's NVDA historical NOCP page (https://www.nasdaq.com/market-activity/stocks/nvda/historical-nocp). Intraday prices and pre-market, after-hours or other-venue trades will not count. A closing price exactly equal to the listed price will count as at or below. If Nasdaq's historical NOCP page does not show the official closing price for a trading day within 7 days after that day (for example, because the page is unavailable), the closing price for that day shown in the "Close" column (not "Adj Close") of Yahoo Finance's NVDA historical data page (https://finance.yahoo.com/quote/NVDA/history/) will be used instead.
+
+If trading in NVDA is halted or ends early on a trading day and Nasdaq publishes no official closing price for that day, the last regular-session trade price on Nasdaq for that day will be used as that day's closing price.
+
+If the resolution source displays a clearly erroneous closing price (for example, because of a data or display error), or if Nasdaq later corrects an official closing price, the correct official closing price for that day, as published by Nasdaq, will be used. Corrections published after this market has resolved will not be considered.
+
+All closing prices will be compared with the listed prices on the share basis in effect at market creation. If NVIDIA effects a stock split, reverse stock split or stock dividend, any closing price reported on a different share basis (including historical prices a source has restated for the change) will be converted back to that basis using the same ratio before being compared.
+
+If NVDA ceases trading before March 31, 2027 (for example, because NVIDIA is acquired), only official closing prices published before it ceased trading will be considered.
+
+Adventure One QSS, Inc. d/b/a Polymarket is not affiliated with, and has no ownership interest in or control over, any of the sources referenced herein. Polymarket is not affiliated with Nasdaq and neither Nasdaq nor any of its affiliates sponsor or endorse Polymarket or its products in any way. Neither this market, nor any other market on Polymarket, is sponsored, endorsed, sold or promoted by Nasdaq.

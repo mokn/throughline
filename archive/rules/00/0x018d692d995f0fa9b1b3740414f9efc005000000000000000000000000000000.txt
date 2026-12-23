@@ -1,0 +1,32 @@
+This market will resolve to "Yes" if the United States federal government nationalizes AI compute, as defined below, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+For the purposes of this market:
+
+(1) A "qualifying AI compute provider" means any of these companies: Alphabet, Amazon, Anthropic, CoreWeave, Crusoe, Lambda, Meta, Microsoft, Nebius, NVIDIA, OpenAI, Oracle, or SpaceX (including xAI), or any successor to or parent company of a listed company, or any subsidiary of such a company that provides, operates, or sells AI compute, cloud computing, or data-center capacity.
+
+(2) "Qualifying data centers" means one or more privately owned data centers in the United States that are used to train or run AI models and have a combined contracted or nameplate electrical capacity (IT load) of at least 100 megawatts.
+
+The federal government nationalizes AI compute if any of the following occurs:
+
+- It acquires at least 50% of the equity or voting power of a qualifying AI compute provider. Options, warrants, convertible securities, or other rights to acquire equity or voting power will count only once they have been exercised or converted;
+- It takes at least 50% ownership of qualifying data centers, or of the entities that own them, without the consent of their owner;
+- It takes operational control of a qualifying AI compute provider, or takes operational control of qualifying data centers without the consent of their owner. Operational control means that federal officials or federal appointees replace or supersede its own management in running it, including through seizure, conservatorship, or receivership, or hold legally binding authority to appoint or control a majority of its governing body. An order that directs only what it must produce, prioritize, or to whom it must sell, while the owner continues to operate its own business or data centers, is not operational control;
+- A federal law is enacted, or an executive order is signed, that directs any of the above. A law or order that only authorizes such action, without directing it, will not count.
+
+
+Ownership held through entities entirely owned or controlled by the federal government (e.g., a sovereign wealth fund) will count, and all such holdings in a company will be added together. Acquisitions by states, pension funds, or index or mutual funds will not count.
+
+An official federal government announcement of a completed qualifying acquisition will be sufficient. Signing a binding agreement to complete a qualifying acquisition by the specified date is itself a qualifying event, even if the deal closes later. Once a qualifying event has occurred, it will count regardless of how long federal ownership or control is intended to last, and regardless of whether it is later blocked, reversed, or not carried out.
+
+The following will not, by themselves, qualify:
+- Equity stakes below 50% that do not come with operational control;
+- Government contracts, loans, loan guarantees, grants, or tax credits;
+- Priority orders or allocation requirements, including under the Defense Production Act, that leave the owner operating its own business or data centers;
+- Licensing, export controls, security requirements, embedded government personnel, model release reviews, or orders to pause or shut down operations;
+- Data centers built by or for the federal government, or privately owned data centers on federal land;
+- Seizures of property in criminal, tax, sanctions, or export control enforcement;
+- Bankruptcy or other court proceedings in which the federal government does not itself take ownership or operational control;
+- Proposals, negotiations, non-binding agreements, or legislation that has not been enacted;
+- A "golden share" or similar instrument that gives the federal government veto, consent, approval, or step-in rights, or the right to appoint a minority of the governing body. Such an instrument will count only if the federal government uses those rights to take operational control as defined above, or if the instrument itself carries at least 50% of the equity or voting power of a qualifying AI compute provider.
+
+The primary resolution source for this market will be official information from the United States federal government; however, a consensus of credible reporting may also be used.

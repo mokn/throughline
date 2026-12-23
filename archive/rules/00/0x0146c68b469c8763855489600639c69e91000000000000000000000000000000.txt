@@ -1,0 +1,13 @@
+This market will resolve to "Yes" if, on any trading day between January 1, 2027 and December 31, 2027, the final CME settlement price for the Active Month of Gold (GC) futures is equal to or below the listed price. Otherwise, the market will resolve to "No". Settlement prices from before January 1, 2027 will not be considered.
+
+The Active Month is the nearest of February, April, June, August, October or December whose First Position Day (as published by CME Group) has not yet occurred. On that contract's First Position Day, the next of those months becomes the Active Month.
+
+Only the Active Month's final settlement price published by CME Group will be considered. Intraday trades, highs, lows, bids, offers, midpoint values, or indicative prices do not count.
+
+Note that the settlement price may differ from the last traded price. CME's methodology to determine the settlement price can vary by commodity and contract.
+
+Only days on which CME publishes a final settlement price for the Active Month will be included. Days without settlement prices (weekends, holidays, or market closures) are ignored.
+
+Only CME's final settlement price for each trading day counts; preliminary settlement prices, which CME may change until final settlements are posted (around 6:00 PM CT), will not be considered. The final settlement price will be used as first posted, regardless of any later corrections.
+
+The resolution source for this market is the CME Group website (https://www.cmegroup.com/markets/metals/precious/gold/settlements) — specifically, the daily "Settlement" price for the Active Month of Gold (GC) futures. If the final settlement price for any relevant trading day has not been published on the CME Group website within 72 hours of the final trading day of December 2027 (ET), the market will resolve based on the final settlement prices published through all CME channels up to that point.

@@ -1,0 +1,5 @@
+This market will resolve to "Yes" if a marketwide circuit breaker is triggered on the New York Stock Exchange (NYSE) at any time between December 22, 2026, and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+A marketwide circuit breaker is defined as a trading halt that is initiated due to significant declines in the S&P 500 Index, specifically a Level 1, Level 2, or Level 3 halt as per NYSE rules (NYSE Rule 7.12). Trading halts in individual securities and limit moves in futures markets will not count. Only an actual marketwide trading halt counts. A decline that reaches the Level 1 (7%) or Level 2 (13%) threshold without a halt, such as late in the trading day when NYSE rules don't halt trading, will not count.
+
+The primary resolution source for this market will be official information from the NYSE, however a consensus of credible reporting will also be used.
