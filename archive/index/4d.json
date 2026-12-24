@@ -127,6 +127,7 @@
   "created_at": "2026-10-13T20:02:20.715194Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-24T13:52:52Z",
   "question": "Will Strasbourg win the 2026-27 Basketball Champions League championship?",
   "revisions": 1,
   "sha256": "4527d31da8b100c48afb34693d17af2065bf58b76513c2e154c170190a64803b",
@@ -255,6 +256,15 @@
   "revisions": 1,
   "sha256": "a74b1fc8203a7755b9efd6d656ec6bac0c8928ae7e43e2b594c71d9036c2384e",
   "slug": "will-jacob-misiorowski-win-the-2026-national-league-mvp-award"
+ },
+ "0x274ebf165d862725f4a16406fa67957d0b7cea6dbc5ea944429c878cfd1d464d": {
+  "created_at": "2026-12-23T17:49:37.438654Z",
+  "first_seen": "2026-12-24T13:52:52Z",
+  "last_changed": "2026-12-24T13:52:52Z",
+  "question": "Rahul Gandhi arrested by December 31, 2027?",
+  "revisions": 1,
+  "sha256": "dc9a17d3a73af848a1593c084ffa6cea3c778962a3470a2cb1a1203cac87746d",
+  "slug": "rahul-gandhi-arrested-by-december-31-2027"
  },
  "0x27a79e2defcf49b7b360b65c7da061e4ea2193619cdef31b4e235d58cf205f4d": {
   "created_at": "2026-08-07T15:59:27.254092Z",
@@ -1299,10 +1309,10 @@
  "0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d": {
   "created_at": "2026-07-24T15:56:34.119538Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-24T13:52:52Z",
   "question": "Trump tries to fire Warsh in 2026?",
-  "revisions": 1,
-  "sha256": "32ddde14897abd62adee94cb9ffde00ff62be9907f84dd5124451846267cf008",
+  "revisions": 2,
+  "sha256": "4cdcf252ac44fbf0954d441adb63fc7f873d7111b0e943a82a2d6091100d10c7",
   "slug": "trump-tries-to-fire-warsh-in-2026-20260724155002773"
  },
  "0xc8fc12cfca5a0ad231ec42776468874d51f385692e530afd7158c9a32cc20c4d": {

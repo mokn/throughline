@@ -5,9 +5,441 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-23T13:48:19Z</updated>
+  <updated>2026-12-24T13:52:52Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Marco Rubio 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xe478d08230656259fd564044ef028777c6af757c5cd34fa4120ebd4616ca091c/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/marco-rubio-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1c/0xe478d08230656259fd564044ef028777c6af757c5cd34fa4120ebd4616ca091c.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/marco-rubio-2028-presidential-odds-leader-on-december-31
+conditionId: 0xe478d08230656259fd564044ef028777c6af757c5cd34fa4120ebd4616ca091c
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0xe478d08230656259fd564044ef028777c6af757c5cd34fa4120ebd4616ca091c (before)
++++ 0xe478d08230656259fd564044ef028777c6af757c5cd34fa4120ebd4616ca091c (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Will Trump acquire Greenland before 2027?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-trump-acquire-greenland-before-2027"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/16/0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-trump-acquire-greenland-before-2027
+conditionId: 0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: 5137529b9bb776afcb40c866ec2608055cf24305df45e7a70efbdca7bdce92cc
+sha256 after:  98c4924eeb5b124368d7028596e4646b650236863abb47bc942b2ae9fa72d798
+
+--- 0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116 (before)
++++ 0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116 (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to "Yes" if the United States officially announces that Greenland will come under US sovereignty by December 31, 2026, 11:59 PM ET. Otherwise this market will resolve to "No".
++This market will resolve to "Yes" if the United States officially announces that Greenland will come under US sovereignty by the specified date, 11:59 PM ET. Otherwise this market will resolve to "No".
+ 
+ Sovereignty is defined as the transfer of the majority of the territory of Greenland from its current status as an autonomous territory within the Kingdom of Denmark to being under the formal governance or jurisdiction of the United States, either as a state, territory, or other classification within the US system.
+</content>
+  </entry>
+  <entry>
+    <title>Will Spain win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xcf0d635745576739e2dec1b0296eb8f1f18ce8d053c4eed60104a04e556b7162/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-spain-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/62/0xcf0d635745576739e2dec1b0296eb8f1f18ce8d053c4eed60104a04e556b7162.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-spain-win-the-2026-27-uefa-nations-league
+conditionId: 0xcf0d635745576739e2dec1b0296eb8f1f18ce8d053c4eed60104a04e556b7162
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0xcf0d635745576739e2dec1b0296eb8f1f18ce8d053c4eed60104a04e556b7162 (before)
++++ 0xcf0d635745576739e2dec1b0296eb8f1f18ce8d053c4eed60104a04e556b7162 (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Trump tries to fire Warsh in 2026?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/trump-tries-to-fire-warsh-in-2026-20260724155002773"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/4d/0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/trump-tries-to-fire-warsh-in-2026-20260724155002773
+conditionId: 0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: 32ddde14897abd62adee94cb9ffde00ff62be9907f84dd5124451846267cf008
+sha256 after:  4cdcf252ac44fbf0954d441adb63fc7f873d7111b0e943a82a2d6091100d10c7
+
+--- 0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d (before)
++++ 0xc7f45de4466d94cca028a3d82d5d0167e45bff211d5f94c443ae6b6891131d4d (after)
+@@ -1,3 +1,3 @@
+-This market will resolve to "Yes" if Donald Trump publicly and unequivocally announces that he is removing Kevin Warsh as Chair of the Federal Reserve, or takes formal action toward doing so, such as issuing a directive or formal request, by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.
++This market will resolve to "Yes" if Donald Trump publicly and unequivocally announces that he is removing Kevin Warsh as Chair of the Federal Reserve, or takes formal action toward doing so, such as issuing a directive or formal request, by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+ 
+ Statements which are contingent (e.g. “Warsh must step down or lower rates”), statements of intent (e.g. “I am planning to fire Warsh”) or other informal statements which are not unequivocal will not qualify.
+</content>
+  </entry>
+  <entry>
+    <title>JD Vance 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xab2a2a96152f9fae70043b91d35ea45d0e50ccede0201e39d8c8dddbc2714e52/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/jd-vance-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/52/0xab2a2a96152f9fae70043b91d35ea45d0e50ccede0201e39d8c8dddbc2714e52.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/jd-vance-2028-presidential-odds-leader-on-december-31
+conditionId: 0xab2a2a96152f9fae70043b91d35ea45d0e50ccede0201e39d8c8dddbc2714e52
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0xab2a2a96152f9fae70043b91d35ea45d0e50ccede0201e39d8c8dddbc2714e52 (before)
++++ 0xab2a2a96152f9fae70043b91d35ea45d0e50ccede0201e39d8c8dddbc2714e52 (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Another candidate is the 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x9d52825bd283ef61555d1403fbf141d3256039708f8f87797b48fea686fefbca/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/another-candidate-is-the-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ca/0x9d52825bd283ef61555d1403fbf141d3256039708f8f87797b48fea686fefbca.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/another-candidate-is-the-2028-presidential-odds-leader-on-december-31
+conditionId: 0x9d52825bd283ef61555d1403fbf141d3256039708f8f87797b48fea686fefbca
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0x9d52825bd283ef61555d1403fbf141d3256039708f8f87797b48fea686fefbca (before)
++++ 0x9d52825bd283ef61555d1403fbf141d3256039708f8f87797b48fea686fefbca (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Will France win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x989fbf03a559f3fa1d51973f129971aa991bed883bf807662a288763100b9c96/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-france-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/96/0x989fbf03a559f3fa1d51973f129971aa991bed883bf807662a288763100b9c96.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-france-win-the-2026-27-uefa-nations-league
+conditionId: 0x989fbf03a559f3fa1d51973f129971aa991bed883bf807662a288763100b9c96
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x989fbf03a559f3fa1d51973f129971aa991bed883bf807662a288763100b9c96 (before)
++++ 0x989fbf03a559f3fa1d51973f129971aa991bed883bf807662a288763100b9c96 (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Will Norway win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x87437241dc95a370fbb55d2615cbcf9c79531c5f4efe48692f2000f680e885a3/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-norway-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/a3/0x87437241dc95a370fbb55d2615cbcf9c79531c5f4efe48692f2000f680e885a3.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-norway-win-the-2026-27-uefa-nations-league
+conditionId: 0x87437241dc95a370fbb55d2615cbcf9c79531c5f4efe48692f2000f680e885a3
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x87437241dc95a370fbb55d2615cbcf9c79531c5f4efe48692f2000f680e885a3 (before)
++++ 0x87437241dc95a370fbb55d2615cbcf9c79531c5f4efe48692f2000f680e885a3 (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Will England win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x6609e198c055dc14ff3ec9de5b41f4b570a4504e102d80c3f2ab1bae35b419fd/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-england-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/fd/0x6609e198c055dc14ff3ec9de5b41f4b570a4504e102d80c3f2ab1bae35b419fd.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-england-win-the-2026-27-uefa-nations-league
+conditionId: 0x6609e198c055dc14ff3ec9de5b41f4b570a4504e102d80c3f2ab1bae35b419fd
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x6609e198c055dc14ff3ec9de5b41f4b570a4504e102d80c3f2ab1bae35b419fd (before)
++++ 0x6609e198c055dc14ff3ec9de5b41f4b570a4504e102d80c3f2ab1bae35b419fd (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Will Belgium win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x5e8c8358d2a4a69e396c7184605f4a973a07cf3d10d82134a633dcd9688bc93d/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-belgium-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/3d/0x5e8c8358d2a4a69e396c7184605f4a973a07cf3d10d82134a633dcd9688bc93d.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-belgium-win-the-2026-27-uefa-nations-league
+conditionId: 0x5e8c8358d2a4a69e396c7184605f4a973a07cf3d10d82134a633dcd9688bc93d
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x5e8c8358d2a4a69e396c7184605f4a973a07cf3d10d82134a633dcd9688bc93d (before)
++++ 0x5e8c8358d2a4a69e396c7184605f4a973a07cf3d10d82134a633dcd9688bc93d (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Will Portugal win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x59758c2d743a6d16f04eeae77d9bd43a47683709bb2671cdc969b649ad446f7c/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-portugal-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/7c/0x59758c2d743a6d16f04eeae77d9bd43a47683709bb2671cdc969b649ad446f7c.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-portugal-win-the-2026-27-uefa-nations-league
+conditionId: 0x59758c2d743a6d16f04eeae77d9bd43a47683709bb2671cdc969b649ad446f7c
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x59758c2d743a6d16f04eeae77d9bd43a47683709bb2671cdc969b649ad446f7c (before)
++++ 0x59758c2d743a6d16f04eeae77d9bd43a47683709bb2671cdc969b649ad446f7c (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Will Netherlands win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x4e9c5e3fbd918d30a154ed6d680a668a64d77fb23002149f51aa085dd0fa04f1/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-netherlands-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f1/0x4e9c5e3fbd918d30a154ed6d680a668a64d77fb23002149f51aa085dd0fa04f1.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-netherlands-win-the-2026-27-uefa-nations-league
+conditionId: 0x4e9c5e3fbd918d30a154ed6d680a668a64d77fb23002149f51aa085dd0fa04f1
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x4e9c5e3fbd918d30a154ed6d680a668a64d77fb23002149f51aa085dd0fa04f1 (before)
++++ 0x4e9c5e3fbd918d30a154ed6d680a668a64d77fb23002149f51aa085dd0fa04f1 (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Jon Ossoff 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/jon-ossoff-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/16/0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/jon-ossoff-2028-presidential-odds-leader-on-december-31
+conditionId: 0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816 (before)
++++ 0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816 (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Gavin Newsom 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x3f1265cc9876451a79396e0b69597d3fad88f6c03f35cd61485603863401bfd5/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/gavin-newsom-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/d5/0x3f1265cc9876451a79396e0b69597d3fad88f6c03f35cd61485603863401bfd5.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/gavin-newsom-2028-presidential-odds-leader-on-december-31
+conditionId: 0x3f1265cc9876451a79396e0b69597d3fad88f6c03f35cd61485603863401bfd5
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0x3f1265cc9876451a79396e0b69597d3fad88f6c03f35cd61485603863401bfd5 (before)
++++ 0x3f1265cc9876451a79396e0b69597d3fad88f6c03f35cd61485603863401bfd5 (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Ron DeSantis 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x2dfa08201dda1cf24df7f0de0649114acb5af3e24fa9d1e6e8dc2d104dd97de9/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/ron-desantis-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/e9/0x2dfa08201dda1cf24df7f0de0649114acb5af3e24fa9d1e6e8dc2d104dd97de9.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/ron-desantis-2028-presidential-odds-leader-on-december-31
+conditionId: 0x2dfa08201dda1cf24df7f0de0649114acb5af3e24fa9d1e6e8dc2d104dd97de9
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0x2dfa08201dda1cf24df7f0de0649114acb5af3e24fa9d1e6e8dc2d104dd97de9 (before)
++++ 0x2dfa08201dda1cf24df7f0de0649114acb5af3e24fa9d1e6e8dc2d104dd97de9 (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
+  <entry>
+    <title>Will Germany win the 2026-27 UEFA Nations League?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-germany-win-the-2026-27-uefa-nations-league"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/83/0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-germany-win-the-2026-27-uefa-nations-league
+conditionId: 0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828
+sha256 after:  39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf
+
+--- 0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283 (before)
++++ 0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283 (after)
+@@ -3,5 +3,5 @@
+ If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Nations League per the rules of UEFA (e.g., they are eliminated), the corresponding market will resolve to "No".
+ 
+-If the 2026-27 UEFA Nations League is cancelled, postponed after June 13, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
++If the 2026-27 UEFA Nations League is cancelled, postponed after June 27, 2027, 11:59 PM ET, or there is otherwise no winner declared within that timeframe, this market will resolve to "Other".
+ 
+-The primary resolution source will be official information from UEFA; however, a consensus of credible reporting may also be used.
++The primary resolution source will be official information from [UEFA](https://www.uefa.com/); however, a consensus of credible reporting may also be used.
+</content>
+  </entry>
+  <entry>
+    <title>Alexandria Ocasio-Cortez 2028 presidential odds leader on December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x150acdd1269f79690da9083b2c99cd0a80509878308c53ec771fb3e04603328f/2</id>
+    <updated>2026-12-24T13:52:52Z</updated>
+    <published>2026-12-24T13:52:52Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/alexandria-ocasio-cortez-2028-presidential-odds-leader-on-december-31"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/8f/0x150acdd1269f79690da9083b2c99cd0a80509878308c53ec771fb3e04603328f.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2026-12-24T13:52:52Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/alexandria-ocasio-cortez-2028-presidential-odds-leader-on-december-31
+conditionId: 0x150acdd1269f79690da9083b2c99cd0a80509878308c53ec771fb3e04603328f
+revision: 2
+seen: 2026-12-24T13:52:52Z
+sha256 before: a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2
+sha256 after:  1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb
+
+--- 0x150acdd1269f79690da9083b2c99cd0a80509878308c53ec771fb3e04603328f (before)
++++ 0x150acdd1269f79690da9083b2c99cd0a80509878308c53ec771fb3e04603328f (after)
+@@ -11,3 +11,3 @@
+ If a published hourly odds value is clearly erroneous as a result of a technical or operational error, this market may remain open for up to an additional 48 hours after that value is first published to allow for a correction. A corrected value will be used in place of the original. If no correction is published within that period, the original value will stand, and revisions published after that period will not be considered.
+ 
+-The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "2028 Presidential Winner by Candidate" listing at https://predictionmarketodds.com/president-2028-candidate.html and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
++The resolution source for this market is PredictionMarketOdds.com, specifically the hourly odds values for the options in the "[2028 Presidential Winner by Candidate](https://predictionmarketodds.com/president-2028-candidate.html)" listing and on each option's detail page, reached by clicking the option's name in the listing. Prices shown on any individual prediction market will not be considered.
+</content>
+  </entry>
   <entry>
     <title>DOJ criminally charges NVIDIA by December 31?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0x0e0bc146c20bd2685ac97c811e2a177ae4ae029bb1b309a43711fe3b2ef10ef5/2</id>
@@ -4430,416 +4862,6 @@ sha256 after:  ffff590df3ef0258f9b9e9c2f89d3c34f04023b23af00067b2b2908e8b2da614
  
 -Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
 +Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
-</content>
-  </entry>
-  <entry>
-    <title>Will the S&amp;P 500 close in a bear market by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2e6a5319adb5a6e276d4df7bcf0fd1bd9880f17eda5305073328e2d4cc7614ae/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-the-sp-500-close-in-a-bear-market-by-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ae/0x2e6a5319adb5a6e276d4df7bcf0fd1bd9880f17eda5305073328e2d4cc7614ae.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-the-sp-500-close-in-a-bear-market-by-december-31-2026
-conditionId: 0x2e6a5319adb5a6e276d4df7bcf0fd1bd9880f17eda5305073328e2d4cc7614ae
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: a6c62ec6bb03869e4ec4e1d1c47780691879906e0c97f672fec525c5fe4cf847
-sha256 after:  81a48e54355098955c78a885735a1a158d470f7fb46039d687a8b880b4a2fb6c
-
---- 0x2e6a5319adb5a6e276d4df7bcf0fd1bd9880f17eda5305073328e2d4cc7614ae (before)
-+++ 0x2e6a5319adb5a6e276d4df7bcf0fd1bd9880f17eda5305073328e2d4cc7614ae (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if the S&amp;P 500 Index (SPX) closes in bear market territory on any trading day between market creation and the listed date (ET), inclusive. Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if the S&amp;P 500 Index (SPX) closes in bear market territory on any trading day between market creation and the listed date, 11:59 PM ET, inclusive. Otherwise, this market will resolve to "No".
- 
- A close in bear market territory is an official closing value that is at least 20% below the index's highest official closing value on any earlier trading day (its record close). A close qualifies if it is less than or equal to 80% of the record close, with that threshold rounded to the nearest hundredth.
-</content>
-  </entry>
-  <entry>
-    <title>Will Anwar Ibrahim cease to be Prime Minister of Malaysia by June 30, 2027</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2cfe4ce1c09b34ac8bdf175cc35c535d429b1d2c44e4ca03db134e25a895bda8/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-anwar-ibrahim-cease-to-be-prime-minister-of-malaysia-by-june-30-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/a8/0x2cfe4ce1c09b34ac8bdf175cc35c535d429b1d2c44e4ca03db134e25a895bda8.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-anwar-ibrahim-cease-to-be-prime-minister-of-malaysia-by-june-30-2027
-conditionId: 0x2cfe4ce1c09b34ac8bdf175cc35c535d429b1d2c44e4ca03db134e25a895bda8
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: eb5ba77039e2cc468718ef6c9619744238371b91897f8da644c60743b9f2057b
-sha256 after:  3819b8aa4f5d282c24fa663642becad8a859e05755be670d74024d6925e9fa7e
-
---- 0x2cfe4ce1c09b34ac8bdf175cc35c535d429b1d2c44e4ca03db134e25a895bda8 (before)
-+++ 0x2cfe4ce1c09b34ac8bdf175cc35c535d429b1d2c44e4ca03db134e25a895bda8 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Anwar Ibrahim ceases to be Prime Minister of Malaysia for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Anwar Ibrahim ceases to be Prime Minister of Malaysia for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of Anwar Ibrahim's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Will the Ornn H200 Index be less than $4.50 on December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2c9fe1df2d080829904795f0aafd1e66f439d646cce0b8042fcd9db7ea725197/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-the-ornn-h200-index-be-less-than-4pt50-on-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/97/0x2c9fe1df2d080829904795f0aafd1e66f439d646cce0b8042fcd9db7ea725197.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-the-ornn-h200-index-be-less-than-4pt50-on-december-31-2026
-conditionId: 0x2c9fe1df2d080829904795f0aafd1e66f439d646cce0b8042fcd9db7ea725197
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: bd9cf1a87fbcbc59b6af58afa2139079aa5df4040f44897b3f87600e56332d60
-sha256 after:  823994d9e888edaba84b80cd87eb85e2485939a6e2fbab632b9d8b49b87a87b0
-
---- 0x2c9fe1df2d080829904795f0aafd1e66f439d646cce0b8042fcd9db7ea725197 (before)
-+++ 0x2c9fe1df2d080829904795f0aafd1e66f439d646cce0b8042fcd9db7ea725197 (after)
-@@ -7,3 +7,3 @@
- In the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.
- 
--Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
-+Resolution will occur once the specified data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
-</content>
-  </entry>
-  <entry>
-    <title>Next Claude Opus (5.6+) released by January 8, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-claude-opus-released-by-january-8-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/55/0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-claude-opus-released-by-january-8-2027
-conditionId: 0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 8042e2bf0f1e10c7fe02b083e2b4e2d9a9eb9ddcb28a9222457f53fdc0ffb2ef
-sha256 after:  0fe729155106c7fe3854bb262c304d6f7f94423a1a33c83a52fbba1e1bf5ece8
-
---- 0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355 (before)
-+++ 0x2bef3e56b987091d020d62f5001f8559ec560620499f521f2527b24b932d4355 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Anthropic's next Claude Opus model is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Anthropic's next Claude Opus model is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Opus" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 5.6 or higher named in the same manner as Claude Opus 5 or Claude Opus 5.5 would qualify, including a new whole-number generation such as Claude Opus 6, while models whose name does not include "Opus" or which retain a version designation below 5.6, such as Claude Opus 5.5, including any rollout, promotion, or snapshot of it, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Will USD be less than 2.0M Iranian rials on December 31?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-usd-be-less-than-2pt0m-iranian-rials-on-december-31"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/69/0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-usd-be-less-than-2pt0m-iranian-rials-on-december-31
-conditionId: 0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 52396a2707a4a2c42558fbded6b1cddee4a1d2d7bb1547cfbf4f6543f7c94a5b
-sha256 after:  14e7d152631f223545fc3019d52d4a2a8d093ccc746c716ed01748f148496445
-
---- 0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169 (before)
-+++ 0x2b468f5131e95e7ee2048df962851d956d4b923d2ca0fa980f9acd93a5fae169 (after)
-@@ -7,5 +7,5 @@
- A daily figure will be considered finalized once the following day’s figure is released.
- 
--Resolution will occur once the specified exchange rate data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date (ET), this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
-+Resolution will occur once the specified exchange rate data point is finalized. If the relevant data is not finalized by the end of the 7th calendar day after the specified date, 11:59 PM ET, this market will resolve according to the latest data available at that time. Revisions made after the relevant figure has been finalized will not be considered.
- 
- If Iran redenominates the rial, or Bonbast changes the unit in which it displays the USD exchange rate, before the relevant figure has been finalized, the displayed figure will be converted into current Iranian rials at the official conversion ratio between the new unit and the current rial (for example, 1 new rial equals 10,000 current rials), and the converted figure will be used for resolution.
-</content>
-  </entry>
-  <entry>
-    <title>Next Gemini Neon (4.1+) released by January 31, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2ad44a571f7ae331033acca2a78dffedc3a57e7fd9feee30e09af51cf36a9b3b/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gemini-neon-4pt1-released-by-january-31-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/3b/0x2ad44a571f7ae331033acca2a78dffedc3a57e7fd9feee30e09af51cf36a9b3b.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-gemini-neon-4pt1-released-by-january-31-2027
-conditionId: 0x2ad44a571f7ae331033acca2a78dffedc3a57e7fd9feee30e09af51cf36a9b3b
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: fce298b1115d55f4cbe487b6cdda2b2e78d74109a996120ea4dd1fd511d8b0f9
-sha256 after:  7c1f5cbb07ceb1f5fb4156a684e74cd0b8ba728cb2cfd3f2dd81dc1ad43aebfc
-
---- 0x2ad44a571f7ae331033acca2a78dffedc3a57e7fd9feee30e09af51cf36a9b3b (before)
-+++ 0x2ad44a571f7ae331033acca2a78dffedc3a57e7fd9feee30e09af51cf36a9b3b (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Google's next Gemini Neon model (4.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Google's next Gemini Neon model (4.1+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Gemini" and "Neon" and be designated as version 4.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.1 or higher named in the same manner as Gemini 4 Neon would qualify, including a new whole-number generation such as Gemini 5 Neon, while models whose name does not include "Neon" or which retain a version designation below 4.1, such as Gemini 4 Neon (released November 18, 2026), including any rollout, promotion, snapshot, or reasoning setting of it, will not qualify. Specialized modality variants, such as image, TTS, or Live models, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Next Gemini Neon (4.1+) released by February 28, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x294620fd9e2f3c6f57a392f007fa79b1d2d3fc0d7199c305aac8a37ba81bfc20/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-gemini-neon-4pt1-released-by-february-28-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/20/0x294620fd9e2f3c6f57a392f007fa79b1d2d3fc0d7199c305aac8a37ba81bfc20.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-gemini-neon-4pt1-released-by-february-28-2027
-conditionId: 0x294620fd9e2f3c6f57a392f007fa79b1d2d3fc0d7199c305aac8a37ba81bfc20
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: fce298b1115d55f4cbe487b6cdda2b2e78d74109a996120ea4dd1fd511d8b0f9
-sha256 after:  7c1f5cbb07ceb1f5fb4156a684e74cd0b8ba728cb2cfd3f2dd81dc1ad43aebfc
-
---- 0x294620fd9e2f3c6f57a392f007fa79b1d2d3fc0d7199c305aac8a37ba81bfc20 (before)
-+++ 0x294620fd9e2f3c6f57a392f007fa79b1d2d3fc0d7199c305aac8a37ba81bfc20 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Google's next Gemini Neon model (4.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Google's next Gemini Neon model (4.1+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Gemini" and "Neon" and be designated as version 4.1 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.1 or higher named in the same manner as Gemini 4 Neon would qualify, including a new whole-number generation such as Gemini 5 Neon, while models whose name does not include "Neon" or which retain a version designation below 4.1, such as Gemini 4 Neon (released November 18, 2026), including any rollout, promotion, snapshot, or reasoning setting of it, will not qualify. Specialized modality variants, such as image, TTS, or Live models, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Next Grok Model (4.8+) released by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-grok-model-4pt8-released-by-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/80/0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-grok-model-4pt8-released-by-december-31-2026
-conditionId: 0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 1b7785c5cc4c324c26909f629b898780ec7483f45488fb3046da73b4bbf700aa
-sha256 after:  fb6c1f3b8b7d4f0adaaeb33752e3086cd6514c5c89c917e5e8cda17867b08add
-
---- 0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980 (before)
-+++ 0x28a4693059c0d3dba3617398fe0430514b9c450e7dfbf2b78c2d3df00a9d3980 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if SpaceXAI's next Grok model (4.8+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if SpaceXAI's next Grok model (4.8+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Grok" and be designated as version 4.8 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.8 or higher named in the same manner as Grok 4.5, Grok 4.6, or Grok 4.7 would qualify, including reasoning, Fast, Heavy, or similar variants carrying a 4.8 or higher designation and a new whole-number generation such as Grok 5, while models whose name does not include "Grok" or which retain a version designation below 4.8, such as Grok 4.7 (released September 21, 2026), including any rollout, promotion, or snapshot of it, will not qualify. Separately numbered product lines that do not carry the core Grok version designation, such as Grok Code Fast or Grok Imagine, will not qualify, and version numbers of the Grok app, website, or other products that do not correspond to a new underlying model will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Doug Ford out as PC Party Leader by December 31?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x287d484fd3526634230240be0f1960745018f742e4dae6b4a5bb1bb787d32ad9/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/doug-ford-out-as-pc-party-leader-by-december-31"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/d9/0x287d484fd3526634230240be0f1960745018f742e4dae6b4a5bb1bb787d32ad9.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/doug-ford-out-as-pc-party-leader-by-december-31
-conditionId: 0x287d484fd3526634230240be0f1960745018f742e4dae6b4a5bb1bb787d32ad9
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: cc94c07d5ecc4747cc359bdc9de2d4fc349f5765e5d5d163632be9f4ba3ed461
-sha256 after:  7460d13359bce75670a1b87ee67badd9d1fdda756d5d0ff1741732883d0bd721
-
---- 0x287d484fd3526634230240be0f1960745018f742e4dae6b4a5bb1bb787d32ad9 (before)
-+++ 0x287d484fd3526634230240be0f1960745018f742e4dae6b4a5bb1bb787d32ad9 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Doug Ford ceases to be Leader of the Progressive Conservative Party of Ontario for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Doug Ford ceases to be Leader of the Progressive Conservative Party of Ontario for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of Doug Ford's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Fetterman out by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x25ea45fb5a112391bf64f38056b84394f66cb47a06aa8208339822408fb0a315/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/fetterman-out-before-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/15/0x25ea45fb5a112391bf64f38056b84394f66cb47a06aa8208339822408fb0a315.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/fetterman-out-before-2027
-conditionId: 0x25ea45fb5a112391bf64f38056b84394f66cb47a06aa8208339822408fb0a315
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: bba1722543f562164e2bf65387a24ec15fdaca2d0f148076d8d80e0c1e5c4e80
-sha256 after:  159e08e6788c8e5934f109b5878b1ab442a4aec87a21913971c447e32a752207
-
---- 0x25ea45fb5a112391bf64f38056b84394f66cb47a06aa8208339822408fb0a315 (before)
-+++ 0x25ea45fb5a112391bf64f38056b84394f66cb47a06aa8208339822408fb0a315 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if John Fetterman ceases to be U.S. Senator from Pennsylvania for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if John Fetterman ceases to be U.S. Senator from Pennsylvania for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of John Fetterman's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Will Bloomberg IPO by March 31, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2438cd58efb9b64117ae559e9b725a11232e49d978ba304c13e271bcdd5acf8f/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-bloomberg-ipo-by-march-31-2027-20260729141424615"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/8f/0x2438cd58efb9b64117ae559e9b725a11232e49d978ba304c13e271bcdd5acf8f.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-bloomberg-ipo-by-march-31-2027-20260729141424615
-conditionId: 0x2438cd58efb9b64117ae559e9b725a11232e49d978ba304c13e271bcdd5acf8f
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 08ccffe507ce38bdf5817a424df884621b7bff683327d3d940a81d4621e63c87
-sha256 after:  45786721c8cbd955774e27a53df4093ec7c27e6b0215ec83af6afdde2db4ea75
-
---- 0x2438cd58efb9b64117ae559e9b725a11232e49d978ba304c13e271bcdd5acf8f (before)
-+++ 0x2438cd58efb9b64117ae559e9b725a11232e49d978ba304c13e271bcdd5acf8f (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Bloomberg L.P. completes an Initial Public Offering (IPO) by the listed date ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Bloomberg L.P. completes an Initial Public Offering (IPO) by the listed date, 11:59 PM ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to "No".
- 
- The IPO refers to the first sale of stock or equivalent ownership units by the listed company to the public on any recognized stock exchange.
-</content>
-  </entry>
-  <entry>
-    <title>Next Mistral Large (4.1+) released by March 31, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x23fb163aac6daf71edfc33a86ecc04643731905727874cc0bbda61a230e09596/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-mistral-large-4pt1-released-by-march-31-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/96/0x23fb163aac6daf71edfc33a86ecc04643731905727874cc0bbda61a230e09596.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-mistral-large-4pt1-released-by-march-31-2027
-conditionId: 0x23fb163aac6daf71edfc33a86ecc04643731905727874cc0bbda61a230e09596
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 9446b70986ce85530ffaa805770d389c498fcaa69439b7f0ffc901019806e94a
-sha256 after:  34313f9d2f1db3f78ea8c073b5dda0444d652621f7a13b02da1026093a8c4ce5
-
---- 0x23fb163aac6daf71edfc33a86ecc04643731905727874cc0bbda61a230e09596 (before)
-+++ 0x23fb163aac6daf71edfc33a86ecc04643731905727874cc0bbda61a230e09596 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Mistral AI's next Mistral Large model (4.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Mistral AI's next Mistral Large model (4.1+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Mistral" and "Large" and be designated as version 4.1 or higher, regardless of capitalization, hyphenation, or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.1 or higher named in the same manner as Mistral Large 3 or Mistral Large 4 would qualify, including a skipped decimal or a new whole-number generation such as Mistral Large 5. A new Mistral Large model released after Mistral Large 4 that Mistral designates only by a dated build, in the manner of mistral-large-2411, without a version number, will also qualify. Models which retain a version designation of 4.0 or below, such as Mistral Large 4 (released in public preview on October 6, 2026), including its planned open-weights release, general-availability promotion, or any other rollout or snapshot of it, and models whose name does not include "Large," such as Mistral Medium 3.5, Mistral Small 4, or Ministral, Magistral, Codestral, Devstral, Pixtral, or Voxtral models, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>SSI public model released by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x23b1409629d8a0880eb4c65f3db62dbd027a8020f4ee2b07f881534541ee251d/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/ssi-public-model-released-by-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/1d/0x23b1409629d8a0880eb4c65f3db62dbd027a8020f4ee2b07f881534541ee251d.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/ssi-public-model-released-by-december-31-2026
-conditionId: 0x23b1409629d8a0880eb4c65f3db62dbd027a8020f4ee2b07f881534541ee251d
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: be71cb039f5705987b72f531206ce5e10a0a9a33d15aae21305951bebd3cfc3c
-sha256 after:  437fdd2c46c747873e38eeffed5e012110b7f51c3b8757d7aeb2550bb2cbc3cc
-
---- 0x23b1409629d8a0880eb4c65f3db62dbd027a8020f4ee2b07f881534541ee251d (before)
-+++ 0x23b1409629d8a0880eb4c65f3db62dbd027a8020f4ee2b07f881534541ee251d (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Safe Superintelligence Inc. (SSI) releases a model, and that model is made available to the general public between market creation and the listed date (ET). Otherwise, this market will resolve to "No."
-+This market will resolve to "Yes" if Safe Superintelligence Inc. (SSI) releases a model, and that model is made available to the general public between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to "No."
- 
- A qualifying model must be an AI model released by SSI or associated with SSI and confirmed as such by SSI or by a consensus of credible reporting.
-</content>
-  </entry>
-  <entry>
-    <title>Next Mistral Small (4.1+) released by February 28, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x231578dedd18ed84cd9305c3ad1c4af29289edfb800f57d1b14d3873b98fc1cb/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-mistral-small-4pt1-released-by-february-28-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/cb/0x231578dedd18ed84cd9305c3ad1c4af29289edfb800f57d1b14d3873b98fc1cb.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-mistral-small-4pt1-released-by-february-28-2027
-conditionId: 0x231578dedd18ed84cd9305c3ad1c4af29289edfb800f57d1b14d3873b98fc1cb
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: c3ba5c29f7932ec634e7c3e0e6eb6c82cab30672c13bb6bd298a1f3632527f79
-sha256 after:  afd0344d8d16b9606e3f1a04a98aba3094a8fd44785b200e5b0655834612e724
-
---- 0x231578dedd18ed84cd9305c3ad1c4af29289edfb800f57d1b14d3873b98fc1cb (before)
-+++ 0x231578dedd18ed84cd9305c3ad1c4af29289edfb800f57d1b14d3873b98fc1cb (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Mistral AI's next Mistral Small model (4.1+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Mistral AI's next Mistral Small model (4.1+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Mistral" and "Small" and be designated as version 4.1 or higher, regardless of capitalization, hyphenation, or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.1 or higher named in the same manner as Mistral Small 3.2 or Mistral Small 4 would qualify, including a skipped decimal or a new whole-number generation such as Mistral Small 5. A new Mistral Small model released after Mistral Small 4 that Mistral designates only by a dated build, in the manner of mistral-small-2603, without a version number, will also qualify. Models which retain a version designation of 4.0 or below, such as Mistral Small 4 (released March 16, 2026), including any rollout, promotion, or snapshot of it, experimental or Labs variants such as Mistral Small Creative, and models whose name does not include "Small," such as Mistral Large 4, Mistral Medium 3.5, or Ministral, Magistral, Codestral, Devstral, Pixtral, or Voxtral models, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Next Z.ai GLM (5.5+) released by February 28, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-zptai-glm-5pt5-released-by-february-28-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/d2/0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-zptai-glm-5pt5-released-by-february-28-2027
-conditionId: 0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 744d5621311147ef26926dc1aee8340e4ce325b5d57103333ceee4dd0334a6c4
-sha256 after:  0dda47154ec694c0690d692dc975541f03dca1bea70a2cf3de359ec9f147fef3
-
---- 0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2 (before)
-+++ 0x2009369e8a3498ea620823fd2c2954bbb02974a62de463a3221157fb83f800d2 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Z.ai's next GLM model (5.5+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Z.ai's next GLM model (5.5+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must be part of Z.ai's core GLM series, have a name or model identifier that includes "GLM," and be designated as a version greater than 5.4, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version greater than 5.4 named in the same manner as GLM-5.3 or GLM-5.4 would qualify, including versions that skip numbers, such as GLM-5.6 or GLM-6, while models with a version designation of 5.4 or below, or derivative models not positioned as the next flagship GLM release, such as GLM-5.4-Turbo, will not qualify. Staged rollouts of a model already publicly accessible before market creation, such as the open-weight or API release of GLM-5.4, will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Will Ali al-Zaidi cease to be Prime Minister of Iraq by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x1f0b36ec5c06348f1a7df53afcd2ec1c145d9db9409a5aff3fe18a5298807ef0/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-ali-al-zaidi-cease-to-be-prime-minister-of-iraq-by-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/f0/0x1f0b36ec5c06348f1a7df53afcd2ec1c145d9db9409a5aff3fe18a5298807ef0.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-ali-al-zaidi-cease-to-be-prime-minister-of-iraq-by-december-31-2026
-conditionId: 0x1f0b36ec5c06348f1a7df53afcd2ec1c145d9db9409a5aff3fe18a5298807ef0
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 499f65c8fb2b1dd64ef4f1f3a12148cac9847cccfeef9f4dc4f8bcbf66e13628
-sha256 after:  7417b92f66b7e6669b05987a1c1f2d744b1f8dae1aa2f4fdea22157b7bba3ed3
-
---- 0x1f0b36ec5c06348f1a7df53afcd2ec1c145d9db9409a5aff3fe18a5298807ef0 (before)
-+++ 0x1f0b36ec5c06348f1a7df53afcd2ec1c145d9db9409a5aff3fe18a5298807ef0 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Ali al-Zaidi ceases to be Prime Minister of Iraq for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Ali al-Zaidi ceases to be Prime Minister of Iraq for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of Ali al-Zaidi's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Next Claude Haiku (5.6+) released by January 31, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x1e1b2e973e7ac2919f4e4ceadb9e795035aa16fac6c5c593b102b98b5dd1e643/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-claude-haiku-5pt6-released-by-january-31-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/43/0x1e1b2e973e7ac2919f4e4ceadb9e795035aa16fac6c5c593b102b98b5dd1e643.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-claude-haiku-5pt6-released-by-january-31-2027
-conditionId: 0x1e1b2e973e7ac2919f4e4ceadb9e795035aa16fac6c5c593b102b98b5dd1e643
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 5d82efe2a4285ecd93b7a22665f9a19016205c09bc5eabc9c40f855db424dad4
-sha256 after:  803b77f674c5fe7c4ba78f4fb412c7b82237e27004f6d1eeb257e7ab6e440004
-
---- 0x1e1b2e973e7ac2919f4e4ceadb9e795035aa16fac6c5c593b102b98b5dd1e643 (before)
-+++ 0x1e1b2e973e7ac2919f4e4ceadb9e795035aa16fac6c5c593b102b98b5dd1e643 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Anthropic's next Claude Haiku model (5.6+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Anthropic's next Claude Haiku model (5.6+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Haiku" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 5.6 or higher named in the same manner as Claude Haiku 4.5 or Claude Haiku 5.5 would qualify, including a new whole-number generation such as Claude Haiku 6, while models whose name does not include "Haiku" or which retain a version designation below 5.6, such as Claude Haiku 5.5, including any rollout, promotion, or snapshot of it, will not qualify.
 </content>
   </entry>
 </feed>

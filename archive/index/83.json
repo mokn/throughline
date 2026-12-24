@@ -352,10 +352,10 @@
  "0x2ba2e1dd69905c392f8898d895856e999d69b03f43170adf222bb8fed35e9283": {
   "created_at": "2026-09-09T15:17:32.601419Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-24T13:52:52Z",
   "question": "Will Germany win the 2026-27 UEFA Nations League?",
-  "revisions": 1,
-  "sha256": "de6b41993de1442fb23c51406dd7b396ae2c00219d2d3af732caeb023a495828",
+  "revisions": 2,
+  "sha256": "39856c56ad4b8f3f8b6808b95a629c688c1e952e1b3fdff85ea1801347f7abcf",
   "slug": "will-germany-win-the-2026-27-uefa-nations-league"
  },
  "0x2ed516e5218e29f0cf0dc28f4cce4c33918a4482ff2685869c70f386e59f5783": {
@@ -1552,6 +1552,7 @@
   "created_at": "2026-11-18T18:16:33.999907Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-12-24T13:52:52Z",
   "question": "Will RB Leipzig lead the Bundesliga at the 2026-27 winter break?",
   "revisions": 1,
   "sha256": "1c25d8ad2923e71afd3ff8177710b41757502d9158ee670ada313e3d483b456e",

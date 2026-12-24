@@ -46,6 +46,15 @@
   "sha256": "f6e28ce3e554166d6f8da46e161360a9ac6cd9fa553abd47462ffaabcfeb41e1",
   "slug": "will-stepfun-have-the-1-ai-model-at-the-end-of-december-2026"
  },
+ "0x0404983eedb9b866ac60935ab35b74e63ccb2d6facdfcc1881cc91a7d651a568": {
+  "created_at": "2026-12-23T17:49:37.53752Z",
+  "first_seen": "2026-12-24T13:52:52Z",
+  "last_changed": "2026-12-24T13:52:52Z",
+  "question": "Rahul Gandhi arrested by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "dc9a17d3a73af848a1593c084ffa6cea3c778962a3470a2cb1a1203cac87746d",
+  "slug": "rahul-gandhi-arrested-by-june-30-2027"
+ },
  "0x06cf5176c58552873973a8979ff9846d18cf0dc7bdd85ef3132b8874ea8c5268": {
   "created_at": "2026-08-11T14:10:44.368341Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -643,6 +652,7 @@
   "created_at": "2026-11-18T18:16:35.500648Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-12-24T13:52:52Z",
   "question": "Will SV Elversberg lead the Bundesliga at the 2026-27 winter break?",
   "revisions": 1,
   "sha256": "1c25d8ad2923e71afd3ff8177710b41757502d9158ee670ada313e3d483b456e",

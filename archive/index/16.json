@@ -203,6 +203,7 @@
   "created_at": "2026-11-18T18:16:39.518697Z",
   "first_seen": "2026-11-19T15:44:54Z",
   "last_changed": "2026-11-19T15:44:54Z",
+  "last_seen_open": "2026-12-24T13:52:52Z",
   "question": "Will Espanyol lead LaLiga at the 2026-27 winter break?",
   "revisions": 1,
   "sha256": "61aed669e4ef76ce73017fd3c4902abbf3140b366e324da069f06e3716ffbee6",
@@ -406,10 +407,10 @@
  "0x411ad6ed9ee83fc242049758511fcd42a4e4cdac6065f055f905c86c03d09816": {
   "created_at": "2026-11-16T22:18:10.724473Z",
   "first_seen": "2026-11-17T15:59:42Z",
-  "last_changed": "2026-11-17T15:59:42Z",
+  "last_changed": "2026-12-24T13:52:52Z",
   "question": "Jon Ossoff 2028 presidential odds leader on December 31?",
-  "revisions": 1,
-  "sha256": "a055674fde15365a3d4cc3dc590bbc644b63df2a27ec95584e0e06a8e7579ce2",
+  "revisions": 2,
+  "sha256": "1f3637fb862cccc9f67c7309fcccb07ce7560e64d68cf84609e5abe468b6f3bb",
   "slug": "jon-ossoff-2028-presidential-odds-leader-on-december-31"
  },
  "0x420a166e032eb0fd58c3823000d362a1266605547cd713c59695dc9430828116": {
@@ -1542,10 +1543,10 @@
  "0xd595eb9b81885ff018738300c79047e3ec89e87294424f57a29a7fa9162bf116": {
   "created_at": "2025-12-22T23:51:41.399388Z",
   "first_seen": "2026-11-04T01:55:27Z",
-  "last_changed": "2026-11-04T01:55:27Z",
+  "last_changed": "2026-12-24T13:52:52Z",
   "question": "Will Trump acquire Greenland before 2027?",
-  "revisions": 1,
-  "sha256": "5137529b9bb776afcb40c866ec2608055cf24305df45e7a70efbdca7bdce92cc",
+  "revisions": 2,
+  "sha256": "98c4924eeb5b124368d7028596e4646b650236863abb47bc942b2ae9fa72d798",
   "slug": "will-trump-acquire-greenland-before-2027"
  },
  "0xd6b59f8ec1fa26ff4f39e9e94119763a2cc04f7f57330d5c2d928b118cb74b16": {
