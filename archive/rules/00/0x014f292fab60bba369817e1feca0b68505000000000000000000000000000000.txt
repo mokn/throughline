@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if the daily 5-year Treasury par yield curve rate is greater than or equal to 5.75% for any date from January 1, 2027 through December 31, 2027. Otherwise, this market will resolve to "No". Outcome sourced from the United States Department of the Treasury.
+
+This market resolves based on the Treasury Par Yield Curve Rates published daily at [U.S. Department of the Treasury - Daily Treasury Rates](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2027). Each date's rate is taken as first published; later revisions will not be considered, except to correct a clearly erroneous figure as described below. Rates are evaluated at the level of precision used by the Department of the Treasury to report them.
+
+If the Department of the Treasury publishes an otherwise-qualifying rate that is clearly erroneous and the result of technical or operational error, or unauthorized interference with the Department of the Treasury or its data, resolution will be postponed until the earlier of a corrected rate being made available or 7 calendar days after the originally scheduled resolution. If a corrected rate is made available within that period, the corrected rate will be used.
+
+If the Department of the Treasury does not publish complete data for the specified period by January 7, 2028, 11:59 PM ET, this market will resolve based on the data published up to that point.
+
+This market will resolve as soon as the Treasury 5-year yield reaches or exceeds 5.75% for a date in that period, or once data is available for all days in that period.

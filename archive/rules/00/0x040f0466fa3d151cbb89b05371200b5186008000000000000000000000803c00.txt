@@ -1,0 +1,17 @@
+This market will resolve to "Yes" if it contains the season-to-date snowfall, in inches, for New York City as of April 30, 2027. Otherwise, this market will resolve to "No".
+
+The qualifying data is the OBSERVED value on the "SINCE JUL 1" line under "SNOWFALL (IN)" in the National Weather Service Daily Climate Report (CLI) for Central Park (KNYC; CLINYC, issued by NWS New York/Upton) covering April 30, 2027. This line shows total snowfall since July 1, 2026. A trace ("T") observed value counts as 0.0 inches. The observed value is used exactly as printed, even if snowfall on a day the report shows as missing ("MM") is not included in it; daily values will not be recounted.
+
+A figure exactly equal to a market's lower bound is contained in that market.
+
+The governing report is the first published CLI covering the full climate day of April 30, 2027, normally issued early on May 1, 2027. Reports issued on April 30, 2027 that cover only part of that day (marked "VALID TODAY AS OF" or "VALID AS OF" a local time) will not be considered.
+
+This market will resolve once the governing report is published. If no governing report showing a value on that line is published by 11:59 PM ET on May 3, 2027, this market will resolve according to the observed "SINCE JUL 1" snowfall value in the CLINYC report covering the most recent full climate day before April 30, 2027 that shows one.
+
+The first published governing report is final, and its publication is the revision cutoff; later corrected or updated reports will not be considered, except a correction of a clearly erroneous value under the following paragraph.
+
+If the Resolution Source publishes a clearly erroneous value because of a technical or operational error or unauthorized interference, this market may remain open for up to seven (7) calendar days ET awaiting a correction. A correction published in that window is eligible. Otherwise, Polymarket will issue a Clarification.
+
+Revisions remain subject to the cutoff above. The only exception is a correction of a clearly erroneous value under the preceding paragraph, which will be used even if published after the cutoff.
+
+Resolution Source: National Weather Service Daily Climate Report (CLI) for New York City (CLINYC), published at forecast.weather.gov: https://forecast.weather.gov/product.php?site=NWS&issuedby=NYC&product=CLI&format=CI&version=1&glossary=0. Archive of past reports: https://mesonet.agron.iastate.edu/wx/afos/list.phtml?by=pil&pil=CLINYC
