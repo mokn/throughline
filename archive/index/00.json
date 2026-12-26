@@ -90,6 +90,15 @@
   "sha256": "5b6fc0900f36cbc8d3e833ea16e4c5e5e0397132b8fe140802010d0ecde914a0",
   "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31"
  },
+ "0x0101501b10ca706eb2c222b5e63de52df4000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:42.141048Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $440 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-440-on-january-29-2027"
+ },
  "0x010151a7a2c06b366be33036c3fd27295f000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:17.558054Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -237,6 +246,15 @@
   "sha256": "9b487a0ee4a70d3a68854a87a9ea873e20b4b0b22d1deb5cb89948e6cd9f68b9",
   "slug": "will-coreweave-crwv-q4-rpo-be-above-142pt5b"
  },
+ "0x010361f0fdeded830f832d0b20f95fcd24000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:48.59935Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $180 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-180-on-january-29-2027"
+ },
  "0x0103961c729116e18b8d26a91344429b87000000000000000000000000000000": {
   "created_at": "2026-12-14T22:06:35.234694Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -254,6 +272,15 @@
   "revisions": 1,
   "sha256": "36ff347c58b56fee966a58bdd4dfb9400b8ca61d0129498f8b2e675a0f4bbfc8",
   "slug": "will-nvda-dip-to-128-in-january-2027"
+ },
+ "0x0103a1995cbd0154d0be1f4affaf55ceac000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:07.191448Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $2.50 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-2pt5-on-january-29-2027"
  },
  "0x0103a5526df64912f63a4f23a4adb20d54000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:18.319623Z",
@@ -326,6 +353,15 @@
   "revisions": 1,
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-tiktok-usds-joint-venture-llc-or-bytedance-by-december-31-2027"
+ },
+ "0x0104b691ef277a43738607758126e987dc000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:53.060261Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $10 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-10-on-january-29-2027"
  },
  "0x0104c71f7913bbcbf1926ca123f864e6c4000000000000000000000000000000": {
   "created_at": "2026-12-14T15:28:58.509799Z",
@@ -500,6 +536,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-ed-sheeran-release-an-album-before-2028"
  },
+ "0x0106a8e3b3a1fee124b04c80649ed52815000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:20.727593Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $300 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-300-on-january-29-2027"
+ },
  "0x0106ab70d67428dbcbf58ac4af6f3a6909000000000000000000000000000000": {
   "created_at": "2026-12-14T23:59:42.958075Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -544,6 +589,15 @@
   "revisions": 1,
   "sha256": "5fdb1c1b64b3e9f488c36005dc5c4f253660cbd9549ff9126bde56c0a9462ccd",
   "slug": "will-waymo-launch-in-philadelphia-pa-by-december-31-2027"
+ },
+ "0x010719a348ebad279692d1f89f99907811000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:27.054201Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $300 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-300-on-january-29-2027"
  },
  "0x01072721272fef993aac5a58d63ca4a2af000000000000000000000000000000": {
   "created_at": "2026-12-25T00:33:07.776418Z",
@@ -598,6 +652,15 @@
   "revisions": 1,
   "sha256": "dfa8c4d9e5abc2e90114b0848523835a7afc67a4331c5691abdab09f93583743",
   "slug": "will-an-anthropic-ai-model-reach-1550-overall-arena-score-by-december-31-2027"
+ },
+ "0x0107eb64246ea6d7bfdb177d751a5e9ffb000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:46.295735Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $80 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-80-on-january-29-2027"
  },
  "0x0107ffc3fcb0c5e3c873e3bf164d10d408000000000000000000000000000000": {
   "created_at": "2026-12-14T19:40:56.738837Z",
@@ -661,6 +724,15 @@
   "revisions": 1,
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1100-in-december-2026"
+ },
+ "0x0108f11cf5b2ce4c70152f3c78ed194ec1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:46.584908Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $90 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-90-on-january-29-2027"
  },
  "0x01090bae8e8bd58bd2ffead06db923a121000000000000000000000000000000": {
   "created_at": "2026-12-17T23:11:31.094839Z",
@@ -914,6 +986,15 @@
   "sha256": "5f7eb11a382748524eadcecaefa24b65d502cbd79360b01a5a4bfe5fba057627",
   "slug": "will-vox-be-in-the-next-spanish-government"
  },
+ "0x010b38c5bde49606bf0467f7e77d09716b000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:47.482706Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $130 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-130-on-january-29-2027"
+ },
  "0x010b437bb18049b6a8d0d4d2a7da07dea3000000000000000000000000000000": {
   "created_at": "2026-12-01T21:37:03.422405Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1148,6 +1229,15 @@
   "sha256": "799b3e2cdf2f0345dc25ec290e7e34ad08dda4293230870b63375424318f05c0",
   "slug": "will-stripe-ipo-before-2028"
  },
+ "0x010e00b33bb7c9e9ac723524deeb0e346c000000000000000000000000000000": {
+  "created_at": "2026-12-26T05:08:42.968708Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Cuba nationwide internet/power outage by January 31?",
+  "revisions": 1,
+  "sha256": "934c06bc92eb0d5cba8b2e6add86fc9103346dfa7acda536c70eef5aeaf1f133",
+  "slug": "cuba-nationwide-internetpower-outage-by-january-31-2027"
+ },
  "0x010e1ba230eb82e0cd5caa8b307676d015000000000000000000000000000000": {
   "created_at": "2026-12-25T00:07:37.032603Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -1375,6 +1465,15 @@
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-nemiga-make-a-cs2-roster-change-before-iem-krakow-2027"
  },
+ "0x0111899ac38a016bf5a733646d733516bf000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:39.476348Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $330 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-330-on-january-29-2027"
+ },
  "0x01119beb667ef116cea4e4119fd0930272000000000000000000000000000000": {
   "created_at": "2026-12-22T18:52:51.182972Z",
   "first_seen": "2026-12-23T13:48:19Z",
@@ -1519,6 +1618,15 @@
   "sha256": "ea30a5bfbd8f8d982d1d4f5d27e77845aa74f49b456f72c047a5e35f2b782fd4",
   "slug": "will-xauusd-dip-to-3500-in-january-2027"
  },
+ "0x0112fc70c4e0be2b028ddc62417fb50e6f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:00.593128Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $206 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-206-on-january-29-2027"
+ },
  "0x0113061b4b1925416a97de43c92b0ff978000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:08.641377Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -1545,6 +1653,15 @@
   "revisions": 1,
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-lana-del-rey-release-an-album-before-2028"
+ },
+ "0x011363d71921835e4c72be36957301600c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:28.256197Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $350 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-350-on-january-29-2027"
  },
  "0x011370a67ffd56d92f9e0843cf19036dbb000000000000000000000000000000": {
   "created_at": "2026-12-14T23:59:38.610708Z",
@@ -2199,6 +2316,15 @@
   "sha256": "3924b7675808bb45fe45f7b2475e68fb5cba6ed7e2934fb28981dc3c877c5964",
   "slug": "will-anthropic-ant-2027-revenue-be-above-120b"
  },
+ "0x011a3e6f57cc6cc721d7780a1139a46cc4000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:34.863411Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $800 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-800-on-january-29-2027"
+ },
  "0x011a3fa342540117a476d35c55af5ed6c3000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:07.130405Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -2234,6 +2360,15 @@
   "revisions": 1,
   "sha256": "f045f80fe4c6044f208021b580583279355a29da92998d1dd1fd191b4f9b11e0",
   "slug": "nabih-berri-out-as-speaker-by-january-31-2027"
+ },
+ "0x011ac9347e0fbf9676717020a6ada0e8ab000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:02.189705Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $218 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-218-on-january-29-2027"
  },
  "0x011ad635f24ebec01a68b7f0872efecbfe000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:31.040306Z",
@@ -2644,6 +2779,24 @@
   "sha256": "d312744083019504da78fbe9c8d11ab8f3195fdcfc83267a41b0b538bcdb1fcb",
   "slug": "will-a-6pt0-magnitude-earthquake-occur-in-indonesia-this-month-20270203"
  },
+ "0x011f9c2d7fb1cad003862e33a63609b3cd000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:54.697818Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $80 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-80-on-january-29-2027"
+ },
+ "0x011fe0f725afe679c9372e81e94f106780000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:46.796832Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $100 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-100-on-january-29-2027"
+ },
  "0x011fe8f059f6be36ef13e427b23f9ffa4d000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:33.282082Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -2734,6 +2887,24 @@
   "sha256": "4d7e2f5d1c359f4e17f3a44c77ff918cc7f92143dcdcd1c37ae664347053e221",
   "slug": "will-a-meta-ai-model-reach-1590-overall-arena-score-by-december-31-2027"
  },
+ "0x01209ef6671103d3eeee4982a3511ee217000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:40.268462Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $360 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-360-on-january-29-2027"
+ },
+ "0x0120a335763b4de63eaf204a534ba55985000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:11.571158Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $680 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-680-on-january-29-2027"
+ },
  "0x0120b8a061ce4f0d6a638853012ebf8c6e000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:53.429058Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -2789,6 +2960,15 @@
   "sha256": "e566940f4e46918b71ed181c5709b55f737e7919c7e03f693b9fceda41c20f48",
   "slug": "will-bruno-mars-release-an-album-before-2028"
  },
+ "0x01218fb6c5cf55664575af9f991c0ee459000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:18.614262Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $110 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-110-on-january-29-2027"
+ },
  "0x0121ae3e8c161c1927a80133f4f81cd2a6000000000000000000000000000000": {
   "created_at": "2026-12-07T20:50:15.09924Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -2825,6 +3005,15 @@
   "sha256": "81c61fda59e9895c86444ef189ac1978ac3fac497fc463daa29e826e51918a3e",
   "slug": "will-hyperliquid-reach-80-in-december-2026"
  },
+ "0x012210c6848dcdca6da65ed96f7bb470d2000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:41.674414Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $420 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-420-on-january-29-2027"
+ },
  "0x0122322f6fd89a32da44c93bdc3df09054000000000000000000000000000000": {
   "created_at": "2026-12-18T23:39:36.349445Z",
   "first_seen": "2026-12-19T12:07:02Z",
@@ -2842,6 +3031,15 @@
   "revisions": 1,
   "sha256": "5694a301062a182e5ef6badcc8c7d0254e15c1a30f6d1e6d6bec35fcab3a2c82",
   "slug": "france-first-round-fabien-roussel-beats-2022-vote-share"
+ },
+ "0x012265dfc738ce938716b90466a2d948f5000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:14.189846Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $880 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-880-on-january-29-2027"
  },
  "0x0122693f15189efbd8a67fac374211573e000000000000000000000000000000": {
   "created_at": "2026-12-25T05:00:27.952571Z",
@@ -2905,6 +3103,15 @@
   "revisions": 1,
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-18-in-december-2026"
+ },
+ "0x01234a55011cc3fcf340559a0d0035fecb000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:59.855224Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $200 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-200-on-january-29-2027"
  },
  "0x01234fee694fe443165d161145f0522177000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:33.558368Z",
@@ -3033,6 +3240,24 @@
   "revisions": 1,
   "sha256": "b60e15952f73350bab3b4f36a738884bc8aabade859119ce056d0dddcb00c8f2",
   "slug": "will-the-chinese-nuclear-warhead-stockpile-estimate-be-at-least-700-in-2027"
+ },
+ "0x012505244e590002a098ad602605cc83c2000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:03.805869Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $340 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-340-on-january-29-2027"
+ },
+ "0x012517a795969cc72a65434f2342035858000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:12.915253Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $510 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-510-on-january-29-2027"
  },
  "0x01254d9f964d065c9200e0c16d52241cde000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:13.608779Z",
@@ -3333,6 +3558,15 @@
   "sha256": "8f2ce80323556240c37fc9fad8603421c928fada1eeb10fa23782165bfaf65d5",
   "slug": "will-a-google-ai-model-reach-1550-overall-arena-score-by-march-31-2027"
  },
+ "0x01298580e6a94a5e0c9523af2103af7c3d000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:05.351801Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $410 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-410-on-january-29-2027"
+ },
  "0x01298c432ca8250516b018a653cc78c99c000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:09.345991Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -3424,6 +3658,15 @@
   "revisions": 1,
   "sha256": "44c741d7e3ccecdebac03a4e7f311fa0b591a9c4c1278c0963c9ac872c821f96",
   "slug": "will-qatar-join-the-abraham-accords-before-2028"
+ },
+ "0x012a572d6116ff3acd14363081bfb541ac000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:04.91357Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $390 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-390-on-january-29-2027"
  },
  "0x012a69e254583aa26d40bcddff7f66c183000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:28.971289Z",
@@ -3616,6 +3859,15 @@
   "sha256": "ec9cf3270acd46a9a3d52768a1dbd7db8004a762c1c3b1644e0c17d23b36c6a0",
   "slug": "will-pete-hegseth-visit-cuba-by-june-30-2027"
  },
+ "0x012cfa52e21c0f5802f8f31426b23ebd9f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:06.506454Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $1.00 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-1-on-january-29-2027"
+ },
  "0x012d23f458d0256cb55d105a3c9b68585d000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:15.172303Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -3760,6 +4012,15 @@
   "revisions": 1,
   "sha256": "2e63a1371e3b04b9b44ca4a9f2d53647ca652d1327db7ec927d53cf977c841c3",
   "slug": "will-pltr-reach-246-in-january-2027"
+ },
+ "0x012ec79653a770ed250467de64ed833eb9000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:39.936792Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $350 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-350-on-january-29-2027"
  },
  "0x012ecae68695030e5bda12f5d92442693d000000000000000000000000000000": {
   "created_at": "2026-12-14T19:40:24.673838Z",
@@ -4709,6 +4970,15 @@
   "sha256": "b92805ddca8ee975e77bdde1120cacce702180dd9329b6a95121ddc5f2294f36",
   "slug": "brainpool-curve-broken-by-december-31-2028"
  },
+ "0x013b4bfce96926b52d73ba8a456391c3f0000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:20.159597Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $180 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-180-on-january-29-2027"
+ },
  "0x013b4d660ff36819c3d0086161fb6d84e9000000000000000000000000000000": {
   "created_at": "2026-12-15T17:16:55.879129Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -4826,6 +5096,15 @@
   "sha256": "29ad42a142a9222c0b6acf8355249f621879997b7c4ecbdf62cc81262cc2d0ae",
   "slug": "cognition-ipo-by-december-31-2028"
  },
+ "0x013c11f6276be1f993420990429e652b37000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:48.377881Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $170 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-170-on-january-29-2027"
+ },
  "0x013c62a8f31db2764ba4eb3388962dbb5a000000000000000000000000000000": {
   "created_at": "2026-12-01T21:54:30.469781Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -4871,6 +5150,15 @@
   "revisions": 1,
   "sha256": "6ff19f323618f22e5ba8dcf672fe8e67fb927f82a6b96327bcf9cf85b7dba41a",
   "slug": "will-moonshot-have-a-1-ai-model-by-june-30-2027"
+ },
+ "0x013cce65a0fc49d76a7fcd40efec5954d1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:11.374975Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $660 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-660-on-january-29-2027"
  },
  "0x013d01fa7f180784992a81fecaf54473b2000000000000000000000000000000": {
   "created_at": "2026-12-16T02:38:44.537919Z",
@@ -4999,6 +5287,15 @@
   "revisions": 1,
   "sha256": "ba31c3d069cacca26630733c50cbce47622bcdf775c8f523d337455ff215785e",
   "slug": "will-any-ai-model-reach-1550-math-arena-score-by-march-31-2027"
+ },
+ "0x013e3551cd18f8b381043abcf822c46cd6000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:18.49318Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $220 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-220-on-january-29-2027"
  },
  "0x013e50d7bbd7e800b8f84b73d87f1a0353000000000000000000000000000000": {
   "created_at": "2026-12-14T19:43:09.217327Z",
@@ -5646,6 +5943,15 @@
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-al-gore-be-named-in-newly-released-epstein-files-by-march-31-2027"
  },
+ "0x0145695c323c954b8342ec7a497328e001000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:18.866969Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $120 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-120-on-january-29-2027"
+ },
  "0x01458e92f035be493653861976218c6cba000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:42.202755Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -5674,6 +5980,15 @@
   "sha256": "82f9ae70d29d12571493fe3a5a203cb962cc51d36ebd619b1501d5e08a9c6e00",
   "slug": "will-the-bitcoin-volatility-index-hit-80-by-december-31-2026"
  },
+ "0x01460eab1726755ccbba5c6adb89a1a563000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:05.133397Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $400 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-400-on-january-29-2027"
+ },
  "0x014625b7d75a7aa96cab8e24ae4066ec53000000000000000000000000000000": {
   "created_at": "2026-12-09T21:33:06.486036Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -5701,6 +6016,15 @@
   "revisions": 1,
   "sha256": "2ab843e717de5606329e00b5d8b965045e5fa0875dd916afca209615a6b5bd33",
   "slug": "will-alejandro-castro-espin-visit-turkiye-by-june-30-2027"
+ },
+ "0x0146597bc0122b3003899dbf172545f6f3000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:33.52672Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $680 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-680-on-january-29-2027"
  },
  "0x014668ce2e8a040628dce4ebe9d28bbc4c000000000000000000000000000000": {
   "created_at": "2026-12-08T18:17:46.875392Z",
@@ -5776,6 +6100,15 @@
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-keonne-rodriguez-before-2028"
  },
+ "0x01474cb1212384427a1b2a4a544c0c34f7000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:01.247009Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $210 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-210-on-january-29-2027"
+ },
  "0x014795e54c048e45232c4c8280891e6fc6000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:20.157079Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -5784,6 +6117,15 @@
   "revisions": 1,
   "sha256": "aa93c90e344a3405773188ac4b7bf7527476b91d3a0eda1cde797528dd120d7f",
   "slug": "will-rklb-dip-to-32-in-january-2027"
+ },
+ "0x0147dfb004ede0d14dd65620d75e62c396000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:18.384027Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $100 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-100-on-january-29-2027"
  },
  "0x0147f4e9ec4500603f93dea1b798653270000000000000000000000000000000": {
   "created_at": "2026-12-04T23:23:49.811578Z",
@@ -5977,6 +6319,15 @@
   "sha256": "c92f34724a01d63ee375354a5c0690d79448b4ac98ae8181d4aeef4ea7db8d52",
   "slug": "will-moonshot-ai-kimi-ipo-before-2028"
  },
+ "0x014982e272bc4d54148a2ec938629a0870000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:12.431544Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $760 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-760-on-january-29-2027"
+ },
  "0x01499c256fcc6839a761121c09726d0928000000000000000000000000000000": {
   "created_at": "2026-12-14T19:38:27.055982Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -6040,6 +6391,15 @@
   "revisions": 1,
   "sha256": "5c160d276708465f2c25921a403fc5e58709455552a72e4adf883a1abafde342",
   "slug": "will-jpmorgan-chase-copt-deploy-post-quantum-signatures-by-december-31-2027"
+ },
+ "0x014a4a182a8e0d934df7ea0c66d8dcdb60000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:48.846027Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $190 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-190-on-january-29-2027"
  },
  "0x014a68c93664f75a047aa00dc7a9663d16000000000000000000000000000000": {
   "created_at": "2026-12-09T01:13:03.986731Z",
@@ -6131,6 +6491,15 @@
   "revisions": 1,
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-12-in-december-2026"
+ },
+ "0x014b31c286faa708a42ac2528da65b574f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:12.207018Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $740 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-740-on-january-29-2027"
  },
  "0x014b51fe4cfb43dcb2275f0fcc6cf694b4000000000000000000000000000000": {
   "created_at": "2026-12-11T01:21:54.745281Z",
@@ -6233,6 +6602,15 @@
   "revisions": 1,
   "sha256": "79b3a3444d7de0ffe20d8c59edc4fb3c91ab11ac4fc22f5f493f06125dd11c23",
   "slug": "trump-impeached-over-nvidia-by-december-31-2027"
+ },
+ "0x014c36197780a8de0287a4cdee309b95df000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:19.301749Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $140 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-140-on-january-29-2027"
  },
  "0x014c41ae2f3309a77366ee89fa85018ed5000000000000000000000000000000": {
   "created_at": "2026-12-04T22:31:13.085423Z",
@@ -6551,6 +6929,15 @@
   "sha256": "9e1f71fef66e0dda61f4b4cd24681442bd29419fad23210c4379a9ec77dfc7e2",
   "slug": "will-anthropics-market-cap-hit-3t-before-2028"
  },
+ "0x014f974182dcaff5f2ab12811249432f30000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:33.951759Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $720 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-720-on-january-29-2027"
+ },
  "0x014fa2e94924d5c0f3ca47ea2579477237000000000000000000000000000000": {
   "created_at": "2026-12-04T22:13:24.401393Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -6852,6 +7239,15 @@
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-ryan-salame-before-2028"
  },
+ "0x0153b0268c98deada2a4f6cc652b22a9ec000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:32.783859Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $620 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-620-on-january-29-2027"
+ },
  "0x0153bfce41e27f4835b3fdf6ea5816ff83000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:31.482671Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -6869,6 +7265,15 @@
   "revisions": 2,
   "sha256": "ea9881bfaa40ee96911e0a473ca237dfa5aebf1cbd165d72741855f6a627b570",
   "slug": "will-donald-trump-publicly-praise-delcy-rodriguez-by-december-31-2026"
+ },
+ "0x0153e80445f65e24ee651c73af0c5e314d000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:47.024593Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $110 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-110-on-january-29-2027"
  },
  "0x0153f36bfa13719a279b99d3212b6d500f000000000000000000000000000000": {
   "created_at": "2026-12-02T03:31:37.856376Z",
@@ -7350,6 +7755,15 @@
   "sha256": "59892dc270f9322ac455d2256dd19176b3deb13ea8290ec3d4c3a6cade812264",
   "slug": "will-an-xai-model-reach-1525-overall-arena-score-by-march-31-2027"
  },
+ "0x015911cc4962cd61791d744d8e7ae335d1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:18.158328Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $210 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-210-on-january-29-2027"
+ },
  "0x01591dacf62e8adbab014f3cc5d36ef4ca000000000000000000000000000000": {
   "created_at": "2026-12-09T17:30:52.356791Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -7497,6 +7911,15 @@
   "sha256": "52bad85af678de46e3aebb9ea16139fb1b056f2a24a68eb518d97d2cf7870e88",
   "slug": "will-vox-hold-the-education-ministry-in-the-next-spanish-government"
  },
+ "0x015a63d69015cfeadf5b527d471b9cb4db000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:39.704165Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $340 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-340-on-january-29-2027"
+ },
  "0x015a6bcf45cb1b90e29d3c170e1471172b000000000000000000000000000000": {
   "created_at": "2026-12-04T23:31:57.365886Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -7596,6 +8019,15 @@
   "revisions": 1,
   "sha256": "7512cdc91ef8692f893ab5df2b658cd8ba1684d76320b5512a129f8d8596069b",
   "slug": "generative-ai-designed-cancer-drug-gets-fda-breakthrough-designation-before-2028"
+ },
+ "0x015bbee46fcb8006189a5d34a4eb415510000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:26.631615Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $280 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-280-on-january-29-2027"
  },
  "0x015be42e3a94e723e0e48b418a3f77f4de000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:57.306011Z",
@@ -7768,6 +8200,15 @@
   "sha256": "b6bf73cc6f1706f5dd9f8a5dce2c2f8aabb488ca2c80bdca9637f51bb538c770",
   "slug": "will-ethereum-reach-2300-in-december-2026"
  },
+ "0x015e83fd9af7180c3c2929b0a8221849dc000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:19.059999Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $240 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-240-on-january-29-2027"
+ },
  "0x015e9248299d711d8a1c1f34c0536b64f1000000000000000000000000000000": {
   "created_at": "2026-12-01T21:40:39.02212Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -7849,6 +8290,15 @@
   "revisions": 1,
   "sha256": "b6bf73cc6f1706f5dd9f8a5dce2c2f8aabb488ca2c80bdca9637f51bb538c770",
   "slug": "will-ethereum-reach-1800-in-december-2026"
+ },
+ "0x015ef8fb633d1c25fe30765e980cb74af8000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:12.640234Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $780 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-780-on-january-29-2027"
  },
  "0x015f17dac59c9bc892fe77bc83cd492bac000000000000000000000000000000": {
   "created_at": "2026-12-08T18:17:56.922591Z",
@@ -8031,6 +8481,15 @@
   "sha256": "4bd4a9aae289a40b7ef07e03c21fc6e35bae8e7fcdb360583aa088f75bdaca3e",
   "slug": "will-nvidia-nvda-fy2028-data-center-revenue-be-above-750b-copy"
  },
+ "0x016152f8629875c4169604a0c16e9ea382000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:19.761509Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $160 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-160-on-january-29-2027"
+ },
  "0x016176c68c2d564cec977644799ae4fe8a000000000000000000000000000000": {
   "created_at": "2026-12-09T20:31:21.098915Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -8121,6 +8580,15 @@
   "sha256": "42614788e39f650ad2fc79ff2489b2d3db66a91ca1ab9d84a5d29647fd3f19fd",
   "slug": "will-the-feds-upper-bound-reach-3pt0-or-lower-in-2027"
  },
+ "0x016291020105b7406b6232af38f5cbab8e000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:11.568694Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $450 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-450-on-january-29-2027"
+ },
  "0x01629a419835cca5d3c742f922c76b21e0000000000000000000000000000000": {
   "created_at": "2026-12-08T00:21:54.166676Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -8148,6 +8616,15 @@
   "sha256": "60812f5473c9041f287d7677ba6f93e0005af1d442f6f70bc9416ecf16316ad5",
   "slug": "will-meta-dip-to-600-in-january-2027"
  },
+ "0x01631544fd740f3e3845a41fee93f0bd0a000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:20.810147Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $210 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-210-on-january-29-2027"
+ },
  "0x016328b71f786770f580c926367fc38cca000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:39.035062Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -8156,6 +8633,15 @@
   "revisions": 1,
   "sha256": "0c7da33728d9d1963139aa0a2152904f74960d66df823773e865bfa57e873063",
   "slug": "will-hood-reach-90-in-january-2027"
+ },
+ "0x0163434d8c1979e70b25b1601a94f27fae000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:06.750645Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $1.50 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-1pt5-on-january-29-2027"
  },
  "0x01637487cd532919eadd12b088af14ad10000000000000000000000000000000": {
   "created_at": "2026-12-22T19:55:13.263097Z",
@@ -8213,6 +8699,24 @@
   "revisions": 2,
   "sha256": "8e8e0b99a01a6b626550b01eb9ec6e58402bb610bbe747aad2930ea1859136b1",
   "slug": "will-microsoft-default-before-2028"
+ },
+ "0x0164616d46b9810bcca9ee8dc1afdb478f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:02.897087Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $300 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-300-on-january-29-2027"
+ },
+ "0x01647ab985db93c1bfcccf8c792fe10026000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:21.831593Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Natural Gas (NG) hit (HIGH) $3.80 in January?",
+  "revisions": 1,
+  "sha256": "b905b9d2528e2a1571609322d419845a853f5ff74dcd98708e0c199adf2438b7",
+  "slug": "will-ng-reach-3-80-in-january-2027"
  },
  "0x0164a291554a570c9e0c4ea0c9ff870b12000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:18.515074Z",
@@ -8333,6 +8837,24 @@
   "sha256": "a22f084484b8767fe5a95abdce687e8a02a59f985b15bde5e3b114a0c54fd042",
   "slug": "will-gpt-astra-6pt3-debut-with-an-hle-diamond-score-of-60-or-higher"
  },
+ "0x0165d14c7803170219ee72466287ea234e000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:41.004834Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $390 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-390-on-january-29-2027"
+ },
+ "0x0165f0f8d2033cbe89f4390f830e713573000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:27.294091Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $310 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-310-on-january-29-2027"
+ },
  "0x016617748c2dc11bd20169b26129300b5d000000000000000000000000000000": {
   "created_at": "2026-12-04T21:07:11.734602Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -8450,6 +8972,15 @@
   "revisions": 1,
   "sha256": "21eefecad15895ed7276ebf40502e462fe604ee21b3610e776b35e9f44493363",
   "slug": "will-danielle-carter-walters-advance-to-the-runoff-in-the-2027-chicago-mayoral-election"
+ },
+ "0x016731004575b35ecfd96bfa52ecc7c9ae000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:13.254137Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $525 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-525-on-january-29-2027"
  },
  "0x01673b5e77422cdce88cb028572f532970000000000000000000000000000000": {
   "created_at": "2026-12-14T19:42:38.577999Z",
@@ -8642,6 +9173,15 @@
   "sha256": "8459ca87386531d6c48148c589e904eb8cd70a05d68150a076ab68e98d7175fa",
   "slug": "will-the-us-federal-government-take-a-stake-in-unusual-machines-by-december-31-2027"
  },
+ "0x01696fe4dde3c952dcba7caeb8340cb097000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:42.356101Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $450 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-450-on-january-29-2027"
+ },
  "0x01697abf1d0882e6bb0d668365d3bfed62000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:45.275522Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -8760,6 +9300,15 @@
   "revisions": 1,
   "sha256": "73869176b5bb6fb43becabb92bf7336b6b716c706990eb03ef81b07956fc0c06",
   "slug": "skydive-available-to-chatgpt-plus-users-by-january-31-2027"
+ },
+ "0x016b1d54a72dd463a636f697463fd6bddd000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:03.363091Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $320 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-320-on-january-29-2027"
  },
  "0x016b44dc3e22b579481b627827d0791676000000000000000000000000000000": {
   "created_at": "2026-12-23T15:14:10.681073Z",
@@ -9186,6 +9735,15 @@
   "sha256": "013286cf9372fd043ecd9d1a4ab964fd8b8ebd83323184b81f04521b361e4709",
   "slug": "will-anthropic-ant-2026-operating-cash-flow-be-above-11b"
  },
+ "0x01708c3729c5e1d7d31c365065bc0b695e000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:12.215655Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $480 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-480-on-january-29-2027"
+ },
  "0x0170badd5c12709ce22d7165f7adb1c8fb000000000000000000000000000000": {
   "created_at": "2026-12-14T23:59:47.440239Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -9194,6 +9752,15 @@
   "revisions": 1,
   "sha256": "d4e4e19fefdd9ddcddccac89c864f68cfa8a9c19e9fa170c9a14797aef3c0ee7",
   "slug": "will-lisa-cook-be-arrested-before-2028"
+ },
+ "0x0170c1c5981c009bf6662e450de4d1d7a4000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:54.442377Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $70 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-70-on-january-29-2027"
  },
  "0x0170cca55376daa1dae10fd72e62806ed0000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:46.148413Z",
@@ -9267,6 +9834,15 @@
   "revisions": 1,
   "sha256": "d0f3e6d813781d7e30e8248c4491a4203975ddfda792dda1fbb4eef6c6e67f53",
   "slug": "will-ground-beef-hit-high-7-14-per-pound-in-2027"
+ },
+ "0x01720240f10eaae34fe4d90105f41034a3000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:19.337646Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $250 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-250-on-january-29-2027"
  },
  "0x017209412d90d5eec499b093c7806f9b94000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:42.292323Z",
@@ -9431,6 +10007,15 @@
   "sha256": "16647ee3f95175d437a754889c09337d47f305d08cf99fc9672c6dd09c2e3f14",
   "slug": "will-databricks-valuation-hit-high-350b-by-december-31-2027"
  },
+ "0x01749ba23facc4558b05fb5cbfb8c3cfa7000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:13.953996Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $860 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-860-on-january-29-2027"
+ },
  "0x0174bcabdd068682163470ad2eb7fbf4b0000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:52.926468Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -9466,6 +10051,15 @@
   "revisions": 1,
   "sha256": "e3194eb31251bab2eb748075d312498fe7fd61404e2334426b6c3fab5b104e1a",
   "slug": "cloudflare-warning-details-published-by-june-30-2027"
+ },
+ "0x01751e86ba552e6e8f1124a96e6d3ad88c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:21.610633Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $330 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-330-on-january-29-2027"
  },
  "0x01752ac92e46ca4df02334eab5e0bf7aa1000000000000000000000000000000": {
   "created_at": "2026-12-25T00:33:49.221747Z",
@@ -9520,6 +10114,15 @@
   "revisions": 1,
   "sha256": "a8af906fb5db6d8905dc87f8e83b8c579f28b43cbb66f4fae18be3299ed6a748",
   "slug": "will-revoluts-valuation-hit-high-175b-by-june-30-2027"
+ },
+ "0x01758cc5037f224f51abe89e4768813b97000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:55.91281Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $130 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-130-on-january-29-2027"
  },
  "0x0175b8cefef4d6d37660f4606de14c172b000000000000000000000000000000": {
   "created_at": "2026-12-16T22:16:31.832822Z",
@@ -9611,6 +10214,15 @@
   "sha256": "2c0d48e1cb122b9e3b8f1dba57971f554cd20883ac031fd97c0a1f8c08a3c05d",
   "slug": "will-chainlink-dip-to-4-in-december-2026"
  },
+ "0x01770642733cbdd2b8b9d6c8213e1ba699000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:00.313438Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $204 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-204-on-january-29-2027"
+ },
  "0x01772b94dcdc5086bf6ef98062e2a336d7000000000000000000000000000000": {
   "created_at": "2026-12-04T22:13:17.031956Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -9673,6 +10285,15 @@
   "revisions": 1,
   "sha256": "f4b9dadbdba3447d8b2bd18473717c5677e69a65d0b0ff8a228b3db9df1c04dc",
   "slug": "will-spcx-reach-165-in-january-2027"
+ },
+ "0x01784527050a591fedd617059011e678eb000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:13.307746Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $820 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-820-on-january-29-2027"
  },
  "0x01784f071ee1d89c90ef4c7d20b56aad6f000000000000000000000000000000": {
   "created_at": "2026-12-03T16:14:53.904844Z",
@@ -9828,6 +10449,15 @@
   "sha256": "8f2ce80323556240c37fc9fad8603421c928fada1eeb10fa23782165bfaf65d5",
   "slug": "will-a-google-ai-model-reach-1590-overall-arena-score-by-march-31-2027"
  },
+ "0x0179ed1a4916967b7a0c5c5abd858ffbca000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.023496Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (HIGH) $95 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-reach-95-in-january-2027"
+ },
  "0x0179ed70d64c64a2bc978bf91a1a7e2fb5000000000000000000000000000000": {
   "created_at": "2026-12-09T21:45:45.972209Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -9953,6 +10583,15 @@
   "revisions": 1,
   "sha256": "95e9b30f050b1be5a91a26fad3d72944f25ac3a71ca5db7a5a75c0e06001d0c5",
   "slug": "will-aleksib-play-for-natus-vincere-at-blast-bounty-2027-season-1"
+ },
+ "0x017c25bd08969c345d40633444bc931300000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:35.656728Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $860 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-860-on-january-29-2027"
  },
  "0x017c54d84b620be1e9b85b73720803954a000000000000000000000000000000": {
   "created_at": "2026-12-09T20:54:16.121355Z",
@@ -10299,6 +10938,15 @@
   "sha256": "ffb07a0bfdbe7e9d40b6a216ce77c5859f7d412a5b240cec43c38567d8585bc5",
   "slug": "will-g42-default-before-2028"
  },
+ "0x017fede5e148c688ece6f193a0bee9148d000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:59.617548Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $198 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-198-on-january-29-2027"
+ },
  "0x0180202bf1f92cfa9dc88c6e4300dfe199000000000000000000000000000000": {
   "created_at": "2026-12-03T20:02:25.48561Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -10473,6 +11121,15 @@
   "sha256": "ab66d30bcd49f571ee829828e86d693bf72e57116af6315c1b52cda92ae620d4",
   "slug": "will-any-ai-model-reach-1850-webdev-arena-score-by-march-31-2027"
  },
+ "0x0181df46df643952beaf2f5a5875ce3a58000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:48.147508Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $160 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-160-on-january-29-2027"
+ },
  "0x0181eb8e72cb8abcd9c0c1f1d37f96f888000000000000000000000000000000": {
   "created_at": "2026-12-15T14:41:26.185178Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -10481,6 +11138,15 @@
   "revisions": 1,
   "sha256": "2f70d6778120fc057f50af03c37bab0069b2bfb3d9fe8f13c70a7b7e313e3994",
   "slug": "will-the-duskbloods-have-a-metascore-of-at-least-85"
+ },
+ "0x0181ff043026680ca58e078849efd5dd99000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:13.969817Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $555 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-555-on-january-29-2027"
  },
  "0x01827dfb3b349d0d3d215ed82fd7647f78000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:52.152307Z",
@@ -10885,6 +11551,15 @@
   "sha256": "218770598e473ffa6a026d0c249c7bd93b903746d3e8018fd5f078c2719c2883",
   "slug": "will-gold-gc-dip-to-low-3-500-in-2027"
  },
+ "0x0186a4e25a4232bcfa3f6d467b771f92c9000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:04.242822Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $360 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-360-on-january-29-2027"
+ },
  "0x0186b2ddedf32b5a31c70b7c29b7d9f1cf000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:45.662274Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -10903,6 +11578,15 @@
   "revisions": 1,
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
   "slug": "will-the-ethereum-volatility-index-hit-75-by-december-31-2026"
+ },
+ "0x0186d584bd535822d30cb9c9ee58f0583a000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:12.603072Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $495 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-495-on-january-29-2027"
  },
  "0x0186f7035aac640d7c3f05161036665a8d000000000000000000000000000000": {
   "created_at": "2026-12-07T20:08:19.608299Z",
@@ -10939,6 +11623,15 @@
   "revisions": 1,
   "sha256": "2d8656cadb6547a826ae28addb89e637eeb9134298ad3e21d40ed10103934e9a",
   "slug": "will-the-nvidia-rtx-6090-be-released-by-december-31-2027"
+ },
+ "0x01876bd0ff78595e498a6552e483baf178000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:03.579175Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $330 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-330-on-january-29-2027"
  },
  "0x01877a3da87fcf2dc5eece4557367deea8000000000000000000000000000000": {
   "created_at": "2026-12-04T23:32:05.730477Z",
@@ -11048,6 +11741,24 @@
   "sha256": "d62c08ac47262810c0077220e95fca31de2872978f641e299f31758f19b9d208",
   "slug": "mcentees-republican-nomination-odds-hit-20-by-march-31-2027"
  },
+ "0x018858d540c447b663ff92202f70700f55000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:12.004841Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $720 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-720-on-january-29-2027"
+ },
+ "0x01885ea71ad66a6b2ae5a5f0933f6ac1c7000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:01.970406Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $216 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-216-on-january-29-2027"
+ },
  "0x0188845aebab6b96148391e67162d77a70000000000000000000000000000000": {
   "created_at": "2026-12-07T20:12:29.327697Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -11065,6 +11776,15 @@
   "revisions": 1,
   "sha256": "c1ccb8d28df2c8a2f15715eb7772217180bb3b11b00a08f9330308cdb6b9f8ab",
   "slug": "new-serbian-government-sworn-in-by-january-15-2027"
+ },
+ "0x0188abbeeb42f0b36d0f1b1fe1016a5877000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:33.284451Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $660 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-660-on-january-29-2027"
  },
  "0x0188c90172de39eb997e2ead677d777389000000000000000000000000000000": {
   "created_at": "2026-12-11T15:36:39.60121Z",
@@ -11119,6 +11839,33 @@
   "revisions": 1,
   "sha256": "3a899a8948a212b4bc45aa9fa39ff9ae2b95067a85fbe850d179c96e7650733d",
   "slug": "de-beers-2027-production-guidance-above-26m-carats"
+ },
+ "0x0189bee3b03c68c8603302d53777fc924f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:20.376827Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $190 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-190-on-january-29-2027"
+ },
+ "0x0189d3a5759953dbc9255971158d27f3fa000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:55.372773Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $110 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-110-on-january-29-2027"
+ },
+ "0x0189dd09504a163bff44c2d064626e4133000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.294788Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (LOW) $65 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-dip-to-65-in-january-2027"
  },
  "0x0189f15702f1a57cf0560186f6a6e5f3d2000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:46.824038Z",
@@ -11448,6 +12195,15 @@
   "sha256": "b905b9d2528e2a1571609322d419845a853f5ff74dcd98708e0c199adf2438b7",
   "slug": "will-ng-dip-to-1-20-in-january-2027"
  },
+ "0x018dd5aa1f60f739cb8598fb6e95ec1a55000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:21.477396Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (HIGH) $85 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-reach-85-in-january-2027"
+ },
  "0x018e37557428436cc737f188cfbd235a4e000000000000000000000000000000": {
   "created_at": "2026-12-01T00:20:13.978097Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -11696,6 +12452,15 @@
   "sha256": "3dc66863d774880d371d6512c0b4a1c9c2e9e700f02f5cdfa6f551c731b7a0f9",
   "slug": "will-any-ai-model-score-80-or-higher-on-the-vals-index-by-june-30-2027"
  },
+ "0x0191c8dcd9b0b0abd55f322bbcc772a4c2000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:27.530805Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $320 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-320-on-january-29-2027"
+ },
  "0x0191d040db75b4fe511f2ccddbd8e6723e000000000000000000000000000000": {
   "created_at": "2026-12-01T21:12:22.304052Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -11851,6 +12616,15 @@
   "sha256": "7453b2a0d8574d22cb49872a7d11be3b3c57725620276572d5c230f949820d4b",
   "slug": "will-a-meta-ai-model-reach-1520-overall-arena-score-by-march-31-2027"
  },
+ "0x0193aeeb675658fef2c2dd1f51c814a680000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:02.450273Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $220 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-220-on-january-29-2027"
+ },
  "0x0193b2ee562866a1211d269ceab88c2775000000000000000000000000000000": {
   "created_at": "2026-12-07T23:22:23.914227Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -11859,6 +12633,15 @@
   "revisions": 1,
   "sha256": "86a06a64e6a70fdf64f68433866ba837699f78dea75d17d93c3b0f699ec4c63c",
   "slug": "will-anthropic-ant-q4-10m-customers-be-above-305"
+ },
+ "0x0193bf4eb9227b52d681239481b62ca84e000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:40.559294Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $370 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-370-on-january-29-2027"
  },
  "0x01941b5e9af34e588af7ab3c19692f41c2000000000000000000000000000000": {
   "created_at": "2026-12-02T14:01:42.349845Z",
@@ -11932,6 +12715,15 @@
   "revisions": 1,
   "sha256": "3ad93ba726a0eae2346f72230b1c3067a2851605e8747519a1bcdf6468702a5b",
   "slug": "will-ukraine-re-enter-the-royal-cafe-alex-in-kostyantynivka-by-march-31-2027"
+ },
+ "0x0194f56d25e52cf7b41fa9a3bf1ee2f546000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:20.595167Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $200 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-200-on-january-29-2027"
  },
  "0x0194f85a2af0ce13e1786941804efb4f1b000000000000000000000000000000": {
   "created_at": "2026-12-25T05:00:29.182933Z",
@@ -12222,6 +13014,15 @@
   "sha256": "ddd8ff603360551a8053ffeb45a0b54a28a7de46605434e3c8893fe388234d34",
   "slug": "will-more-than-1930-games-be-played-in-the-2027-mlb-regular-season"
  },
+ "0x0199633ce326dd95cfc9ddd10bf6ddec88000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:11.781859Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $700 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-700-on-january-29-2027"
+ },
  "0x0199927dfd077cfb5a421db88d6f14be28000000000000000000000000000000": {
   "created_at": "2026-12-18T23:39:38.504367Z",
   "first_seen": "2026-12-19T12:07:02Z",
@@ -12248,6 +13049,15 @@
   "revisions": 1,
   "sha256": "1adb58e0b9c2c28ccd00326ff7eb723f037d6d3994625725a37fbe4514266578",
   "slug": "will-usd-krw-hit-1225-low-before-2028"
+ },
+ "0x019a070b88f725e60d2b108d9126eb60eb000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:18.140316Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $90 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-90-on-january-29-2027"
  },
  "0x019a3703cade2b1a73e15112ec8382f612000000000000000000000000000000": {
   "created_at": "2026-12-22T18:27:38.011798Z",
@@ -12339,6 +13149,15 @@
   "sha256": "915c940f3bb5d231b9be985637216ec83c279132b52d75238dd1f6dc97fdf8bb",
   "slug": "will-dxy-reach-108-in-january-2027"
  },
+ "0x019b90a4de17bab5c33f88eb903f750233000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:53.280497Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $20 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-20-on-january-29-2027"
+ },
  "0x019b989fe6bd3e6f86acb3801fe00c9779000000000000000000000000000000": {
   "created_at": "2026-12-02T00:04:28.348529Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -12402,6 +13221,15 @@
   "revisions": 1,
   "sha256": "0f41db90cb65c973e352e982b19ac7078a91103ed5702866c5265cbdee270894",
   "slug": "will-gpt-astra-6pt3-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027"
+ },
+ "0x019c327e0ac93d0d2625bb9c0361f353c0000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:21.354992Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $320 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-320-on-january-29-2027"
  },
  "0x019c4ee25b057a72fc5eb99f3eff588c2c000000000000000000000000000000": {
   "created_at": "2026-12-02T13:24:00.895985Z",
@@ -12484,6 +13312,15 @@
   "revisions": 1,
   "sha256": "00604d8beac32079723f44cd8fed6c6c67133bdda99de25792ebbb85ad8fd0c2",
   "slug": "cloudflare-warning-finding-revealed-as-anthropics-by-march-31"
+ },
+ "0x019d0477be8c3ca9e0b8a9f4bd5e1d056e000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:13.53801Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $840 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-840-on-january-29-2027"
  },
  "0x019d0a529fa818633ed7851a685f9e025b000000000000000000000000000000": {
   "created_at": "2026-12-04T22:30:33.651164Z",
@@ -12659,6 +13496,15 @@
   "sha256": "9b487a0ee4a70d3a68854a87a9ea873e20b4b0b22d1deb5cb89948e6cd9f68b9",
   "slug": "will-coreweave-crwv-q4-rpo-be-above-135b"
  },
+ "0x019f1d7356496917e2c958b63f8cff8e83000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.859084Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (LOW) $55 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-dip-to-55-in-january-2027"
+ },
  "0x019fc34bfd2bea503addb68da849586601000000000000000000000000000000": {
   "created_at": "2026-12-03T18:01:02.403165Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -12695,6 +13541,15 @@
   "sha256": "a8af906fb5db6d8905dc87f8e83b8c579f28b43cbb66f4fae18be3299ed6a748",
   "slug": "will-revoluts-valuation-hit-low-100b-by-june-30-2027"
  },
+ "0x019ff18bc3523e6bf47051fe5a8a01d7b1000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.560838Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (HIGH) $105 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-reach-105-in-january-2027"
+ },
  "0x019ff2f547b0bb74dd7499312941ba78fc000000000000000000000000000000": {
   "created_at": "2026-12-04T22:29:26.941869Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -12730,6 +13585,15 @@
   "revisions": 1,
   "sha256": "61ad0436f559f1deb07ba18217a5e9c69e659281faf5d2577354ed81f82b3c54",
   "slug": "will-skhy-reach-126-in-january-2027"
+ },
+ "0x01a06ecf14cde9a847dd7316b3ba7e73f1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:10.013478Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $390 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-390-on-january-29-2027"
  },
  "0x01a09ceb55db3b59927a808d42a470a69b000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:18.691819Z",
@@ -12821,6 +13685,15 @@
   "revisions": 1,
   "sha256": "ae2b9b56d7dc628294f0a2c42f73ac7acea323b658b728f271b8e1cc2224a2c8",
   "slug": "will-stripes-valuation-hit-high-175b-by-december-31-2027"
+ },
+ "0x01a1a2b9109d464ca6a03a419353a20289000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:10.345098Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $405 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-405-on-january-29-2027"
  },
  "0x01a1d9e29938b90b1ddb719a816803ff5b000000000000000000000000000000": {
   "created_at": "2026-12-03T17:50:54.805751Z",
@@ -13046,6 +13919,15 @@
   "revisions": 1,
   "sha256": "0d262c7eb6963b2a91674668af0cbce1845c28e5e983577ab2caa8bf39f559f5",
   "slug": "will-a-google-ai-model-reach-1590-overall-arena-score-by-december-31-2027"
+ },
+ "0x01a444c50cfc6c1f0d3b91ac07b1b110f0000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:19.598459Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $260 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-260-on-january-29-2027"
  },
  "0x01a45c280a28f66ac44de98f05aba8e0b7000000000000000000000000000000": {
   "created_at": "2026-12-17T13:22:26.78914Z",
@@ -13328,6 +14210,15 @@
   "sha256": "e0a8fbebecd7049c591759369ed72f953569e22b23bc0b553daeb95bad2df913",
   "slug": "will-any-ai-model-reach-1580-overall-arena-score-by-march-31-2027"
  },
+ "0x01a7767ed5c218dc89089f926aea1500d9000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:26.835124Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $290 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-290-on-january-29-2027"
+ },
  "0x01a7936212e2266a6a7445c7df26763085000000000000000000000000000000": {
   "created_at": "2026-12-10T21:16:42.608937Z",
   "first_seen": "2026-12-10T22:43:20Z",
@@ -13476,6 +14367,24 @@
   "sha256": "300b2405c7806973bf76c67bfa3c251997a2236a3cd4ec02937a8db852c6af73",
   "slug": "will-aespa-release-a-song-before-2028"
  },
+ "0x01a9369ae6dfcd7151737d49f0c06d2747000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:18.776709Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $230 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-230-on-january-29-2027"
+ },
+ "0x01a93f1f5a4f14cd298ebb728fdda88fb9000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:35.348503Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $840 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-840-on-january-29-2027"
+ },
  "0x01a95dfa1352ff8f589d01856ab253478d000000000000000000000000000000": {
   "created_at": "2026-12-04T21:06:54.277165Z",
   "first_seen": "2026-12-05T15:37:57Z",
@@ -13612,6 +14521,15 @@
   "sha256": "bd76fa605174b4c91908018646dd69e7ad8c583936034947f35a18612a07abe9",
   "slug": "will-snapchat-be-acquired-before-2028"
  },
+ "0x01ab36045f354efa7bcf32f1742b01e58a000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:40.772677Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $380 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-380-on-january-29-2027"
+ },
  "0x01ab3e6a10a702702d3ea534afa42a13ac000000000000000000000000000000": {
   "created_at": "2026-12-17T14:27:52.519372Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -13629,6 +14547,15 @@
   "revisions": 1,
   "sha256": "ea30a5bfbd8f8d982d1d4f5d27e77845aa74f49b456f72c047a5e35f2b782fd4",
   "slug": "will-xauusd-reach-4200-in-january-2027"
+ },
+ "0x01ab88b22d59cf5028fc885b87677195ca000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:53.505151Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $30 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-30-on-january-29-2027"
  },
  "0x01abac27f063be1043f89e2c6fe0c46cbf000000000000000000000000000000": {
   "created_at": "2026-12-22T23:02:18.385247Z",
@@ -13720,6 +14647,15 @@
   "revisions": 1,
   "sha256": "49528adb2933cbba835c4ac4c9d0be09d2e8d1aac991683adc9119505e1d192f",
   "slug": "will-alibaba-have-a-1-ai-model-by-december-31-2027"
+ },
+ "0x01acc07a3cebadc336ef0f980420776077000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:10.718848Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $420 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-420-on-january-29-2027"
  },
  "0x01accee3ad5cbdc4498b5a30d6265086b6000000000000000000000000000000": {
   "created_at": "2026-12-23T00:14:05.847423Z",
@@ -13864,6 +14800,15 @@
   "revisions": 1,
   "sha256": "3775dc5c4a226e1ccf722a021f6dbf95d1be76b782a84ecea7f2f950e192630a",
   "slug": "will-the-5-year-treasury-yield-hit-5-10-in-2027"
+ },
+ "0x01ae9604b927ae6ad9c38a9c5f9f1a1021000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:00.068631Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $202 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-202-on-january-29-2027"
  },
  "0x01aea209560aed8d39a028fa49756778c0000000000000000000000000000000": {
   "created_at": "2026-12-22T23:01:37.354349Z",
@@ -14037,6 +14982,15 @@
   "sha256": "954979ec5000a50aaf355385f90e582fcc1ab126a8e72726ceddb6b1e968ba2f",
   "slug": "will-the-december-2026-government-shutdown-last-10-days-or-more"
  },
+ "0x01b03566074c67ceaaf75cae938d7a8f75000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:03.124609Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $310 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-310-on-january-29-2027"
+ },
  "0x01b04635497f07221daded803c68d23997000000000000000000000000000000": {
   "created_at": "2026-12-16T21:06:43.332778Z",
   "first_seen": "2026-12-17T13:04:31Z",
@@ -14099,6 +15053,24 @@
   "revisions": 1,
   "sha256": "4f3da48beebbcbee257aabe1c6d72c76617e65f1b5016bee51a56da306ddda06",
   "slug": "will-discord-ipo-before-2028"
+ },
+ "0x01b0ede11f1b44a8ffea1260e8ae19ba7b000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:01.497544Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $212 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-212-on-january-29-2027"
+ },
+ "0x01b134244bc2cad1ba5bc7e16ebed99539000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:13.574983Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $540 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-540-on-january-29-2027"
  },
  "0x01b13484362d8d1f266a236c089926d337000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:08.614422Z",
@@ -14300,6 +15272,15 @@
   "sha256": "29476333b2500e4a2e7970365b7f911f130145a9688184a09cac6f8d044f0e00",
   "slug": "will-the-next-gpt-sol-model-6pt3-debut-in-the-top-5-of-the-text-arena-leaderboard-by-june-30-2027"
  },
+ "0x01b3773010b3befed8de03310593ec68eb000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:01.741943Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $214 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-214-on-january-29-2027"
+ },
  "0x01b3ac86b8bad7fe11e13171e1ecdcb13e000000000000000000000000000000": {
   "created_at": "2026-12-15T17:16:56.676943Z",
   "first_seen": "2026-12-16T02:19:36Z",
@@ -14425,6 +15406,15 @@
   "revisions": 1,
   "sha256": "e14f1022a8f725d380cb80204e9578100ff92073b0f242d8d0dcf94083f96c85",
   "slug": "will-furia-make-a-cs2-roster-change-before-iem-krakow-2027"
+ },
+ "0x01b4e92b494965e81e02e804b7ee58cf5c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:09.661055Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $375 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-375-on-january-29-2027"
  },
  "0x01b5140327ab910236e2566660cd424656000000000000000000000000000000": {
   "created_at": "2026-12-22T18:52:50.124827Z",
@@ -14670,6 +15660,15 @@
   "sha256": "2cec240ca53625ebee9222e008c3e6e45c40697d4caa62154ee8846de35241bc",
   "slug": "will-bnb-dip-to-100-in-december-2026"
  },
+ "0x01b87157439bdd293b174e517192a189bc000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:34.170788Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $740 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-740-on-january-29-2027"
+ },
  "0x01b893792569268e00123c818d04a4b1f0000000000000000000000000000000": {
   "created_at": "2026-12-16T18:16:50.664037Z",
   "first_seen": "2026-12-17T13:04:31Z",
@@ -14769,6 +15768,15 @@
   "sha256": "1be8730b0fe1f9f33f5e601883a31f3f7c3030f031aad98086739a73a523b974",
   "slug": "pedro-sanchez-in-jail-by-december-31-2027"
  },
+ "0x01b9b7f2e623a1d22842a4df2cd979afb1000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:21.738297Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will WTI Crude Oil (WTI) hit (LOW) $75 in January?",
+  "revisions": 1,
+  "sha256": "c96ddcc625367257a880320f910ea2556531b08c498e86867fa10c63bcfdb373",
+  "slug": "will-wti-dip-to-75-in-january-2027"
+ },
  "0x01b9f3c1636021a63657706b97bdaa93c9000000000000000000000000000000": {
   "created_at": "2026-12-08T23:26:59.587881Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -14797,6 +15805,15 @@
   "sha256": "7e56f1955e222b9c07c9fe42a89b67d2bcc6b964042303eee6884a3e11acbb7e",
   "slug": "dario-amodei-announced-resignation-or-removal-by-march-31-2027"
  },
+ "0x01ba1c3cdf5496c47ede4fae5e723abe5f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:47.936383Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $150 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-150-on-january-29-2027"
+ },
  "0x01ba435a421de515176a82d252ed988404000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:43.076246Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -14805,6 +15822,15 @@
   "revisions": 1,
   "sha256": "ec90ce63bb2c838808bd6042e78ca25f795e3baf77dda52da773b8e6a3fedfee",
   "slug": "will-xagusd-dip-to-32-in-january-2027"
+ },
+ "0x01ba5df46c30c935f15f78612ce6c34a67000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:47.700781Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $140 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-140-on-january-29-2027"
  },
  "0x01ba6497ef7acca12b56c06c1cf8461d1a000000000000000000000000000000": {
   "created_at": "2026-12-04T21:06:55.621244Z",
@@ -14832,6 +15858,15 @@
   "revisions": 1,
   "sha256": "473a88ab042338d74ab6076c13a1a0b0a3d20e2bd4fb5740f1879b8073c58442",
   "slug": "will-american-airlines-file-for-bankruptcy-by-december-31-2027"
+ },
+ "0x01ba8b6d87f7f9f54ecb15455e0dd52b73000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:34.628799Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $780 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-780-on-january-29-2027"
  },
  "0x01ba947c29d35fd8cac5332067acdfe752000000000000000000000000000000": {
   "created_at": "2026-12-10T01:01:34.644788Z",
@@ -14949,6 +15984,15 @@
   "revisions": 1,
   "sha256": "b905b9d2528e2a1571609322d419845a853f5ff74dcd98708e0c199adf2438b7",
   "slug": "will-ng-dip-to-1-40-in-january-2027"
+ },
+ "0x01bbd946fa3f3d2d0e5a887b4542a7dd63000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:19.959638Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $170 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-170-on-january-29-2027"
  },
  "0x01bbea8694524146ea445e52c8c3026c57000000000000000000000000000000": {
   "created_at": "2026-12-01T01:42:47.907285Z",
@@ -15167,6 +16211,15 @@
   "sha256": "8c1aa00e4027c8f8b7b523aa65801763ff308b92d8725f79c5aeffa66d1a4e1e",
   "slug": "cho-jung-tai-announced-resignation-or-removal-by-december-31-2027"
  },
+ "0x01be28374e9b892455a885ae095e7fd04c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:20.110513Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $280 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-280-on-january-29-2027"
+ },
  "0x01be2e2903976ff1be99e886c3f18dcd75000000000000000000000000000000": {
   "created_at": "2026-12-17T15:55:11.178421Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -15220,6 +16273,15 @@
   "revisions": 3,
   "sha256": "b5c524dd4622eaf7cec008c148c7201f75e7beb4fd47ac4cef35ce9c0954b868",
   "slug": "will-lambda-default-before-2028-1"
+ },
+ "0x01beb576ae18e0863e501d0453c0c27c42000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:41.4563Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $410 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-410-on-january-29-2027"
  },
  "0x01bef4f14c846f4d2abcaef97481d7c2f8000000000000000000000000000000": {
   "created_at": "2026-12-16T18:16:46.338673Z",
@@ -15347,6 +16409,15 @@
   "sha256": "2233b0613e5b6e80aa9dcc59234861ea473f4dca14714fcadbce2c114f11cc80",
   "slug": "will-any-ai-model-reach-1450-agent-arena-index-by-march-31-2027"
  },
+ "0x01c0d66771de98b01695c4bafab235d8c4000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:19.859476Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $270 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-270-on-january-29-2027"
+ },
  "0x01c0e336eafa8d94dce1402d156d7819c1000000000000000000000000000000": {
   "created_at": "2026-12-23T04:43:36.205468Z",
   "first_seen": "2026-12-23T13:48:19Z",
@@ -15456,6 +16527,15 @@
   "sha256": "65a896e0dda883fb4003f86a4c300c21c3cca2da7e7b1d9e4aa9234b484deb71",
   "slug": "will-anthropic-default-before-2028-1"
  },
+ "0x01c2ceb658c7abca8f73ab5fdaf807d8ba000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.086845Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Natural Gas (NG) hit (HIGH) $4.00 in January?",
+  "revisions": 1,
+  "sha256": "b905b9d2528e2a1571609322d419845a853f5ff74dcd98708e0c199adf2438b7",
+  "slug": "will-ng-reach-4-00-in-january-2027"
+ },
  "0x01c302bc9b28ba1d8f08a6c52f53d8c8d4000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:00.793973Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -15482,6 +16562,15 @@
   "revisions": 1,
   "sha256": "125609dacf0ee558f5590b7d611613959286ca390bd6a9f1cdd3dc3dfea43532",
   "slug": "will-trump-pardon-antoine-massey-before-2028"
+ },
+ "0x01c398f9e489d6492528389a8be9fb3202000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:41.218719Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $400 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-400-on-january-29-2027"
  },
  "0x01c3aa8977113feabe7272c06e694ac563000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:16.560785Z",
@@ -15656,6 +16745,15 @@
   "sha256": "27c953b21260517c61d0768a7f8e102f2d788a1f2f962566edd9a14b10cd4523",
   "slug": "will-perplexity-ipo-before-2028"
  },
+ "0x01c551f5c90d25ebbdc22fa02eef344287000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:41.920452Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Tesla (TSLA) close above $430 end of January?",
+  "revisions": 1,
+  "sha256": "4ad9fc05b0604e1f3e8f8783112861c72929d467377b0aca0d880a1ce98b7475",
+  "slug": "tsla-above-430-on-january-29-2027"
+ },
  "0x01c55542bc6cb4ce911894307ee2ec318f000000000000000000000000000000": {
   "created_at": "2026-12-08T00:10:04.802249Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -15801,6 +16899,15 @@
   "sha256": "44c741d7e3ccecdebac03a4e7f311fa0b591a9c4c1278c0963c9ac872c821f96",
   "slug": "will-turkey-join-the-abraham-accords-before-2028"
  },
+ "0x01c79c49b6eec0c8fef7e77610e53df06a000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:13.058539Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $800 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-800-on-january-29-2027"
+ },
  "0x01c7b2ce4e1b8825eae6104ba8280c7256000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:16.597757Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -15827,6 +16934,15 @@
   "revisions": 1,
   "sha256": "a277b70ebcfc88af58cee8c5351ab6c5e0bde84529f01b100e4232924a26998d",
   "slug": "will-the-feds-upper-bound-reach-3pt5-or-lower-in-2027"
+ },
+ "0x01c7d2bbd06b549241cf6af415b13d20aa000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:59.406133Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $196 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-196-on-january-29-2027"
  },
  "0x01c7d307af269b066516f74a9c15290726000000000000000000000000000000": {
   "created_at": "2026-12-02T01:43:08.675353Z",
@@ -16021,6 +17137,15 @@
   "sha256": "e0a1b64240e78fa5223b6bcbd4f6a718fa6eda97e8d56abb0f6a1df7a7879034",
   "slug": "will-gustavo-petro-be-charged-in-the-us-by-march-31-2027"
  },
+ "0x01ca48b963c18da665bdbb92b1d1e14d19000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:04.018877Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $350 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-350-on-january-29-2027"
+ },
  "0x01ca49811c295c7eca510af5e05e52d9cc000000000000000000000000000000": {
   "created_at": "2026-12-25T00:33:09.941722Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -16138,6 +17263,15 @@
   "revisions": 1,
   "sha256": "0c7da33728d9d1963139aa0a2152904f74960d66df823773e865bfa57e873063",
   "slug": "will-hood-reach-100-in-january-2027"
+ },
+ "0x01cb2f845c62c44bc73a2ca8afad29ac69000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:06.983524Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $2.00 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-2-on-january-29-2027"
  },
  "0x01cb5a096f3a6d434a87563ac2e0fc6a45000000000000000000000000000000": {
   "created_at": "2026-12-25T00:33:05.410156Z",
@@ -16429,6 +17563,15 @@
   "sha256": "b46d9f83191eac6657615be4429fbfd8866e7c113a86831410ff9b7625dd0b75",
   "slug": "will-any-ai-model-reach-1700-agent-arena-index-by-december-31-2027"
  },
+ "0x01cdfaa8c083aed68b4b21e48f108ffb18000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:34.390488Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $760 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-760-on-january-29-2027"
+ },
  "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000": {
   "created_at": "2026-12-01T17:06:56.720849Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -16611,6 +17754,15 @@
   "revisions": 1,
   "sha256": "dfa8c4d9e5abc2e90114b0848523835a7afc67a4331c5691abdab09f93583743",
   "slug": "will-an-anthropic-ai-model-reach-1520-overall-arena-score-by-december-31-2027"
+ },
+ "0x01d03ffe4893f215a9ec34c8b382ffe49f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:55.685029Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $120 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-120-on-january-29-2027"
  },
  "0x01d06da702f9bf67a0413e3c0298286683000000000000000000000000000000": {
   "created_at": "2026-12-12T20:44:27.110865Z",
@@ -16810,6 +17962,24 @@
   "sha256": "60812f5473c9041f287d7677ba6f93e0005af1d442f6f70bc9416ecf16316ad5",
   "slug": "will-meta-reach-780-in-january-2027"
  },
+ "0x01d2853d2f62b6eeacc29db4341a696c4c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:02.678279Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $290 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-290-on-january-29-2027"
+ },
+ "0x01d2a3d3fcfe2fc9a9808671df6d560d7d000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:25.535597Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $230 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-230-on-january-29-2027"
+ },
  "0x01d2b5971c10ba09808da08a3af639c398000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:49.01709Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -16927,6 +18097,15 @@
   "revisions": 1,
   "sha256": "22121b358a4d2192c3e796d3b9f15a77a19f30260a3d887bcee7da45f70d9b00",
   "slug": "cognition-ipo-by-june-30-2027"
+ },
+ "0x01d496c8ff355d158fff29895efe416676000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:27.767134Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $330 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-330-on-january-29-2027"
  },
  "0x01d4a2e0dee07c19be6c41ae40c7f9a4d0000000000000000000000000000000": {
   "created_at": "2026-12-01T07:23:24.573198Z",
@@ -17082,6 +18261,15 @@
   "sha256": "cb6eee1f81484c36ff6262061d447dbede0c48539bf3ff36d81f998c32f27b73",
   "slug": "will-the-ethereum-volatility-index-dip-to-55-by-december-31-2026"
  },
+ "0x01d670c381227165c503c594b5878a2cdf000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:04.460808Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $370 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-370-on-january-29-2027"
+ },
  "0x01d67fca395a7f32055b974c1900469523000000000000000000000000000000": {
   "created_at": "2026-12-03T15:24:53.103684Z",
   "first_seen": "2026-12-04T14:51:40Z",
@@ -17182,6 +18370,15 @@
   "sha256": "7957ea96b453c967f5d8e4f58964e43ffd18e89fa44edd6dfc77b04243ad367b",
   "slug": "will-chainlink-reach-10-in-december-2026"
  },
+ "0x01d7da50cde982323e7f7103d7f7df9edf000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:33.731823Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $700 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-700-on-january-29-2027"
+ },
  "0x01d7e6d3e5f8ba9dedf6744f2758058365000000000000000000000000000000": {
   "created_at": "2026-12-01T23:50:20.146497Z",
   "first_seen": "2026-12-02T02:29:19Z",
@@ -17272,6 +18469,15 @@
   "sha256": "61ad0436f559f1deb07ba18217a5e9c69e659281faf5d2577354ed81f82b3c54",
   "slug": "will-skhy-dip-to-114-in-january-2027"
  },
+ "0x01d9b6ef53d0743c19e37a8052d4bc9052000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:19.080123Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $130 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-130-on-january-29-2027"
+ },
  "0x01d9d805bab2d7fb2f501f1efd93c055ea000000000000000000000000000000": {
   "created_at": "2026-12-14T19:42:35.992317Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -17298,6 +18504,15 @@
   "revisions": 1,
   "sha256": "76969ecba0f7307830ddc0a72e7fa99429625ba603b5fdcbb599ecd3b548522d",
   "slug": "will-artemis-iii-launch-by-september-30-2027"
+ },
+ "0x01da4538c1015bb32ba12c966ab041b8b0000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:49.102325Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $200 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-200-on-january-29-2027"
  },
  "0x01da5c9a036e5378465517d68542d34378000000000000000000000000000000": {
   "created_at": "2026-12-04T22:46:46.474662Z",
@@ -17509,6 +18724,15 @@
   "sha256": "29bb42d356f41fe5af1f4d088bca30c39f4cb5c88bde827541211ba70456a5b3",
   "slug": "fda-approves-first-generative-ai-designed-cancer-drug-by-december-31-2027"
  },
+ "0x01dd985bec7542598e3dde4acf916bcb53000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:25.982733Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $250 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-250-on-january-29-2027"
+ },
  "0x01dddbaa3edf0f6eafd37e566d5974f56d000000000000000000000000000000": {
   "created_at": "2026-12-02T13:43:46.320056Z",
   "first_seen": "2026-12-03T07:20:14Z",
@@ -17682,6 +18906,33 @@
   "sha256": "1d5532582ec653047dd7abe175f527584edcfc2bcde3ce1f4af6060b9ba85b96",
   "slug": "will-openai-default-before-2028-1"
  },
+ "0x01df2c73a7489afe58f802070229d7e201000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:47.248981Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will NVIDIA (NVDA) close above $120 end of January?",
+  "revisions": 1,
+  "sha256": "956ff09de13abd9d0b691e8d7cac1414fe9bb1468b46aa2ae9a556c730572853",
+  "slug": "nvda-above-120-on-january-29-2027"
+ },
+ "0x01df453f87a3ac15659a3067c643cdb949000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:26.183371Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $260 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-260-on-january-29-2027"
+ },
+ "0x01df62384ae3c311cfcc9607fe8d83f0a3000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:21.079936Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $310 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-310-on-january-29-2027"
+ },
  "0x01df7692891fe952157db8f24fd661a93e000000000000000000000000000000": {
   "created_at": "2026-12-25T05:00:51.119378Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -17708,6 +18959,15 @@
   "revisions": 1,
   "sha256": "49528adb2933cbba835c4ac4c9d0be09d2e8d1aac991683adc9119505e1d192f",
   "slug": "will-zai-have-a-1-ai-model-by-december-31-2027"
+ },
+ "0x01dfd101b4d4818d998425edcab347351f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:54.93392Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $90 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-90-on-january-29-2027"
  },
  "0x01dfdd3d68a2901532a61afebcd4a5c6b0000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:51.026024Z",
@@ -17836,6 +19096,24 @@
   "sha256": "267421d7317a14c7b641754f8aa2de89920088825ff408dd187c1b0b73be2a5e",
   "slug": "will-the-120th-congress-confirm-a-federal-judge-by-january-3-2029"
  },
+ "0x01e14cfaa7d840737c361db398db6c9b21000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:28.030378Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $340 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-340-on-january-29-2027"
+ },
+ "0x01e15f4780459bd98e812fb73a8e1e15d8000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:07.896793Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $4.00 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-4-on-january-29-2027"
+ },
  "0x01e1939cd0fe6bda1bc227555d31bd2d01000000000000000000000000000000": {
   "created_at": "2026-12-23T00:14:19.363564Z",
   "first_seen": "2026-12-23T13:48:19Z",
@@ -17883,6 +19161,15 @@
   "revisions": 1,
   "sha256": "da769da9e63553bca4642ffafc7dd24cedae1668816ef3b2155d0bc3f961b161",
   "slug": "will-an-openai-ai-model-reach-1480-overall-arena-score-by-december-31-2027"
+ },
+ "0x01e2257828c0b06e75a157d9d199941bc1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:19.546218Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will SpaceX (SPCX) close above $150 end of January?",
+  "revisions": 1,
+  "sha256": "c3cabae382fc5bd8a55b4c8fe7077ba286d0a6d7c0bd9027e5b9727f5e5eaf81",
+  "slug": "spcx-above-150-on-january-29-2027"
  },
  "0x01e2372ebfb55e3733999cfb8f2380143c000000000000000000000000000000": {
   "created_at": "2026-12-17T17:43:05.564362Z",
@@ -18119,6 +19406,15 @@
   "sha256": "b6bf73cc6f1706f5dd9f8a5dce2c2f8aabb488ca2c80bdca9637f51bb538c770",
   "slug": "will-ethereum-reach-3000-in-december-2026"
  },
+ "0x01e589e6dd36663d98f39345cc54d78a05000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:35.08141Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $820 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-820-on-january-29-2027"
+ },
  "0x01e58fbc9291e0eba12f03241d2532f163000000000000000000000000000000": {
   "created_at": "2026-12-22T18:27:39.12205Z",
   "first_seen": "2026-12-23T13:48:19Z",
@@ -18209,6 +19505,15 @@
   "revisions": 1,
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-david-koch-be-named-in-newly-released-epstein-files-by-march-31-2027"
+ },
+ "0x01e726275f193d10a248c017b3308b27f3000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:25.775244Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $240 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-240-on-january-29-2027"
  },
  "0x01e77231389b25a68fbbd55fa1e98b99a7000000000000000000000000000000": {
   "created_at": "2026-12-25T05:00:21.317478Z",
@@ -18581,6 +19886,15 @@
   "sha256": "9f2162030ab6c1481e19febf911d6913dd3c4bab0fc0cd031bbaa29e08122d43",
   "slug": "next-uk-general-election-held-by-june-30-2028"
  },
+ "0x01eb5e08f6b381b31ed0dad1762ea8c969000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:54.201708Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $60 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-60-on-january-29-2027"
+ },
  "0x01eb7bcc315a58b39e8a684e0b9184a883000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:36.443444Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -18662,6 +19976,15 @@
   "revisions": 1,
   "sha256": "d4e4e19fefdd9ddcddccac89c864f68cfa8a9c19e9fa170c9a14797aef3c0ee7",
   "slug": "will-kash-patel-be-arrested-before-2028"
+ },
+ "0x01ec089c845c5eaa699534608c917db526000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:55.139162Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $100 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-100-on-january-29-2027"
  },
  "0x01ec4526c66bf734552a95224004631d18000000000000000000000000000000": {
   "created_at": "2026-12-04T20:07:35.753225Z",
@@ -18790,6 +20113,15 @@
   "sha256": "16c5112beab43f570efc9ec564fa4bb3f31935013f792f72364fe8f7d0a1dc32",
   "slug": "will-the-30-year-treasury-yield-dip-below-4-75-in-2027"
  },
+ "0x01eda695253791f258b0085e91fe2b73ee000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:01.016625Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Palantir (PLTR) close above $208 end of January?",
+  "revisions": 1,
+  "sha256": "37ce247d8ddc5fd02069ddbff8bca9ee6b41e9b44895034d471fdd52f68d3ee4",
+  "slug": "pltr-above-208-on-january-29-2027"
+ },
  "0x01edc3fbb67643de18016270107bce7c8a000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:19.914641Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -18807,6 +20139,15 @@
   "revisions": 1,
   "sha256": "1415c6160e55266641522537fca6adbf58da1dad3338141dd2b2b357d4b5cf21",
   "slug": "will-prince-andrew-be-named-in-newly-released-epstein-files-by-march-31-2027"
+ },
+ "0x01edea6538c05fd99f8544fc635de20b13000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:11.166854Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $435 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-435-on-january-29-2027"
  },
  "0x01ee3a9470a876f1b004c97010eb41be71000000000000000000000000000000": {
   "created_at": "2026-12-16T18:16:40.687986Z",
@@ -18935,6 +20276,15 @@
   "sha256": "afe37e3e45eaac4f506ab9f20d0417b53baf70d76a5969a33887269e71f56b0b",
   "slug": "anthropic-2027-revenue-guidance-above-110b"
  },
+ "0x01ef5a5b34cc34c6b8fc157d8b91d14ef9000000000000000000000000000000": {
+  "created_at": "2026-12-25T17:37:22.329336Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Natural Gas (NG) hit (HIGH) $4.20 in January?",
+  "revisions": 1,
+  "sha256": "b905b9d2528e2a1571609322d419845a853f5ff74dcd98708e0c199adf2438b7",
+  "slug": "will-ng-reach-4-20-in-january-2027"
+ },
  "0x01ef61ef8d191e124968a6773c44090f46000000000000000000000000000000": {
   "created_at": "2026-12-17T23:59:47.545214Z",
   "first_seen": "2026-12-18T12:45:04Z",
@@ -18998,6 +20348,15 @@
   "sha256": "e01415a66b2707e820e0a9eca726a745d8f0394bb7adfc1cb2e4abb2b086c682",
   "slug": "will-ethereum-dip-to-1200-in-december-2026"
  },
+ "0x01f05a84f80a74a9836cd9144842e8e085000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:11.893763Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Microsoft (MSFT) close above $465 end of January?",
+  "revisions": 1,
+  "sha256": "67900e6000afbb3d0c0544a1c7a19b195873b4be7f68f36603cd8cc38895b7c4",
+  "slug": "msft-above-465-on-january-29-2027"
+ },
  "0x01f082a0d8c70e8a238e3b8b3112207087000000000000000000000000000000": {
   "created_at": "2026-12-25T00:33:24.966945Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -19024,6 +20383,24 @@
   "revisions": 1,
   "sha256": "86e8a909c82efc7a60fa77fbc37b0c9e015fab261fe9825d0075484c5baaef1e",
   "slug": "will-usd-brl-hit-5-00-low-before-2028"
+ },
+ "0x01f0ab56dbac77d5ccf8933a50a10744fd000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:07.42293Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $3.00 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-3-on-january-29-2027"
+ },
+ "0x01f0ae2f270b6ba3aa82a9757858a39a07000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:20.387218Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Amazon (AMZN) close above $290 end of January?",
+  "revisions": 1,
+  "sha256": "56a65dba0f003490f086fc337e1c517e9270049e7419c43d963c82dc266834be",
+  "slug": "amzn-above-290-on-january-29-2027"
  },
  "0x01f0d5ac93fe45f37a21b9d3e117929871000000000000000000000000000000": {
   "created_at": "2026-12-25T05:01:45.778097Z",
@@ -19205,6 +20582,24 @@
   "sha256": "6d6b54ad8d98b36982f94cbf7db5ddfff18f5d070c0acd83b078bceb3b561207",
   "slug": "will-p-vs-bqp-be-solved-by-march-31-2027"
  },
+ "0x01f36c934fdf2a57a53d4d0d8892d3fd9f000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:33.039687Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Meta (META) close above $640 end of January?",
+  "revisions": 1,
+  "sha256": "cf5c7e369fad557c0fac8821d715dea84017e3cb5fb1bd659fb57539159d4d05",
+  "slug": "meta-above-640-on-january-29-2027"
+ },
+ "0x01f3822482ad3878f00bf047d00d7e20e1000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:11.163742Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Micron (MU) close above $640 end of January?",
+  "revisions": 1,
+  "sha256": "ab5c34ef4189eef2f2663022f8329c309f444afedbe98d4ab013da8ddf434fbe",
+  "slug": "mu-above-640-on-january-29-2027"
+ },
  "0x01f39cc36cea1c986d43fe9f0e465cfa32000000000000000000000000000000": {
   "created_at": "2026-12-16T18:16:44.89976Z",
   "first_seen": "2026-12-17T13:04:31Z",
@@ -19296,6 +20691,15 @@
   "sha256": "2e63a1371e3b04b9b44ca4a9f2d53647ca652d1327db7ec927d53cf977c841c3",
   "slug": "will-pltr-dip-to-192-in-january-2027"
  },
+ "0x01f484f16c617dbfbde316446c98df0278000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:53.968451Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $50 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-50-on-january-29-2027"
+ },
  "0x01f4a74dae713f26bbc89acf5a924d0de9000000000000000000000000000000": {
   "created_at": "2026-12-14T19:41:25.898411Z",
   "first_seen": "2026-12-15T01:43:28Z",
@@ -19341,6 +20745,15 @@
   "revisions": 1,
   "sha256": "770bb4af6b71767f189f385cf348686ff5785644e4a4ace9ebc2be74477cace6",
   "slug": "bruno-retailleau-drops-out-of-french-presidential-election-by-february-28"
+ },
+ "0x01f5298e7432bfe3ab1184279c2e00d22c000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:04.694481Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Apple (AAPL) close above $380 end of January?",
+  "revisions": 1,
+  "sha256": "54a1b7b8e9f82165ee993bebe39f1d78569f9fdf63c79d91d0f4b58b2397eac5",
+  "slug": "aapl-above-380-on-january-29-2027"
  },
  "0x01f52d0d136e2e01e5755d01677110d3bb000000000000000000000000000000": {
   "created_at": "2026-12-01T05:07:23.44814Z",
@@ -19686,6 +21099,15 @@
   "sha256": "f4b9dadbdba3447d8b2bd18473717c5677e69a65d0b0ff8a228b3db9df1c04dc",
   "slug": "will-spcx-dip-to-125-in-january-2027"
  },
+ "0x01fa0d60cb2b23afafc541fabc1d3faedd000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:07.668734Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $3.50 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-3pt5-on-january-29-2027"
+ },
  "0x01fa109be5c924ad3a2783671c328a6026000000000000000000000000000000": {
   "created_at": "2026-12-08T20:41:54.524378Z",
   "first_seen": "2026-12-09T20:58:15Z",
@@ -19831,6 +21253,15 @@
   "sha256": "791023f9f22248b20941f9a517a19facbbb9891271f089b271bbe28a31bf4fc9",
   "slug": "will-the-kospi-close-at-or-above-745977-by-december-31-2027"
  },
+ "0x01fc1f7007ed148cfde8821ac7b7899c99000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:01:06.269908Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Opendoor (OPEN) close above $0.50 end of January?",
+  "revisions": 1,
+  "sha256": "3a2ea19551a3b4fb2887a67fc93027344ab4003562a9fb14d93bde06845eb3fc",
+  "slug": "open-above-0pt5-on-january-29-2027"
+ },
  "0x01fc1fb5c5667dd94d202aafb14ede374b000000000000000000000000000000": {
   "created_at": "2026-12-25T05:00:02.548657Z",
   "first_seen": "2026-12-25T13:46:21Z",
@@ -19959,6 +21390,15 @@
   "sha256": "c3e674a9407f8e6263070816a9fc2330752d04db7377747ecbaba624442ff783",
   "slug": "tsmc-2027-capex-guidance-above-81b"
  },
+ "0x01fd6542469620e5f4619bff54eede9eb6000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:26.412748Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Google (GOOGL) close above $270 end of January?",
+  "revisions": 1,
+  "sha256": "533717c539ae8e15f06f70f4cd4b8dd5286b47c1296e0dc46785d4bed26280e4",
+  "slug": "googl-above-270-on-january-29-2027"
+ },
  "0x01fd84453b9bccb4eba1209c20eeab799f000000000000000000000000000000": {
   "created_at": "2026-12-07T22:59:28.509955Z",
   "first_seen": "2026-12-08T18:26:07Z",
@@ -20013,6 +21453,15 @@
   "revisions": 1,
   "sha256": "79b3a3444d7de0ffe20d8c59edc4fb3c91ab11ac4fc22f5f493f06125dd11c23",
   "slug": "trump-impeached-over-nvidia-by-june-30-2027"
+ },
+ "0x01fe4e3763ce2a19dc7354ae1fed62d8e7000000000000000000000000000000": {
+  "created_at": "2026-12-25T23:00:53.73048Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Netflix (NFLX) close above $40 end of January?",
+  "revisions": 1,
+  "sha256": "b8e12f0fcb93d6e44d821dc69b21c97bff8d8ec177889838e9a79cc7c3af5fa4",
+  "slug": "nflx-above-40-on-january-29-2027"
  },
  "0x01fe5bee01668a57f469097f66f3dc8ec8000000000000000000000000000000": {
   "created_at": "2026-12-25T05:02:06.600753Z",
@@ -48677,6 +50126,7 @@
   "created_at": "2026-12-07T17:04:19.336952Z",
   "first_seen": "2026-12-08T18:26:07Z",
   "last_changed": "2026-12-08T18:26:07Z",
+  "last_seen_open": "2026-12-26T13:03:21Z",
   "question": "Will xertioN be ranked #1 in HLTV's Top 20 players of 2026?",
   "revisions": 1,
   "sha256": "62139402fe67d4c780740ae512ddbc9e67dbfc88f7ca1c4fee067b95319fb701",

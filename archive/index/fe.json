@@ -1018,6 +1018,7 @@
   "created_at": "2026-11-28T21:46:57.865502Z",
   "first_seen": "2026-11-29T15:33:28Z",
   "last_changed": "2026-11-29T15:33:28Z",
+  "last_seen_open": "2026-12-26T13:03:21Z",
   "question": "Will the next Claude Sonnet model (5.6+) debut at a score of at least 1470 by June 30, 2027?",
   "revisions": 1,
   "sha256": "0b53e9a8276f2f98591888c16f3032a28e8f337d49b9e56597857cc6dcf1a3cc",
@@ -1239,6 +1240,15 @@
   "revisions": 1,
   "sha256": "7215aa6d0b29da7e0c364380455af23ca238b2fba6ff6ac7575c593a79b547d4",
   "slug": "will-kudrivka-finish-3rd-in-ukrainian-premier-league-2026-27"
+ },
+ "0xa725ca22e140268dbfed87227ab642bb9bbb020b8ce61478a33f690f2e36affe": {
+  "created_at": "2026-12-25T15:22:55.467592Z",
+  "first_seen": "2026-12-26T13:03:21Z",
+  "last_changed": "2026-12-26T13:03:21Z",
+  "question": "Will Eminem appear at the 2027 Big Game halftime show?",
+  "revisions": 1,
+  "sha256": "f43ad9bea1af9a790b77c6acaf3c01f2315f5ccdf3cc3c80a97d2735b01c0a3b",
+  "slug": "will-eminem-appear-at-the-2027-big-game-halftime-show"
  },
  "0xa785a647f72749a4c85f47bd87c2d8ca815eac2d7df76be11b703c98491a02fe": {
   "created_at": "2026-11-19T15:47:49.424057Z",
