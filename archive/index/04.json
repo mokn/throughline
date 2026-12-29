@@ -609,6 +609,15 @@
   "sha256": "2fccdf4b93b5d58edee63d087391b087e00014d3bbc8f8030f399d50c990492f",
   "slug": "el1-bra-bar-2026-09-26-spread-away-1pt5"
  },
+ "0x42da8814b1fc55357497de1ae023897d1c5ba98fa4ad193bdf6d373b48ca5b04": {
+  "created_at": "2026-10-19T13:59:36.398023Z",
+  "first_seen": "2026-12-29T15:00:08Z",
+  "last_changed": "2026-12-29T15:00:08Z",
+  "question": "Exact Score: Glentoran FC 5 - 0 Ballymena United?",
+  "revisions": 1,
+  "sha256": "adfdf121c4772c09cca46d7adfa232795ddb5aa2c439510dde80239ad4a4ae04",
+  "slug": "nirl1-gle-bal-2026-10-24-exact-score-5-0"
+ },
  "0x43840b54fab4aa035fd7c72936ae5ebabbd4542986e37073a83dbbd551ffe904": {
   "created_at": "2026-09-02T21:51:28.152597Z",
   "first_seen": "2026-11-04T01:55:27Z",
@@ -1026,6 +1035,7 @@
   "created_at": "2026-09-20T10:44:32.296937Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-29T15:00:08Z",
   "question": "CSD Mixco vs. CSD Municipal: O/U 7.5 Total Corners",
   "revisions": 1,
   "sha256": "028ccf2025de0f80538918994d03befd08cdc3b6f73e5b47dd64341ae229cf30",

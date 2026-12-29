@@ -442,6 +442,7 @@
   "created_at": "2026-06-29T21:02:29.165648Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-29T15:00:08Z",
   "question": "Will Rafael Fiziev fight Tom Nolan next?",
   "revisions": 1,
   "sha256": "ab635a96b00a23e6267d8696d60f32d11df05e57fa7d59260a9ba505c9398707",
@@ -1807,6 +1808,15 @@
   "revisions": 1,
   "sha256": "d84ec68d7a76b70dacf655ecae5558681b7c690dfb8cca9cf783750ab3998515",
   "slug": "will-the-invite-be-nominated-for-best-adapted-screenplay-at-the-99th-academy-awards-20261013180153422"
+ },
+ "0xfaa601c3a0ab54aa95db94b40d31031e2d5bcf015d4d5e5768ea6cf3ea8a9643": {
+  "created_at": "2026-10-19T14:29:08.352636Z",
+  "first_seen": "2026-12-29T15:00:08Z",
+  "last_changed": "2026-12-29T15:00:08Z",
+  "question": "Glentoran FC vs. Ballymena United: Glentoran FC 1st Half O/U 3.5",
+  "revisions": 1,
+  "sha256": "4ef67477ee2071c8fb3e1e6a4c91f28bb5242cd0f573b8c646b45bf9a9f0a3fd",
+  "slug": "nirl1-gle-bal-2026-10-24-first-half-team-total-home-3pt5"
  },
  "0xfbaacf639ab426359caeac3968d1214c0b1cfd33d184dfc652e483e8b1a86343": {
   "created_at": "2026-01-15T18:14:02.409077Z",

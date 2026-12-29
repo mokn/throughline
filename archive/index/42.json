@@ -429,6 +429,7 @@
   "created_at": "2026-09-20T10:44:33.632177Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-29T15:00:08Z",
   "question": "CSD Mixco vs. CSD Municipal: O/U 12.5 Total Corners",
   "revisions": 1,
   "sha256": "5db6eec6575a9739cb1dfcd341765b45090d3a996f6ba2d944a82e307208f95f",
@@ -453,6 +454,15 @@
   "revisions": 1,
   "sha256": "f90109fe962a9c4b4c6fa9ed27a8e3c5a38ef33484c9570ae8cae8137eef6a94",
   "slug": "will-the-democrats-win-fort-bend-county-in-the-texas-senate-race-in-2026"
+ },
+ "0x3ede5c7a042f8e3be2f918299fad87b8f52c890dda8ff20101a7f0852c9b5442": {
+  "created_at": "2026-10-19T14:29:04.511825Z",
+  "first_seen": "2026-12-29T15:00:08Z",
+  "last_changed": "2026-12-29T15:00:08Z",
+  "question": "Glentoran FC vs. Ballymena United: O/U 7.5",
+  "revisions": 1,
+  "sha256": "92bc32071998dd443029abd5509c34029ff2f538f88e74d2d12e6b8101c81fa7",
+  "slug": "nirl1-gle-bal-2026-10-24-total-7pt5"
  },
  "0x3fb543c931faaa2b35be3df08213a1891a61972f80fbdf8704d89acfd94a0b42": {
   "created_at": "2026-08-26T08:15:18.151822Z",

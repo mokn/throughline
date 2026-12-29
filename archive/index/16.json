@@ -180,6 +180,15 @@
   "sha256": "1ac26b5b09c5c04601971b411e54b34263f9d5c915b3894bc903f891b1e242da",
   "slug": "will-cagliari-finish-in-the-top-4-of-the-2026-27-serie-a-season"
  },
+ "0x1f0d24a3aa6b16cdbb2c9ae933035dafd1a3fac42bad9ec75d58531edf626716": {
+  "created_at": "2026-10-19T14:29:04.169718Z",
+  "first_seen": "2026-12-29T15:00:08Z",
+  "last_changed": "2026-12-29T15:00:08Z",
+  "question": "Glentoran FC vs. Ballymena United: O/U 5.5",
+  "revisions": 1,
+  "sha256": "89196357bc8d698f12d5f29531c3da01d9dff060afc599ccdbd819270427b554",
+  "slug": "nirl1-gle-bal-2026-10-24-total-5pt5"
+ },
  "0x203e1d1c430c0762db7a3e218d99522d249e81fbca340feb0ceb7cdad6553116": {
   "created_at": "2026-11-12T20:22:38.295754Z",
   "first_seen": "2026-11-13T14:35:32Z",
@@ -1127,6 +1136,7 @@
   "created_at": "2026-09-20T10:44:37.380008Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-29T15:00:08Z",
   "question": "CSD Mixco vs. CSD Municipal: CSD Municipal O/U 5.5 Corners",
   "revisions": 1,
   "sha256": "9b1622ce5012d53ae04c4b2a2a468b1dd09ad603581ee685f11c635c29e23e15",
@@ -1178,6 +1188,15 @@
   "revisions": 1,
   "sha256": "c75bb110bc84023caa3078f029f8dc7c6daae984e45af14f6f5a1a0702b0912c",
   "slug": "will-matej-vydra-score-the-most-goals-in-the-2026-27-uefa-europa-league"
+ },
+ "0xa75fd3c341017097b0e053f0558e128a972a9727efadd31f3c70191655178016": {
+  "created_at": "2026-10-19T13:59:36.573035Z",
+  "first_seen": "2026-12-29T15:00:08Z",
+  "last_changed": "2026-12-29T15:00:08Z",
+  "question": "Exact Score: Glentoran FC 3 - 3 Ballymena United?",
+  "revisions": 1,
+  "sha256": "adfdf121c4772c09cca46d7adfa232795ddb5aa2c439510dde80239ad4a4ae04",
+  "slug": "nirl1-gle-bal-2026-10-24-exact-score-3-3"
  },
  "0xa87a0f20d0f5144cffb61051e38dbb638560676ef4d0f35470a1f8fcf6dab516": {
   "created_at": "2026-07-21T22:56:33.76557Z",
