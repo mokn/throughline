@@ -1,0 +1,9 @@
+This market will resolve to "Yes" if OpenAI prices an initial public offering (IPO) by 11:59:59 PM ET on December 31, 2027, and its IPO Valuation is at or above $1 trillion. Otherwise, this market will resolve to "No".
+
+For this market, the Company is OpenAI Group PBC, a Delaware public benefit corporation, which does business as OpenAI; the Threshold is $1,000,000,000,000; and the Deadline is December 31, 2027.
+
+The IPO Valuation is the public offering price per share multiplied by the number of shares outstanding immediately after the offering, as set out in the full rules. First-day trading prices and market capitalization are not considered.
+
+If the IPO is priced by the deadline but the final prospectus or listing certification has not yet been published, they will be awaited until 11:59:59 PM ET on the second business day after December 31, 2027.
+
+The full rules are in the [IPO Valuation Rules](https://polymarket-upload.s3.us-east-2.amazonaws.com/IPO+Valuation+Rules.pdf), which form part of the rules of this market. The primary resolution source is the SEC's [EDGAR](https://www.sec.gov/edgar/search/) system.

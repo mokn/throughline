@@ -317,6 +317,7 @@
   "created_at": "2026-07-13T23:01:27.98309Z",
   "first_seen": "2026-11-04T01:55:27Z",
   "last_changed": "2026-11-04T01:55:27Z",
+  "last_seen_open": "2026-12-30T14:19:10Z",
   "question": "Will CXMT be removed from Chinese Military Companies list by June 30, 2027?",
   "revisions": 1,
   "sha256": "cb718fc2424ecd2790d77c590c9c80b561eab5fbaf9e47226f73f8d75e55204f",
@@ -527,6 +528,15 @@
   "revisions": 1,
   "sha256": "601f3c0cb14a0e263a9a86c7e6796a2a921cf39df7cd63d30db93efb8811fb05",
   "slug": "will-anthropic-not-ipo-by-december-31-2027-12"
+ },
+ "0x598c10e6fad98d28830d8b4a566454eb738207b924bb7b214dbee77defb23b16": {
+  "created_at": "2026-12-29T18:16:33.164431Z",
+  "first_seen": "2026-12-30T14:19:10Z",
+  "last_changed": "2026-12-30T14:19:10Z",
+  "question": "Will OG Anunoby be traded before the 2027 NBA trade deadline?",
+  "revisions": 1,
+  "sha256": "4bfd29cebb4fd72a475659b0ca6da7c216b9305769185c29152fc66e8e745b82",
+  "slug": "nba-players-to-be-traded-before-the-2027-trade-deadline-og-anunoby"
  },
  "0x6118e3aea5b691c10fd61975a248b09c935007c31b006a6ebe0bfa53d3a74a16": {
   "created_at": "2026-02-06T22:22:35.311555Z",

@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if the Federal Open Market Committee (FOMC) announces an increase to the target range for the federal funds rate in an unscheduled announcement after this market's creation and by December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to "No".
+
+An announcement is unscheduled if either: (i) it is not made at or on a calendar day of a meeting held on its dates in the FOMC's regular meeting schedule as first published for that year, and the FOMC's announcement of the change, or of the meeting at which it was decided, describes the meeting or announcement as unscheduled, special, extraordinary, emergency, intermeeting or off-cycle; or (ii) the FOMC first publicly announced the date of the announcement, or of the meeting at which the change was decided, no more than 10 calendar days before that date. A date first announced together with the decision itself counts as announced that day. A meeting moved to an earlier date is unscheduled if the move was first publicly announced no more than 10 calendar days before the new date, whether or not the meeting is also shortened. A meeting held on its dates in the regular schedule, or moved to a later date, is not unscheduled. An announcement made at or on a calendar day of such a meeting, or announcing a change decided at it, is not unscheduled.
+
+A change is judged on the date (ET) the FOMC announces it, regardless of when it takes effect, and against the level immediately before that change. Only a change to the upper bound of the target range counts; a change to only the lower bound does not. A change that the FOMC later rescinds still counts.
+
+If the FOMC replaces the target range with a new or renamed policy rate serving the same purpose, this market will refer to that successor rate, and the replacement itself is not a change. If a replacement is announced together with a change in level, the change is measured from the upper bound just before the announcement to the matching level of the successor rate just after it.
+
+If the Federal Reserve publishes information about a change that is clearly erroneous, resolution will wait up to 7 days for a correction.
+
+The resolution source for this market will be official announcements from the Federal Reserve.

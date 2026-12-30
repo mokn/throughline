@@ -513,6 +513,15 @@
   "sha256": "81ed0b5840b95056df9b11c06a56cd6c84db51fec130e427e62642d417476bf4",
   "slug": "will-michal-sadilek-record-the-most-assists-in-the-2026-27-uefa-champions-league"
  },
+ "0x3becdc012590e1ca4166384c441b3a62baafdadc9ba1c71d622290674ca38a37": {
+  "created_at": "2026-12-29T15:13:01.48034Z",
+  "first_seen": "2026-12-30T14:19:10Z",
+  "last_changed": "2026-12-30T14:19:10Z",
+  "question": "Will Russia capture Oleksiievo-Druzhkivka by June 30, 2027?",
+  "revisions": 1,
+  "sha256": "e9f6b4902a9c34d1b53a266420ca0754e7a80254b19761c4f48eb86b076beb05",
+  "slug": "will-russia-capture-oleksiievo-druzhkivka-by-june-30-2027"
+ },
  "0x3c413fb1007855fb3c844cd6a8db3590ab03bb9d88ab1b0b0119dbe3bf10fa37": {
   "created_at": "2026-11-23T02:59:54.546538Z",
   "first_seen": "2026-11-23T18:08:26Z",
@@ -1195,6 +1204,7 @@
   "created_at": "2026-11-24T05:00:15.308179Z",
   "first_seen": "2026-11-24T17:44:50Z",
   "last_changed": "2026-11-24T17:44:50Z",
+  "last_seen_open": "2026-12-30T14:19:10Z",
   "question": "Will Elon Musk post 1400+ tweets in December 2026?",
   "revisions": 1,
   "sha256": "2e6f7a62e8474216b8c0a4f307bb289a661ea100875445fd085228060fd7749e",

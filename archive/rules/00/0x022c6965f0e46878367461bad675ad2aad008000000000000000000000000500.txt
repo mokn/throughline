@@ -1,0 +1,13 @@
+This is a market about South Korea’s yearly average inflation for 2027, as reported by the South Korean Ministry of Data and Statistics (MODS).
+
+This market will resolve according to the percentage change in South Korea’s Consumer Price Index (CPI) for all items for the full year 2027 compared with the full year 2026 (the yearly average), according to the MODS Consumer Price Index report for December 2027. The change from December 2026 to December 2027, which may appear in the same report, will not be used on its own to resolve this market.
+
+The resolution source for this market will be the MODS Consumer Price Index report for December 2027, expected to be released around December 31, 2027. This market will resolve as soon as the relevant data is issued. Any revisions to the data after the first release will not count toward this market's resolution.
+
+If neither the Korean nor the English version of that report states the full-year figure, or MODS has not published that report by March 31, 2028, 11:59 PM ET, the figure will be calculated from the monthly all items index levels published by MODS: the average of the 12 monthly levels for 2027 divided by the average of the 12 monthly levels for 2026, minus 1, expressed as a percentage. The two averages will not be rounded before dividing, and the result will be rounded to one decimal place, with exact halves rounded up (e.g. 2.05% becomes 2.1%). The levels used will be those published by MODS as of the release of the December 2027 report or, if that report has not been published, as of that deadline, with both years on the same index base year.
+
+If the figure cannot be calculated from the index levels published by March 31, 2028, 11:59 PM ET either (for example, because MODS has not published a level for all 12 months of 2027, or the levels for the two years are not available on the same index base year), the figure will be the average of the 12-month (year-over-year) percentage changes in the all items CPI for South Korea that MODS has published for months of 2027 by then, as first published. That average will be rounded to one decimal place, with exact halves rounded up. For example, if the changes for 11 of the 12 months have been published, those 11 will be averaged.
+
+The relevant report will be made available upon release at: https://mods.go.kr/board.es?mid=a20109020000&bid=11751&eng_board_type=01
+
+Note: This market’s resolution source reports percentage change in the South Korean Consumer Price Index to only one decimal point (e.g. 2.0%). Thus this is the level of precision that will be used when resolving this market. For the full release schedule, see: https://mods.go.kr/schdl.es?mid=a20301000000
