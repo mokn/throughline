@@ -1,0 +1,11 @@
+This market will resolve to "Yes" if the birth rate (births per 1,000 people) in China in 2026 is higher than 5.63 per thousand, the rate NBS reported for 2025, as reported in the National Bureau of Statistics of China (NBS) annual population data release for 2026, meaning the first NBS release that presents birth rate data for the full calendar year 2026, regardless of its exact title or format (see 2025 example: https://www.stats.gov.cn/english/PressRelease/202601/t20260119_1962328.html), estimated to be released on January 18, 2027. Otherwise, this market will resolve to "No".
+
+Counts or estimates covering only part of 2026, and full-year figures published only in data dashboards, data files, or statistical tables rather than in such a release, will not be considered.
+
+For the purposes of this market, “China” refers to the population covered by the NBS national population data, which includes the 31 provinces, autonomous regions and municipalities and servicemen, and excludes residents of Hong Kong, Macao and Taiwan and foreigners living in the 31 provinces, autonomous regions and municipalities.
+
+The release is expected to be made available here: https://www.stats.gov.cn/english/PressRelease/
+
+If NBS does not release its annual population data for 2026, including the birth rate, by June 30, 2027, 11:59 PM ET, this market will resolve to "No".
+
+Note: The relevant data will be the birth rate in China in 2026 as stated in that release, at the level of precision reported (e.g. 5.63 per thousand). Any revisions to this figure, or to the 2025 figure, made after that release will not be considered for this market’s resolution.

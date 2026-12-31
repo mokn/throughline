@@ -1,0 +1,7 @@
+This market will resolve according to the winner of the Super Bowl LXI MVP Award.
+
+If two or more players are announced as winners of the Super Bowl LXI MVP Award, the market for each winning player will resolve to 1/N, where N is the total number of players announced as winners. If any of those winners is not a listed player, "Other" will resolve to 1/N for each unlisted winner. All other markets will resolve to "No".
+
+If Super Bowl LXI has not been completed or the MVP award winner is not announced by March 31, 2027, 11:59 PM ET, or no participant is crowned as the MVP, this market will resolve to the last fair market price.
+
+The primary resolution source for this market will be official information from the NFL; however, a consensus of credible reporting may also be used.

@@ -1,0 +1,13 @@
+This market will resolve to “Yes” if an InnovationEval result in which an eligible AI agent scores at least 100% on any InnovationEval task is published by Epoch AI by December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.
+
+On Epoch’s InnovationEval scale, 0% is the task’s baseline method and 100% is the performance of the task’s held-out human reference solution. For the first task, these are a GRPO baseline and on-policy self-distillation (SDPO). A result exactly equal to the human reference will resolve to “Yes”. Tasks Epoch adds to InnovationEval after this market is created will count.
+
+Only results under Epoch’s main scoring for a task will count. Results under a wider or more generous scope reported alongside the main result will not count. Results that Epoch states are invalid, or that Epoch states mainly reflect the agent having seen the reference solution or the paper it comes from, will not count.
+
+An eligible AI agent is one whose underlying AI model is publicly available, through public weights, a public API or a consumer product, including paid access, on or before December 31, 2027. Models available only in private previews or in configurations not offered to the public will not count.
+
+Results published at any time up to December 31, 2027, 11:59 PM ET will count, including results published before this market was created, as they stand at that time after any correction or withdrawal Epoch has published by then.
+
+In the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.
+
+The primary resolution source for this market will be Epoch AI’s InnovationEval publications, starting with https://epoch.ai/publications/innovationeval.
