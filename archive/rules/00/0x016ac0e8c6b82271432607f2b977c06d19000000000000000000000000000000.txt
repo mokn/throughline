@@ -1,0 +1,37 @@
+This market will resolve to “No” if the United States takes a qualifying military action against Iran between January 1, 2027, 12:00 AM Iran Standard Time, and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.”
+
+A qualifying military action refers to an air strike, a qualifying drone strike or a surface-to-surface missile strike, conducted by the United States, that directly impacts Iran. Strikes carried out by U.S. forces as part of a joint operation with another country will qualify. An air strike includes bombs and air-to-surface missiles. A surface-to-surface missile strike includes surface-to-surface missiles such as cruise or ballistic missiles. Drone strikes will qualify only if carried out by an armed medium- or large-size unmanned aerial vehicle firing missiles or dropping bombs (e.g. MQ-9 Reaper, Bayraktar TB2, Wing Loong), a long-range one-way attack drone (e.g. Shahed/Geran), or a long-range loitering munition (e.g. Harop). Strikes by first-person-view (FPV) drones, quadcopters, and short-range loitering munitions (e.g. Switchblade, Lancet) will not qualify, whether the drone detonates or releases a munition. A strike reported only as a “strike”, “air strike” or “drone strike”, without the drone type being specified, will be presumed to involve a qualifying drone unless the resolution sources indicate it was of a non-qualifying type.
+
+The following actions do not constitute a qualifying military action:
+Munitions destroyed or intercepted before impact;
+Surface-to-air missile strikes;
+Small-arms fire;
+Ground incursions;
+Cyber operations;
+Naval gunfire and artillery fire;
+Howitzers, artillery pieces, mortars, and rocket artillery (e.g. multiple launch rocket systems (MLRS));
+Anti-tank guided missile (ATGM) strikes;
+Any threat, authorization, or announcement of force that has not been executed.
+
+Any munition that is intercepted or destroyed before impact does not constitute a qualifying military action. Debris, fragments, or any wreckage from intercepted munitions that land on Iran do not constitute a military action regardless of any damage incurred.
+
+“Iran” refers to the terrestrial territory of Iran, including its internal waters. Iran’s maritime territory and airspace are not encompassed. Where territorial borders are disputed, all territory claimed by and under the de facto control of Iran as of market creation will qualify.
+
+A qualifying military action will be considered to have occurred only if it is established by at least one of the following:
+
+1. U.S. government confirmation: The United States government confirms that it conducted a discrete and dated qualifying military action within this market’s timeframe. This must be an on-the-record statement by the President, the White House, the Department of War, U.S. Central Command, or a named official of a federal executive department or agency, or an official document or release published by any of these.
+2. Media confirmation: At least two Listed Outlets each publish a Qualifying Report that the United States conducted a discrete and dated qualifying military action within this market’s timeframe, and their reports identify the same action or dates consistent with the same action.
+
+The Listed Outlets are: Reuters, Associated Press, The New York Times, Bloomberg News, The Wall Street Journal, The Washington Post, The Guardian, Agence France-Presse, Financial Times, BBC, Sky News, Axios, Politico, Semafor, NPR, ABC, CBS, NBC, CNBC, CNN, Fox News, MS NOW, Al Jazeera, Al Arabiya, Middle East Eye, Al-Monitor, The National, The Times of Israel, and Haaretz. Listed Outlets under common ownership or control count as one Listed Outlet (e.g., NBC and Sky News; CNBC and MS NOW).
+
+A Qualifying Report is a dated, written news article, with a headline and body text, or a dated entry in a live blog, published on a website or app owned by the Listed Outlet. Headlines, alerts, and news flashes, broadcast or video segments, podcasts, social media posts (including posts by the outlet’s journalists), editorials, and opinion pieces do not qualify. The report must present the qualifying military action as having occurred, either in the Listed Outlet’s own voice or attributed to U.S. officials. A report that attributes the strike only to unnamed sources qualifies only if it cites more than one U.S. official or identifies the specific target or location that was struck. A report that only republishes or cites another outlet’s reporting will count only toward the original outlet; a Listed Outlet’s own independent confirmation (e.g., “a U.S. official confirmed the strike to Reuters”) counts toward that outlet. A report that only relays a claim by Iranian officials or Iranian media, or that describes a strike as alleged, unconfirmed, or disputed, will not count.
+
+Under either requirement, confirmation must be of a discrete and dated qualifying military action which occurred within this market’s timeframe. An action is discrete if the confirmation refers to a specific strike, or to multiple strikes carried out as part of the same operation. An action is dated if the confirmation states the calendar date on which it occurred or allows that date to be determined (e.g., “last night”), read against the time the confirmation was published. A specific strike or operation reported as occurring overnight across two consecutive calendar dates will be considered dated; if such an overnight action spans the end of this market’s timeframe, it will count only if the resolution sources establish that it occurred by 11:59 PM Iran Standard Time on the specified date. If the U.S. government confirms a specific strike without giving a date, the date may be established by a Qualifying Report on the same strike.
+
+Statements or reports that describe only the general pace or frequency of strikes (e.g., “almost every other day over the past month”), including those made by the U.S. government, will not qualify, even if they refer to a defined period. An exact time of day is not required unless it is needed to determine whether the action occurred within this market’s timeframe.
+
+The time of a confirmation is the time it was first published. An article first published without the information needed to qualify counts from the time of the update that first adds that information.
+
+Unless a qualifying military action has already been established under the requirements above, this market will remain open until 11:59 PM Iran Standard Time on the third calendar date following the specified date. Confirmations published after that time will not be considered. If confirmations that otherwise meet the requirements above conflict regarding the occurrence, attribution, or timing of an action, it will be adjudicated based on the totality of information available from the resolution sources at that time. Reporting that does not itself meet the requirements above will not be used to establish that a qualifying military action occurred.
+
+The resolution sources for this market will be official information from the United States government and Qualifying Reports from the Listed Outlets.

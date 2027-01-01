@@ -1,0 +1,15 @@
+This market will immediately resolve to "Yes" if any single mining pool is displayed with a share greater than the listed percentage for any week ending during the specified quarter on the mempool.space Pools Historical Dominance graph. Otherwise, this market will resolve to "No".
+
+A week is the weekly datapoint plotted at Monday, 12:00 AM UTC, covering the seven days ending at that time (each datapoint is labeled with the date of its final day, the preceding Sunday). The weeks counted for the quarter are the datapoints plotted on Mondays on or after the first day of the quarter and before the first day of the following quarter, UTC. Each pool's share for a week is read by mousing over that week on the graph. Blocks attributed to "Unknown" or "Other" are not a single mining pool and will not be considered for resolution.
+
+A weekly datapoint is considered finalized once the datapoint for the following week is published. At that point, the prior week's datapoint is considered finalized. Only finalized weekly datapoints will be considered for the resolution of this market.
+
+This market will resolve as soon as a finalized weekly datapoint qualifies, or once the quarter's final weekly datapoint is finalized. If any weekly datapoint for the specified quarter remains unpublished 2 calendar days (ET) after the end of the quarter, this market will resolve based on the finalized datapoints published up to that point.
+
+In case of obvious data integrity issues (i.e., erroneous data), the market may remain open until the end of the third calendar day (ET) after such data is first released to allow for corrections; this applies only to clerical or similar errors, not to mempool.space differing from other sources.
+
+Otherwise, once a finalized weekly datapoint has shown a single pool's share greater than the listed percentage, this market will resolve to "Yes" regardless of subsequent revisions or re-attributions.
+
+The resolution source for this market is the mempool.space Pools Historical Dominance graph at https://mempool.space/graphs/mining/pools-dominance.
+
+Please note that the outcome of this market depends solely on the pool shares as displayed on mempool.space. Pool attribution from other sources will not be considered for the resolution of this market.

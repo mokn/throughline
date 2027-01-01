@@ -5,9 +5,217 @@
   <id>https://mokn.github.io/throughline/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://mokn.github.io/throughline/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://github.com/mokn/throughline"/>
-  <updated>2026-12-31T14:31:54Z</updated>
+  <updated>2027-01-01T14:57:33Z</updated>
   <author><name>throughline rules-watcher</name></author>
   <generator uri="https://github.com/mokn/throughline">feed.py</generator>
+  <entry>
+    <title>Will Revolut's valuation hit (LOW) $70B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xf69ef58bc15f0ce1e5b59fc86b7c8ae09eb726d5ce346785a5453cb452c4ab65/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-low-70b-by-december-31-20260701011444458"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/65/0xf69ef58bc15f0ce1e5b59fc86b7c8ae09eb726d5ce346785a5453cb452c4ab65.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-low-70b-by-december-31-20260701011444458
+conditionId: 0xf69ef58bc15f0ce1e5b59fc86b7c8ae09eb726d5ce346785a5453cb452c4ab65
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0xf69ef58bc15f0ce1e5b59fc86b7c8ae09eb726d5ce346785a5453cb452c4ab65 (before)
++++ 0xf69ef58bc15f0ce1e5b59fc86b7c8ae09eb726d5ce346785a5453cb452c4ab65 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (HIGH) $150B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xb388ab10e56366b7d75c7ad6b0d60f12ae75b2bedf00c0c1ee9e7657273ab495/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-high-150b-by-december-31-20260701011444451"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/95/0xb388ab10e56366b7d75c7ad6b0d60f12ae75b2bedf00c0c1ee9e7657273ab495.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-high-150b-by-december-31-20260701011444451
+conditionId: 0xb388ab10e56366b7d75c7ad6b0d60f12ae75b2bedf00c0c1ee9e7657273ab495
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0xb388ab10e56366b7d75c7ad6b0d60f12ae75b2bedf00c0c1ee9e7657273ab495 (before)
++++ 0xb388ab10e56366b7d75c7ad6b0d60f12ae75b2bedf00c0c1ee9e7657273ab495 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (LOW) $60B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0xa2b2652fa197ce00ebd83bdb5e41e8addaa1f9f71933e17405ec4abe84988fae/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-low-60b-by-december-31-20260701011444459"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ae/0xa2b2652fa197ce00ebd83bdb5e41e8addaa1f9f71933e17405ec4abe84988fae.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-low-60b-by-december-31-20260701011444459
+conditionId: 0xa2b2652fa197ce00ebd83bdb5e41e8addaa1f9f71933e17405ec4abe84988fae
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0xa2b2652fa197ce00ebd83bdb5e41e8addaa1f9f71933e17405ec4abe84988fae (before)
++++ 0xa2b2652fa197ce00ebd83bdb5e41e8addaa1f9f71933e17405ec4abe84988fae (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (HIGH) $125B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x89d942b5ba6f7390c9e5b860641ec02b586a4186133b369ff4ed11c6806a8010/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-high-125b-by-december-31-20260701011444452"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/10/0x89d942b5ba6f7390c9e5b860641ec02b586a4186133b369ff4ed11c6806a8010.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-high-125b-by-december-31-20260701011444452
+conditionId: 0x89d942b5ba6f7390c9e5b860641ec02b586a4186133b369ff4ed11c6806a8010
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0x89d942b5ba6f7390c9e5b860641ec02b586a4186133b369ff4ed11c6806a8010 (before)
++++ 0x89d942b5ba6f7390c9e5b860641ec02b586a4186133b369ff4ed11c6806a8010 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (HIGH) $175B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x2e5100b759d2e6da51f0d457028d8e42b833f4808edd8ff95e3d242aa1ef6102/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-high-175b-by-december-31-20260701011444450"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/02/0x2e5100b759d2e6da51f0d457028d8e42b833f4808edd8ff95e3d242aa1ef6102.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-high-175b-by-december-31-20260701011444450
+conditionId: 0x2e5100b759d2e6da51f0d457028d8e42b833f4808edd8ff95e3d242aa1ef6102
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0x2e5100b759d2e6da51f0d457028d8e42b833f4808edd8ff95e3d242aa1ef6102 (before)
++++ 0x2e5100b759d2e6da51f0d457028d8e42b833f4808edd8ff95e3d242aa1ef6102 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (HIGH) $200B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x2d3b67f7dab668ef101f0539fbed4f7f81980350a885725c6ca00e9bacb1a3d6/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-high-200b-by-december-31-20260701011444449"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/d6/0x2d3b67f7dab668ef101f0539fbed4f7f81980350a885725c6ca00e9bacb1a3d6.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-high-200b-by-december-31-20260701011444449
+conditionId: 0x2d3b67f7dab668ef101f0539fbed4f7f81980350a885725c6ca00e9bacb1a3d6
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0x2d3b67f7dab668ef101f0539fbed4f7f81980350a885725c6ca00e9bacb1a3d6 (before)
++++ 0x2d3b67f7dab668ef101f0539fbed4f7f81980350a885725c6ca00e9bacb1a3d6 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (LOW) $75B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x289f67ce3e1f2d03088964fa7b2d99660f80a18cc563ad411d685cf7d02b6788/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-low-75b-by-december-31-20260701011444457"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/88/0x289f67ce3e1f2d03088964fa7b2d99660f80a18cc563ad411d685cf7d02b6788.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-low-75b-by-december-31-20260701011444457
+conditionId: 0x289f67ce3e1f2d03088964fa7b2d99660f80a18cc563ad411d685cf7d02b6788
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0x289f67ce3e1f2d03088964fa7b2d99660f80a18cc563ad411d685cf7d02b6788 (before)
++++ 0x289f67ce3e1f2d03088964fa7b2d99660f80a18cc563ad411d685cf7d02b6788 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
+  <entry>
+    <title>Will Revolut's valuation hit (LOW) $80B by December 31?</title>
+    <id>tag:throughline.markets,2026:polymarket/rules/0x0a7ac525d52622be9194bdc03333fe161c30cfae1ea2444bc1b3aa8fcef8f963/2</id>
+    <updated>2027-01-01T14:57:33Z</updated>
+    <published>2027-01-01T14:57:33Z</published>
+    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-revoluts-valuation-hit-low-80b-by-december-31-20260701011444456"/>
+    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/63/0x0a7ac525d52622be9194bdc03333fe161c30cfae1ea2444bc1b3aa8fcef8f963.txt"/>
+    <summary>Revision 2 of the resolution rules, seen 2027-01-01T14:57:33Z.</summary>
+    <content type="text">Market: https://polymarket.com/market/will-revoluts-valuation-hit-low-80b-by-december-31-20260701011444456
+conditionId: 0x0a7ac525d52622be9194bdc03333fe161c30cfae1ea2444bc1b3aa8fcef8f963
+revision: 2
+seen: 2027-01-01T14:57:33Z
+sha256 before: c9cf956bbee37667fb4755751a42a9e5b2497ddf6464f0a85e43c715a64aec38
+sha256 after:  1a0d2dc070ec5bdb7c5e3ebf8fd96358849a356773a95d0791e68c668e2c458e
+
+--- 0x0a7ac525d52622be9194bdc03333fe161c30cfae1ea2444bc1b3aa8fcef8f963 (before)
++++ 0x0a7ac525d52622be9194bdc03333fe161c30cfae1ea2444bc1b3aa8fcef8f963 (after)
+@@ -3,5 +3,5 @@
+ NPM Prices are published for trading days only and are updated once daily at 1:00 PM ET on the following calendar day.
+ 
+-If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2026, this market may remain open until 11:59 PM ET on January 4, 2026. If no further data is released by that time, the market will resolve according to the data available.
++If NPM has not published relevant data for all business dates in the specified period by 1:00 PM ET on January 1, 2027, this market may remain open until 11:59 PM ET on January 4, 2027. If no further data is released by that time, the market will resolve according to the data available.
+ 
+ If NPM ceases publishing relevant data prior to the end of the specified period, this market will resolve based on the NPM data published for the period prior to the cessation of coverage, as well as any applicable public market capitalization data following an IPO or direct listing.
+</content>
+  </entry>
   <entry>
     <title>McDonald’s in Cuba announced in 2026?</title>
     <id>tag:throughline.markets,2026:polymarket/rules/0x148173ac99aff6ec9dd6ad887799c16b6b606cdc5289e3fe658712be276cf366/2</id>
@@ -4668,200 +4876,6 @@ sha256 after:  45786721c8cbd955774e27a53df4093ec7c27e6b0215ec83af6afdde2db4ea75
 +This market will resolve to "Yes" if Bloomberg L.P. completes an Initial Public Offering (IPO) by the listed date, 11:59 PM ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to "No".
  
  The IPO refers to the first sale of stock or equivalent ownership units by the listed company to the public on any recognized stock exchange.
-</content>
-  </entry>
-  <entry>
-    <title>Next Grok Model (4.8+) released by January 15, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/next-grok-model-4pt8-released-by-january-15-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/01/0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/next-grok-model-4pt8-released-by-january-15-2027
-conditionId: 0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 1b7785c5cc4c324c26909f629b898780ec7483f45488fb3046da73b4bbf700aa
-sha256 after:  fb6c1f3b8b7d4f0adaaeb33752e3086cd6514c5c89c917e5e8cda17867b08add
-
---- 0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201 (before)
-+++ 0x391f4acda9df8553e1dce23b45ef8d6d2cf7e2d16d1db5f87d923e4d2d3c1201 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if SpaceXAI's next Grok model (4.8+) is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if SpaceXAI's next Grok model (4.8+) is made available to the general public between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must have a name or model identifier that includes "Grok" and be designated as version 4.8 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. For example, a version 4.8 or higher named in the same manner as Grok 4.5, Grok 4.6, or Grok 4.7 would qualify, including reasoning, Fast, Heavy, or similar variants carrying a 4.8 or higher designation and a new whole-number generation such as Grok 5, while models whose name does not include "Grok" or which retain a version designation below 4.8, such as Grok 4.7 (released September 21, 2026), including any rollout, promotion, or snapshot of it, will not qualify. Separately numbered product lines that do not carry the core Grok version designation, such as Grok Code Fast or Grok Imagine, will not qualify, and version numbers of the Grok app, website, or other products that do not correspond to a new underlying model will not qualify.
-</content>
-  </entry>
-  <entry>
-    <title>Gemini Krypton released by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/gemini-krypton-released-by-december-31-2026-20261110"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/07/0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/gemini-krypton-released-by-december-31-2026-20261110
-conditionId: 0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: d588788be0d378dbe21252cee01a2de8b31895425a5d48d8d7e8f64c9bff4d8d
-sha256 after:  fe146a3a0bbc3369b43486791d7ad16e7fd604dc158c8cbf44f87d7637240fd8
-
---- 0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007 (before)
-+++ 0x38d05a6001e1cc9dc695f16f7d83421529342f628a94b0c87ef3dcc10137b007 (after)
-@@ -1,5 +1,5 @@
- On November 9, 2026, OfficeChai reported that Google was internally testing a Gemini 4 checkpoint codenamed "Krypton," described by testers as an upgrade on Gemini 4 Carbon (https://officechai.com/ai/gemini-4-krypton/).
- 
--This market will resolve to "Yes" if Google releases "Krypton" or a model confirmed to be the same model referenced in the report described above, and that model is made available to the general public by the listed date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Google releases "Krypton" or a model confirmed to be the same model referenced in the report described above, and that model is made available to the general public by the listed date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- A qualifying model must be a Google AI model named "Krypton" (including variants or successor branding such as Gemini Krypton, Gemini 4 Krypton, or similar naming) or be confirmed to be the same model referenced in the report by Google or by a consensus of credible reporting. A model released under any other name, including a new Gemini model (e.g., Gemini 4.1) or an update to Gemini 4 Carbon (including an update released under Carbon's existing name or model identifier), will qualify only if it is confirmed by the listed date to be the same model previously codenamed "Krypton". Models merely derived from, distilled from, or incorporating improvements from Krypton will not qualify unless confirmed to be the same model.
-</content>
-  </entry>
-  <entry>
-    <title>Iran leadership change by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/07/0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/iran-leadership-change-by-december-31-974-976-658-482-568-685-996-469-827
-conditionId: 0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 124b16de324847cf3f1cace4004fe2b39a032f843f63c4c6aa245d83e3fbf485
-sha256 after:  d41a0f52d64061e5d5c947d44e511de012faad4197b224855640e0ec382a82c3
-
---- 0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607 (before)
-+++ 0x377e7fe65cf198a7fc4fdae3f2136b74729279267858daaf96718b23bc2a5607 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date (ET). Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to "No".
- 
- Mojtaba Khamenei will be considered to no longer be the de facto leader of Iran if he is removed from power, is detained, or otherwise loses his position or is prevented from acting as the de facto leader of Iran within this market's timeframe.
-</content>
-  </entry>
-  <entry>
-    <title>Taiwanese Premier Cho Jung-tai out by December 31, 2026?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x36fcfb6677c31da3b4d778113f9c73621aa1a393f7f91c595077a7a3e5813a08/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/taiwanese-premier-cho-jung-tai-out-by-december-31-2026"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/08/0x36fcfb6677c31da3b4d778113f9c73621aa1a393f7f91c595077a7a3e5813a08.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/taiwanese-premier-cho-jung-tai-out-by-december-31-2026
-conditionId: 0x36fcfb6677c31da3b4d778113f9c73621aa1a393f7f91c595077a7a3e5813a08
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: ab0419656b7afce7047983421a50417c5c93ad993aa5fb0a67ff5c6031c5f985
-sha256 after:  2ee46af8c78fa3a5c14dbedda4d2d0742983216d3c70aa342c3cf22ca8c4fdee
-
---- 0x36fcfb6677c31da3b4d778113f9c73621aa1a393f7f91c595077a7a3e5813a08 (before)
-+++ 0x36fcfb6677c31da3b4d778113f9c73621aa1a393f7f91c595077a7a3e5813a08 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Cho Jung-tai ceases to be Premier of Taiwan for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Cho Jung-tai ceases to be Premier of Taiwan for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of Cho Jung-tai's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Will Bloomberg IPO by June 30, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x36b6f0037d60b5a5be6cdcb5a6ccbcf8dbaf9d533fbb8f807550bcdf93f8a006/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-bloomberg-ipo-by-june-30-2027-20260729141424616"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/06/0x36b6f0037d60b5a5be6cdcb5a6ccbcf8dbaf9d533fbb8f807550bcdf93f8a006.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-bloomberg-ipo-by-june-30-2027-20260729141424616
-conditionId: 0x36b6f0037d60b5a5be6cdcb5a6ccbcf8dbaf9d533fbb8f807550bcdf93f8a006
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 08ccffe507ce38bdf5817a424df884621b7bff683327d3d940a81d4621e63c87
-sha256 after:  45786721c8cbd955774e27a53df4093ec7c27e6b0215ec83af6afdde2db4ea75
-
---- 0x36b6f0037d60b5a5be6cdcb5a6ccbcf8dbaf9d533fbb8f807550bcdf93f8a006 (before)
-+++ 0x36b6f0037d60b5a5be6cdcb5a6ccbcf8dbaf9d533fbb8f807550bcdf93f8a006 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to "Yes" if Bloomberg L.P. completes an Initial Public Offering (IPO) by the listed date ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to "No".
-+This market will resolve to "Yes" if Bloomberg L.P. completes an Initial Public Offering (IPO) by the listed date, 11:59 PM ET, as confirmed by official company announcements and credible news sources. Otherwise, this market will resolve to "No".
- 
- The IPO refers to the first sale of stock or equivalent ownership units by the listed company to the public on any recognized stock exchange.
-</content>
-  </entry>
-  <entry>
-    <title>Will Ali al-Zaidi cease to be Prime Minister of Iraq by June 30, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x34423a64d3ff0f378d0ba374fa6d6c1823d5f70522c92e722879fe8f99bd9e48/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/will-ali-al-zaidi-cease-to-be-prime-minister-of-iraq-by-june-30-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/48/0x34423a64d3ff0f378d0ba374fa6d6c1823d5f70522c92e722879fe8f99bd9e48.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/will-ali-al-zaidi-cease-to-be-prime-minister-of-iraq-by-june-30-2027
-conditionId: 0x34423a64d3ff0f378d0ba374fa6d6c1823d5f70522c92e722879fe8f99bd9e48
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 499f65c8fb2b1dd64ef4f1f3a12148cac9847cccfeef9f4dc4f8bcbf66e13628
-sha256 after:  7417b92f66b7e6669b05987a1c1f2d744b1f8dae1aa2f4fdea22157b7bba3ed3
-
---- 0x34423a64d3ff0f378d0ba374fa6d6c1823d5f70522c92e722879fe8f99bd9e48 (before)
-+++ 0x34423a64d3ff0f378d0ba374fa6d6c1823d5f70522c92e722879fe8f99bd9e48 (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Ali al-Zaidi ceases to be Prime Minister of Iraq for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Ali al-Zaidi ceases to be Prime Minister of Iraq for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of Ali al-Zaidi's resignation/removal before this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>John Ratcliffe out as CIA Director by December 31?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x325f133a76e21236dfbcb4277088078247f8216509bc6c1907b5c5bad99085ec/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/john-ratcliffe-out-as-cia-director-by-december-31-20260729184057166"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/ec/0x325f133a76e21236dfbcb4277088078247f8216509bc6c1907b5c5bad99085ec.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/john-ratcliffe-out-as-cia-director-by-december-31-20260729184057166
-conditionId: 0x325f133a76e21236dfbcb4277088078247f8216509bc6c1907b5c5bad99085ec
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 8e6eb86826e65ada25f27867446548a2fb2a81f5dea8712320a536fe2ac5e195
-sha256 after:  220b3cb782ff9a1745e9205848f7b71ab6472fd99392e0d1e135bb2ada02dce0
-
---- 0x325f133a76e21236dfbcb4277088078247f8216509bc6c1907b5c5bad99085ec (before)
-+++ 0x325f133a76e21236dfbcb4277088078247f8216509bc6c1907b5c5bad99085ec (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if John Ratcliffe ceases to be U.S. Director of the Central Intelligence Agency for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if John Ratcliffe ceases to be U.S. Director of the Central Intelligence Agency for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- An announcement of John Ratcliffe's resignation/removal by this market's end date will immediately resolve this market to "Yes", regardless of when the announced resignation/removal goes into effect.
-</content>
-  </entry>
-  <entry>
-    <title>Pedro Sánchez out as PM of Spain by January 22, 2027?</title>
-    <id>tag:throughline.markets,2026:polymarket/rules/0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b/2</id>
-    <updated>2026-12-19T12:07:02Z</updated>
-    <published>2026-12-19T12:07:02Z</published>
-    <link rel="alternate" type="text/html" href="https://polymarket.com/market/pedro-snchez-out-as-pm-of-spain-by-january-22-2027"/>
-    <link rel="related" type="text/plain" href="https://github.com/mokn/throughline/blob/main/archive/rules/6b/0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b.txt"/>
-    <summary>Revision 2 of the resolution rules, seen 2026-12-19T12:07:02Z.</summary>
-    <content type="text">Market: https://polymarket.com/market/pedro-snchez-out-as-pm-of-spain-by-january-22-2027
-conditionId: 0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b
-revision: 2
-seen: 2026-12-19T12:07:02Z
-sha256 before: 78c7b3ac5ed4148d71b49a5afd021eb71d87ca4d5ed49b1bcab8551fca312fc7
-sha256 after:  956e3ae3f47ceb83abe5cf53a5a12718c2206605ba855806324a230fb8956374
-
---- 0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b (before)
-+++ 0x3167d918e66ffe5b531b89fdc4e4a4dbea34447b38cd8321b850b18a75c8e76b (after)
-@@ -1,3 +1,3 @@
--This market will resolve to “Yes” if Pedro Sánchez ceases to be Prime Minister of Spain for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”.
-+This market will resolve to “Yes” if Pedro Sánchez ceases to be Prime Minister of Spain for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.
- 
- Pedro Sánchez continuing as Prime Minister in an acting or caretaker capacity will not be considered a cessation of office.
 </content>
   </entry>
 </feed>

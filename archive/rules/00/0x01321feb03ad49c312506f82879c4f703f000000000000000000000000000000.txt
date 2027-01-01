@@ -1,0 +1,17 @@
+This market will immediately resolve to "Yes" if the "Hashrate (MA)" value displayed for any date between the creation of this market and the specified end date on the mempool.space Hashrate & Difficulty graph is equal to or greater than the listed threshold. Otherwise, this market will resolve to "No".
+
+The "Hashrate (MA)" value for a date is read by mousing over that date on the chart. Values are compared in the units displayed on the chart, where 1 ZH/s equals 1,000 EH/s.
+
+A daily datapoint is considered finalized once the datapoint for the following day is published. Only finalized datapoints will be considered for the resolution of this market.
+
+This market will resolve as soon as a finalized datapoint meets the listed threshold, or once the datapoint for the specified end date is finalized.
+
+If any daily datapoint on or before the specified end date remains unpublished 2 calendar days (ET) after that date, this market will resolve based on the finalized datapoints published up to that point.
+
+In case of obvious data integrity issues (i.e., erroneous data), the market may remain open until the end of the third calendar day (ET) after such data is first released to allow for corrections; this applies only to clerical or similar errors, not to mempool.space differing from other sources.
+
+Otherwise, once a finalized datapoint has met or exceeded the listed threshold, this market will resolve to "Yes" regardless of subsequent revisions.
+
+The resolution source for this market is the "Hashrate (MA)" line on the mempool.space Hashrate & Difficulty graph at https://mempool.space/graphs/mining/hashrate-difficulty.
+
+Please note that the outcome of this market depends solely on the "Hashrate (MA)" values as displayed on mempool.space. Hashrate estimates from other sources, or the raw (non-averaged) hashrate series, will not be considered for the resolution of this market.
